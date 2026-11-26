@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "../styles/globals.css";
 import { SITE_URL, SITE_NAME } from "../lib/site";
+import AdsterraAds from "./components/AdsterraAds";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -64,6 +65,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6135524846646839"
           crossOrigin="anonymous"
         />
+        {/* Adsterra Popunder (Popunder_1, ID 32488344) — Adsterra: right before </head>, one per page */}
+        <script
+          data-cfasync="false"
+          src="https://abscloud.org/1/4d6cb23aee7eb18aaaef2d3ff73923c5"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
@@ -74,7 +80,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           data-website-id="7848ff99-fcd0-4682-ac62-2495b27f4dc5"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <AdsterraAds />
+        {/* Adsterra Social Bar (SocialBar_1, ID 32488345) — Adsterra: right above </body> */}
+        <script
+          data-cfasync="false"
+          src="https://bauval.org/14/5af3e3cf4dc9cb0ba32a7c2c69131108"
+        />
+      </body>
     </html>
   );
 }
