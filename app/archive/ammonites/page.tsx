@@ -29,6 +29,7 @@ type PageProps = {
     q?: string;
     order?: string;
     age?: string;
+    page?: string;
   };
 };
 
@@ -39,6 +40,7 @@ export default function AmmoniteArchivePage({ searchParams }: PageProps) {
         q={searchParams?.q}
         order={searchParams?.order}
         age={searchParams?.age}
+        page={searchParams?.page}
       />
     </SiteShell>
   );

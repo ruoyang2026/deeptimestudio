@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import TrilobiteGrid, { type CardData } from "./TrilobiteGrid";
 import {
   getOrders,
@@ -19,7 +20,10 @@ type Props = {
   q?: string;
   order?: string;
   age?: string;
+  page?: string;
 };
+
+const PAGE_SIZE = 48;
 
 function displayAge(age: string): string {
   if (!age || /^not verified$/i.test(age.trim())) return "";
@@ -40,7 +44,42 @@ function chipHref(params: { q?: string; order?: string; age?: string }): string 
   return s ? `/archive/ammonites?${s}` : "/archive/ammonites";
 }
 
-export default function AmmonitesArchive({ q = "", order = "", age = "" }: Props) {
+function pageHref(params: {
+  q?: string;
+  order?: string;
+  age?: string;
+  page: number;
+}): string {
+  const sp = new URLSearchParams();
+  if (params.q) sp.set("q", params.q);
+  if (params.order) sp.set("order", params.order);
+  if (params.age) sp.set("age", params.age);
+  if (params.page > 1) sp.set("page", String(params.page));
+  const s = sp.toString();
+  return s ? `/archive/ammonites?${s}` : "/archive/ammonites";
+}
+
+function paginationItems(current: number, total: number): Array<number | "ellipsis"> {
+  if (total <= 1) return [];
+  const pages = new Set<number>([1, total]);
+  for (let page = current - 2; page <= current + 2; page += 1) {
+    if (page >= 1 && page <= total) pages.add(page);
+  }
+  const sorted = [...pages].sort((a, b) => a - b);
+  const items: Array<number | "ellipsis"> = [];
+  sorted.forEach((page, index) => {
+    if (index > 0 && page - sorted[index - 1] > 1) items.push("ellipsis");
+    items.push(page);
+  });
+  return items;
+}
+
+export default function AmmonitesArchive({
+  q = "",
+  order = "",
+  age = "",
+  page = "",
+}: Props) {
   const orders = getOrders();
   const ages = getAges();
   const all = searchAmmonites(q);
@@ -49,7 +88,20 @@ export default function AmmonitesArchive({ q = "", order = "", age = "" }: Props
   const sorted = [...filtered].sort(
     (a, b) => Number(isDrillable(b.slug)) - Number(isDrillable(a.slug))
   );
-  const cards: CardData[] = sorted.map((t) => {
+
+  const totalPages = Math.max(1, Math.ceil(sorted.length / PAGE_SIZE));
+  const parsedPage = Number.parseInt(page, 10);
+  const requestedPage = Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1;
+  if (requestedPage > totalPages) {
+    redirect(pageHref({ q, order, age, page: totalPages }));
+  }
+  const currentPage = Math.min(requestedPage, totalPages);
+  const startIndex = (currentPage - 1) * PAGE_SIZE;
+  const endIndex = Math.min(startIndex + PAGE_SIZE, sorted.length);
+  const pageItems = sorted.slice(startIndex, endIndex);
+  const pagination = paginationItems(currentPage, totalPages);
+
+  const cards: CardData[] = pageItems.map((t) => {
     const cover = getCover(t);
     const coverImg = t.images.find((i) => i.file === cover);
     return {
@@ -83,10 +135,10 @@ export default function AmmonitesArchive({ q = "", order = "", age = "" }: Props
     },
     mainEntity: {
       "@type": "ItemList",
-      numberOfItems: cards.length,
+      numberOfItems: filtered.length,
       itemListElement: cards.map((c, i) => ({
         "@type": "ListItem",
-        position: i + 1,
+        position: startIndex + i + 1,
         name: c.scientificName,
         url: `${SITE_URL}/ammonites/${c.slug}`,
       })),
@@ -152,6 +204,70 @@ export default function AmmonitesArchive({ q = "", order = "", age = "" }: Props
       </div>
 
       <TrilobiteGrid species={cards} detailBase="/ammonites" />
+
+      {filtered.length > 0 ? (
+        <div className="tri-pagination">
+          <p className="tri-pagination__summary">
+            Showing {startIndex + 1}–{endIndex} of {filtered.length} species
+          </p>
+          {totalPages > 1 ? (
+            <nav className="tri-pagination__nav" aria-label="Ammonite archive pagination">
+              {currentPage > 1 ? (
+                <Link
+                  href={pageHref({ q, order, age, page: currentPage - 1 })}
+                  className="tri-pagination__btn"
+                  rel="prev"
+                >
+                  Prev
+                </Link>
+              ) : (
+                <span className="tri-pagination__btn is-disabled" aria-disabled="true">
+                  Prev
+                </span>
+              )}
+
+              {pagination.map((item, index) =>
+                item === "ellipsis" ? (
+                  <span key={`ellipsis-${index}`} className="tri-pagination__ellipsis">
+                    ...
+                  </span>
+                ) : item === currentPage ? (
+                  <span
+                    key={item}
+                    className="tri-pagination__btn is-active"
+                    aria-current="page"
+                  >
+                    {item}
+                  </span>
+                ) : (
+                  <Link
+                    key={item}
+                    href={pageHref({ q, order, age, page: item })}
+                    className="tri-pagination__btn"
+                    aria-label={`Go to page ${item}`}
+                  >
+                    {item}
+                  </Link>
+                )
+              )}
+
+              {currentPage < totalPages ? (
+                <Link
+                  href={pageHref({ q, order, age, page: currentPage + 1 })}
+                  className="tri-pagination__btn"
+                  rel="next"
+                >
+                  Next
+                </Link>
+              ) : (
+                <span className="tri-pagination__btn is-disabled" aria-disabled="true">
+                  Next
+                </span>
+              )}
+            </nav>
+          ) : null}
+        </div>
+      ) : null}
 
       {filtered.length === 0 ? (
         <div className="tri-empty">
