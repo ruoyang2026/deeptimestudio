@@ -5,8 +5,12 @@ import DiscoveryExperience from "./components/DiscoveryExperience";
 export const metadata: Metadata = {
   title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
   description:
-    "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+    "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Plus a 1,094-species ammonite fossil archive with real specimen photos, age and locality. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
   keywords: [
+    "ammonite species",
+    "ammonite fossil database",
+    "ammonite identification",
+    "ammonite fossils",
     "paleo 3D models",
     "digital fossils",
     "prehistoric life reconstruction",
@@ -19,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
     description:
-      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Plus a 1,094-species ammonite fossil archive with real specimen photos, age and locality. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
     type: "website",
     images: [
       {
@@ -34,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
     description:
-      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Plus a 1,094-species ammonite fossil archive with real specimen photos, age and locality. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
     images: ["https://deep-time-studio.com/assets/preview/hero-nothosaurus-scale.jpg"],
   },
 };
