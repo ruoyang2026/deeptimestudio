@@ -65,11 +65,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6135524846646839"
           crossOrigin="anonymous"
         />
-        {/* Adsterra Popunder (Popunder_1, ID 32488344) — Adsterra: right before </head>, one per page */}
-        <script
-          data-cfasync="false"
-          src="https://abscloud.org/1/4d6cb23aee7eb18aaaef2d3ff73923c5"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
