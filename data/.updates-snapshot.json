@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T17:30:38.485Z",
+  "generated_at": "2026-11-29T15:28:05.369Z",
   "species": {
     "agnostus-inexpectans": [
       "trilobites/agnostus-inexpectans/01.webp",
@@ -3527,6 +3527,1488 @@
       "trilobites/pengia-palsgaardia/03.webp",
       "trilobites/pengia-palsgaardia/04.webp",
       "trilobites/pengia-palsgaardia/05.webp"
+    ],
+    "acmarhachis-quasivespa": [
+      "trilobites/acmarhachis-quasivespa/01.webp",
+      "trilobites/acmarhachis-quasivespa/02.webp",
+      "trilobites/acmarhachis-quasivespa/03.webp"
+    ],
+    "acrocephalina-xiaozhangensis": [
+      "trilobites/acrocephalina-xiaozhangensis/01.webp",
+      "trilobites/acrocephalina-xiaozhangensis/02.webp"
+    ],
+    "altiocuullus-hamsi": [
+      "trilobites/altiocuullus-hamsi/01.webp"
+    ],
+    "amphoton-dananzhuangense": [
+      "trilobites/amphoton-dananzhuangense/01.webp"
+    ],
+    "apatokephalops-pergranulosus": [
+      "trilobites/apatokephalops-pergranulosus/01.webp",
+      "trilobites/apatokephalops-pergranulosus/02.webp"
+    ],
+    "apatokephalus-jiangshanensis": [
+      "trilobites/apatokephalus-jiangshanensis/01.webp",
+      "trilobites/apatokephalus-jiangshanensis/02.webp",
+      "trilobites/apatokephalus-jiangshanensis/03.webp"
+    ],
+    "arthricocephalus-primigenius": [
+      "trilobites/arthricocephalus-primigenius/01.webp"
+    ],
+    "asaphellus-bellus": [
+      "trilobites/asaphellus-bellus/01.webp",
+      "trilobites/asaphellus-bellus/02.webp"
+    ],
+    "asaphopsis-granulatus": [
+      "trilobites/asaphopsis-granulatus/01.webp",
+      "trilobites/asaphopsis-granulatus/02.webp",
+      "trilobites/asaphopsis-granulatus/03.webp"
+    ],
+    "asaphopsis-latilimbatus": [
+      "trilobites/asaphopsis-latilimbatus/01.webp"
+    ],
+    "asaphopsis-semicircularis": [
+      "trilobites/asaphopsis-semicircularis/01.webp"
+    ],
+    "atractopyge-sinensis": [
+      "trilobites/atractopyge-sinensis/01.webp"
+    ],
+    "aulacoplew-konincki": [
+      "trilobites/aulacoplew-konincki/01.webp"
+    ],
+    "baojingia-dachenensis": [
+      "trilobites/baojingia-dachenensis/01.webp",
+      "trilobites/baojingia-dachenensis/02.webp"
+    ],
+    "bulbaspis-brevis": [
+      "trilobites/bulbaspis-brevis/01.webp",
+      "trilobites/bulbaspis-brevis/02.webp",
+      "trilobites/bulbaspis-brevis/03.webp"
+    ],
+    "bulbaspis-mirabilis": [
+      "trilobites/bulbaspis-mirabilis/01.webp",
+      "trilobites/bulbaspis-mirabilis/02.webp"
+    ],
+    "calymenalea-synhomalonotus": [
+      "trilobites/calymenalea-synhomalonotus/01.webp"
+    ],
+    "calymene-yanjinensis": [
+      "trilobites/calymene-yanjinensis/01.webp",
+      "trilobites/calymene-yanjinensis/02.webp"
+    ],
+    "cekovia-elevata": [
+      "trilobites/cekovia-elevata/01.webp",
+      "trilobites/cekovia-elevata/02.webp",
+      "trilobites/cekovia-elevata/03.webp"
+    ],
+    "changshania-bromus": [
+      "trilobites/changshania-bromus/01.webp",
+      "trilobites/changshania-bromus/02.webp"
+    ],
+    "changshania-yanzhouensis": [
+      "trilobites/changshania-yanzhouensis/01.webp",
+      "trilobites/changshania-yanzhouensis/02.webp"
+    ],
+    "chittidilla-obscura": [
+      "trilobites/chittidilla-obscura/01.webp"
+    ],
+    "chuangia-nobilis": [
+      "trilobites/chuangia-nobilis/01.webp",
+      "trilobites/chuangia-nobilis/02.webp"
+    ],
+    "chuangia-tawenkouensis": [
+      "trilobites/chuangia-tawenkouensis/01.webp",
+      "trilobites/chuangia-tawenkouensis/02.webp",
+      "trilobites/chuangia-tawenkouensis/03.webp"
+    ],
+    "chuanqianoproetus-affluens": [
+      "trilobites/chuanqianoproetus-affluens/01.webp",
+      "trilobites/chuanqianoproetus-affluens/02.webp"
+    ],
+    "clavagnostus-clavagnostus": [
+      "trilobites/clavagnostus-clavagnostus/01.webp",
+      "trilobites/clavagnostus-clavagnostus/02.webp",
+      "trilobites/clavagnostus-clavagnostus/03.webp"
+    ],
+    "clavagnostus-leptagnostus": [
+      "trilobites/clavagnostus-leptagnostus/01.webp",
+      "trilobites/clavagnostus-leptagnostus/02.webp",
+      "trilobites/clavagnostus-leptagnostus/03.webp"
+    ],
+    "collis-rostratus": [
+      "trilobites/collis-rostratus/01.webp",
+      "trilobites/collis-rostratus/02.webp",
+      "trilobites/collis-rostratus/03.webp"
+    ],
+    "coltraeria-oufatenensis": [
+      "trilobites/coltraeria-oufatenensis/01.webp",
+      "trilobites/coltraeria-oufatenensis/02.webp"
+    ],
+    "comura-cometa": [
+      "trilobites/comura-cometa/01.webp"
+    ],
+    "coronocephalus-apodemes": [
+      "trilobites/coronocephalus-apodemes/01.webp",
+      "trilobites/coronocephalus-apodemes/02.webp"
+    ],
+    "coronocephalus-badongensis": [
+      "trilobites/coronocephalus-badongensis/01.webp",
+      "trilobites/coronocephalus-badongensis/02.webp",
+      "trilobites/coronocephalus-badongensis/03.webp"
+    ],
+    "coronocephalus-granulatus": [
+      "trilobites/coronocephalus-granulatus/01.webp",
+      "trilobites/coronocephalus-granulatus/02.webp",
+      "trilobites/coronocephalus-granulatus/03.webp"
+    ],
+    "coronocephalus-hongyanxiensis": [
+      "trilobites/coronocephalus-hongyanxiensis/01.webp",
+      "trilobites/coronocephalus-hongyanxiensis/02.webp"
+    ],
+    "coronocephalus-longispinosus": [
+      "trilobites/coronocephalus-longispinosus/01.webp",
+      "trilobites/coronocephalus-longispinosus/02.webp"
+    ],
+    "coronocephalus-orientalis": [
+      "trilobites/coronocephalus-orientalis/01.webp"
+    ],
+    "coronocephalus-qianjiangensis": [
+      "trilobites/coronocephalus-qianjiangensis/01.webp",
+      "trilobites/coronocephalus-qianjiangensis/02.webp",
+      "trilobites/coronocephalus-qianjiangensis/03.webp"
+    ],
+    "coronocephalus-spiculum": [
+      "trilobites/coronocephalus-spiculum/01.webp",
+      "trilobites/coronocephalus-spiculum/02.webp",
+      "trilobites/coronocephalus-spiculum/03.webp"
+    ],
+    "coronocephalus-spinicaudatus": [
+      "trilobites/coronocephalus-spinicaudatus/01.webp",
+      "trilobites/coronocephalus-spinicaudatus/02.webp",
+      "trilobites/coronocephalus-spinicaudatus/03.webp"
+    ],
+    "coronocephalus-tongchengensis": [
+      "trilobites/coronocephalus-tongchengensis/01.webp",
+      "trilobites/coronocephalus-tongchengensis/02.webp"
+    ],
+    "coronocephalus-transversus": [
+      "trilobites/coronocephalus-transversus/01.webp"
+    ],
+    "coronocephalus-yinhuiensis": [
+      "trilobites/coronocephalus-yinhuiensis/01.webp"
+    ],
+    "cybele-panderi": [
+      "trilobites/cybele-panderi/01.webp"
+    ],
+    "cyphaspides-orientalis": [
+      "trilobites/cyphaspides-orientalis/01.webp"
+    ],
+    "dactylocephalus-dactyloides": [
+      "trilobites/dactylocephalus-dactyloides/01.webp",
+      "trilobites/dactylocephalus-dactyloides/02.webp"
+    ],
+    "dactylocephalus-mionops": [
+      "trilobites/dactylocephalus-mionops/01.webp",
+      "trilobites/dactylocephalus-mionops/02.webp"
+    ],
+    "dactylocephalus-transversus": [
+      "trilobites/dactylocephalus-transversus/01.webp",
+      "trilobites/dactylocephalus-transversus/02.webp"
+    ],
+    "dactylocephalus-xiushanensis": [
+      "trilobites/dactylocephalus-xiushanensis/01.webp"
+    ],
+    "dalmanites-limurus": [
+      "trilobites/dalmanites-limurus/01.webp",
+      "trilobites/dalmanites-limurus/02.webp",
+      "trilobites/dalmanites-limurus/03.webp"
+    ],
+    "damiaoaspis-longispina": [
+      "trilobites/damiaoaspis-longispina/01.webp"
+    ],
+    "dechenella-sichuanensis": [
+      "trilobites/dechenella-sichuanensis/01.webp"
+    ],
+    "diceratopyge-yuqianensis": [
+      "trilobites/diceratopyge-yuqianensis/01.webp"
+    ],
+    "dikelocephalioides-tunus": [
+      "trilobites/dikelocephalioides-tunus/01.webp",
+      "trilobites/dikelocephalioides-tunus/02.webp",
+      "trilobites/dikelocephalioides-tunus/03.webp"
+    ],
+    "dikelokephalina-asaphopsoides": [
+      "trilobites/dikelokephalina-asaphopsoides/01.webp",
+      "trilobites/dikelokephalina-asaphopsoides/02.webp"
+    ],
+    "dikelokephalina-rugosa": [
+      "trilobites/dikelokephalina-rugosa/01.webp",
+      "trilobites/dikelokephalina-rugosa/02.webp"
+    ],
+    "duibianaspis-duibianensis": [
+      "trilobites/duibianaspis-duibianensis/01.webp",
+      "trilobites/duibianaspis-duibianensis/02.webp",
+      "trilobites/duibianaspis-duibianensis/03.webp"
+    ],
+    "duibianaspis-typicalis": [
+      "trilobites/duibianaspis-typicalis/01.webp",
+      "trilobites/duibianaspis-typicalis/02.webp",
+      "trilobites/duibianaspis-typicalis/03.webp"
+    ],
+    "ellipsocephalus-hoffi": [
+      "trilobites/ellipsocephalus-hoffi/01.webp",
+      "trilobites/ellipsocephalus-hoffi/02.webp"
+    ],
+    "ellipsotaphrus-zhongguoensis": [
+      "trilobites/ellipsotaphrus-zhongguoensis/01.webp"
+    ],
+    "encrinuroides-abnormis": [
+      "trilobites/encrinuroides-abnormis/01.webp",
+      "trilobites/encrinuroides-abnormis/02.webp",
+      "trilobites/encrinuroides-abnormis/03.webp"
+    ],
+    "encrinuroides-acutifrons": [
+      "trilobites/encrinuroides-acutifrons/01.webp",
+      "trilobites/encrinuroides-acutifrons/02.webp"
+    ],
+    "encrinuroides-angustigenatus": [
+      "trilobites/encrinuroides-angustigenatus/01.webp",
+      "trilobites/encrinuroides-angustigenatus/02.webp",
+      "trilobites/encrinuroides-angustigenatus/03.webp"
+    ],
+    "encrinuroides-changningensis": [
+      "trilobites/encrinuroides-changningensis/01.webp",
+      "trilobites/encrinuroides-changningensis/02.webp",
+      "trilobites/encrinuroides-changningensis/03.webp"
+    ],
+    "encrinuroides-enshiensis": [
+      "trilobites/encrinuroides-enshiensis/01.webp",
+      "trilobites/encrinuroides-enshiensis/02.webp"
+    ],
+    "encrinuroides-expansus": [
+      "trilobites/encrinuroides-expansus/01.webp",
+      "trilobites/encrinuroides-expansus/02.webp"
+    ],
+    "encrinuroides-hippocrepicus": [
+      "trilobites/encrinuroides-hippocrepicus/01.webp",
+      "trilobites/encrinuroides-hippocrepicus/02.webp"
+    ],
+    "encrinuroides-longtouensis": [
+      "trilobites/encrinuroides-longtouensis/01.webp",
+      "trilobites/encrinuroides-longtouensis/02.webp"
+    ],
+    "encrinuroides-meitanensis": [
+      "trilobites/encrinuroides-meitanensis/01.webp",
+      "trilobites/encrinuroides-meitanensis/02.webp",
+      "trilobites/encrinuroides-meitanensis/03.webp"
+    ],
+    "encrinuroides-rhombiformis": [
+      "trilobites/encrinuroides-rhombiformis/01.webp"
+    ],
+    "encrinuroides-songkanensis": [
+      "trilobites/encrinuroides-songkanensis/01.webp",
+      "trilobites/encrinuroides-songkanensis/02.webp"
+    ],
+    "encrinuroides-yinjiangensis": [
+      "trilobites/encrinuroides-yinjiangensis/01.webp"
+    ],
+    "eomalungia-changjianggouensis": [
+      "trilobites/eomalungia-changjianggouensis/01.webp"
+    ],
+    "erixanium-tectangularis": [
+      "trilobites/erixanium-tectangularis/01.webp"
+    ],
+    "erratencrinurus-ejinensis": [
+      "trilobites/erratencrinurus-ejinensis/01.webp",
+      "trilobites/erratencrinurus-ejinensis/02.webp",
+      "trilobites/erratencrinurus-ejinensis/03.webp"
+    ],
+    "euloma-angustilimbata": [
+      "trilobites/euloma-angustilimbata/01.webp",
+      "trilobites/euloma-angustilimbata/02.webp"
+    ],
+    "euloma-spinosum": [
+      "trilobites/euloma-spinosum/01.webp",
+      "trilobites/euloma-spinosum/02.webp"
+    ],
+    "galahetes-pyrus": [
+      "trilobites/galahetes-pyrus/01.webp"
+    ],
+    "geragnostus-micragnostus": [
+      "trilobites/geragnostus-micragnostus/01.webp",
+      "trilobites/geragnostus-micragnostus/02.webp"
+    ],
+    "gravicalymene-ganxiensis": [
+      "trilobites/gravicalymene-ganxiensis/01.webp",
+      "trilobites/gravicalymene-ganxiensis/02.webp"
+    ],
+    "gravlealymene-xiejiawanensis": [
+      "trilobites/gravlealymene-xiejiawanensis/01.webp"
+    ],
+    "hammatocnemis-decorosus": [
+      "trilobites/hammatocnemis-decorosus/01.webp"
+    ],
+    "haniwa-longa": [
+      "trilobites/haniwa-longa/01.webp",
+      "trilobites/haniwa-longa/02.webp",
+      "trilobites/haniwa-longa/03.webp"
+    ],
+    "homotelas-bromidensis": [
+      "trilobites/homotelas-bromidensis/01.webp",
+      "trilobites/homotelas-bromidensis/02.webp"
+    ],
+    "hungioides-mirus": [
+      "trilobites/hungioides-mirus/01.webp",
+      "trilobites/hungioides-mirus/02.webp",
+      "trilobites/hungioides-mirus/03.webp"
+    ],
+    "ichangolithus-ichangensis": [
+      "trilobites/ichangolithus-ichangensis/01.webp",
+      "trilobites/ichangolithus-ichangensis/02.webp",
+      "trilobites/ichangolithus-ichangensis/03.webp"
+    ],
+    "illaenus-incisus": [
+      "trilobites/illaenus-incisus/01.webp"
+    ],
+    "illaenus-sarsi": [
+      "trilobites/illaenus-sarsi/01.webp",
+      "trilobites/illaenus-sarsi/02.webp",
+      "trilobites/illaenus-sarsi/03.webp"
+    ],
+    "illaenus-schmidti": [
+      "trilobites/illaenus-schmidti/01.webp"
+    ],
+    "illaenus-tauricornis": [
+      "trilobites/illaenus-tauricornis/01.webp",
+      "trilobites/illaenus-tauricornis/02.webp"
+    ],
+    "illaeus-excellens": [
+      "trilobites/illaeus-excellens/01.webp",
+      "trilobites/illaeus-excellens/02.webp",
+      "trilobites/illaeus-excellens/03.webp"
+    ],
+    "inouyops-elongata": [
+      "trilobites/inouyops-elongata/01.webp"
+    ],
+    "inouyops-shuangshanensis": [
+      "trilobites/inouyops-shuangshanensis/01.webp"
+    ],
+    "isoteloides-liangshanensis": [
+      "trilobites/isoteloides-liangshanensis/01.webp",
+      "trilobites/isoteloides-liangshanensis/02.webp",
+      "trilobites/isoteloides-liangshanensis/03.webp"
+    ],
+    "jimaoshania-conica": [
+      "trilobites/jimaoshania-conica/01.webp",
+      "trilobites/jimaoshania-conica/02.webp"
+    ],
+    "koldinioidia-longa": [
+      "trilobites/koldinioidia-longa/01.webp",
+      "trilobites/koldinioidia-longa/02.webp"
+    ],
+    "kootenia-damiaoensis": [
+      "trilobites/kootenia-damiaoensis/01.webp",
+      "trilobites/kootenia-damiaoensis/02.webp"
+    ],
+    "kosovopeltis-guangyuanensis": [
+      "trilobites/kosovopeltis-guangyuanensis/01.webp"
+    ],
+    "kosovopeltis-obsoletus": [
+      "trilobites/kosovopeltis-obsoletus/01.webp",
+      "trilobites/kosovopeltis-obsoletus/02.webp"
+    ],
+    "kosovopeltis-yichangensis": [
+      "trilobites/kosovopeltis-yichangensis/01.webp",
+      "trilobites/kosovopeltis-yichangensis/02.webp"
+    ],
+    "latiproetus-nebulosus": [
+      "trilobites/latiproetus-nebulosus/01.webp",
+      "trilobites/latiproetus-nebulosus/02.webp"
+    ],
+    "latiproetus-obesus": [
+      "trilobites/latiproetus-obesus/01.webp",
+      "trilobites/latiproetus-obesus/02.webp"
+    ],
+    "latiproetus-qijiangensis": [
+      "trilobites/latiproetus-qijiangensis/01.webp",
+      "trilobites/latiproetus-qijiangensis/02.webp"
+    ],
+    "latiproetus-tenuis": [
+      "trilobites/latiproetus-tenuis/01.webp"
+    ],
+    "leioscutellum-tenuicaudatus": [
+      "trilobites/leioscutellum-tenuicaudatus/01.webp"
+    ],
+    "lejopype-zhejiangensis": [
+      "trilobites/lejopype-zhejiangensis/01.webp"
+    ],
+    "liokootenia-obsoleta": [
+      "trilobites/liokootenia-obsoleta/01.webp"
+    ],
+    "lisogorites-scutelloides": [
+      "trilobites/lisogorites-scutelloides/01.webp",
+      "trilobites/lisogorites-scutelloides/02.webp",
+      "trilobites/lisogorites-scutelloides/03.webp"
+    ],
+    "lonchodomas-brevicus": [
+      "trilobites/lonchodomas-brevicus/01.webp",
+      "trilobites/lonchodomas-brevicus/02.webp"
+    ],
+    "lonchodomas-jiantsaokouensis": [
+      "trilobites/lonchodomas-jiantsaokouensis/01.webp",
+      "trilobites/lonchodomas-jiantsaokouensis/02.webp"
+    ],
+    "loshanella-loshanensis": [
+      "trilobites/loshanella-loshanensis/01.webp",
+      "trilobites/loshanella-loshanensis/02.webp",
+      "trilobites/loshanella-loshanensis/03.webp"
+    ],
+    "loshanella-nanchuanensis": [
+      "trilobites/loshanella-nanchuanensis/01.webp",
+      "trilobites/loshanella-nanchuanensis/02.webp"
+    ],
+    "macropyge-ciliensis": [
+      "trilobites/macropyge-ciliensis/01.webp",
+      "trilobites/macropyge-ciliensis/02.webp",
+      "trilobites/macropyge-ciliensis/03.webp"
+    ],
+    "malungia-malungensis": [
+      "trilobites/malungia-malungensis/01.webp",
+      "trilobites/malungia-malungensis/02.webp"
+    ],
+    "mayiella-tuberculata": [
+      "trilobites/mayiella-tuberculata/01.webp"
+    ],
+    "megistaspidella-spinulata": [
+      "trilobites/megistaspidella-spinulata/01.webp",
+      "trilobites/megistaspidella-spinulata/02.webp"
+    ],
+    "metayuepingia-angustilimbata": [
+      "trilobites/metayuepingia-angustilimbata/01.webp",
+      "trilobites/metayuepingia-angustilimbata/02.webp"
+    ],
+    "monkaspis-jilinensis": [
+      "trilobites/monkaspis-jilinensis/01.webp",
+      "trilobites/monkaspis-jilinensis/02.webp",
+      "trilobites/monkaspis-jilinensis/03.webp"
+    ],
+    "nankinolithus-jiantsaokouensis": [
+      "trilobites/nankinolithus-jiantsaokouensis/01.webp",
+      "trilobites/nankinolithus-jiantsaokouensis/02.webp",
+      "trilobites/nankinolithus-jiantsaokouensis/03.webp"
+    ],
+    "nankinolithus-wanyuanensis": [
+      "trilobites/nankinolithus-wanyuanensis/01.webp",
+      "trilobites/nankinolithus-wanyuanensis/02.webp",
+      "trilobites/nankinolithus-wanyuanensis/03.webp"
+    ],
+    "ningkianites-yuantuentzeensis": [
+      "trilobites/ningkianites-yuantuentzeensis/01.webp",
+      "trilobites/ningkianites-yuantuentzeensis/02.webp",
+      "trilobites/ningkianites-yuantuentzeensis/03.webp"
+    ],
+    "ningkianolithus-welleri": [
+      "trilobites/ningkianolithus-welleri/01.webp",
+      "trilobites/ningkianolithus-welleri/02.webp"
+    ],
+    "niobella-chui": [
+      "trilobites/niobella-chui/01.webp",
+      "trilobites/niobella-chui/02.webp"
+    ],
+    "oelnaspella-hunanensis": [
+      "trilobites/oelnaspella-hunanensis/01.webp",
+      "trilobites/oelnaspella-hunanensis/02.webp"
+    ],
+    "ogygiocarella-angustissima": [
+      "trilobites/ogygiocarella-angustissima/01.webp",
+      "trilobites/ogygiocarella-angustissima/02.webp"
+    ],
+    "olenellus-clarlci": [
+      "trilobites/olenellus-clarlci/01.webp",
+      "trilobites/olenellus-clarlci/02.webp"
+    ],
+    "olenellus-trausitaus": [
+      "trilobites/olenellus-trausitaus/01.webp",
+      "trilobites/olenellus-trausitaus/02.webp"
+    ],
+    "ovalagnostus-bispiniformis": [
+      "trilobites/ovalagnostus-bispiniformis/01.webp"
+    ],
+    "paokannia-triangulata": [
+      "trilobites/paokannia-triangulata/01.webp"
+    ],
+    "parabolinella-jiangshanensis": [
+      "trilobites/parabolinella-jiangshanensis/01.webp",
+      "trilobites/parabolinella-jiangshanensis/02.webp",
+      "trilobites/parabolinella-jiangshanensis/03.webp"
+    ],
+    "parabolinella-ocellata": [
+      "trilobites/parabolinella-ocellata/01.webp",
+      "trilobites/parabolinella-ocellata/02.webp",
+      "trilobites/parabolinella-ocellata/03.webp"
+    ],
+    "parachangshania-yingziensis": [
+      "trilobites/parachangshania-yingziensis/01.webp",
+      "trilobites/parachangshania-yingziensis/02.webp",
+      "trilobites/parachangshania-yingziensis/03.webp"
+    ],
+    "parahawleia-insculpta": [
+      "trilobites/parahawleia-insculpta/01.webp",
+      "trilobites/parahawleia-insculpta/02.webp",
+      "trilobites/parahawleia-insculpta/03.webp"
+    ],
+    "paranomocarella-pujianbaensis": [
+      "trilobites/paranomocarella-pujianbaensis/01.webp",
+      "trilobites/paranomocarella-pujianbaensis/02.webp"
+    ],
+    "paraqingshuiheella-bisulcata": [
+      "trilobites/paraqingshuiheella-bisulcata/01.webp",
+      "trilobites/paraqingshuiheella-bisulcata/02.webp"
+    ],
+    "paraqingshuiheella-truncata": [
+      "trilobites/paraqingshuiheella-truncata/01.webp",
+      "trilobites/paraqingshuiheella-truncata/02.webp",
+      "trilobites/paraqingshuiheella-truncata/03.webp"
+    ],
+    "pararwuania-globosa": [
+      "trilobites/pararwuania-globosa/01.webp"
+    ],
+    "parawuania-benxiensis": [
+      "trilobites/parawuania-benxiensis/01.webp"
+    ],
+    "plagiolaria-sichuanensis": [
+      "trilobites/plagiolaria-sichuanensis/01.webp",
+      "trilobites/plagiolaria-sichuanensis/02.webp"
+    ],
+    "platyptychopyge-quadrata": [
+      "trilobites/platyptychopyge-quadrata/01.webp"
+    ],
+    "plicatolina-xiyangshanensis": [
+      "trilobites/plicatolina-xiyangshanensis/01.webp",
+      "trilobites/plicatolina-xiyangshanensis/02.webp",
+      "trilobites/plicatolina-xiyangshanensis/03.webp"
+    ],
+    "pricyclopyge-sichuanensis": [
+      "trilobites/pricyclopyge-sichuanensis/01.webp",
+      "trilobites/pricyclopyge-sichuanensis/02.webp"
+    ],
+    "proasaphiscus-huolianzhaiensis": [
+      "trilobites/proasaphiscus-huolianzhaiensis/01.webp"
+    ],
+    "proceratopyge-fenghuangensis": [
+      "trilobites/proceratopyge-fenghuangensis/01.webp"
+    ],
+    "proceratopyge-latilimbatus": [
+      "trilobites/proceratopyge-latilimbatus/01.webp",
+      "trilobites/proceratopyge-latilimbatus/02.webp"
+    ],
+    "prochuangia-depressa": [
+      "trilobites/prochuangia-depressa/01.webp",
+      "trilobites/prochuangia-depressa/02.webp",
+      "trilobites/prochuangia-depressa/03.webp"
+    ],
+    "prochuangia-mansuyi": [
+      "trilobites/prochuangia-mansuyi/01.webp",
+      "trilobites/prochuangia-mansuyi/02.webp"
+    ],
+    "prophysemataspis-zhengi": [
+      "trilobites/prophysemataspis-zhengi/01.webp",
+      "trilobites/prophysemataspis-zhengi/02.webp",
+      "trilobites/prophysemataspis-zhengi/03.webp"
+    ],
+    "proshantungaspis-peculialis": [
+      "trilobites/proshantungaspis-peculialis/01.webp"
+    ],
+    "prozacanthoides-liaoningensis": [
+      "trilobites/prozacanthoides-liaoningensis/01.webp"
+    ],
+    "pseudoasaphus-xiushanensis": [
+      "trilobites/pseudoasaphus-xiushanensis/01.webp"
+    ],
+    "pseudobasilicus-pseudodawanicus": [
+      "trilobites/pseudobasilicus-pseudodawanicus/01.webp",
+      "trilobites/pseudobasilicus-pseudodawanicus/02.webp",
+      "trilobites/pseudobasilicus-pseudodawanicus/03.webp"
+    ],
+    "psilocephalina-lata": [
+      "trilobites/psilocephalina-lata/01.webp",
+      "trilobites/psilocephalina-lata/02.webp",
+      "trilobites/psilocephalina-lata/03.webp"
+    ],
+    "psilocephalina-latiformis": [
+      "trilobites/psilocephalina-latiformis/01.webp",
+      "trilobites/psilocephalina-latiformis/02.webp"
+    ],
+    "psilocephalina-sinuata": [
+      "trilobites/psilocephalina-sinuata/01.webp",
+      "trilobites/psilocephalina-sinuata/02.webp"
+    ],
+    "psilocephalina-strangosinuata": [
+      "trilobites/psilocephalina-strangosinuata/01.webp"
+    ],
+    "psoudoasaphinus-gostilicyensis": [
+      "trilobites/psoudoasaphinus-gostilicyensis/01.webp",
+      "trilobites/psoudoasaphinus-gostilicyensis/02.webp",
+      "trilobites/psoudoasaphinus-gostilicyensis/03.webp"
+    ],
+    "ptilillaenus-ovatus": [
+      "trilobites/ptilillaenus-ovatus/01.webp",
+      "trilobites/ptilillaenus-ovatus/02.webp"
+    ],
+    "ptilillaenus-wuchuanensis": [
+      "trilobites/ptilillaenus-wuchuanensis/01.webp",
+      "trilobites/ptilillaenus-wuchuanensis/02.webp",
+      "trilobites/ptilillaenus-wuchuanensis/03.webp"
+    ],
+    "ptychopyge-rossica": [
+      "trilobites/ptychopyge-rossica/01.webp"
+    ],
+    "raphiophorus-guizhouensis": [
+      "trilobites/raphiophorus-guizhouensis/01.webp",
+      "trilobites/raphiophorus-guizhouensis/02.webp"
+    ],
+    "redlichia-major": [
+      "trilobites/redlichia-major/01.webp",
+      "trilobites/redlichia-major/02.webp"
+    ],
+    "redlichia-mansuyi": [
+      "trilobites/redlichia-mansuyi/01.webp"
+    ],
+    "redlichia-yunnanensis": [
+      "trilobites/redlichia-yunnanensis/01.webp"
+    ],
+    "reedops-yanbianensis": [
+      "trilobites/reedops-yanbianensis/01.webp"
+    ],
+    "remopleurides-amphitryonoides": [
+      "trilobites/remopleurides-amphitryonoides/01.webp",
+      "trilobites/remopleurides-amphitryonoides/02.webp",
+      "trilobites/remopleurides-amphitryonoides/03.webp"
+    ],
+    "robergia-qunkeensis": [
+      "trilobites/robergia-qunkeensis/01.webp",
+      "trilobites/robergia-qunkeensis/02.webp",
+      "trilobites/robergia-qunkeensis/03.webp"
+    ],
+    "rongxiella-globosa": [
+      "trilobites/rongxiella-globosa/01.webp",
+      "trilobites/rongxiella-globosa/02.webp"
+    ],
+    "rongxiella-macrospinata": [
+      "trilobites/rongxiella-macrospinata/01.webp",
+      "trilobites/rongxiella-macrospinata/02.webp",
+      "trilobites/rongxiella-macrospinata/03.webp"
+    ],
+    "senticucullus-tonglingensis": [
+      "trilobites/senticucullus-tonglingensis/01.webp"
+    ],
+    "shantungaspis-xuzhouensis": [
+      "trilobites/shantungaspis-xuzhouensis/01.webp"
+    ],
+    "shirakiella-xiaoshiensis": [
+      "trilobites/shirakiella-xiaoshiensis/01.webp",
+      "trilobites/shirakiella-xiaoshiensis/02.webp"
+    ],
+    "shitaia-elongata": [
+      "trilobites/shitaia-elongata/01.webp"
+    ],
+    "shumardia-changshanensis": [
+      "trilobites/shumardia-changshanensis/01.webp",
+      "trilobites/shumardia-changshanensis/02.webp"
+    ],
+    "shumardia-gonioloba": [
+      "trilobites/shumardia-gonioloba/01.webp",
+      "trilobites/shumardia-gonioloba/02.webp"
+    ],
+    "shumardia-liantangensis": [
+      "trilobites/shumardia-liantangensis/01.webp",
+      "trilobites/shumardia-liantangensis/02.webp",
+      "trilobites/shumardia-liantangensis/03.webp"
+    ],
+    "stenopareia-miaopoensis": [
+      "trilobites/stenopareia-miaopoensis/01.webp",
+      "trilobites/stenopareia-miaopoensis/02.webp",
+      "trilobites/stenopareia-miaopoensis/03.webp"
+    ],
+    "stigmatoa-armata": [
+      "trilobites/stigmatoa-armata/01.webp"
+    ],
+    "sunaspic-laevis": [
+      "trilobites/sunaspic-laevis/01.webp"
+    ],
+    "svetlosne-pokrivke": [
+      "trilobites/svetlosne-pokrivke/01.webp"
+    ],
+    "symphysurus-carinatus": [
+      "trilobites/symphysurus-carinatus/01.webp"
+    ],
+    "symphysurus-subquadratus": [
+      "trilobites/symphysurus-subquadratus/01.webp"
+    ],
+    "szechuanella-szechuanensis": [
+      "trilobites/szechuanella-szechuanensis/01.webp",
+      "trilobites/szechuanella-szechuanensis/02.webp"
+    ],
+    "taihungshania-brevica": [
+      "trilobites/taihungshania-brevica/01.webp",
+      "trilobites/taihungshania-brevica/02.webp"
+    ],
+    "taihungshania-intermedia": [
+      "trilobites/taihungshania-intermedia/01.webp",
+      "trilobites/taihungshania-intermedia/02.webp"
+    ],
+    "taihungshania-multisegmenta": [
+      "trilobites/taihungshania-multisegmenta/01.webp"
+    ],
+    "taishania-constricta": [
+      "trilobites/taishania-constricta/01.webp",
+      "trilobites/taishania-constricta/02.webp",
+      "trilobites/taishania-constricta/03.webp"
+    ],
+    "taishania-taianensis": [
+      "trilobites/taishania-taianensis/01.webp",
+      "trilobites/taishania-taianensis/02.webp"
+    ],
+    "taishania-yingziensis": [
+      "trilobites/taishania-yingziensis/01.webp",
+      "trilobites/taishania-yingziensis/02.webp",
+      "trilobites/taishania-yingziensis/03.webp"
+    ],
+    "tongshania-tongshanensis": [
+      "trilobites/tongshania-tongshanensis/01.webp"
+    ],
+    "tongshania-weijiensis": [
+      "trilobites/tongshania-weijiensis/01.webp"
+    ],
+    "trinucleus-wutangensis": [
+      "trilobites/trinucleus-wutangensis/01.webp",
+      "trilobites/trinucleus-wutangensis/02.webp",
+      "trilobites/trinucleus-wutangensis/03.webp"
+    ],
+    "tungtzuella-elongata": [
+      "trilobites/tungtzuella-elongata/01.webp",
+      "trilobites/tungtzuella-elongata/02.webp"
+    ],
+    "xiangxiia-yongshunensis": [
+      "trilobites/xiangxiia-yongshunensis/01.webp",
+      "trilobites/xiangxiia-yongshunensis/02.webp"
+    ],
+    "xiaoshiella-convexa": [
+      "trilobites/xiaoshiella-convexa/01.webp",
+      "trilobites/xiaoshiella-convexa/02.webp",
+      "trilobites/xiaoshiella-convexa/03.webp"
+    ],
+    "xiaoshiella-striata": [
+      "trilobites/xiaoshiella-striata/01.webp",
+      "trilobites/xiaoshiella-striata/02.webp",
+      "trilobites/xiaoshiella-striata/03.webp"
+    ],
+    "xinanocephalus-xinanensis": [
+      "trilobites/xinanocephalus-xinanensis/01.webp"
+    ],
+    "xiushanopsis-xiushanensis": [
+      "trilobites/xiushanopsis-xiushanensis/01.webp"
+    ],
+    "yokusenia-lubrica": [
+      "trilobites/yokusenia-lubrica/01.webp",
+      "trilobites/yokusenia-lubrica/02.webp"
+    ],
+    "yunanocephalus-yunnanensis": [
+      "trilobites/yunanocephalus-yunnanensis/01.webp"
+    ],
+    "zilchovaspis-rugosa": [
+      "trilobites/zilchovaspis-rugosa/01.webp"
+    ],
+    "acanthagnostus-longispinus": [
+      "trilobites/acanthagnostus-longispinus/01.webp"
+    ],
+    "acrocephalina-reticulata": [
+      "trilobites/acrocephalina-reticulata/01.webp"
+    ],
+    "aethia-rectangula": [
+      "trilobites/aethia-rectangula/01.webp"
+    ],
+    "agerina-elongata": [
+      "trilobites/agerina-elongata/01.webp",
+      "trilobites/agerina-elongata/02.webp",
+      "trilobites/agerina-elongata/03.webp"
+    ],
+    "alokistocare-qinkouense": [
+      "trilobites/alokistocare-qinkouense/01.webp"
+    ],
+    "amecephalus-sinicus": [
+      "trilobites/amecephalus-sinicus/01.webp"
+    ],
+    "amphoton-promptus": [
+      "trilobites/amphoton-promptus/01.webp"
+    ],
+    "anderssonella-primitiva": [
+      "trilobites/anderssonella-primitiva/01.webp",
+      "trilobites/anderssonella-primitiva/02.webp"
+    ],
+    "aojia-latifronsa": [
+      "trilobites/aojia-latifronsa/01.webp"
+    ],
+    "arthricocephalus-duyunensis": [
+      "trilobites/arthricocephalus-duyunensis/01.webp"
+    ],
+    "arthricocephalus-granulus": [
+      "trilobites/arthricocephalus-granulus/01.webp"
+    ],
+    "asaphellus-inflatus": [
+      "trilobites/asaphellus-inflatus/01.webp",
+      "trilobites/asaphellus-inflatus/02.webp"
+    ],
+    "atractopyge-gaoluoensis": [
+      "trilobites/atractopyge-gaoluoensis/01.webp",
+      "trilobites/atractopyge-gaoluoensis/02.webp"
+    ],
+    "bergeronites-dissidens": [
+      "trilobites/bergeronites-dissidens/01.webp"
+    ],
+    "bergeronites-hunanensis": [
+      "trilobites/bergeronites-hunanensis/01.webp",
+      "trilobites/bergeronites-hunanensis/02.webp"
+    ],
+    "bergeronites-jiangsuensis": [
+      "trilobites/bergeronites-jiangsuensis/01.webp"
+    ],
+    "bergeronites-kunshanensis": [
+      "trilobites/bergeronites-kunshanensis/01.webp"
+    ],
+    "bergeronites-langyashanensis": [
+      "trilobites/bergeronites-langyashanensis/01.webp"
+    ],
+    "bergeronites-obtusa": [
+      "trilobites/bergeronites-obtusa/01.webp"
+    ],
+    "bergeronites-yushanensis": [
+      "trilobites/bergeronites-yushanensis/01.webp"
+    ],
+    "bienvillia-tetragonalis": [
+      "trilobites/bienvillia-tetragonalis/01.webp",
+      "trilobites/bienvillia-tetragonalis/02.webp"
+    ],
+    "bilimbataia-conica": [
+      "trilobites/bilimbataia-conica/01.webp"
+    ],
+    "birmanites-hupeiensis": [
+      "trilobites/birmanites-hupeiensis/01.webp"
+    ],
+    "blackwelderia-chiawangensis": [
+      "trilobites/blackwelderia-chiawangensis/01.webp"
+    ],
+    "blackwelderia-shengi": [
+      "trilobites/blackwelderia-shengi/01.webp",
+      "trilobites/blackwelderia-shengi/02.webp"
+    ],
+    "blackwelderioides-monkei": [
+      "trilobites/blackwelderioides-monkei/01.webp"
+    ],
+    "calymene-changyangensis": [
+      "trilobites/calymene-changyangensis/01.webp"
+    ],
+    "carolinites-ichangensis": [
+      "trilobites/carolinites-ichangensis/01.webp",
+      "trilobites/carolinites-ichangensis/02.webp",
+      "trilobites/carolinites-ichangensis/03.webp"
+    ],
+    "changaspis-micropyge": [
+      "trilobites/changaspis-micropyge/01.webp"
+    ],
+    "chaoaspis-ovatus": [
+      "trilobites/chaoaspis-ovatus/01.webp"
+    ],
+    "chaoaspis-palmeri": [
+      "trilobites/chaoaspis-palmeri/01.webp"
+    ],
+    "chaoaspis-sdzuyi": [
+      "trilobites/chaoaspis-sdzuyi/01.webp"
+    ],
+    "chaoaspis-semicircularis": [
+      "trilobites/chaoaspis-semicircularis/01.webp"
+    ],
+    "chatiania-chatianensis": [
+      "trilobites/chatiania-chatianensis/01.webp",
+      "trilobites/chatiania-chatianensis/02.webp"
+    ],
+    "chengkouia-saimixiensis": [
+      "trilobites/chengkouia-saimixiensis/01.webp"
+    ],
+    "chengshanaspis-conica": [
+      "trilobites/chengshanaspis-conica/01.webp",
+      "trilobites/chengshanaspis-conica/02.webp"
+    ],
+    "chosenia-divergens": [
+      "trilobites/chosenia-divergens/01.webp",
+      "trilobites/chosenia-divergens/02.webp"
+    ],
+    "chuangiella-elongata": [
+      "trilobites/chuangiella-elongata/01.webp"
+    ],
+    "chuangioides-punctatus": [
+      "trilobites/chuangioides-punctatus/01.webp",
+      "trilobites/chuangioides-punctatus/02.webp"
+    ],
+    "chungkingaspis-sinensis": [
+      "trilobites/chungkingaspis-sinensis/01.webp",
+      "trilobites/chungkingaspis-sinensis/02.webp"
+    ],
+    "clavagnostus-repandus": [
+      "trilobites/clavagnostus-repandus/01.webp",
+      "trilobites/clavagnostus-repandus/02.webp"
+    ],
+    "conicephalus-caigouensis": [
+      "trilobites/conicephalus-caigouensis/01.webp"
+    ],
+    "coosinoides-anhuiensis": [
+      "trilobites/coosinoides-anhuiensis/01.webp"
+    ],
+    "coronocephalus-rongxiensis": [
+      "trilobites/coronocephalus-rongxiensis/01.webp",
+      "trilobites/coronocephalus-rongxiensis/02.webp",
+      "trilobites/coronocephalus-rongxiensis/03.webp"
+    ],
+    "cotalagnostus-lens": [
+      "trilobites/cotalagnostus-lens/01.webp"
+    ],
+    "dalmanitina-nanchengensis": [
+      "trilobites/dalmanitina-nanchengensis/01.webp"
+    ],
+    "danzhaina-denzhouensis": [
+      "trilobites/danzhaina-denzhouensis/01.webp"
+    ],
+    "danzhaina-longispina": [
+      "trilobites/danzhaina-longispina/01.webp"
+    ],
+    "doryagnostus-incertus": [
+      "trilobites/doryagnostus-incertus/01.webp",
+      "trilobites/doryagnostus-incertus/02.webp"
+    ],
+    "dorypyge-kunshanensis": [
+      "trilobites/dorypyge-kunshanensis/01.webp"
+    ],
+    "ehmaniella-casta": [
+      "trilobites/ehmaniella-casta/01.webp"
+    ],
+    "elegenodechenella-conica": [
+      "trilobites/elegenodechenella-conica/01.webp"
+    ],
+    "ellipsocoryphe-elliptica": [
+      "trilobites/ellipsocoryphe-elliptica/01.webp"
+    ],
+    "elrathiella-kailiensis": [
+      "trilobites/elrathiella-kailiensis/01.webp"
+    ],
+    "elrathina-danzhaiensis": [
+      "trilobites/elrathina-danzhaiensis/01.webp"
+    ],
+    "emeidiscus-planilimbatus": [
+      "trilobites/emeidiscus-planilimbatus/01.webp"
+    ],
+    "eomalungia-conica": [
+      "trilobites/eomalungia-conica/01.webp"
+    ],
+    "eomalungia-emeiensis": [
+      "trilobites/eomalungia-emeiensis/01.webp"
+    ],
+    "eomalungia-intermedia": [
+      "trilobites/eomalungia-intermedia/01.webp"
+    ],
+    "eomalungia-zhangshanensis": [
+      "trilobites/eomalungia-zhangshanensis/01.webp"
+    ],
+    "eoredlichia-emeiensis": [
+      "trilobites/eoredlichia-emeiensis/01.webp"
+    ],
+    "eoredlichia-shensiensis": [
+      "trilobites/eoredlichia-shensiensis/01.webp"
+    ],
+    "eoredlichia-walcotti": [
+      "trilobites/eoredlichia-walcotti/01.webp"
+    ],
+    "eoshengia-constricta": [
+      "trilobites/eoshengia-constricta/01.webp"
+    ],
+    "eoshengia-paratenuis": [
+      "trilobites/eoshengia-paratenuis/01.webp"
+    ],
+    "eucalymene-quadrata": [
+      "trilobites/eucalymene-quadrata/01.webp",
+      "trilobites/eucalymene-quadrata/02.webp",
+      "trilobites/eucalymene-quadrata/03.webp"
+    ],
+    "eucalymene-transversa": [
+      "trilobites/eucalymene-transversa/01.webp"
+    ],
+    "fandianaspis-elegans": [
+      "trilobites/fandianaspis-elegans/01.webp"
+    ],
+    "fandianaspis-emeiensis": [
+      "trilobites/fandianaspis-emeiensis/01.webp"
+    ],
+    "fenghuangella-lata": [
+      "trilobites/fenghuangella-lata/01.webp"
+    ],
+    "fenghuangella-magnispina": [
+      "trilobites/fenghuangella-magnispina/01.webp"
+    ],
+    "fenghuangella-subtriangularis": [
+      "trilobites/fenghuangella-subtriangularis/01.webp"
+    ],
+    "flexicalymene-peregrina": [
+      "trilobites/flexicalymene-peregrina/01.webp",
+      "trilobites/flexicalymene-peregrina/02.webp",
+      "trilobites/flexicalymene-peregrina/03.webp"
+    ],
+    "fuchouia-elongata": [
+      "trilobites/fuchouia-elongata/01.webp"
+    ],
+    "geragnostus-chiushuensis": [
+      "trilobites/geragnostus-chiushuensis/01.webp",
+      "trilobites/geragnostus-chiushuensis/02.webp",
+      "trilobites/geragnostus-chiushuensis/03.webp"
+    ],
+    "geragnostus-spinosus": [
+      "trilobites/geragnostus-spinosus/01.webp"
+    ],
+    "geragnostus-xiyangshanensis": [
+      "trilobites/geragnostus-xiyangshanensis/01.webp"
+    ],
+    "holocephalina-chinensis": [
+      "trilobites/holocephalina-chinensis/01.webp"
+    ],
+    "holocephalina-trapezia": [
+      "trilobites/holocephalina-trapezia/01.webp"
+    ],
+    "homagnostus-captiosus": [
+      "trilobites/homagnostus-captiosus/01.webp"
+    ],
+    "homagnostus-convexus": [
+      "trilobites/homagnostus-convexus/01.webp",
+      "trilobites/homagnostus-convexus/02.webp",
+      "trilobites/homagnostus-convexus/03.webp"
+    ],
+    "hunanoproetus-robustus": [
+      "trilobites/hunanoproetus-robustus/01.webp"
+    ],
+    "hupeidiscus-orientalis": [
+      "trilobites/hupeidiscus-orientalis/01.webp",
+      "trilobites/hupeidiscus-orientalis/02.webp",
+      "trilobites/hupeidiscus-orientalis/03.webp"
+    ],
+    "huzhuia-paratypica": [
+      "trilobites/huzhuia-paratypica/01.webp"
+    ],
+    "hypagnostus-anhuiensis": [
+      "trilobites/hypagnostus-anhuiensis/01.webp"
+    ],
+    "hypagnostus-brachydolonus": [
+      "trilobites/hypagnostus-brachydolonus/01.webp"
+    ],
+    "hypagnostus-dabashanensis": [
+      "trilobites/hypagnostus-dabashanensis/01.webp",
+      "trilobites/hypagnostus-dabashanensis/02.webp"
+    ],
+    "hypagnostus-hunanicus": [
+      "trilobites/hypagnostus-hunanicus/01.webp",
+      "trilobites/hypagnostus-hunanicus/02.webp"
+    ],
+    "hypagnostus-vulgarus": [
+      "trilobites/hypagnostus-vulgarus/01.webp"
+    ],
+    "irvingella-flohri": [
+      "trilobites/irvingella-flohri/01.webp",
+      "trilobites/irvingella-flohri/02.webp",
+      "trilobites/irvingella-flohri/03.webp"
+    ],
+    "jegorovaia-expansa": [
+      "trilobites/jegorovaia-expansa/01.webp"
+    ],
+    "jiangnania-hunanensis": [
+      "trilobites/jiangnania-hunanensis/01.webp",
+      "trilobites/jiangnania-hunanensis/02.webp"
+    ],
+    "jiangsuia-typica": [
+      "trilobites/jiangsuia-typica/01.webp"
+    ],
+    "jingxiania-tangcunensis": [
+      "trilobites/jingxiania-tangcunensis/01.webp"
+    ],
+    "kailia-curvata": [
+      "trilobites/kailia-curvata/01.webp"
+    ],
+    "kaotaia-globosa": [
+      "trilobites/kaotaia-globosa/01.webp"
+    ],
+    "ketyna-zhejiangensis": [
+      "trilobites/ketyna-zhejiangensis/01.webp",
+      "trilobites/ketyna-zhejiangensis/02.webp",
+      "trilobites/ketyna-zhejiangensis/03.webp"
+    ],
+    "kootenia-constrictus": [
+      "trilobites/kootenia-constrictus/01.webp"
+    ],
+    "kootenia-henglinheensis": [
+      "trilobites/kootenia-henglinheensis/01.webp"
+    ],
+    "kormagnostus-clavatus": [
+      "trilobites/kormagnostus-clavatus/01.webp"
+    ],
+    "kuanyangia-granulosa": [
+      "trilobites/kuanyangia-granulosa/01.webp"
+    ],
+    "kunmingaspis-qiannanensis": [
+      "trilobites/kunmingaspis-qiannanensis/01.webp"
+    ],
+    "langyashania-distincta": [
+      "trilobites/langyashania-distincta/01.webp"
+    ],
+    "langyashania-transversa": [
+      "trilobites/langyashania-transversa/01.webp"
+    ],
+    "linguagnostus-wanyuanensis": [
+      "trilobites/linguagnostus-wanyuanensis/01.webp"
+    ],
+    "liopeishania-leura": [
+      "trilobites/liopeishania-leura/01.webp"
+    ],
+    "liostracina-bella": [
+      "trilobites/liostracina-bella/01.webp",
+      "trilobites/liostracina-bella/02.webp",
+      "trilobites/liostracina-bella/03.webp"
+    ],
+    "liostracina-krausei": [
+      "trilobites/liostracina-krausei/01.webp",
+      "trilobites/liostracina-krausei/02.webp"
+    ],
+    "lisogorites-mistus": [
+      "trilobites/lisogorites-mistus/01.webp"
+    ],
+    "litagnostus-latilimbatus": [
+      "trilobites/litagnostus-latilimbatus/01.webp"
+    ],
+    "lonchopygella-megaspina": [
+      "trilobites/lonchopygella-megaspina/01.webp",
+      "trilobites/lonchopygella-megaspina/02.webp"
+    ],
+    "lophosaukia-jiangnanensis": [
+      "trilobites/lophosaukia-jiangnanensis/01.webp",
+      "trilobites/lophosaukia-jiangnanensis/02.webp",
+      "trilobites/lophosaukia-jiangnanensis/03.webp"
+    ],
+    "lorenzella-parabola": [
+      "trilobites/lorenzella-parabola/01.webp",
+      "trilobites/lorenzella-parabola/02.webp",
+      "trilobites/lorenzella-parabola/03.webp"
+    ],
+    "lorenzella-pustulosa": [
+      "trilobites/lorenzella-pustulosa/01.webp"
+    ],
+    "lorenzella-subcylindrica": [
+      "trilobites/lorenzella-subcylindrica/01.webp",
+      "trilobites/lorenzella-subcylindrica/02.webp",
+      "trilobites/lorenzella-subcylindrica/03.webp"
+    ],
+    "mansuyia-laevigata": [
+      "trilobites/mansuyia-laevigata/01.webp"
+    ],
+    "mansuyia-pulchra": [
+      "trilobites/mansuyia-pulchra/01.webp"
+    ],
+    "metanomocarella-rectangula": [
+      "trilobites/metanomocarella-rectangula/01.webp",
+      "trilobites/metanomocarella-rectangula/02.webp",
+      "trilobites/metanomocarella-rectangula/03.webp"
+    ],
+    "metashantungia-brevica": [
+      "trilobites/metashantungia-brevica/01.webp"
+    ],
+    "mianxiandiscus-gaoqiaoensis": [
+      "trilobites/mianxiandiscus-gaoqiaoensis/01.webp"
+    ],
+    "mianxiandiscus-sichuanensis": [
+      "trilobites/mianxiandiscus-sichuanensis/01.webp"
+    ],
+    "nangaoia-granulosa": [
+      "trilobites/nangaoia-granulosa/01.webp",
+      "trilobites/nangaoia-granulosa/02.webp"
+    ],
+    "nangaoia-megaceps": [
+      "trilobites/nangaoia-megaceps/01.webp"
+    ],
+    "nangaoia-oblonga": [
+      "trilobites/nangaoia-oblonga/01.webp"
+    ],
+    "nangaops-elongatus": [
+      "trilobites/nangaops-elongatus/01.webp",
+      "trilobites/nangaops-elongatus/02.webp",
+      "trilobites/nangaops-elongatus/03.webp"
+    ],
+    "neoanomocarella-asiatica": [
+      "trilobites/neoanomocarella-asiatica/01.webp",
+      "trilobites/neoanomocarella-asiatica/02.webp"
+    ],
+    "neseuretus-concavus": [
+      "trilobites/neseuretus-concavus/01.webp",
+      "trilobites/neseuretus-concavus/02.webp"
+    ],
+    "neseuretus-elegans": [
+      "trilobites/neseuretus-elegans/01.webp"
+    ],
+    "neseuretus-expansus": [
+      "trilobites/neseuretus-expansus/01.webp",
+      "trilobites/neseuretus-expansus/02.webp",
+      "trilobites/neseuretus-expansus/03.webp"
+    ],
+    "neseuretus-intermedius": [
+      "trilobites/neseuretus-intermedius/01.webp"
+    ],
+    "neseuretus-sanhwaichangensis": [
+      "trilobites/neseuretus-sanhwaichangensis/01.webp",
+      "trilobites/neseuretus-sanhwaichangensis/02.webp"
+    ],
+    "neseuretus-shensiensis": [
+      "trilobites/neseuretus-shensiensis/01.webp"
+    ],
+    "nileus-transversus": [
+      "trilobites/nileus-transversus/01.webp",
+      "trilobites/nileus-transversus/02.webp",
+      "trilobites/nileus-transversus/03.webp"
+    ],
+    "olenoides-octaspinus": [
+      "trilobites/olenoides-octaspinus/01.webp",
+      "trilobites/olenoides-octaspinus/02.webp"
+    ],
+    "pagetia-jinnanensis": [
+      "trilobites/pagetia-jinnanensis/01.webp"
+    ],
+    "pagetia-latilimbata": [
+      "trilobites/pagetia-latilimbata/01.webp"
+    ],
+    "paraantagmus-transversus": [
+      "trilobites/paraantagmus-transversus/01.webp",
+      "trilobites/paraantagmus-transversus/02.webp"
+    ],
+    "parabadiella-huoi": [
+      "trilobites/parabadiella-huoi/01.webp"
+    ],
+    "parabolinella-hunanensis": [
+      "trilobites/parabolinella-hunanensis/01.webp"
+    ],
+    "paradamesella-decemospinosa": [
+      "trilobites/paradamesella-decemospinosa/01.webp"
+    ],
+    "paradamesella-novemospinosa": [
+      "trilobites/paradamesella-novemospinosa/01.webp",
+      "trilobites/paradamesella-novemospinosa/02.webp"
+    ],
+    "paradamesops-qinlingensis": [
+      "trilobites/paradamesops-qinlingensis/01.webp"
+    ],
+    "paramaladioidella-subconica": [
+      "trilobites/paramaladioidella-subconica/01.webp"
+    ],
+    "paranomocarella-fortis": [
+      "trilobites/paranomocarella-fortis/01.webp",
+      "trilobites/paranomocarella-fortis/02.webp",
+      "trilobites/paranomocarella-fortis/03.webp"
+    ],
+    "parazhangshania-prompta": [
+      "trilobites/parazhangshania-prompta/01.webp"
+    ],
+    "parazhangshania-sichuanensis": [
+      "trilobites/parazhangshania-sichuanensis/01.webp"
+    ],
+    "peishania-lubrica": [
+      "trilobites/peishania-lubrica/01.webp"
+    ],
+    "peronopsis-fallax": [
+      "trilobites/peronopsis-fallax/01.webp",
+      "trilobites/peronopsis-fallax/02.webp"
+    ],
+    "peronopsis-laiwuensis": [
+      "trilobites/peronopsis-laiwuensis/01.webp"
+    ],
+    "peronopsis-sinensis": [
+      "trilobites/peronopsis-sinensis/01.webp"
+    ],
+    "phalacroma-sinica": [
+      "trilobites/phalacroma-sinica/01.webp"
+    ],
+    "phoidagnostus-bituberculatus": [
+      "trilobites/phoidagnostus-bituberculatus/01.webp"
+    ],
+    "pianaspis-attenuata": [
+      "trilobites/pianaspis-attenuata/01.webp"
+    ],
+    "pliomerina-serrata": [
+      "trilobites/pliomerina-serrata/01.webp",
+      "trilobites/pliomerina-serrata/02.webp",
+      "trilobites/pliomerina-serrata/03.webp"
+    ],
+    "probowmania-balangensis": [
+      "trilobites/probowmania-balangensis/01.webp"
+    ],
+    "probowmania-convexa": [
+      "trilobites/probowmania-convexa/01.webp"
+    ],
+    "probowmaniella-renhuaiensis": [
+      "trilobites/probowmaniella-renhuaiensis/01.webp"
+    ],
+    "proceratopyge-fuyangensis": [
+      "trilobites/proceratopyge-fuyangensis/01.webp",
+      "trilobites/proceratopyge-fuyangensis/02.webp",
+      "trilobites/proceratopyge-fuyangensis/03.webp"
+    ],
+    "prochuangia-longispina": [
+      "trilobites/prochuangia-longispina/01.webp"
+    ],
+    "promacropyge-carinata": [
+      "trilobites/promacropyge-carinata/01.webp"
+    ],
+    "pseudagnostus-subquadratus": [
+      "trilobites/pseudagnostus-subquadratus/01.webp"
+    ],
+    "pseudaphelaspis-transversus": [
+      "trilobites/pseudaphelaspis-transversus/01.webp"
+    ],
+    "pseudophillipsia-chongqingensis": [
+      "trilobites/pseudophillipsia-chongqingensis/01.webp",
+      "trilobites/pseudophillipsia-chongqingensis/02.webp"
+    ],
+    "pseudosolenoparia-yankongensis": [
+      "trilobites/pseudosolenoparia-yankongensis/01.webp",
+      "trilobites/pseudosolenoparia-yankongensis/02.webp"
+    ],
+    "ptychagnostus-lundgreni": [
+      "trilobites/ptychagnostus-lundgreni/01.webp"
+    ],
+    "ptychoparella-usualis": [
+      "trilobites/ptychoparella-usualis/01.webp"
+    ],
+    "qinlingia-magnoccipitis": [
+      "trilobites/qinlingia-magnoccipitis/01.webp"
+    ],
+    "redlichia-chinensis": [
+      "trilobites/redlichia-chinensis/01.webp"
+    ],
+    "redlichia-kaiyangensis": [
+      "trilobites/redlichia-kaiyangensis/01.webp"
+    ],
+    "redlichia-meitanensis": [
+      "trilobites/redlichia-meitanensis/01.webp"
+    ],
+    "redlichia-nanjiangensis": [
+      "trilobites/redlichia-nanjiangensis/01.webp"
+    ],
+    "redlichia-nobilis": [
+      "trilobites/redlichia-nobilis/01.webp"
+    ],
+    "redlichia-takooensis": [
+      "trilobites/redlichia-takooensis/01.webp",
+      "trilobites/redlichia-takooensis/02.webp"
+    ],
+    "remopleurides-nasutus": [
+      "trilobites/remopleurides-nasutus/01.webp",
+      "trilobites/remopleurides-nasutus/02.webp",
+      "trilobites/remopleurides-nasutus/03.webp"
+    ],
+    "remopleurides-shihtzupuensis": [
+      "trilobites/remopleurides-shihtzupuensis/01.webp",
+      "trilobites/remopleurides-shihtzupuensis/02.webp"
+    ],
+    "saukia-enshiensis": [
+      "trilobites/saukia-enshiensis/01.webp"
+    ],
+    "schopfaspis-similis": [
+      "trilobites/schopfaspis-similis/01.webp"
+    ],
+    "scotoharpes-vetustus": [
+      "trilobites/scotoharpes-vetustus/01.webp"
+    ],
+    "songkania-hanjiadianensis": [
+      "trilobites/songkania-hanjiadianensis/01.webp"
+    ],
+    "squarrosoella-tuberculata": [
+      "trilobites/squarrosoella-tuberculata/01.webp"
+    ],
+    "taihungshania-shui": [
+      "trilobites/taihungshania-shui/01.webp",
+      "trilobites/taihungshania-shui/02.webp"
+    ],
+    "tangshanaspis-zhaogezhuangensis": [
+      "trilobites/tangshanaspis-zhaogezhuangensis/01.webp"
+    ],
+    "tangshihlingia-subtriangulata": [
+      "trilobites/tangshihlingia-subtriangulata/01.webp"
+    ],
+    "teinistion-tangshihlingensis": [
+      "trilobites/teinistion-tangshihlingensis/01.webp",
+      "trilobites/teinistion-tangshihlingensis/02.webp"
+    ],
+    "tengfengia-latilimbata": [
+      "trilobites/tengfengia-latilimbata/01.webp",
+      "trilobites/tengfengia-latilimbata/02.webp",
+      "trilobites/tengfengia-latilimbata/03.webp"
+    ],
+    "tsinania-canens": [
+      "trilobites/tsinania-canens/01.webp"
+    ],
+    "walcottaspidella-suni": [
+      "trilobites/walcottaspidella-suni/01.webp",
+      "trilobites/walcottaspidella-suni/02.webp"
+    ],
+    "wangcunia-wangcunensis": [
+      "trilobites/wangcunia-wangcunensis/01.webp",
+      "trilobites/wangcunia-wangcunensis/02.webp",
+      "trilobites/wangcunia-wangcunensis/03.webp"
+    ],
+    "weijiaspis-elongata": [
+      "trilobites/weijiaspis-elongata/01.webp"
+    ],
+    "wutingaspis-sichuanensis": [
+      "trilobites/wutingaspis-sichuanensis/01.webp",
+      "trilobites/wutingaspis-sichuanensis/02.webp"
+    ],
+    "wutingaspis-zhangshanensis": [
+      "trilobites/wutingaspis-zhangshanensis/01.webp"
+    ],
+    "wutingshania-lui": [
+      "trilobites/wutingshania-lui/01.webp",
+      "trilobites/wutingshania-lui/02.webp"
+    ],
+    "xiangia-taoyuanensis": [
+      "trilobites/xiangia-taoyuanensis/01.webp",
+      "trilobites/xiangia-taoyuanensis/02.webp",
+      "trilobites/xiangia-taoyuanensis/03.webp"
+    ],
+    "xuanenia-granulosa": [
+      "trilobites/xuanenia-granulosa/01.webp"
+    ],
+    "yankongia-dashapoensis": [
+      "trilobites/yankongia-dashapoensis/01.webp"
+    ],
+    "yiliangella-leshanensis": [
+      "trilobites/yiliangella-leshanensis/01.webp"
+    ],
+    "yuepingia-brevica": [
+      "trilobites/yuepingia-brevica/01.webp"
+    ],
+    "yuepingioides-parallelus": [
+      "trilobites/yuepingioides-parallelus/01.webp",
+      "trilobites/yuepingioides-parallelus/02.webp",
+      "trilobites/yuepingioides-parallelus/03.webp"
+    ],
+    "zhenbaspis-subconica": [
+      "trilobites/zhenbaspis-subconica/01.webp",
+      "trilobites/zhenbaspis-subconica/02.webp",
+      "trilobites/zhenbaspis-subconica/03.webp"
+    ],
+    "zhujia-hunanensis": [
+      "trilobites/zhujia-hunanensis/01.webp",
+      "trilobites/zhujia-hunanensis/02.webp",
+      "trilobites/zhujia-hunanensis/03.webp"
     ]
   }
 }

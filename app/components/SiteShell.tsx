@@ -82,7 +82,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <p className="site-desc__badge">Deep Time Studio · Paleo Visual Archive</p>
             <h2 className="site-desc__title">Trilobites of the World</h2>
             <p className="site-desc__sub">
-              Explore 500+ extinct species through rare fossil photography, geological ages,
+              Explore 900+ extinct species through rare fossil photography, geological ages,
               and scientific classification — from Cambrian research to paleo art.
             </p>
             <p className="site-legal">
