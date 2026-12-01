@@ -1,6 +1,6 @@
 // Adsterra ad units for deep-time-studio.com (website 6230043).
-// Popunder + Social Bar scripts live in app/layout.tsx (head / end of body).
-// This component renders the in-content units: Native Banner + Smartlink.
+// Only Native Banner remains (ID 32488347). Popunder, Social Bar and
+// Smartlink were removed 2026-12-01 — this component renders the banner only.
 
 export default function AdsterraAds() {
   return (
@@ -15,15 +15,6 @@ export default function AdsterraAds() {
         src="https://bauval.org/21/209d1a82ab3eb7568bdf844395b7fc8d"
       />
       <div id="container-209d1a82ab3eb7568bdf844395b7fc8d" />
-      <p style={{ marginTop: 12, fontSize: 12 }}>
-        <a
-          href="https://araplhn.org/4/911c71cf9846e9c3f1f9acc7ce26e748"
-          target="_blank"
-          rel="nofollow sponsored noopener"
-        >
-          Sponsored offers
-        </a>
-      </p>
     </div>
   );
 }

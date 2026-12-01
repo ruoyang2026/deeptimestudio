@@ -78,11 +78,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         {children}
         <AdsterraAds />
-        {/* Adsterra Social Bar (SocialBar_1, ID 32488345) — Adsterra: right above </body> */}
-        <script
-          data-cfasync="false"
-          src="https://bauval.org/14/5af3e3cf4dc9cb0ba32a7c2c69131108"
-        />
       </body>
     </html>
   );
