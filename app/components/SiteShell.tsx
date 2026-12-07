@@ -8,10 +8,11 @@ import CommercialEntry from "./CommercialEntry";
 export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isCambrian = pathname === "/";
-  const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites");
+  const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods");
   const isTrilobites = pathname.startsWith("/archive/trilobites") || pathname.startsWith("/species");
   const isAmphibians = pathname.startsWith("/archive/amphibians") || pathname.startsWith("/amphibians");
   const isAmmonites = pathname.startsWith("/archive/ammonites") || pathname.startsWith("/ammonites");
+  const isBrachiopods = pathname.startsWith("/archive/brachiopods") || pathname.startsWith("/brachiopods");
   const isTriassicMarine = pathname.startsWith("/archive/triassic-marine") || pathname.startsWith("/triassic-marine");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
@@ -64,6 +65,12 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                     className={`menu-item menu-item--sub${isAmmonites ? " is-active" : ""}`}
                   >
                     4. Ammonites
+                  </Link>
+                  <Link
+                    href="/archive/brachiopods"
+                    className={`menu-item menu-item--sub${isBrachiopods ? " is-active" : ""}`}
+                  >
+                    5. Brachiopods
                   </Link>
                 </div>
               ) : null}

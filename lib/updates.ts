@@ -5,6 +5,7 @@ export type UpdateKind =
   | "images_added"
   | "amphibians_added"
   | "ammonites_added"
+  | "brachiopods_added"
   | "triassic_marine_added";
 
 export type UpdateEntry = {

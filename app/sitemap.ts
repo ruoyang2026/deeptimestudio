@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { trilobites, isDrillable } from "../lib/trilobites";
 import { amphibians } from "../lib/amphibians";
 import { ammonites, isDrillable as isAmmoniteDrillable } from "../lib/ammonites";
+import { brachiopods, isDrillable as isBrachiopodDrillable } from "../lib/brachiopods";
 import { triassicMarine } from "../lib/triassic-marine";
 import {
   lastModifiedForSlug,
@@ -28,6 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/archive/ammonites`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/archive/brachiopods`,
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -80,6 +86,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
       lastModified: lastModifiedForSlug(a.slug),
+    });
+  }
+
+  for (const b of brachiopods) {
+    if (!isBrachiopodDrillable(b.slug)) continue;
+    entries.push({
+      url: `${SITE_URL}/brachiopods/${b.slug}`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+      lastModified: lastModifiedForSlug(b.slug),
     });
   }
 

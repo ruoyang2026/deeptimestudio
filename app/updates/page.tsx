@@ -5,12 +5,14 @@ import { getUpdates, type UpdateEntry } from "../../lib/updates";
 import { isDrillable } from "../../lib/trilobites";
 import { getBySlug as getAmphibianBySlug } from "../../lib/amphibians";
 import { getBySlug as getAmmoniteBySlug } from "../../lib/ammonites";
+import { getBySlug as getBrachiopodBySlug } from "../../lib/brachiopods";
 import { getBySlug as getTriassicMarineBySlug } from "../../lib/triassic-marine";
 
 export const metadata: Metadata = {
-  title: "What's New | Deep Time Studio — Ammonite, Trilobite & Amphibian Database Updates",
+  title:
+    "What's New | Deep Time Studio — Ammonite, Brachiopod, Trilobite & Amphibian Database Updates",
   description:
-    "New ammonite species with fossil photographs, new trilobite species, newly added fossil photographs, new amphibian species and Triassic marine reptiles from Deep Time Studio — the latest additions to the archive.",
+    "New brachiopod species with fossil photographs, new ammonite species, new trilobite species, newly added fossil photographs, new amphibian species and Triassic marine reptiles from Deep Time Studio — the latest additions to the archive.",
   alternates: { canonical: "/updates" },
 };
 
@@ -19,6 +21,7 @@ const KIND_LABEL: Record<UpdateEntry["kind"], string> = {
   images_added: "New photos",
   amphibians_added: "New amphibians",
   ammonites_added: "New ammonites",
+  brachiopods_added: "New brachiopods",
   triassic_marine_added: "New Triassic marine reptiles",
 };
 
@@ -64,6 +67,26 @@ function AmmoniteList({ slugs }: { slugs: string[] }) {
         return (
           <li key={slug}>
             <Link href={`/ammonites/${slug}`}>{label}</Link>
+          </li>
+        );
+      })}
+      {slugs.length > shown.length ? (
+        <li>…and {slugs.length - shown.length} more</li>
+      ) : null}
+    </ul>
+  );
+}
+
+function BrachiopodList({ slugs }: { slugs: string[] }) {
+  const shown = slugs.slice(0, 80);
+  return (
+    <ul className="upd-entry__list">
+      {shown.map((slug) => {
+        const p = getBrachiopodBySlug(slug);
+        const label = p ? p.scientific_name.split(" (")[0] : slug.replace(/-/g, " ");
+        return (
+          <li key={slug}>
+            <Link href={`/brachiopods/${slug}`}>{label}</Link>
           </li>
         );
       })}
@@ -127,6 +150,8 @@ export default function UpdatesPage() {
                       <AmphibianList slugs={entry.slugs} />
                     ) : entry.kind === "ammonites_added" ? (
                       <AmmoniteList slugs={entry.slugs} />
+                    ) : entry.kind === "brachiopods_added" ? (
+                      <BrachiopodList slugs={entry.slugs} />
                     ) : entry.kind === "triassic_marine_added" ? (
                       <TriassicMarineList slugs={entry.slugs} />
                     ) : (
