@@ -1,47 +1,46 @@
 /**
- * ArchiveBanner — homepage top banner (2026-12-08).
+ * ArchiveBanner — homepage top banner (2026-12-08, visual refresh).
  * Replaces AmmoniteBanner (2026-11-28): the site is no longer ammonites-only.
  * The claim is the species count — it must always equal the live total across
  * the three groups (2,606 now: 1,094 ammonites + 913 trilobites + 599
  * brachiopods). Update the numbers here, in FossilIdHub and in page.tsx
  * metadata whenever a new volume lands (see docs/id-classification.md).
  *
- * Photos are the archive's own covers (local webp) plus Wikimedia Commons
- * URLs for ammonites — real fossil specimens, no AIGC. Left to right:
- * Stephanoceras humphriesianum (Jurassic ammonite), Elrathia kingii
- * (Cambrian trilobite), Ceratites nodosus (Triassic ammonite), Composita
- * globularis (Carboniferous brachiopod), Redlichia chinensis (Cambrian
- * trilobite). Photos: Wikimedia Commons (open access) & Deep Time Studio
- * archive. Headline is an h2: the ID hub below keeps the page's single h1.
- * Style matches the dark-navy homepage look (bg #0f172a, text #e2e8f0 /
- * #94a3b8, teal #4ecdc4, CTA coral #e85d75).
+ * Layout: eyebrow + headline, then three equal category boxes (one
+ * representative photo each, no species-name captions), then a red
+ * do-not-copy notice. The identification hub follows directly below.
+ * Photos are real fossil specimens, no AIGC: Stephanoceras humphriesianum
+ * (Jurassic ammonite, Wikimedia Commons open access), Elrathia kingii
+ * (Cambrian trilobite) and Composita globularis (Carboniferous brachiopod)
+ * from the Deep Time Studio archive. Headline is an h2: the ID hub below
+ * keeps the page's single h1. Style matches the dark-navy homepage look
+ * (bg #0f172a, text #e2e8f0 / #94a3b8, teal #4ecdc4).
  */
 
-const PHOTOS = [
+const BOXES = [
   {
+    href: "/archive/ammonites",
     src: "https://upload.wikimedia.org/wikipedia/commons/0/05/S._humphriesianum_-_Clatcombe_Dorset.jpg",
     alt: "Stephanoceras humphriesianum, a Jurassic ammonite",
-    name: "Stephanoceras humphriesianum",
+    count: "1,094 species",
+    title: "Ammonites",
+    desc: "Coiled and straight shells, Devonian to Cretaceous.",
   },
   {
+    href: "/archive/trilobites",
     src: "/trilobites/elrathia-kingii/01.webp",
     alt: "Elrathia kingii, a Cambrian trilobite",
-    name: "Elrathia kingii",
+    count: "913 species",
+    title: "Trilobites",
+    desc: "Segmented bodies, Cambrian to Permian.",
   },
   {
-    src: "https://upload.wikimedia.org/wikipedia/commons/4/40/Ceratites_nodosus_MHNT.PAL.CEP.2001.105.jpg",
-    alt: "Ceratites nodosus, a Triassic ammonite",
-    name: "Ceratites nodosus",
-  },
-  {
+    href: "/archive/brachiopods",
     src: "/brachiopods/composita-globularis/01.webp",
     alt: "Composita globularis, a Carboniferous brachiopod",
-    name: "Composita globularis",
-  },
-  {
-    src: "/trilobites/redlichia-chinensis/01.webp",
-    alt: "Redlichia chinensis, a Cambrian trilobite",
-    name: "Redlichia chinensis",
+    count: "599 species",
+    title: "Brachiopods",
+    desc: "Two-valved fan-shaped shells — growing to 799 soon.",
   },
 ];
 
@@ -53,7 +52,7 @@ export default function ArchiveBanner() {
       style={{
         background: "#0f172a",
         borderBottom: "1px solid rgba(148, 163, 184, 0.15)",
-        padding: "28px 20px 32px",
+        padding: "28px 20px 24px",
       }}
     >
       <div style={{ maxWidth: 1100, margin: "0 auto" }}>
@@ -71,7 +70,7 @@ export default function ArchiveBanner() {
         </p>
         <h2
           style={{
-            margin: "0 0 8px",
+            margin: "0 0 20px",
             fontSize: 28,
             lineHeight: 1.25,
             color: "#e2e8f0",
@@ -81,96 +80,97 @@ export default function ArchiveBanner() {
           The largest visual fossil database on the web &mdash; 2,606 species
           with real specimen photos
         </h2>
-        <p style={{ margin: "0 0 20px", fontSize: 16, color: "#94a3b8" }}>
-          1,094 ammonites &middot; 913 trilobites &middot; 599 brachiopods.
-          Every species documented with real fossil photos, geological age and
-          where it has been found. Free to browse.
-        </p>
 
         <div
           style={{
             display: "flex",
             flexWrap: "wrap",
-            gap: 10,
+            gap: 12,
           }}
         >
-          {PHOTOS.map((p) => (
-            <div
-              key={p.name}
+          {BOXES.map((b) => (
+            <a
+              key={b.href}
+              href={b.href}
               style={{
-                flex: "1 1 180px",
+                flex: "1 1 240px",
+                display: "block",
+                textDecoration: "none",
                 border: "1px solid rgba(148, 163, 184, 0.15)",
                 borderRadius: 12,
                 overflow: "hidden",
+                background: "#1e293b",
                 boxShadow: "0 8px 24px rgba(0, 0, 0, 0.35)",
               }}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={p.src}
-                alt={p.alt}
+                src={b.src}
+                alt={b.alt}
                 loading="lazy"
                 decoding="async"
                 style={{
                   display: "block",
                   width: "100%",
-                  height: 170,
+                  height: 150,
                   objectFit: "cover",
                 }}
               />
-            </div>
+              <span
+                style={{
+                  display: "block",
+                  padding: "14px 16px 16px",
+                }}
+              >
+                <span
+                  style={{
+                    display: "block",
+                    fontSize: 20,
+                    fontWeight: 700,
+                    color: "#e2e8f0",
+                    lineHeight: 1.2,
+                  }}
+                >
+                  {b.count}
+                </span>
+                <span
+                  style={{
+                    display: "block",
+                    fontSize: 16,
+                    fontWeight: 700,
+                    color: "#e2e8f0",
+                    marginTop: 2,
+                  }}
+                >
+                  {b.title}
+                </span>
+                <span
+                  style={{
+                    display: "block",
+                    fontSize: 13,
+                    color: "#94a3b8",
+                    marginTop: 4,
+                    lineHeight: 1.45,
+                  }}
+                >
+                  {b.desc}
+                </span>
+              </span>
+            </a>
           ))}
         </div>
-        <p style={{ margin: "10px 0 0", fontSize: 12, color: "#64748b" }}>
-          Left to right: <i>Stephanoceras humphriesianum</i> &middot;{" "}
-          <i>Elrathia kingii</i> &middot; <i>Ceratites nodosus</i> &middot;{" "}
-          <i>Composita globularis</i> &middot; <i>Redlichia chinensis</i>{" "}
-          &mdash; real fossil specimens. Photos: Wikimedia Commons (open
-          access) &amp; Deep Time Studio archive.
-        </p>
 
-        <div
+        <p
           style={{
-            display: "flex",
-            flexWrap: "wrap",
-            alignItems: "center",
-            gap: 16,
-            marginTop: 20,
+            margin: "16px 0 0",
+            fontSize: 13,
+            fontWeight: 600,
+            color: "#f87171",
           }}
         >
-          <a
-            href="/archive"
-            style={{
-              display: "inline-block",
-              padding: "13px 24px",
-              borderRadius: 999,
-              fontSize: 15,
-              fontWeight: 700,
-              background: "#e85d75",
-              color: "#fff",
-            }}
-          >
-            Browse all 2,606 species
-          </a>
-          <a
-            href="#fossil-id"
-            style={{
-              display: "inline-block",
-              padding: "13px 24px",
-              borderRadius: 999,
-              fontSize: 15,
-              fontWeight: 700,
-              border: "1px solid rgba(78, 205, 196, 0.5)",
-              color: "#4ecdc4",
-            }}
-          >
-            Identify your fossil ↓
-          </a>
-          <p style={{ margin: 0, fontSize: 12, color: "#64748b" }}>
-            Free to browse &middot; No sign-up &middot; Brachiopod archive
-            growing to 799 species soon
-          </p>
-        </div>
+          Please do not copy or reuse the specimen photos on this site &mdash;
+          all images are protected.
+        </p>
       </div>
     </section>
   );
