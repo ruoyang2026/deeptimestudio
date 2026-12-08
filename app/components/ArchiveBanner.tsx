@@ -12,8 +12,9 @@
  * Photos are real fossil specimens, no AIGC: Stephanoceras humphriesianum
  * (Jurassic ammonite, Wikimedia Commons open access); Palaeolenus douvillei,
  * Yunnanocephalus yunnanensis, Elrathia kingii and Olenellus thompsoni
- * (Cambrian trilobites, shown side by side with object-fit contain so every
- * specimen stays complete and uncropped);
+ * (Cambrian trilobites, four specimens composed into a single image with
+ * uniform heights, object-fit contain so every specimen stays complete and
+ * uncropped);
  * Atrypa reticularis and Atrypa desquamata (brachiopods, shown side by side)
  * from the Deep Time Studio archive. Headline is an h2: the ID hub below
  * keeps the page's single h1. Style matches the dark-navy homepage look
@@ -52,23 +53,8 @@ const BOXES: BannerBox[] = [
     href: "/archive/trilobites",
     images: [
       {
-        src: "/trilobites/palaeolenus-douvillei/05.webp",
-        alt: "Palaeolenus douvillei, a Cambrian trilobite",
-        fit: "contain",
-      },
-      {
-        src: "/trilobites/yunnanocephalus-yunnanensis/06.webp",
-        alt: "Yunnanocephalus yunnanensis, a Cambrian trilobite",
-        fit: "contain",
-      },
-      {
-        src: "/trilobites/elrathia-kingii/01.webp",
-        alt: "Elrathia kingii, a Cambrian trilobite",
-        fit: "contain",
-      },
-      {
-        src: "/trilobites/olenellus-thompsoni/01.webp",
-        alt: "Olenellus thompsoni, a Cambrian trilobite",
+        src: "/banners/trilobites-quad.webp",
+        alt: "Four Cambrian trilobites: Palaeolenus douvillei, Yunnanocephalus yunnanensis, Elrathia kingii and Olenellus thompsoni",
         fit: "contain",
       },
     ],
@@ -166,7 +152,7 @@ export default function ArchiveBanner() {
                     display: "block",
                     width: "100%",
                     height: 150,
-                    objectFit: "cover",
+                    objectFit: b.images[0].fit,
                   }}
                 />
               ) : (
