@@ -3,10 +3,8 @@ import updatesDb from "../data/updates.json";
 export type UpdateKind =
   | "species_added"
   | "images_added"
-  | "amphibians_added"
   | "ammonites_added"
-  | "brachiopods_added"
-  | "triassic_marine_added";
+  | "brachiopods_added";
 
 export type UpdateEntry = {
   id: string;

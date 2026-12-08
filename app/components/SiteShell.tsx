@@ -10,10 +10,8 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isCambrian = pathname === "/";
   const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods");
   const isTrilobites = pathname.startsWith("/archive/trilobites") || pathname.startsWith("/species");
-  const isAmphibians = pathname.startsWith("/archive/amphibians") || pathname.startsWith("/amphibians");
   const isAmmonites = pathname.startsWith("/archive/ammonites") || pathname.startsWith("/ammonites");
   const isBrachiopods = pathname.startsWith("/archive/brachiopods") || pathname.startsWith("/brachiopods");
-  const isTriassicMarine = pathname.startsWith("/archive/triassic-marine") || pathname.startsWith("/triassic-marine");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
   const [archiveOpen, setArchiveOpen] = useState(false);
@@ -49,28 +47,16 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                     1. Trilobite
                   </Link>
                   <Link
-                    href="/archive/amphibians"
-                    className={`menu-item menu-item--sub${isAmphibians ? " is-active" : ""}`}
-                  >
-                    2. Amphibians
-                  </Link>
-                  <Link
-                    href="/archive/triassic-marine"
-                    className={`menu-item menu-item--sub${isTriassicMarine ? " is-active" : ""}`}
-                  >
-                    3. Triassic Marine
-                  </Link>
-                  <Link
                     href="/archive/ammonites"
                     className={`menu-item menu-item--sub${isAmmonites ? " is-active" : ""}`}
                   >
-                    4. Ammonites
+                    2. Ammonites
                   </Link>
                   <Link
                     href="/archive/brachiopods"
                     className={`menu-item menu-item--sub${isBrachiopods ? " is-active" : ""}`}
                   >
-                    5. Brachiopods
+                    3. Brachiopods
                   </Link>
                 </div>
               ) : null}
