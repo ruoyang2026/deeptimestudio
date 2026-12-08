@@ -6,38 +6,79 @@
  * brachiopods). Update the numbers here, in FossilIdHub and in page.tsx
  * metadata whenever a new volume lands (see docs/id-classification.md).
  *
- * Layout: eyebrow + headline, then three equal category boxes (one
- * representative photo each, no species-name captions), then a red
+ * Layout: eyebrow + headline, then three equal category boxes (one or two
+ * representative photos each, no species-name captions), then a red
  * do-not-copy notice. The identification hub follows directly below.
  * Photos are real fossil specimens, no AIGC: Stephanoceras humphriesianum
- * (Jurassic ammonite, Wikimedia Commons open access), Elrathia kingii
- * (Cambrian trilobite) and Composita globularis (Carboniferous brachiopod)
+ * (Jurassic ammonite, Wikimedia Commons open access); Palaeolenus douvillei
+ * and Yunnanocephalus yunnanensis (Cambrian trilobites, shown side by side
+ * with object-fit contain so both specimens stay complete and uncropped);
+ * Atrypa reticularis and Atrypa desquamata (brachiopods, shown side by side)
  * from the Deep Time Studio archive. Headline is an h2: the ID hub below
  * keeps the page's single h1. Style matches the dark-navy homepage look
  * (bg #0f172a, text #e2e8f0 / #94a3b8, teal #4ecdc4).
  */
 
-const BOXES = [
+type BannerImage = {
+  src: string;
+  alt: string;
+  fit: "cover" | "contain";
+};
+
+type BannerBox = {
+  href: string;
+  images: BannerImage[];
+  count: string;
+  title: string;
+  desc: string;
+};
+
+const BOXES: BannerBox[] = [
   {
     href: "/archive/ammonites",
-    src: "https://upload.wikimedia.org/wikipedia/commons/0/05/S._humphriesianum_-_Clatcombe_Dorset.jpg",
-    alt: "Stephanoceras humphriesianum, a Jurassic ammonite",
+    images: [
+      {
+        src: "https://upload.wikimedia.org/wikipedia/commons/0/05/S._humphriesianum_-_Clatcombe_Dorset.jpg",
+        alt: "Stephanoceras humphriesianum, a Jurassic ammonite",
+        fit: "cover",
+      },
+    ],
     count: "1,094 species",
     title: "Ammonites",
     desc: "Coiled and straight shells, Devonian to Cretaceous.",
   },
   {
     href: "/archive/trilobites",
-    src: "/trilobites/elrathia-kingii/01.webp",
-    alt: "Elrathia kingii, a Cambrian trilobite",
+    images: [
+      {
+        src: "/trilobites/palaeolenus-douvillei/05.webp",
+        alt: "Palaeolenus douvillei, a Cambrian trilobite",
+        fit: "contain",
+      },
+      {
+        src: "/trilobites/yunnanocephalus-yunnanensis/06.webp",
+        alt: "Yunnanocephalus yunnanensis, a Cambrian trilobite",
+        fit: "contain",
+      },
+    ],
     count: "913 species",
     title: "Trilobites",
     desc: "Segmented bodies, Cambrian to Permian.",
   },
   {
     href: "/archive/brachiopods",
-    src: "/brachiopods/composita-globularis/01.webp",
-    alt: "Composita globularis, a Carboniferous brachiopod",
+    images: [
+      {
+        src: "/brachiopods/atrypa-reticularis/01.webp",
+        alt: "Atrypa reticularis, a brachiopod",
+        fit: "cover",
+      },
+      {
+        src: "/brachiopods/atrypa-desquamata/01.webp",
+        alt: "Atrypa desquamata, a brachiopod",
+        fit: "cover",
+      },
+    ],
     count: "599 species",
     title: "Brachiopods",
     desc: "Two-valved fan-shaped shells — growing to 799 soon.",
@@ -103,19 +144,55 @@ export default function ArchiveBanner() {
                 boxShadow: "0 8px 24px rgba(0, 0, 0, 0.35)",
               }}
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={b.src}
-                alt={b.alt}
-                loading="lazy"
-                decoding="async"
-                style={{
-                  display: "block",
-                  width: "100%",
-                  height: 150,
-                  objectFit: "cover",
-                }}
-              />
+              {b.images.length === 1 ? (
+                /* eslint-disable-next-line @next/next/no-img-element */
+                <img
+                  src={b.images[0].src}
+                  alt={b.images[0].alt}
+                  loading="lazy"
+                  decoding="async"
+                  style={{
+                    display: "block",
+                    width: "100%",
+                    height: 150,
+                    objectFit: "cover",
+                  }}
+                />
+              ) : (
+                <div
+                  style={{
+                    display: "flex",
+                    gap: 2,
+                    height: 150,
+                    background: "#1e293b",
+                  }}
+                >
+                  {b.images.map((im) => (
+                    <span
+                      key={im.src}
+                      style={{
+                        display: "block",
+                        flex: "1 1 0",
+                        minWidth: 0,
+                      }}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={im.src}
+                        alt={im.alt}
+                        loading="lazy"
+                        decoding="async"
+                        style={{
+                          display: "block",
+                          width: "100%",
+                          height: 150,
+                          objectFit: im.fit,
+                        }}
+                      />
+                    </span>
+                  ))}
+                </div>
+              )}
               <span
                 style={{
                   display: "block",
