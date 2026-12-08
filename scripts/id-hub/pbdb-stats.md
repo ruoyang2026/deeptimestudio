@@ -1,7 +1,7 @@
 # PBDB Enrichment Stats
 
-- Run finished: 2026-12-08 06:55:39 UTC
-- Duration: 13.0 minutes (779s)
+- Run finished: 2026-12-08 08:53:13 UTC
+- Duration: 0.0 minutes (0s)
 - Total species: 2606
 - Total matched (exact + accepted): 1188 (45.6%)
 - Total API calls: 3777
@@ -9,7 +9,9 @@
 - Errors: 0
 - Manual review (none + ambiguous + genus_only): 1418
 - Distinct countries with >=1 occurrence: 97
-- Most-covered country: CN (805 species)
+- Most-covered country: CN (767 species)
+- Synonym collisions resolved: 39 PBDB taxa shared by >1 archive species; 45 species now show a synonym note instead of shared occurrence data (see synonym-collisions.json)
+- Species with PBDB occurrence data (noc > 0): 1051
 
 ## Per-group match counts
 
@@ -21,26 +23,26 @@
 
 ## Top 10 countries by species coverage
 
-- CN: 805 species
-- US: 181 species
-- RU: 117 species
-- CA: 102 species
-- KZ: 100 species
-- IN: 96 species
+- CN: 767 species
+- US: 169 species
+- RU: 109 species
+- CA: 97 species
+- KZ: 92 species
+- IN: 87 species
 - UK: 62 species
-- PK: 61 species
-- AU: 53 species
-- JP: 53 species
+- PK: 54 species
+- JP: 49 species
+- AU: 47 species
 
 ## Named country counts (species with >=1 occurrence)
 
-- US: 181
+- US: 169
 - UK: 62
-- CN: 805
-- CA: 102
+- CN: 767
+- CA: 97
 - DE: 33
-- FR: 34
-- AU: 53
+- FR: 33
+- AU: 47
 
 ## Errors / retries
 

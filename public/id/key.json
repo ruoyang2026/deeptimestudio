@@ -1246,5 +1246,17 @@
    }
   }
  },
- "version": 1
+ "version": 2,
+ "traitLabels": {
+  "whorl": "Coiling",
+  "ribs": "Ribs",
+  "keel": "Keel",
+  "whorlShape": "Shell shape",
+  "outline": "Outline",
+  "ornament": "Ornament",
+  "fold": "Fold / groove",
+  "eyes": "Eyes",
+  "cephalon": "Head shield",
+  "pygidium": "Tail shield"
+ }
 }

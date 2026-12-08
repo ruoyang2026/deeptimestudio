@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """PBDB build-time enrichment for the Deep Time Studio fossil-ID hub.
 
-Repo layout: lives in scripts/id-hub/, reads data/<group>/species.json
-(trilobites/ammonites/brachiopods), matches each species
+Reads species-*.json (trilobites/ammonites/brachiopods), matches each species
 against the Paleobiology Database taxa API, fetches global occurrences for
 matched taxa, and writes:
   pbdb-enrichment.json, country-index.json, manual-review.json, pbdb-stats.md
@@ -20,7 +19,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from collections import Counter
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -258,6 +257,108 @@ def process_species(client, group, sp):
     return key, entry
 
 
+def norm_name(name):
+    """Lowercase, strip subgenus parentheses and punctuation -> 'genus epithet'."""
+    n = (name or "").lower()
+    n = re.sub(r"\([^)]*\)", " ", n)
+    n = re.sub(r"[^a-z ]", " ", n)
+    n = re.sub(r"\s+", " ", n).strip()
+    return n
+
+
+def _lev(a, b):
+    if a == b:
+        return 0
+    if abs(len(a) - len(b)) > 2:
+        return 99
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i] + [0] * len(b)
+        for j, cb in enumerate(b, 1):
+            cur[j] = min(prev[j] + 1, cur[j - 1] + 1,
+                         prev[j - 1] + (0 if ca == cb else 1))
+        prev = cur
+    return prev[len(b)]
+
+
+def same_species(a, b):
+    """True if two names are the same species (genus equal; epithet equal
+    or a spelling variant within edit distance 2)."""
+    ta, tb = norm_name(a).split(), norm_name(b).split()
+    if len(ta) < 2 or len(tb) < 2:
+        return norm_name(a) == norm_name(b)
+    if ta[0] != tb[0]:
+        return False
+    return ta[1] == tb[1] or _lev(ta[1], tb[1]) <= 2
+
+
+def resolve_synonym_collisions(enrichment):
+    """One PBDB taxon, one archive card.
+
+    PBDB sometimes treats an archive name as a synonym of another archive
+    species (e.g. Tirolites spinosus -> Tirolites cassianus). Without this
+    step both cards showed the same occurrence count and country list,
+    which reads as a copy error. The keeper (below) keeps the taxon's data;
+    every other name mapping to that taxon gets `synonym_of` and its
+    occurrence fields cleared. Returns (collisions_report, n_cleared).
+
+    Keeper order: (0) exact match with the accepted name; (1) normalised
+    match; (2) same species (spelling variant); (3) same genus as the
+    accepted name; (4) alphabetically first (deterministic).
+    """
+    by_txn = defaultdict(list)
+    for key, e in enrichment.items():
+        if e.get("pbdb_taxon_id") and e.get("match") in ("exact", "accepted"):
+            by_txn[e["pbdb_taxon_id"]].append(key)
+
+    report = []
+    n_cleared = 0
+    for txn, keys in sorted(by_txn.items()):
+        if len(keys) < 2:
+            continue
+        acc = enrichment[keys[0]].get("accepted_name") or ""
+        acc_genus = norm_name(acc).split()[0] if norm_name(acc).split() else ""
+
+        def keeper_rank(k):
+            name = enrichment[k].get("name", "")
+            if name.strip().lower() == acc.strip().lower():
+                return 0
+            if norm_name(name) == norm_name(acc):
+                return 1
+            if same_species(name, acc):
+                return 2
+            if norm_name(name).split() and norm_name(name).split()[0] == acc_genus:
+                return 3
+            return 4
+
+        ordered = sorted(keys, key=lambda k: (keeper_rank(k), enrichment[k].get("name", "")))
+        keeper = ordered[0]
+        cleared = []
+        for k in ordered[1:]:
+            e = enrichment[k]
+            e["synonym_of"] = acc
+            e["noc"] = 0
+            e["occ_count"] = 0
+            e["countries"] = {}
+            e["formations"] = []
+            e["age_min_ma"] = None
+            e["age_max_ma"] = None
+            e["age_label"] = None
+            cleared.append(e.get("name", k))
+            n_cleared += 1
+        ke = enrichment[keeper]
+        if norm_name(ke.get("name", "")) != norm_name(acc):
+            ke["accepted_name_note"] = acc
+        report.append({
+            "pbdb_taxon_id": txn,
+            "accepted_name": acc,
+            "keeper": ke.get("name"),
+            "keeper_key": keeper,
+            "synonyms_cleared": cleared,
+        })
+    return report, n_cleared
+
+
 def save_checkpoint(results, processed, client):
     tmp = os.path.join(BASE_DIR, "pbdb-checkpoint.json.tmp")
     final = os.path.join(BASE_DIR, "pbdb-checkpoint.json")
@@ -291,7 +392,7 @@ def main():
 
     work = []  # (group, species dict)
     for g in GROUPS:
-        path = os.path.join(BASE_DIR, "..", "..", "data", g, "species.json")
+        path = os.path.join(BASE_DIR, f"species-{g}.json")
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         for sp in data["species"]:
@@ -333,6 +434,14 @@ def main():
                 "group": e["group"], "slug": e["slug"], "name": e["name"],
                 "reason": reason,
             })
+
+    # ---- Resolve PBDB synonym collisions (one taxon, one archive card) ----
+    collisions, n_cleared = resolve_synonym_collisions(enrichment)
+    print(f"Synonym collisions resolved: {len(collisions)} groups, "
+          f"{n_cleared} species now show a synonym note instead of shared "
+          f"occurrence data.", flush=True)
+    with open(os.path.join(BASE_DIR, "synonym-collisions.json"), "w", encoding="utf-8") as f:
+        json.dump(collisions, f, ensure_ascii=False, indent=1)
 
     country_index = {}
     for key, e in enrichment.items():
@@ -384,6 +493,12 @@ def main():
     lines.append(f"- Distinct countries with >=1 occurrence: {len(country_index)}")
     lines.append(f"- Most-covered country: {most_covered[0]} "
                  f"({most_covered[1]['count']} species)")
+    lines.append(f"- Synonym collisions resolved: {len(collisions)} PBDB taxa "
+                 f"shared by >1 archive species; {n_cleared} species now show "
+                 f"a synonym note instead of shared occurrence data "
+                 f"(see synonym-collisions.json)")
+    lines.append(f"- Species with PBDB occurrence data (noc > 0): "
+                 f"{sum(1 for e in enrichment.values() if e.get('noc', 0) > 0)}")
     lines.append("")
     lines.append("## Per-group match counts")
     lines.append("")

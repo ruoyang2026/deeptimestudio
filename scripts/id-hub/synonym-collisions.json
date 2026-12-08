@@ -1,0 +1,359 @@
+[
+ {
+  "pbdb_taxon_id": "txn:124533",
+  "accepted_name": "Roadoceras roadense",
+  "keeper": "Roadoceras roadense",
+  "keeper_key": "ammonites:roadoceras-roadense",
+  "synonyms_cleared": [
+   "Altudoceras roadense"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:126317",
+  "accepted_name": "Haydenella kiangsiensis",
+  "keeper": "Haydenella kiangsiensis",
+  "keeper_key": "brachiopods:haydenella-kiangsiensis",
+  "synonyms_cleared": [
+   "Haydenella chianensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:126319",
+  "accepted_name": "Tyloplecta yangtzeensis",
+  "keeper": "Tyloplecta yangtzeensis",
+  "keeper_key": "brachiopods:tyloplecta-yangtzeensis",
+  "synonyms_cleared": [
+   "Dictyoclostus yangtzeensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:128545",
+  "accepted_name": "Zhonglupuceras celestre",
+  "keeper": "Zhonglupuceras celestre",
+  "keeper_key": "ammonites:zhonglupuceras-celestre",
+  "synonyms_cleared": [
+   "Pseudohalorites celestris"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:149470",
+  "accepted_name": "Pseudosageceras multilobatum",
+  "keeper": "Pseudosageceras multilobatum",
+  "keeper_key": "ammonites:pseudosageceras-multilobatum",
+  "synonyms_cleared": [
+   "Pseudosageceras longilobatum"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:150943",
+  "accepted_name": "Lingulellotreta malongensis",
+  "keeper": "Lingulellotreta malongensis",
+  "keeper_key": "brachiopods:lingulellotreta-malongensis",
+  "synonyms_cleared": [
+   "Lingulepis malongensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:166277",
+  "accepted_name": "Vishnuites pralambha",
+  "keeper": "Vishnuites pralambha",
+  "keeper_key": "ammonites:vishnuites-pralambha",
+  "synonyms_cleared": [
+   "Vishnuites wenjiangsiensis",
+   "Pseudovishnuites guidingensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:169558",
+  "accepted_name": "Flemingites rursiradiatus",
+  "keeper": "Flemingites rursiradiatus",
+  "keeper_key": "ammonites:flemingites-rursiradiatus",
+  "synonyms_cleared": [
+   "Flemingites ellipticus"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:175252",
+  "accepted_name": "Tirolites cassianus",
+  "keeper": "Tirolites cassianus",
+  "keeper_key": "ammonites:tirolites-cassianus",
+  "synonyms_cleared": [
+   "Tirolites spinosus"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:176938",
+  "accepted_name": "Gyronites frequens",
+  "keeper": "Gyronites psilogyrus",
+  "keeper_key": "ammonites:gyronites-psilogyrus",
+  "synonyms_cleared": [
+   "Prionolobus plicatilis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:180583",
+  "accepted_name": "Ambites lilangensis",
+  "keeper": "Ambites fuliginatus",
+  "keeper_key": "ammonites:ambites-fuliginatus",
+  "synonyms_cleared": [
+   "Prionolobus lilangensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:184087",
+  "accepted_name": "Lanceoloboceras hunanense",
+  "keeper": "Lanceoloboceras hunanense",
+  "keeper_key": "ammonites:lanceoloboceras-hunanense",
+  "synonyms_cleared": [
+   "Yinoceras hunanense"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:188046",
+  "accepted_name": "Otoceras woodwardi",
+  "keeper": "Otoceras woodwardi",
+  "keeper_key": "ammonites:otoceras-woodwardi",
+  "synonyms_cleared": [
+   "Otoceras boreale"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:201236",
+  "accepted_name": "Hypagnostus brevifrons",
+  "keeper": "Hypagnostus brevifrons",
+  "keeper_key": "trilobites:hypagnostus-brevifrons",
+  "synonyms_cleared": [
+   "Hypagnostus brachydolonus"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:203679",
+  "accepted_name": "Hypagnostus parvifrons",
+  "keeper": "Hypagnostus parvifrons",
+  "keeper_key": "trilobites:hypagnostus-parvifrons",
+  "synonyms_cleared": [
+   "Hypagnostus dabashanensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:218664",
+  "accepted_name": "Altudoceras hunanense",
+  "keeper": "Altudoceras hunanense",
+  "keeper_key": "ammonites:altudoceras-hunanense",
+  "synonyms_cleared": [
+   "Hengshanites hunanensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:228687",
+  "accepted_name": "Peratagnostus obsoletus",
+  "keeper": "Peratagnostus obsoletus",
+  "keeper_key": "trilobites:peratagnostus-obsoletus",
+  "synonyms_cleared": [
+   "Phalacroma sinica"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:230266",
+  "accepted_name": "Palaeadotes hunanensis",
+  "keeper": "Palaeadotes hunanensis",
+  "keeper_key": "trilobites:palaeadotes-hunanensis",
+  "synonyms_cleared": [
+   "Bergeronites hunanensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:230987",
+  "accepted_name": "Paradamesella peculiaris",
+  "keeper": "Paradamesella decemospinosa",
+  "keeper_key": "trilobites:paradamesella-decemospinosa",
+  "synonyms_cleared": [
+   "Paradamesella novemospinosa"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:232293",
+  "accepted_name": "Ammagnostus laiwuensis",
+  "keeper": "Ammagnostus laiwuensis",
+  "keeper_key": "trilobites:ammagnostus-laiwuensis",
+  "synonyms_cleared": [
+   "Peronopsis laiwuensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:234566",
+  "accepted_name": "Oryctocarella duyunensis",
+  "keeper": "Oryctocarella duyunensis",
+  "keeper_key": "trilobites:oryctocarella-duyunensis",
+  "synonyms_cleared": [
+   "Arthricocephalus duyunensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:235566",
+  "accepted_name": "Tsunyidiscus aclis",
+  "keeper": "Emeidiscus planilimbatus",
+  "keeper_key": "trilobites:emeidiscus-planilimbatus",
+  "synonyms_cleared": [
+   "Mianxiandiscus gaoqiaoensis",
+   "Mianxiandiscus sichuanensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:235575",
+  "accepted_name": "Redlichia (Pteroredlichia) chinensis",
+  "keeper": "Redlichia (Pteroredlichia) chinensis",
+  "keeper_key": "trilobites:redlichia-pteroredlichia-chinensis",
+  "synonyms_cleared": [
+   "Redlichia chinensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:235897",
+  "accepted_name": "Palaeolenus douvillei",
+  "keeper": "Palaeolenus douvillei",
+  "keeper_key": "trilobites:palaeolenus-douvillei",
+  "synonyms_cleared": [
+   "Palaeolenus lantenoisi"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:236727",
+  "accepted_name": "Nangaops danzhaiensis",
+  "keeper": "Nangaops danzhaiensis",
+  "keeper_key": "trilobites:nangaops-danzhaiensis",
+  "synonyms_cleared": [
+   "Elrathina danzhaiensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:237515",
+  "accepted_name": "Redlichia takooensis",
+  "keeper": "Redlichia takooensis",
+  "keeper_key": "trilobites:redlichia-takooensis",
+  "synonyms_cleared": [
+   "Redlichia (Redlichia) takooensis",
+   "Redlichia meitanensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:238568",
+  "accepted_name": "Choctawites choctawensis",
+  "keeper": "Choctawites choctawensis",
+  "keeper_key": "ammonites:choctawites-choctawensis",
+  "synonyms_cleared": [
+   "Dombarites choctawensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:240723",
+  "accepted_name": "Zhangshania typica",
+  "keeper": "Zhangshania typica",
+  "keeper_key": "trilobites:zhangshania-typica",
+  "synonyms_cleared": [
+   "Parazhangshania sichuanensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:260123",
+  "accepted_name": "Anasibirites kingianus",
+  "keeper": "Anasibirites kingianus",
+  "keeper_key": "ammonites:anasibirites-kingianus",
+  "synonyms_cleared": [
+   "Anasibirites nevolini"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:265089",
+  "accepted_name": "Metacarnites hendersoni",
+  "keeper": "Metacarnites hendersoni",
+  "keeper_key": "ammonites:metacarnites-hendersoni",
+  "synonyms_cleared": [
+   "Metacarnites intermedius"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:265954",
+  "accepted_name": "Ambites discus",
+  "keeper": "Prionolobus impressus",
+  "keeper_key": "ammonites:prionolobus-impressus",
+  "synonyms_cleared": [
+   "Prionolobus tulungensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:297896",
+  "accepted_name": "Weyerella popanoides",
+  "keeper": "Weyerella popanoides",
+  "keeper_key": "ammonites:weyerella-popanoides",
+  "synonyms_cleared": [
+   "Gattendorfia popanoides"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:300486",
+  "accepted_name": "Berriasella oppeli",
+  "keeper": "Berriasella oppeli",
+  "keeper_key": "ammonites:berriasella-oppeli",
+  "synonyms_cleared": [
+   "Berriasella moreti"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:364954",
+  "accepted_name": "Telephina bicuspis",
+  "keeper": "Telephina bicuspis",
+  "keeper_key": "trilobites:telephina-bicuspis",
+  "synonyms_cleared": [
+   "Telephina spinifera"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:373980",
+  "accepted_name": "Neseuretus paronai",
+  "keeper": "Neseuretus paronai",
+  "keeper_key": "trilobites:neseuretus-paronai",
+  "synonyms_cleared": [
+   "Neseuretus concavus",
+   "Neseuretus expansus"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:438860",
+  "accepted_name": "Cancelloceras pachygyrum",
+  "keeper": "Cancelloceras pachygyrum",
+  "keeper_key": "ammonites:cancelloceras-pachygyrum",
+  "synonyms_cleared": [
+   "Reticuloceras acutilobatum",
+   "Reticuloceras pachygyrum"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:470778",
+  "accepted_name": "Aristocalymene intermedia",
+  "keeper": "Neseuretus intermedius",
+  "keeper_key": "trilobites:neseuretus-intermedius",
+  "synonyms_cleared": [
+   "Neseuretus sanhwaichangensis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:514664",
+  "accepted_name": "Bruntosina gansuensis",
+  "keeper": "Athyrisinopsis gansuensis",
+  "keeper_key": "brachiopods:athyrisinopsis-gansuensis",
+  "synonyms_cleared": [
+   "Athyrisinopsis trapeziformis"
+  ]
+ },
+ {
+  "pbdb_taxon_id": "txn:526861",
+  "accepted_name": "Guangxiaspis guangxiensis",
+  "keeper": "Guangxiaspis guangxiensis",
+  "keeper_key": "trilobites:guangxiaspis-guangxiensis",
+  "synonyms_cleared": [
+   "Mansuyia laevigata",
+   "Mansuyia pulchra"
+  ]
+ }
+]

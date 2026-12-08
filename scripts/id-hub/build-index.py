@@ -1,25 +1,22 @@
 #!/usr/bin/env python3
 """Build the fossil-ID hub's static JSONs from the species archive + PBDB enrichment.
 
-Repo layout: lives in scripts/id-hub/.
+Inputs (~/workspace/deeptimestudio-id-hub/pbdb/):
+  species-{group}.json, covers-{group}.json, drillable-{group}.json
+  pbdb-enrichment.json, country-index.json (from the PBDB pipeline)
+  ../staging/public/id/key.json (trait table + country names)
 
-Inputs:
-  ../../data/<group>/species.json, covers.json, drillable.json (archive)
-  pbdb-enrichment.json, country-index.json (this dir, from run_pbdb_enrichment.py)
-  ../../public/id/key.json (trait table + country names)
-
-Outputs (../../public/id/):
+Outputs (../staging/public/id/):
   {group}.json   — one compact record per species
   countries.json — countries with species counts + state/province lists
 
-Run: cd scripts/id-hub && python3 build-index.py
+Run: python3 build-index.py
 """
 import json, os, re, sys
 from datetime import date
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.join(BASE, "..", "..")
-STAGING = os.path.join(REPO, "public", "id")
+STAGING = os.path.join(os.path.dirname(BASE), "staging", "public", "id")
 GROUPS = {
     "ammonites": {"detail": "/ammonites"},
     "trilobites": {"detail": "/species"},
@@ -51,7 +48,7 @@ def cover_url(group, sp, covers):
     return "/" + path.lstrip("/")
 
 def main():
-    key = load(os.path.join(REPO, "public", "id", "key.json"))
+    key = load(os.path.join("..", "staging", "public", "id", "key.json"))
     traits = key["traits"]
     country_names = key["countryNames"]
     enrich = load("pbdb-enrichment.json")
@@ -60,9 +57,9 @@ def main():
     os.makedirs(STAGING, exist_ok=True)
     stats = {}
     for group in GROUPS:
-        db = load(os.path.join(REPO, "data", group, "species.json"))
-        covers = load(os.path.join(REPO, "data", group, "covers.json")).get("covers", {})
-        drillable = set(load(os.path.join(REPO, "data", group, "drillable.json")).get("slugs", []))
+        db = load(f"species-{group}.json")
+        covers = load(f"covers-{group}.json").get("covers", {})
+        drillable = set(load(f"drillable-{group}.json").get("slugs", []))
         gtraits = traits.get(group, {})
         out = []
         n_pb = n_trait = 0
@@ -81,6 +78,14 @@ def main():
                     "amn": enr.get("age_min_ma"),
                     "amx": enr.get("age_max_ma"),
                 }
+                if enr.get("synonym_of"):
+                    # PBDB merges this name into another archive species: the
+                    # occurrence data lives on the keeper's card, not here.
+                    pb["syn"] = enr["synonym_of"]
+                if enr.get("accepted_name_note"):
+                    # Keeper whose own name differs from PBDB's accepted name:
+                    # the hub shows "PBDB records under <accepted name>".
+                    pb["an"] = enr["accepted_name_note"]
             t = gtraits.get(genus)
             if t:
                 n_trait += 1
@@ -97,7 +102,7 @@ def main():
             })
         out.sort(key=lambda r: r["n"])
         with open(os.path.join(STAGING, f"{group}.json"), "w", encoding="utf-8") as f:
-            json.dump({"group": group, "version": 1, "total": len(out),
+            json.dump({"group": group, "version": 2, "total": len(out),
                        "generated": date.today().isoformat(),
                        "species": out}, f, ensure_ascii=False, separators=(",", ":"))
         stats[group] = {"total": len(out), "pb_matched": n_pb, "trait_tagged": n_trait}
@@ -114,7 +119,7 @@ def main():
                           "n": len(entry["species"]), "states": sorted(states)})
     countries.sort(key=lambda c: (-c["n"], c["name"]))
     with open(os.path.join(STAGING, "countries.json"), "w", encoding="utf-8") as f:
-        json.dump({"version": 1, "generated": date.today().isoformat(), "countries": countries},
+        json.dump({"version": 2, "generated": date.today().isoformat(), "countries": countries},
                   f, ensure_ascii=False, separators=(",", ":"))
     print(f"countries.json: {len(countries)} countries; top: " +
           ", ".join(f"{c['name']}({c['n']})" for c in countries[:8]))

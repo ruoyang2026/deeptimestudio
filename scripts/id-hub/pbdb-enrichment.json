@@ -3801,26 +3801,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:235897",
   "accepted_name": "Palaeolenus douvillei",
-  "noc": 14,
-  "occ_count": 14,
-  "countries": {
-   "CN": {
-    "count": 14,
-    "states": [
-     "Guizhou",
-     "Sichuan",
-     "Yunnan"
-    ]
-   }
-  },
-  "formations": [
-   "Wulongqing",
-   "Jindingshan",
-   "Yuxiansi"
-  ],
-  "age_min_ma": 506.5,
-  "age_max_ma": 521.0,
-  "age_label": "Botomian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Palaeolenus douvillei"
  },
  "trilobites:palaeolenus-douvillei": {
   "group": "trilobites",
@@ -4473,23 +4461,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:237515",
   "accepted_name": "Redlichia takooensis",
-  "noc": 11,
-  "occ_count": 2,
-  "countries": {
-   "AU": {
-    "count": 2,
-    "states": [
-     "South Australia"
-    ]
-   }
-  },
-  "formations": [
-   "Marsden Sandstone",
-   "Emu Bay Shale"
-  ],
-  "age_min_ma": 512.1,
-  "age_max_ma": 521.0,
-  "age_label": "Botomian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Redlichia takooensis"
  },
  "trilobites:redlichia-redlichia-yunnanensis": {
   "group": "trilobites",
@@ -11332,37 +11311,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:364954",
   "accepted_name": "Telephina bicuspis",
-  "noc": 19,
-  "occ_count": 19,
-  "countries": {
-   "NO": {
-    "count": 14,
-    "states": [
-     "Asker",
-     "Hadeland",
-     "Nes-Hamar",
-     "Oppland",
-     "Oslo-Asker",
-     "Ringsaker"
-    ]
-   },
-   "US": {
-    "count": 5,
-    "states": [
-     "Tennessee",
-     "Virginia"
-    ]
-   }
-  },
-  "formations": [
-   "Elnes",
-   "Edinburg",
-   "Athens",
-   "Whitesburg"
-  ],
-  "age_min_ma": 449.6,
-  "age_max_ma": 471.3,
-  "age_label": "Lasnamagi"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Telephina bicuspis"
  },
  "trilobites:latiproetus-latilimbatus": {
   "group": "trilobites",
@@ -15317,24 +15273,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:234566",
   "accepted_name": "Oryctocarella duyunensis",
-  "noc": 3,
-  "occ_count": 3,
-  "countries": {
-   "CN": {
-    "count": 3,
-    "states": [
-     "Guizhou",
-     "Hunan",
-     "Jiangsu"
-    ]
-   }
-  },
-  "formations": [
-   "Balang"
-  ],
-  "age_min_ma": 506.5,
-  "age_max_ma": 521.0,
-  "age_label": "Nangaoian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Oryctocarella duyunensis"
  },
  "trilobites:arthricocephalus-granulus": {
   "group": "trilobites",
@@ -15452,31 +15398,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:230266",
   "accepted_name": "Palaeadotes hunanensis",
-  "noc": 39,
-  "occ_count": 39,
-  "countries": {
-   "AQ": {
-    "count": 1,
-    "states": []
-   },
-   "CN": {
-    "count": 38,
-    "states": [
-     "Hunan",
-     "Yunnan",
-     "Zhejiang"
-    ]
-   }
-  },
-  "formations": [
-   "Huaqiao",
-   "Huayansi",
-   "Longha",
-   "Spurs"
-  ],
-  "age_min_ma": 497.0,
-  "age_max_ma": 504.5,
-  "age_label": "Guzhangian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Palaeadotes hunanensis"
  },
  "trilobites:bergeronites-jiangsuensis": {
   "group": "trilobites",
@@ -16499,22 +16428,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:236727",
   "accepted_name": "Nangaops danzhaiensis",
-  "noc": 23,
-  "occ_count": 23,
-  "countries": {
-   "CN": {
-    "count": 23,
-    "states": [
-     "Guizhou"
-    ]
-   }
-  },
-  "formations": [
-   "Kaili"
-  ],
-  "age_min_ma": 506.5,
-  "age_max_ma": 514.5,
-  "age_label": "Duyunian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Nangaops danzhaiensis"
  },
  "trilobites:emeidiscus-planilimbatus": {
   "group": "trilobites",
@@ -16540,7 +16461,8 @@
   ],
   "age_min_ma": 514.5,
   "age_max_ma": 521.0,
-  "age_label": "Nangaoian"
+  "age_label": "Nangaoian",
+  "accepted_name_note": "Tsunyidiscus aclis"
  },
  "trilobites:eomalungia-conica": {
   "group": "trilobites",
@@ -17257,68 +17179,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:201236",
   "accepted_name": "Hypagnostus brevifrons",
-  "noc": 79,
-  "occ_count": 79,
-  "countries": {
-   "AQ": {
-    "count": 1,
-    "states": []
-   },
-   "AU": {
-    "count": 1,
-    "states": [
-     "Tasmania"
-    ]
-   },
-   "CN": {
-    "count": 58,
-    "states": [
-     "Hunan",
-     "Sichuan",
-     "Zhejiang"
-    ]
-   },
-   "IN": {
-    "count": 1,
-    "states": []
-   },
-   "KZ": {
-    "count": 13,
-    "states": []
-   },
-   "NZ": {
-    "count": 1,
-    "states": [
-     "Nelson"
-    ]
-   },
-   "SE": {
-    "count": 3,
-    "states": [
-     "Jämtland"
-    ]
-   },
-   "US": {
-    "count": 1,
-    "states": [
-     "Utah"
-    ]
-   }
-  },
-  "formations": [
-   "Huaqiao",
-   "Zhumabai",
-   "Baguamiao",
-   "Fjällbränna",
-   "Karsha",
-   "Yangliugang",
-   "Mariner Group Spurs",
-   "Weeks",
-   "Tasman"
-  ],
-  "age_min_ma": 497.0,
-  "age_max_ma": 506.5,
-  "age_label": "Guzhangian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Hypagnostus brevifrons"
  },
  "trilobites:hypagnostus-dabashanensis": {
   "group": "trilobites",
@@ -17327,87 +17195,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:203679",
   "accepted_name": "Hypagnostus parvifrons",
-  "noc": 105,
-  "occ_count": 104,
-  "countries": {
-   "AR": {
-    "count": 1,
-    "states": [
-     "Mendoza"
-    ]
-   },
-   "AU": {
-    "count": 1,
-    "states": [
-     "Queensland"
-    ]
-   },
-   "CA": {
-    "count": 21,
-    "states": [
-     "British Columbia",
-     "New Brunswick",
-     "Newfoundland and Labrador"
-    ]
-   },
-   "CN": {
-    "count": 45,
-    "states": [
-     "Hunan",
-     "Shandong",
-     "Sichuan",
-     "Zhejiang"
-    ]
-   },
-   "CZ": {
-    "count": 1,
-    "states": [
-     "Jince"
-    ]
-   },
-   "DK": {
-    "count": 2,
-    "states": [
-     "Bornholm"
-    ]
-   },
-   "KZ": {
-    "count": 21,
-    "states": []
-   },
-   "NO": {
-    "count": 3,
-    "states": []
-   },
-   "SE": {
-    "count": 3,
-    "states": [
-     "Jämtland",
-     "Scania"
-    ]
-   },
-   "US": {
-    "count": 6,
-    "states": [
-     "Utah"
-    ]
-   }
-  },
-  "formations": [
-   "Huaqiao",
-   "Shallow Bay",
-   "Zhumabai",
-   "Aktas",
-   "Baguamiao",
-   "Marjum",
-   "Alum Shale",
-   "Lower Alum Shale",
-   "Duchesnay",
-   "Zhangxia"
-  ],
-  "age_min_ma": 486.85,
-  "age_max_ma": 506.5,
-  "age_label": "Wangcunian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Hypagnostus parvifrons"
  },
  "trilobites:hypagnostus-hunanicus": {
   "group": "trilobites",
@@ -18139,22 +17934,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:526861",
   "accepted_name": "Guangxiaspis guangxiensis",
-  "noc": 1,
-  "occ_count": 1,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Guangxi"
-    ]
-   }
-  },
-  "formations": [
-   "Sandu"
-  ],
-  "age_min_ma": 486.85,
-  "age_max_ma": 494.2,
-  "age_label": "Jiangshanian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Guangxiaspis guangxiensis"
  },
  "trilobites:mansuyia-pulchra": {
   "group": "trilobites",
@@ -18163,22 +17950,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:526861",
   "accepted_name": "Guangxiaspis guangxiensis",
-  "noc": 1,
-  "occ_count": 1,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Guangxi"
-    ]
-   }
-  },
-  "formations": [
-   "Sandu"
-  ],
-  "age_min_ma": 486.85,
-  "age_max_ma": 494.2,
-  "age_label": "Jiangshanian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Guangxiaspis guangxiensis"
  },
  "trilobites:metanomocarella-rectangula": {
   "group": "trilobites",
@@ -18226,24 +18005,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:235566",
   "accepted_name": "Tsunyidiscus aclis",
-  "noc": 11,
-  "occ_count": 11,
-  "countries": {
-   "CN": {
-    "count": 11,
-    "states": [
-     "Sichuan",
-     "Yunnan"
-    ]
-   }
-  },
-  "formations": [
-   "Jiulaodong",
-   "Yuanshan"
-  ],
-  "age_min_ma": 514.5,
-  "age_max_ma": 521.0,
-  "age_label": "Nangaoian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Tsunyidiscus aclis"
  },
  "trilobites:mianxiandiscus-sichuanensis": {
   "group": "trilobites",
@@ -18252,24 +18021,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:235566",
   "accepted_name": "Tsunyidiscus aclis",
-  "noc": 11,
-  "occ_count": 11,
-  "countries": {
-   "CN": {
-    "count": 11,
-    "states": [
-     "Sichuan",
-     "Yunnan"
-    ]
-   }
-  },
-  "formations": [
-   "Jiulaodong",
-   "Yuanshan"
-  ],
-  "age_min_ma": 514.5,
-  "age_max_ma": 521.0,
-  "age_label": "Nangaoian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Tsunyidiscus aclis"
  },
  "trilobites:nangaoia-granulosa": {
   "group": "trilobites",
@@ -18393,22 +18152,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:373980",
   "accepted_name": "Neseuretus paronai",
-  "noc": 1,
-  "occ_count": 1,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Shaanxi"
-    ]
-   }
-  },
-  "formations": [
-   "Kuniutan"
-  ],
-  "age_min_ma": 461.1,
-  "age_max_ma": 468.0,
-  "age_label": "Early Llanvirn"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Neseuretus paronai"
  },
  "trilobites:neseuretus-elegans": {
   "group": "trilobites",
@@ -18439,22 +18190,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:373980",
   "accepted_name": "Neseuretus paronai",
-  "noc": 1,
-  "occ_count": 1,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Shaanxi"
-    ]
-   }
-  },
-  "formations": [
-   "Kuniutan"
-  ],
-  "age_min_ma": 461.1,
-  "age_max_ma": 468.0,
-  "age_label": "Early Llanvirn"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Neseuretus paronai"
  },
  "trilobites:neseuretus-intermedius": {
   "group": "trilobites",
@@ -18478,7 +18221,8 @@
   ],
   "age_min_ma": 468.0,
   "age_max_ma": 477.1,
-  "age_label": "Arenigian"
+  "age_label": "Arenigian",
+  "accepted_name_note": "Aristocalymene intermedia"
  },
  "trilobites:neseuretus-sanhwaichangensis": {
   "group": "trilobites",
@@ -18487,22 +18231,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:470778",
   "accepted_name": "Aristocalymene intermedia",
-  "noc": 1,
-  "occ_count": 1,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Hubei"
-    ]
-   }
-  },
-  "formations": [
-   "Dawan"
-  ],
-  "age_min_ma": 468.0,
-  "age_max_ma": 477.1,
-  "age_label": "Arenigian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Aristocalymene intermedia"
  },
  "trilobites:neseuretus-shensiensis": {
   "group": "trilobites",
@@ -18722,7 +18458,8 @@
   ],
   "age_min_ma": 497.0,
   "age_max_ma": 500.5,
-  "age_label": "Guzhangian"
+  "age_label": "Guzhangian",
+  "accepted_name_note": "Paradamesella peculiaris"
  },
  "trilobites:paradamesella-novemospinosa": {
   "group": "trilobites",
@@ -18731,23 +18468,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:230987",
   "accepted_name": "Paradamesella peculiaris",
-  "noc": 18,
-  "occ_count": 18,
-  "countries": {
-   "CN": {
-    "count": 18,
-    "states": [
-     "Hunan"
-    ]
-   }
-  },
-  "formations": [
-   "Huaqiao",
-   "Fengmuping"
-  ],
-  "age_min_ma": 497.0,
-  "age_max_ma": 500.5,
-  "age_label": "Guzhangian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Paradamesella peculiaris"
  },
  "trilobites:paradamesops-qinlingensis": {
   "group": "trilobites",
@@ -18864,24 +18592,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:240723",
   "accepted_name": "Zhangshania typica",
-  "noc": 5,
-  "occ_count": 5,
-  "countries": {
-   "CN": {
-    "count": 5,
-    "states": [
-     "Sichuan",
-     "Yunnan"
-    ]
-   }
-  },
-  "formations": [
-   "Hongjingshao",
-   "Yuxiansi"
-  ],
-  "age_min_ma": 514.5,
-  "age_max_ma": 521.0,
-  "age_label": "Nangaoian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Zhangshania typica"
  },
  "trilobites:peishania-lubrica": {
   "group": "trilobites",
@@ -18999,50 +18717,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:232293",
   "accepted_name": "Ammagnostus laiwuensis",
-  "noc": 42,
-  "occ_count": 42,
-  "countries": {
-   "AU": {
-    "count": 3,
-    "states": [
-     "Tasmania"
-    ]
-   },
-   "CN": {
-    "count": 30,
-    "states": [
-     "Henan",
-     "Hunan",
-     "Liaoning",
-     "Shandong",
-     "Shandong Province"
-    ]
-   },
-   "KZ": {
-    "count": 7,
-    "states": []
-   },
-   "US": {
-    "count": 2,
-    "states": [
-     "Utah"
-    ]
-   }
-  },
-  "formations": [
-   "Huaqiao",
-   "Aktas",
-   "Zhumabai",
-   "Zhangxia",
-   "Taitzu",
-   "Xijiadian",
-   "Marjum",
-   "Weeks",
-   "Zhangxia Formation"
-  ],
-  "age_min_ma": 497.0,
-  "age_max_ma": 506.5,
-  "age_label": "Guzhangian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Ammagnostus laiwuensis"
  },
  "trilobites:peronopsis-sinensis": {
   "group": "trilobites",
@@ -19066,29 +18748,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:228687",
   "accepted_name": "Peratagnostus obsoletus",
-  "noc": 62,
-  "occ_count": 62,
-  "countries": {
-   "CN": {
-    "count": 51,
-    "states": [
-     "Hunan",
-     "Zhejiang"
-    ]
-   },
-   "KZ": {
-    "count": 11,
-    "states": []
-   }
-  },
-  "formations": [
-   "Huaqiao",
-   "Zhumabai",
-   "Huayansi"
-  ],
-  "age_min_ma": 486.85,
-  "age_max_ma": 500.5,
-  "age_label": "Paibian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Peratagnostus obsoletus"
  },
  "trilobites:phoidagnostus-bituberculatus": {
   "group": "trilobites",
@@ -19513,37 +19180,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:235575",
   "accepted_name": "Redlichia (Pteroredlichia) chinensis",
-  "noc": 23,
-  "occ_count": 23,
-  "countries": {
-   "CN": {
-    "count": 22,
-    "states": [
-     "Guizhou",
-     "Henan",
-     "Hunan",
-     "Liaoning",
-     "Shanxi",
-     "Yunnan"
-    ]
-   },
-   "KZ": {
-    "count": 1,
-    "states": []
-   }
-  },
-  "formations": [
-   "Balang",
-   "Manto",
-   "Mantou",
-   "Tsanglangpu",
-   "Qiongzhusi",
-   "Shabakty",
-   "Chingshuetung"
-  ],
-  "age_min_ma": 506.5,
-  "age_max_ma": 521.0,
-  "age_label": "Duyunian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Redlichia (Pteroredlichia) chinensis"
  },
  "trilobites:redlichia-kaiyangensis": {
   "group": "trilobites",
@@ -19578,23 +19222,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:237515",
   "accepted_name": "Redlichia takooensis",
-  "noc": 11,
-  "occ_count": 2,
-  "countries": {
-   "AU": {
-    "count": 2,
-    "states": [
-     "South Australia"
-    ]
-   }
-  },
-  "formations": [
-   "Marsden Sandstone",
-   "Emu Bay Shale"
-  ],
-  "age_min_ma": 512.1,
-  "age_max_ma": 521.0,
-  "age_label": "Botomian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Redlichia takooensis"
  },
  "trilobites:redlichia-nanjiangensis": {
   "group": "trilobites",
@@ -21461,22 +21096,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:438860",
   "accepted_name": "Cancelloceras pachygyrum",
-  "noc": 2,
-  "occ_count": 2,
-  "countries": {
-   "CN": {
-    "count": 2,
-    "states": [
-     "Ningxia"
-    ]
-   }
-  },
-  "formations": [
-   "Jingyuan"
-  ],
-  "age_min_ma": 318.7,
-  "age_max_ma": 320.0,
-  "age_label": "Yeadonian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Cancelloceras pachygyrum"
  },
  "ammonites:progonoceratites-nanjiangensis": {
   "group": "ammonites",
@@ -21515,22 +21142,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:438860",
   "accepted_name": "Cancelloceras pachygyrum",
-  "noc": 2,
-  "occ_count": 2,
-  "countries": {
-   "CN": {
-    "count": 2,
-    "states": [
-     "Ningxia"
-    ]
-   }
-  },
-  "formations": [
-   "Jingyuan"
-  ],
-  "age_min_ma": 318.7,
-  "age_max_ma": 320.0,
-  "age_label": "Yeadonian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Cancelloceras pachygyrum"
  },
  "ammonites:cluthoceras-brevilobatum": {
   "group": "ammonites",
@@ -23788,46 +23407,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:124533",
   "accepted_name": "Roadoceras roadense",
-  "noc": 29,
-  "occ_count": 29,
-  "countries": {
-   "CN": {
-    "count": 3,
-    "states": [
-     "Nei Mongol",
-     "Zhejiang"
-    ]
-   },
-   "MX": {
-    "count": 8,
-    "states": [
-     "Coahuila",
-     "Guerrero"
-    ]
-   },
-   "US": {
-    "count": 18,
-    "states": [
-     "Alaska",
-     "Texas"
-    ]
-   }
-  },
-  "formations": [
-   "Word",
-   "Palo Quemado",
-   "Road Canyon",
-   "Cherry Canyon",
-   "Wujiatun",
-   "Las Delicias",
-   "La Difunta",
-   "Dingjiashan",
-   "Bell Canyon",
-   "Sadlerochit"
-  ],
-  "age_min_ma": 259.857,
-  "age_max_ma": 274.4,
-  "age_label": "Wordian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Roadoceras roadense"
  },
  "ammonites:alurites-discoides": {
   "group": "ammonites",
@@ -25889,117 +25476,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:149470",
   "accepted_name": "Pseudosageceras multilobatum",
-  "noc": 122,
-  "occ_count": 122,
-  "countries": {
-   "AF": {
-    "count": 4,
-    "states": [
-     "Pakhtia",
-     "Paktia"
-    ]
-   },
-   "AL": {
-    "count": 2,
-    "states": []
-   },
-   "CA": {
-    "count": 6,
-    "states": [
-     "Nunavut"
-    ]
-   },
-   "CN": {
-    "count": 35,
-    "states": [
-     "Guangxi",
-     "Guizhou",
-     "Gunagxi",
-     "Qinghai",
-     "Xizang"
-    ]
-   },
-   "GR": {
-    "count": 4,
-    "states": []
-   },
-   "ID": {
-    "count": 3,
-    "states": [
-     "Timor"
-    ]
-   },
-   "IN": {
-    "count": 3,
-    "states": [
-     "Himachal Pradesh"
-    ]
-   },
-   "JP": {
-    "count": 2,
-    "states": []
-   },
-   "KZ": {
-    "count": 2,
-    "states": []
-   },
-   "LA": {
-    "count": 1,
-    "states": []
-   },
-   "ME": {
-    "count": 2,
-    "states": [
-     "Bar"
-    ]
-   },
-   "OM": {
-    "count": 4,
-    "states": []
-   },
-   "PK": {
-    "count": 10,
-    "states": []
-   },
-   "RU": {
-    "count": 15,
-    "states": [
-     "Primorye"
-    ]
-   },
-   "TL": {
-    "count": 1,
-    "states": []
-   },
-   "US": {
-    "count": 26,
-    "states": [
-     "California",
-     "Idaho",
-     "Nevada",
-     "Utah"
-    ]
-   },
-   "VN": {
-    "count": 2,
-    "states": []
-   }
-  },
-  "formations": [
-   "Thaynes",
-   "Kangshare",
-   "Luolou",
-   "Blind Fiord",
-   "Zhitkov",
-   "Ceratite Marls",
-   "Tobizin",
-   "Mikin",
-   "Tartalinskaya",
-   "Han-Bulog"
-  ],
-  "age_min_ma": 241.464,
-  "age_max_ma": 251.902,
-  "age_label": "Smithian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Pseudosageceras multilobatum"
  },
  "ammonites:pseudoschartymites-xiaheyanensis": {
   "group": "ammonites",
@@ -27327,34 +26811,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:169558",
   "accepted_name": "Flemingites rursiradiatus",
-  "noc": 33,
-  "occ_count": 33,
-  "countries": {
-   "CN": {
-    "count": 29,
-    "states": [
-     "Anhui",
-     "Guangxi",
-     "Gunagxi"
-    ]
-   },
-   "OM": {
-    "count": 1,
-    "states": []
-   },
-   "VN": {
-    "count": 3,
-    "states": []
-   }
-  },
-  "formations": [
-   "Luolou",
-   "Yinkeng",
-   "Bac Thuy"
-  ],
-  "age_min_ma": 248.6,
-  "age_max_ma": 250.8,
-  "age_label": "Smithian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Flemingites rursiradiatus"
  },
  "ammonites:gansuceras-subglobosum": {
   "group": "ammonites",
@@ -30909,68 +30373,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:188046",
   "accepted_name": "Otoceras woodwardi",
-  "noc": 104,
-  "occ_count": 104,
-  "countries": {
-   "CA": {
-    "count": 31,
-    "states": [
-     "Nunavut"
-    ]
-   },
-   "CN": {
-    "count": 2,
-    "states": [
-     "Xizang"
-    ]
-   },
-   "GL": {
-    "count": 22,
-    "states": []
-   },
-   "IN": {
-    "count": 28,
-    "states": [
-     "Kashmir"
-    ]
-   },
-   "NO": {
-    "count": 1,
-    "states": []
-   },
-   "RU": {
-    "count": 17,
-    "states": [
-     "Sakha",
-     "Siberia"
-    ]
-   },
-   "SJ": {
-    "count": 2,
-    "states": []
-   },
-   "US": {
-    "count": 1,
-    "states": [
-     "Alaska"
-    ]
-   }
-  },
-  "formations": [
-   "Blind Fiord",
-   "Wordie Creek",
-   "Nekuchan",
-   "Khunamuh",
-   "Kangshare",
-   "Vikinghogda",
-   "Vikinghøgda",
-   "Bjorne",
-   "Ivishak",
-   "Kap Stosch"
-  ],
-  "age_min_ma": 250.8,
-  "age_max_ma": 254.14,
-  "age_label": "Griesbachian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Otoceras woodwardi"
  },
  "ammonites:foordites-occultus": {
   "group": "ammonites",
@@ -32234,56 +31644,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:300486",
   "accepted_name": "Berriasella oppeli",
-  "noc": 21,
-  "occ_count": 21,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": []
-   },
-   "CZ": {
-    "count": 4,
-    "states": []
-   },
-   "FR": {
-    "count": 9,
-    "states": []
-   },
-   "HU": {
-    "count": 2,
-    "states": []
-   },
-   "IR": {
-    "count": 1,
-    "states": []
-   },
-   "PL": {
-    "count": 2,
-    "states": []
-   },
-   "UA": {
-    "count": 1,
-    "states": []
-   },
-   "YE": {
-    "count": 1,
-    "states": [
-     "Wasi Hajar"
-    ]
-   }
-  },
-  "formations": [
-   "Stramberk",
-   "Szentivánhegy Limestone",
-   "Rogozno",
-   "Hajar",
-   "Guchuochun",
-   "Pieniny Limestone",
-   "Shal"
-  ],
-  "age_min_ma": 137.05,
-  "age_max_ma": 149.2,
-  "age_label": "Early Berriasian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Berriasella oppeli"
  },
  "ammonites:berriasella-oxycostata": {
   "group": "ammonites",
@@ -33343,104 +32711,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:175252",
   "accepted_name": "Tirolites cassianus",
-  "noc": 84,
-  "occ_count": 84,
-  "countries": {
-   "BA": {
-    "count": 6,
-    "states": []
-   },
-   "BG": {
-    "count": 1,
-    "states": [
-     "Burgas"
-    ]
-   },
-   "CN": {
-    "count": 8,
-    "states": [
-     "Anhui",
-     "Guizhou",
-     "Jiangsu",
-     "Qinghai",
-     "Yunnan"
-    ]
-   },
-   "HR": {
-    "count": 22,
-    "states": [
-     "Split-Dalmatia"
-    ]
-   },
-   "HU": {
-    "count": 16,
-    "states": [
-     "Bakony"
-    ]
-   },
-   "IR": {
-    "count": 1,
-    "states": [
-     "Isfahan"
-    ]
-   },
-   "IT": {
-    "count": 14,
-    "states": [
-     "Belluno",
-     "South Tyrol",
-     "Udine"
-    ]
-   },
-   "KZ": {
-    "count": 4,
-    "states": [
-     "Mangyshlak"
-    ]
-   },
-   "ME": {
-    "count": 1,
-    "states": []
-   },
-   "RO": {
-    "count": 2,
-    "states": []
-   },
-   "RU": {
-    "count": 3,
-    "states": []
-   },
-   "SI": {
-    "count": 1,
-    "states": []
-   },
-   "US": {
-    "count": 2,
-    "states": [
-     "Idaho",
-     "Utah"
-    ]
-   },
-   "VN": {
-    "count": 3,
-    "states": []
-   }
-  },
-  "formations": [
-   "Werfen",
-   "Csopak Marl",
-   "Tartalinskaya",
-   "Jianghe",
-   "Bac Thuy",
-   "Yongningzhen",
-   "Tulcea Veche",
-   "Qinglong",
-   "Alam",
-   "Thaynes"
-  ],
-  "age_min_ma": 247.0,
-  "age_max_ma": 251.902,
-  "age_label": "Olenekian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Tirolites cassianus"
  },
  "ammonites:sinoceltites-ellipticus": {
   "group": "ammonites",
@@ -33690,23 +32968,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:128545",
   "accepted_name": "Zhonglupuceras celestre",
-  "noc": 5,
-  "occ_count": 5,
-  "countries": {
-   "CN": {
-    "count": 5,
-    "states": [
-     "Hunan"
-    ]
-   }
-  },
-  "formations": [
-   "Dangchong",
-   "Qixia"
-  ],
-  "age_min_ma": 274.4,
-  "age_max_ma": 283.3,
-  "age_label": "Kungurian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Zhonglupuceras celestre"
  },
  "ammonites:paratropites-saturus": {
   "group": "ammonites",
@@ -33861,7 +33130,8 @@
   ],
   "age_min_ma": 247.0,
   "age_max_ma": 251.902,
-  "age_label": "Dienerian"
+  "age_label": "Dienerian",
+  "accepted_name_note": "Ambites discus"
  },
  "ammonites:prionolobus-lilangensis": {
   "group": "ammonites",
@@ -33870,59 +33140,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:180583",
   "accepted_name": "Ambites lilangensis",
-  "noc": 28,
-  "occ_count": 28,
-  "countries": {
-   "CA": {
-    "count": 10,
-    "states": [
-     "British Columbia"
-    ]
-   },
-   "CN": {
-    "count": 2,
-    "states": [
-     "Xizang"
-    ]
-   },
-   "IN": {
-    "count": 7,
-    "states": [
-     "Himachal Pradesh"
-    ]
-   },
-   "PK": {
-    "count": 1,
-    "states": [
-     "Punjab"
-    ]
-   },
-   "RU": {
-    "count": 2,
-    "states": [
-     "Primorsky Krai"
-    ]
-   },
-   "US": {
-    "count": 6,
-    "states": [
-     "Nevada"
-    ]
-   }
-  },
-  "formations": [
-   "Candelaria",
-   "Mikin",
-   "Grayling",
-   "Toad",
-   "Kangshare",
-   "Lazurnaya Bay",
-   "Zhitkov",
-   "Ceratite Marls"
-  ],
-  "age_min_ma": 250.8,
-  "age_max_ma": 251.1,
-  "age_label": "Dienerian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Ambites lilangensis"
  },
  "ammonites:procladiscites-yasoda": {
   "group": "ammonites",
@@ -35373,93 +34598,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:260123",
   "accepted_name": "Anasibirites kingianus",
-  "noc": 73,
-  "occ_count": 73,
-  "countries": {
-   "AF": {
-    "count": 3,
-    "states": [
-     "Pakhtia"
-    ]
-   },
-   "AU": {
-    "count": 1,
-    "states": [
-     "Western Australia"
-    ]
-   },
-   "CA": {
-    "count": 1,
-    "states": [
-     "British Columbia"
-    ]
-   },
-   "CN": {
-    "count": 8,
-    "states": [
-     "Anhui",
-     "Guangxi",
-     "Gunagxi",
-     "Xizang"
-    ]
-   },
-   "ID": {
-    "count": 2,
-    "states": [
-     "Timor",
-     "West Timor"
-    ]
-   },
-   "IN": {
-    "count": 3,
-    "states": [
-     "Himachal Pradesh"
-    ]
-   },
-   "JP": {
-    "count": 3,
-    "states": []
-   },
-   "PK": {
-    "count": 17,
-    "states": []
-   },
-   "RU": {
-    "count": 16,
-    "states": [
-     "Primorye"
-    ]
-   },
-   "SJ": {
-    "count": 1,
-    "states": [
-     "Svalbard"
-    ]
-   },
-   "US": {
-    "count": 18,
-    "states": [
-     "California",
-     "Nevada",
-     "Utah"
-    ]
-   }
-  },
-  "formations": [
-   "Upper Ceratite Limestone",
-   "Zhitkov",
-   "Thaynes",
-   "Sinbad",
-   "Taho",
-   "Mikin",
-   "Helongshan",
-   "Kamenushka",
-   "Union Wash",
-   "Kockatea Shale"
-  ],
-  "age_min_ma": 247.0,
-  "age_max_ma": 251.902,
-  "age_label": "Smithian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Anasibirites kingianus"
  },
  "ammonites:anatibetites-gracilis": {
   "group": "ammonites",
@@ -36833,27 +35979,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:238568",
   "accepted_name": "Choctawites choctawensis",
-  "noc": 21,
-  "occ_count": 21,
-  "countries": {
-   "US": {
-    "count": 21,
-    "states": [
-     "Arkansas",
-     "Oklahoma",
-     "Texas"
-    ]
-   }
-  },
-  "formations": [
-   "Ruddell",
-   "Barnett",
-   "Batesville",
-   "Caney"
-  ],
-  "age_min_ma": 323.4,
-  "age_max_ma": 358.86,
-  "age_label": "Brigantian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Choctawites choctawensis"
  },
  "ammonites:dombarites-linteroides": {
   "group": "ammonites",
@@ -37540,7 +36673,8 @@
   "formations": [],
   "age_min_ma": null,
   "age_max_ma": null,
-  "age_label": null
+  "age_label": null,
+  "synonym_of": "Weyerella popanoides"
  },
  "ammonites:girtyoceras-glabrum": {
   "group": "ammonites",
@@ -37921,7 +37055,8 @@
   ],
   "age_min_ma": 250.8,
   "age_max_ma": 251.1,
-  "age_label": "Dienerian"
+  "age_label": "Dienerian",
+  "accepted_name_note": "Gyronites frequens"
  },
  "ammonites:hasselbachia-multisulcata": {
   "group": "ammonites",
@@ -37960,22 +37095,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:218664",
   "accepted_name": "Altudoceras hunanense",
-  "noc": 1,
-  "occ_count": 1,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Hunan"
-    ]
-   }
-  },
-  "formations": [
-   "Dangchong"
-  ],
-  "age_min_ma": 266.9,
-  "age_max_ma": 274.4,
-  "age_label": "Roadian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Altudoceras hunanense"
  },
  "ammonites:hibernicoceras-hibernicum": {
   "group": "ammonites",
@@ -39434,21 +38561,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:265089",
   "accepted_name": "Metacarnites hendersoni",
-  "noc": 4,
-  "occ_count": 4,
-  "countries": {
-   "NP": {
-    "count": 4,
-    "states": []
-   }
-  },
-  "formations": [
-   "Tarap",
-   "Mukut"
-  ],
-  "age_min_ma": 211.18,
-  "age_max_ma": 227.3,
-  "age_label": "Lacian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Metacarnites hendersoni"
  },
  "ammonites:metacarnites-xizangensis": {
   "group": "ammonites",
@@ -41164,44 +40284,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:176938",
   "accepted_name": "Gyronites frequens",
-  "noc": 26,
-  "occ_count": 26,
-  "countries": {
-   "CN": {
-    "count": 1,
-    "states": [
-     "Xizang"
-    ]
-   },
-   "IN": {
-    "count": 5,
-    "states": [
-     "Himachal Pradesh"
-    ]
-   },
-   "PK": {
-    "count": 17,
-    "states": [
-     "Punjab"
-    ]
-   },
-   "US": {
-    "count": 3,
-    "states": [
-     "Nevada"
-    ]
-   }
-  },
-  "formations": [
-   "Lower Ceratite Limestone",
-   "Mikin",
-   "Dinwoody",
-   "Ceratite Limestone",
-   "Kangshare"
-  ],
-  "age_min_ma": 250.8,
-  "age_max_ma": 251.1,
-  "age_label": "Dienerian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Gyronites frequens"
  },
  "ammonites:prionolobus-tulungensis": {
   "group": "ammonites",
@@ -41210,52 +40300,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:265954",
   "accepted_name": "Ambites discus",
-  "noc": 26,
-  "occ_count": 26,
-  "countries": {
-   "CN": {
-    "count": 8,
-    "states": [
-     "Guangxi",
-     "Guizhou",
-     "Xizang"
-    ]
-   },
-   "IN": {
-    "count": 6,
-    "states": [
-     "Himachal Pradesh"
-    ]
-   },
-   "MG": {
-    "count": 1,
-    "states": []
-   },
-   "PK": {
-    "count": 9,
-    "states": [
-     "Punjab"
-    ]
-   },
-   "RU": {
-    "count": 2,
-    "states": [
-     "Primorye"
-    ]
-   }
-  },
-  "formations": [
-   "Ceratite Marls",
-   "Kangshare",
-   "Mikin",
-   "Lower Ceratite Limestone",
-   "Tobizin",
-   "Daye",
-   "Mirkin"
-  ],
-  "age_min_ma": 247.0,
-  "age_max_ma": 251.902,
-  "age_label": "Dienerian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Ambites discus"
  },
  "ammonites:probeloceras-applanatum": {
   "group": "ammonites",
@@ -42925,22 +41977,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:184087",
   "accepted_name": "Lanceoloboceras hunanense",
-  "noc": 2,
-  "occ_count": 2,
-  "countries": {
-   "CN": {
-    "count": 2,
-    "states": [
-     "Hunan"
-    ]
-   }
-  },
-  "formations": [
-   "Dangchong"
-  ],
-  "age_min_ma": 274.4,
-  "age_max_ma": 283.3,
-  "age_label": "Kungurian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Lanceoloboceras hunanense"
  },
  "ammonites:yinoceras-lenticulare": {
   "group": "ammonites",
@@ -44406,7 +43450,8 @@
   ],
   "age_min_ma": 250.8,
   "age_max_ma": 251.1,
-  "age_label": "Dienerian"
+  "age_label": "Dienerian",
+  "accepted_name_note": "Ambites lilangensis"
  },
  "ammonites:arietetes-obtusus": {
   "group": "ammonites",
@@ -45201,38 +44246,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:166277",
   "accepted_name": "Vishnuites pralambha",
-  "noc": 29,
-  "occ_count": 29,
-  "countries": {
-   "CN": {
-    "count": 26,
-    "states": [
-     "Guangxi",
-     "Guizhou",
-     "Hubei"
-    ]
-   },
-   "IN": {
-    "count": 2,
-    "states": [
-     "Kashmir"
-    ]
-   },
-   "IR": {
-    "count": 1,
-    "states": []
-   }
-  },
-  "formations": [
-   "Daye",
-   "Ruiping",
-   "Luolou",
-   "Elikah",
-   "Khunamuh"
-  ],
-  "age_min_ma": 247.0,
-  "age_max_ma": 251.902,
-  "age_label": "Griesbachian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Vishnuites pralambha"
  },
  "ammonites:psiloceras-planorbis": {
   "group": "ammonites",
@@ -45371,38 +44392,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:166277",
   "accepted_name": "Vishnuites pralambha",
-  "noc": 29,
-  "occ_count": 29,
-  "countries": {
-   "CN": {
-    "count": 26,
-    "states": [
-     "Guangxi",
-     "Guizhou",
-     "Hubei"
-    ]
-   },
-   "IN": {
-    "count": 2,
-    "states": [
-     "Kashmir"
-    ]
-   },
-   "IR": {
-    "count": 1,
-    "states": []
-   }
-  },
-  "formations": [
-   "Daye",
-   "Ruiping",
-   "Luolou",
-   "Elikah",
-   "Khunamuh"
-  ],
-  "age_min_ma": 247.0,
-  "age_max_ma": 251.902,
-  "age_label": "Griesbachian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Vishnuites pralambha"
  },
  "ammonites:wordieoceras-guizhouensis": {
   "group": "ammonites",
@@ -45707,80 +44704,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:126319",
   "accepted_name": "Tyloplecta yangtzeensis",
-  "noc": 138,
-  "occ_count": 136,
-  "countries": {
-   "AM": {
-    "count": 3,
-    "states": []
-   },
-   "AZ": {
-    "count": 1,
-    "states": []
-   },
-   "CN": {
-    "count": 93,
-    "states": [
-     "Anhui",
-     "Chongqing",
-     "Fujian",
-     "Guangdong",
-     "Guangxi",
-     "Guizhou",
-     "Hubei",
-     "Hunan",
-     "Jiangxi",
-     "Qinghai",
-     "Shaanxi",
-     "Sichuan",
-     "Xizang",
-     "Zhejiang"
-    ]
-   },
-   "HK": {
-    "count": 1,
-    "states": []
-   },
-   "HU": {
-    "count": 4,
-    "states": []
-   },
-   "IR": {
-    "count": 27,
-    "states": [
-     "Abadeh",
-     "Manzadaran",
-     "Tehran"
-    ]
-   },
-   "JP": {
-    "count": 4,
-    "states": []
-   },
-   "PK": {
-    "count": 1,
-    "states": []
-   },
-   "RU": {
-    "count": 2,
-    "states": []
-   }
-  },
-  "formations": [
-   "Longtan",
-   "Changxing",
-   "Nesen",
-   "Lengwu",
-   "Loping",
-   "Kamiyasse",
-   "Nagyvisnyo",
-   "Ruteh",
-   "Maokou",
-   "Heshan"
-  ],
-  "age_min_ma": 251.902,
-  "age_max_ma": 283.3,
-  "age_label": "Wuchiapingian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Tyloplecta yangtzeensis"
  },
  "brachiopods:dictyoclostus-gratiosus": {
   "group": "brachiopods",
@@ -46187,31 +45118,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:150943",
   "accepted_name": "Lingulellotreta malongensis",
-  "noc": 22,
-  "occ_count": 22,
-  "countries": {
-   "CN": {
-    "count": 21,
-    "states": [
-     "Yunnan"
-    ]
-   },
-   "KZ": {
-    "count": 1,
-    "states": []
-   }
-  },
-  "formations": [
-   "Wulongqing",
-   "Yu'anshan",
-   "Yuanshan",
-   "Tsanglangpu",
-   "Qiongzhusi",
-   "Shuijingtuo"
-  ],
-  "age_min_ma": 508.2,
-  "age_max_ma": 521.0,
-  "age_label": "Atdabanian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Lingulellotreta malongensis"
  },
  "brachiopods:athyrisinopsis-trapeziformis": {
   "group": "brachiopods",
@@ -46226,7 +45140,8 @@
   "formations": [],
   "age_min_ma": null,
   "age_max_ma": null,
-  "age_label": null
+  "age_label": null,
+  "synonym_of": "Bruntosina gansuensis"
  },
  "brachiopods:otospirifer-shipaiensis": {
   "group": "brachiopods",
@@ -46578,7 +45493,8 @@
   "formations": [],
   "age_min_ma": null,
   "age_max_ma": null,
-  "age_label": null
+  "age_label": null,
+  "accepted_name_note": "Bruntosina gansuensis"
  },
  "brachiopods:otospirifer-subalatus": {
   "group": "brachiopods",
@@ -49306,90 +48222,14 @@
   "match": "accepted",
   "pbdb_taxon_id": "txn:126317",
   "accepted_name": "Haydenella kiangsiensis",
-  "noc": 248,
-  "occ_count": 195,
-  "countries": {
-   "AM": {
-    "count": 10,
-    "states": []
-   },
-   "AZ": {
-    "count": 9,
-    "states": []
-   },
-   "CN": {
-    "count": 141,
-    "states": [
-     "Anhui",
-     "Chongqing",
-     "Fujian",
-     "Guangdong",
-     "Guangxi",
-     "Guizhou",
-     "Hubei",
-     "Hunan",
-     "Jiangsu",
-     "Jiangxi",
-     "Nei Mongol",
-     "Qinghai",
-     "Shaanxi",
-     "Sichuan",
-     "Xinjiang",
-     "Xizang",
-     "Yunnan",
-     "Zhejiang"
-    ]
-   },
-   "GR": {
-    "count": 1,
-    "states": []
-   },
-   "IR": {
-    "count": 13,
-    "states": []
-   },
-   "JP": {
-    "count": 1,
-    "states": []
-   },
-   "KH": {
-    "count": 2,
-    "states": []
-   },
-   "MY": {
-    "count": 1,
-    "states": []
-   },
-   "PK": {
-    "count": 9,
-    "states": []
-   },
-   "RU": {
-    "count": 3,
-    "states": [
-     "Primorye"
-    ]
-   },
-   "TJ": {
-    "count": 5,
-    "states": []
-   }
-  },
-  "formations": [
-   "Changxing",
-   "Longtan",
-   "Ruteh",
-   "Akhura",
-   "Julfa",
-   "Wargal",
-   "Lengwu",
-   "Takhtabulak",
-   "Shuizhutang",
-   "Qipan"
-  ],
-  "age_min_ma": 251.1,
-  "age_max_ma": 298.9,
-  "age_label": "Wuchiapingian"
+  "noc": 0,
+  "occ_count": 0,
+  "countries": {},
+  "formations": [],
+  "age_min_ma": null,
+  "age_max_ma": null,
+  "age_label": null,
+  "synonym_of": "Haydenella kiangsiensis"
  },
  "brachiopods:cyrtospirifer-anossofiodes": {
   "group": "brachiopods",

@@ -2,7 +2,6 @@
  "AU": {
   "species": [
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:australiceras-jacki",
    "ammonites:clymenia-laevigata",
    "ammonites:tornoceras-simplex",
@@ -31,9 +30,7 @@
    "trilobites:goniagnostus-nathorsti",
    "trilobites:goniagnostus-spiniger",
    "trilobites:gravicalymene-bakeri",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:lejopyge-laevigata",
    "trilobites:liostracina-krausei",
@@ -41,7 +38,6 @@
    "trilobites:oidalagnostus-changi",
    "trilobites:opipeuterella-inconniva",
    "trilobites:parabadiella-huoi",
-   "trilobites:peronopsis-laiwuensis",
    "trilobites:pseudagnostus-idalis",
    "trilobites:pseudagnostus-prolongus",
    "trilobites:ptychagnostus-aculeatus",
@@ -49,13 +45,11 @@
    "trilobites:ptychagnostus-gibbus",
    "trilobites:ptychagnostus-punctuosus",
    "trilobites:ptychagnostus-sinicus",
-   "trilobites:redlichia-meitanensis",
-   "trilobites:redlichia-redlichia-takooensis",
    "trilobites:redlichia-takooensis",
    "trilobites:triarthrus-novoaustralis",
    "trilobites:valenagnostus-imitans"
   ],
-  "count": 53
+  "count": 47
  },
  "CA": {
   "species": [
@@ -64,7 +58,6 @@
    "ammonites:ambites-ferruginus",
    "ammonites:ambites-fuliginatus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:baculites-grandis",
    "ammonites:bukkenites-nanus",
@@ -81,12 +74,9 @@
    "ammonites:hoplotropites-circumspinatus",
    "ammonites:meekoceras-gracilitatis",
    "ammonites:ophiceras-commune",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:paraceltites-rectangularis",
-   "ammonites:prionolobus-lilangensis",
    "ammonites:proptychites-candidus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:psiloceras-planorbis",
    "ammonites:sturia-sansovinii",
@@ -130,7 +120,6 @@
    "trilobites:glyptagnostus-reticulatus",
    "trilobites:homagnostus-captiosus",
    "trilobites:homagnostus-obesus",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:irvingella-flohri",
    "trilobites:isotelus-rex",
@@ -162,7 +151,7 @@
    "trilobites:triarthrus-eatoni",
    "trilobites:wanneria-cranbrookense"
   ],
-  "count": 102
+  "count": 97
  },
  "CN": {
   "species": [
@@ -182,11 +171,9 @@
    "ammonites:altudoceras-jianshiense",
    "ammonites:altudoceras-lijiaense",
    "ammonites:altudoceras-orientale",
-   "ammonites:altudoceras-roadense",
    "ammonites:ambites-fuliginatus",
    "ammonites:anagymnotoceras-dulanense",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:anderssonoceras-anfuense",
    "ammonites:anderssonoceras-hunanense",
@@ -203,7 +190,6 @@
    "ammonites:aspenites-chaoxianensis",
    "ammonites:aulacaganides-hunanicus",
    "ammonites:aulacogastrioceras-spinosum",
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:blanfordiceras-wallichi",
    "ammonites:boesites-intercalaris",
@@ -240,7 +226,6 @@
    "ammonites:etoushanoceras-ergouense",
    "ammonites:etoushanoceras-stenoventrum",
    "ammonites:eumedlicottia-burckhardti",
-   "ammonites:flemingites-ellipticus",
    "ammonites:flemingites-muthensis",
    "ammonites:flemingites-rursiradiatus",
    "ammonites:foordites-platypleura",
@@ -261,7 +246,6 @@
    "ammonites:gyrophiceras-subplicatum",
    "ammonites:gyrophiceras-vermiformes",
    "ammonites:haplophylloceras-strigile",
-   "ammonites:hengshanites-hunanensis",
    "ammonites:hollandites-visvakarma",
    "ammonites:hollandites-vyasa",
    "ammonites:hololobus-evolutus",
@@ -331,7 +315,6 @@
    "ammonites:norites-angusellatus",
    "ammonites:ophiceras-demissum",
    "ammonites:ophiceras-tibeticum",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:owenites-pakungensis",
    "ammonites:owenites-plicatus",
@@ -372,9 +355,6 @@
    "ammonites:preflorianites-radians",
    "ammonites:prionolobus-hsuyuchieni",
    "ammonites:prionolobus-impressus",
-   "ammonites:prionolobus-lilangensis",
-   "ammonites:prionolobus-plicatilis",
-   "ammonites:prionolobus-tulungensis",
    "ammonites:proavites-hueffeli",
    "ammonites:procarnites-kokeni",
    "ammonites:procarnites-kunlunensis",
@@ -393,13 +373,11 @@
    "ammonites:pseudoceltites-angustecostatus",
    "ammonites:pseudoceltites-multiplicatus",
    "ammonites:pseudogastrioceras-jiangxiense",
-   "ammonites:pseudohalorites-celestris",
    "ammonites:pseudohalorites-didontus",
    "ammonites:pseudohalorites-monodontus",
    "ammonites:pseudohalorites-multidontus",
    "ammonites:pseudohalorites-subglobosus",
    "ammonites:pseudohalorites-xiangtanensis",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:pseudostephanites-costatus",
    "ammonites:pseudostephanites-nodosus",
@@ -410,7 +388,6 @@
    "ammonites:pseudotirolites-laibinensis",
    "ammonites:pseudotirolites-qinglongensis",
    "ammonites:pseudotirolites-radiaplicatus",
-   "ammonites:pseudovishnuites-guidingensis",
    "ammonites:pterolytoceras-exoticum",
    "ammonites:qianjiangoceras-multiseptatum",
    "ammonites:qinglongites-compressus",
@@ -419,8 +396,6 @@
    "ammonites:qinglongites-obesus",
    "ammonites:reiflingites-eugeniae",
    "ammonites:reiflingites-fortis",
-   "ammonites:reticuloceras-acutilobatum",
-   "ammonites:reticuloceras-pachygyrum",
    "ammonites:reticuloceras-reticulatum",
    "ammonites:roadoceras-roadense",
    "ammonites:rotodiscoceras-asiaticum",
@@ -475,7 +450,6 @@
    "ammonites:tirolites-cassianus",
    "ammonites:tirolites-idrianus",
    "ammonites:tirolites-jiangsuensis",
-   "ammonites:tirolites-spinosus",
    "ammonites:tongluceras-lengwuense",
    "ammonites:tongluceras-tongguanense",
    "ammonites:trachyceras-multituberculatum",
@@ -486,13 +460,11 @@
    "ammonites:ussurites-xinghaiensis",
    "ammonites:virgatosphinctes-denseplicatus",
    "ammonites:vishnuites-pralambha",
-   "ammonites:vishnuites-wenjiangsiensis",
    "ammonites:waagenoceras-gansuense",
    "ammonites:wordieoceras-guizhouensis",
    "ammonites:xenoprotrachyceras-primum",
    "ammonites:xiangulingites-acutus",
    "ammonites:xiangulingites-orbilobatus",
-   "ammonites:yinoceras-hunanense",
    "ammonites:yinoceras-lenticulare",
    "ammonites:yinoceras-trifurcatum",
    "ammonites:zhonglupuceras-celestre",
@@ -523,7 +495,6 @@
    "brachiopods:cyrtiopsis-spiriferoides",
    "brachiopods:diandongia-pista",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:dielasma-bovidens",
    "brachiopods:dielasma-elongatum",
    "brachiopods:dielasma-mapingensis",
@@ -539,7 +510,6 @@
    "brachiopods:eomarginifera-pusilla",
    "brachiopods:eospirifer-radiatus",
    "brachiopods:fluctuaria-undata",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:heliomedusa-orienta",
    "brachiopods:hemiptychina-himalayensis",
@@ -549,7 +519,6 @@
    "brachiopods:leptagonia-analoga",
    "brachiopods:lingulella-chengjiangensis",
    "brachiopods:lingulellotreta-malongensis",
-   "brachiopods:lingulepis-malongensis",
    "brachiopods:linoproductus-cora",
    "brachiopods:linoproductus-lineatus",
    "brachiopods:linoproductus-tenuistriatus",
@@ -649,7 +618,6 @@
    "trilobites:aojia-latifronsa",
    "trilobites:archikainella-vomerinus",
    "trilobites:arthricocephalus-chauveaui",
-   "trilobites:arthricocephalus-duyunensis",
    "trilobites:arthricocephalus-granulus",
    "trilobites:asaphellus-inflatus",
    "trilobites:asiocephalus-sulcatus",
@@ -659,7 +627,6 @@
    "trilobites:bailiella-lantenoisi",
    "trilobites:balangia-balangensis",
    "trilobites:bathynotus-kueichouensis",
-   "trilobites:bergeronites-hunanensis",
    "trilobites:bergeronites-jiangsuensis",
    "trilobites:bergeronites-ketteleri",
    "trilobites:bergeronites-kunshanensis",
@@ -717,7 +684,6 @@
    "trilobites:ehmaniella-casta",
    "trilobites:ellipsocoryphe-elliptica",
    "trilobites:elrathiella-kailiensis",
-   "trilobites:elrathina-danzhaiensis",
    "trilobites:emeidiscus-planilimbatus",
    "trilobites:eodontopleura-primitiva",
    "trilobites:eoisotelus-orientalis",
@@ -764,9 +730,7 @@
    "trilobites:hupeidiscus-orientalis",
    "trilobites:huzhuia-paratypica",
    "trilobites:hypagnostus-anhuiensis",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-hunanicus",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:hypagnostus-vulgarus",
@@ -816,13 +780,9 @@
    "trilobites:mahaiella-eleganta",
    "trilobites:malongocephalus-yunnanensis",
    "trilobites:malongullia-sinensis",
-   "trilobites:mansuyia-laevigata",
-   "trilobites:mansuyia-pulchra",
    "trilobites:metabalangia-yupingensis",
    "trilobites:metarthricocephalus-spinosus",
    "trilobites:metashantungia-brevica",
-   "trilobites:mianxiandiscus-gaoqiaoensis",
-   "trilobites:mianxiandiscus-sichuanensis",
    "trilobites:micragnostus-chiushuensis",
    "trilobites:micragnostus-orientalis",
    "trilobites:mioptychopyge-suni",
@@ -835,12 +795,9 @@
    "trilobites:neoagnostus-fengzuensis",
    "trilobites:neoanomocarella-asiatica",
    "trilobites:neodrepanura-premesnili",
-   "trilobites:neseuretus-concavus",
    "trilobites:neseuretus-elegans",
-   "trilobites:neseuretus-expansus",
    "trilobites:neseuretus-intermedius",
    "trilobites:neseuretus-paronai",
-   "trilobites:neseuretus-sanhwaichangensis",
    "trilobites:neseuretus-shensiensis",
    "trilobites:nileus-transversus",
    "trilobites:nileus-walcotti",
@@ -862,23 +819,18 @@
    "trilobites:palaeadotes-hunanensis",
    "trilobites:palaeoharpes-primigenius",
    "trilobites:palaeolenus-douvillei",
-   "trilobites:palaeolenus-lantenoisi",
    "trilobites:parabadiella-huoi",
    "trilobites:parablackwelderia-luensis",
    "trilobites:parabolinella-hunanensis",
    "trilobites:paradamesella-decemospinosa",
-   "trilobites:paradamesella-novemospinosa",
    "trilobites:paradamesella-typica",
    "trilobites:paradamesops-qinlingensis",
    "trilobites:paramaladioidella-subconica",
    "trilobites:paranomocarella-fortis",
    "trilobites:parazhangshania-prompta",
-   "trilobites:parazhangshania-sichuanensis",
    "trilobites:peishania-lubrica",
    "trilobites:peratagnostus-obsoletus",
    "trilobites:peronopsis-fallax",
-   "trilobites:peronopsis-laiwuensis",
-   "trilobites:phalacroma-sinica",
    "trilobites:phoidagnostus-bituberculatus",
    "trilobites:pianaspis-attenuata",
    "trilobites:pliomerina-serrata",
@@ -912,7 +864,6 @@
    "trilobites:ptychagnostus-sinicus",
    "trilobites:ptychoparella-usualis",
    "trilobites:qinlingia-magnoccipitis",
-   "trilobites:redlichia-chinensis",
    "trilobites:redlichia-kaiyangensis",
    "trilobites:redlichia-nanjiangensis",
    "trilobites:redlichia-nobilis",
@@ -972,7 +923,7 @@
    "trilobites:zhenbaspis-subconica",
    "trilobites:zhujia-hunanensis"
   ],
-  "count": 805
+  "count": 767
  },
  "KZ": {
   "species": [
@@ -997,7 +948,6 @@
    "ammonites:platygoniatites-nudus",
    "ammonites:platygoniatites-omniliratus",
    "ammonites:procarnites-kokeni",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:rhymmoceras-vermiculatum",
    "ammonites:schloenbachia-varians",
@@ -1005,11 +955,9 @@
    "ammonites:stenopronorites-uralensis",
    "ammonites:sudeticeras-karagandense",
    "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus",
    "ammonites:tornoceras-simplex",
    "ammonites:uraloceras-gracilentum",
    "brachiopods:lingulellotreta-malongensis",
-   "brachiopods:lingulepis-malongensis",
    "brachiopods:paromalomena-macmahoni",
    "trilobites:acanthagnostus-longispinus",
    "trilobites:agnostotes-orientalis",
@@ -1036,9 +984,7 @@
    "trilobites:homagnostus-convexus",
    "trilobites:homagnostus-obesus",
    "trilobites:hupeidiscus-orientalis",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:itagnostus-interstrictus",
    "trilobites:jegorovaia-expansa",
@@ -1054,9 +1000,7 @@
    "trilobites:paradamesops-qinlingensis",
    "trilobites:peratagnostus-obsoletus",
    "trilobites:peronopsis-fallax",
-   "trilobites:peronopsis-laiwuensis",
    "trilobites:peronopsis-rotundatus",
-   "trilobites:phalacroma-sinica",
    "trilobites:proceratopyge-sinoproceratopyge-kiangshanensis",
    "trilobites:prodamesella-convexa",
    "trilobites:promacropyge-carinata",
@@ -1068,7 +1012,6 @@
    "trilobites:ptychagnostus-gibbus",
    "trilobites:ptychagnostus-praecurrens",
    "trilobites:ptychagnostus-punctuosus",
-   "trilobites:redlichia-chinensis",
    "trilobites:redlichia-pteroredlichia-chinensis",
    "trilobites:tomagnostella-exsculpta",
    "trilobites:tomagnostella-sulcifera",
@@ -1077,16 +1020,14 @@
    "trilobites:valenagnostus-imitans",
    "trilobites:westergaardites-pelturaeformis"
   ],
-  "count": 100
+  "count": 92
  },
  "US": {
   "species": [
    "ammonites:acanthodiscus-subradiatus",
    "ammonites:agoniatites-vanuxemi",
-   "ammonites:altudoceras-roadense",
    "ammonites:ambites-fuliginatus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:baculites-grandis",
    "ammonites:calycoceras-newboldi",
@@ -1099,7 +1040,6 @@
    "ammonites:didymoceras-stevensoni",
    "ammonites:discophyllites-ebneri",
    "ammonites:discophyllites-patens",
-   "ammonites:dombarites-choctawensis",
    "ammonites:douvilleiceras-mammillatum",
    "ammonites:eoasianites-subhanieli",
    "ammonites:eumedlicottia-burckhardti",
@@ -1127,16 +1067,12 @@
    "ammonites:neocomites-neocomiensis",
    "ammonites:nordophiceras-jacksoni",
    "ammonites:ophiceras-commune",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:owenites-pakungensis",
    "ammonites:paraceltites-elegans",
    "ammonites:perrinites-tardus",
    "ammonites:pleuropinacoceras-costatum",
-   "ammonites:prionolobus-lilangensis",
-   "ammonites:prionolobus-plicatilis",
    "ammonites:properrinites-plummeri",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:roadoceras-roadense",
    "ammonites:sarasinella-subspinosa",
@@ -1145,7 +1081,6 @@
    "ammonites:subcolumbites-perrinismithi",
    "ammonites:thurmanniceras-jenkinsi",
    "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus",
    "ammonites:tornoceras-uniangulare",
    "ammonites:trachysagenites-erinaceus",
    "brachiopods:athyris-spiriferoides",
@@ -1224,9 +1159,7 @@
    "trilobites:hadragnostus-modestus",
    "trilobites:hedinaspis-regalis",
    "trilobites:homagnostus-obesus",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:irvingella-flohri",
    "trilobites:itagnostus-interstrictus",
@@ -1241,7 +1174,6 @@
    "trilobites:peachella-brevispina",
    "trilobites:peachella-iddingsi",
    "trilobites:peronopsis-fallax",
-   "trilobites:peronopsis-laiwuensis",
    "trilobites:pseudagnostus-josepha",
    "trilobites:pseudagnostus-prolongus",
    "trilobites:pseudogygites-latimarginatus",
@@ -1255,7 +1187,6 @@
    "trilobites:serrodiscus-bellimarginatus",
    "trilobites:serrodiscus-speciosus",
    "trilobites:telephina-bicuspis",
-   "trilobites:telephina-spinifera",
    "trilobites:tomagnostella-exsculpta",
    "trilobites:tomagnostus-fissus",
    "trilobites:triarthrus-eatoni",
@@ -1263,11 +1194,10 @@
    "trilobites:utagnostus-songae",
    "trilobites:waukeshaaspis-eatonae"
   ],
-  "count": 181
+  "count": 169
  },
  "NO": {
   "species": [
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "brachiopods:atrypa-reticularis",
    "brachiopods:pentamerus-oblongus",
@@ -1278,7 +1208,6 @@
    "trilobites:geragnostus-sidenbladhi",
    "trilobites:glyptagnostus-reticulatus",
    "trilobites:homagnostus-obesus",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:lejopyge-armata",
    "trilobites:lejopyge-laevigata",
@@ -1288,10 +1217,9 @@
    "trilobites:ptychagnostus-gibbus",
    "trilobites:ptychagnostus-punctuosus",
    "trilobites:telephina-bicuspis",
-   "trilobites:telephina-spinifera",
    "trilobites:trinodus-tardus"
   ],
-  "count": 23
+  "count": 20
  },
  "SE": {
   "species": [
@@ -1309,9 +1237,7 @@
    "trilobites:goniagnostus-nathorsti",
    "trilobites:goniagnostus-spiniger",
    "trilobites:homagnostus-obesus",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:lejopyge-laevigata",
    "trilobites:olenus-gibbosus",
@@ -1326,7 +1252,7 @@
    "trilobites:tomagnostus-perrugatus",
    "trilobites:trinodus-tardus"
   ],
-  "count": 30
+  "count": 28
  },
  "UK": {
   "species": [
@@ -1424,7 +1350,6 @@
    "trilobites:clavagnostus-repandus",
    "trilobites:diplagnostus-planicauda",
    "trilobites:glyptagnostus-reticulatus",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:hypermecaspis-armata",
    "trilobites:hypermecaspis-inermis",
@@ -1436,13 +1361,12 @@
    "trilobites:ptychagnostus-cuyanus",
    "trilobites:tomagnostella-exsculpta"
   ],
-  "count": 19
+  "count": 18
  },
  "IN": {
   "species": [
    "ammonites:ambites-fuliginatus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anotoceras-nala",
    "ammonites:beyrichites-khanikofi",
    "ammonites:blanfordiceras-wallichi",
@@ -1471,7 +1395,6 @@
    "ammonites:odontodiscoceras-odontodiscum",
    "ammonites:ophiceras-demissum",
    "ammonites:ophiceras-tibeticum",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:owenites-pakungensis",
    "ammonites:owenites-plicatus",
@@ -1485,14 +1408,9 @@
    "ammonites:pleuropinacoceras-costatum",
    "ammonites:preflorianites-radians",
    "ammonites:prionolobus-impressus",
-   "ammonites:prionolobus-lilangensis",
-   "ammonites:prionolobus-plicatilis",
-   "ammonites:prionolobus-tulungensis",
    "ammonites:pseudoceltites-angustecostatus",
    "ammonites:pseudoceltites-multiplicatus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
-   "ammonites:pseudovishnuites-guidingensis",
    "ammonites:pterolytoceras-exoticum",
    "ammonites:ptychites-rugifer",
    "ammonites:rimkinites-nitiensis",
@@ -1501,7 +1419,6 @@
    "ammonites:tropites-discobullatus",
    "ammonites:ussurites-hara",
    "ammonites:vishnuites-pralambha",
-   "ammonites:vishnuites-wenjiangsiensis",
    "brachiopods:cancrinella-cancriniformis",
    "brachiopods:cleiothyridina-royssii",
    "brachiopods:cleiothyridina-subexpansa",
@@ -1528,7 +1445,6 @@
    "trilobites:diplagnostus-planicauda",
    "trilobites:fuchouia-bulba",
    "trilobites:fuchouia-oratolimba",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
    "trilobites:lejopyge-armata",
    "trilobites:neoanomocarella-asiatica",
@@ -1537,14 +1453,13 @@
    "trilobites:tomagnostella-exsculpta",
    "trilobites:valenagnostus-imitans"
   ],
-  "count": 96
+  "count": 87
  },
  "RU": {
   "species": [
    "ammonites:amaltheus-margaritatus",
    "ammonites:ambites-fuliginatus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:ancyloceras-matheronianum",
    "ammonites:arcanoceras-burmai",
@@ -1570,7 +1485,6 @@
    "ammonites:neogoniatites-milleri",
    "ammonites:nipponites-mirabilis",
    "ammonites:ophiceras-commune",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:owenites-pakungensis",
    "ammonites:paraceratites-trinodosus",
@@ -1583,10 +1497,7 @@
    "ammonites:platygoniatites-omniliratus",
    "ammonites:preflorianites-radians",
    "ammonites:prionolobus-impressus",
-   "ammonites:prionolobus-lilangensis",
-   "ammonites:prionolobus-tulungensis",
    "ammonites:proarcestes-gaytani",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:reticuloceras-reticulatum",
    "ammonites:sibirites-eichwaldi",
@@ -1597,7 +1508,6 @@
    "ammonites:subanarcestes-macrocephalus",
    "ammonites:svalbardiceras-sibiricum",
    "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus",
    "ammonites:tornoceras-simplex",
    "ammonites:verneuilites-keyserlingi",
    "brachiopods:athyris-concentrica",
@@ -1608,13 +1518,11 @@
    "brachiopods:cleiothyridina-pectinifera",
    "brachiopods:cleiothyridina-royssii",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:dielasma-bovidens",
    "brachiopods:dielasma-elongatum",
    "brachiopods:dielasma-moelleri",
    "brachiopods:enteletes-nucleola",
    "brachiopods:eospirifer-radiatus",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:hemiptychina-himalayensis",
    "brachiopods:laballa-slavini",
@@ -1659,25 +1567,23 @@
    "trilobites:ptychagnostus-gibbus",
    "trilobites:tomagnostella-sulcifera"
   ],
-  "count": 117
+  "count": 109
  },
  "DK": {
   "species": [
    "ammonites:schloenbachia-varians",
    "trilobites:diplagnostus-planicauda",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:ptychagnostus-punctuosus",
    "trilobites:tomagnostus-perrugatus"
   ],
-  "count": 6
+  "count": 5
  },
  "GL": {
   "species": [
    "ammonites:lytophiceras-chamunda",
    "ammonites:ophiceras-commune",
    "ammonites:ophiceras-demissum",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:pterolytoceras-exoticum",
    "ammonites:schloenbachia-varians",
@@ -1701,12 +1607,11 @@
    "trilobites:tomagnostus-fissus",
    "trilobites:tomagnostus-perrugatus"
   ],
-  "count": 26
+  "count": 25
  },
  "CZ": {
   "species": [
    "ammonites:berriasella-jacobi",
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:convoluticeras-discordans",
    "ammonites:erbenoceras-solitarium",
@@ -1723,7 +1628,6 @@
    "trilobites:dicranurus-monstrosus",
    "trilobites:dionide-formosa",
    "trilobites:dionidella-huangnigangia-subquadrata",
-   "trilobites:hypagnostus-dabashanensis",
    "trilobites:hypagnostus-parvifrons",
    "trilobites:peronopsis-fallax",
    "trilobites:pleuroctenium-granulatum",
@@ -1731,7 +1635,7 @@
    "trilobites:tomagnostus-perrugatus",
    "trilobites:trinodus-tardus"
   ],
-  "count": 25
+  "count": 23
  },
  "IE": {
   "species": [
@@ -1750,7 +1654,6 @@
   "species": [
    "ammonites:albanites-triadicus",
    "ammonites:amaltheus-margaritatus",
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:deshayesites-deshayesi",
    "ammonites:griesbachites-himalayanus",
@@ -1760,22 +1663,17 @@
    "ammonites:nicomedites-osmani",
    "ammonites:parahoplites-melchioris",
    "ammonites:parkinsonia-parkinsoni",
-   "ammonites:pseudovishnuites-guidingensis",
    "ammonites:schloenbachia-varians",
    "ammonites:sturia-sansovinii",
    "ammonites:subcolumbites-perrinismithi",
    "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus",
    "ammonites:vishnuites-pralambha",
-   "ammonites:vishnuites-wenjiangsiensis",
    "brachiopods:araxathyris-araxensis",
    "brachiopods:athyris-concentrica",
    "brachiopods:cancrinella-cancriniformis",
    "brachiopods:cleiothyridina-subexpansa",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:dielasma-elongatum",
    "brachiopods:echinoconchus-punctatus",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:leptagonia-analoga",
    "brachiopods:linoproductus-cora",
@@ -1799,7 +1697,7 @@
    "trilobites:taihungshania-shui",
    "trilobites:trinodus-tardus"
   ],
-  "count": 50
+  "count": 44
  },
  "AQ": {
   "species": [
@@ -1807,9 +1705,7 @@
    "ammonites:haplophylloceras-strigile",
    "ammonites:virgatosphinctes-denseplicatus",
    "trilobites:acanthagnostus-longispinus",
-   "trilobites:bergeronites-hunanensis",
    "trilobites:goniagnostus-nathorsti",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons",
    "trilobites:lejopyge-armata",
    "trilobites:lejopyge-laevigata",
@@ -1819,16 +1715,15 @@
    "trilobites:ptychagnostus-punctuosus",
    "trilobites:yunnanocephalus-yunnanensis"
   ],
-  "count": 15
+  "count": 13
  },
  "NZ": {
   "species": [
    "ammonites:discophyllites-ebneri",
    "trilobites:goniagnostus-spiniger",
-   "trilobites:hypagnostus-brachydolonus",
    "trilobites:hypagnostus-brevifrons"
   ],
-  "count": 4
+  "count": 3
  },
  "KP": {
   "species": [
@@ -1839,7 +1734,6 @@
  },
  "MX": {
   "species": [
-   "ammonites:altudoceras-roadense",
    "ammonites:ancyloceras-matheronianum",
    "ammonites:eumedlicottia-burckhardti",
    "ammonites:mortoniceras-inflatum",
@@ -1854,11 +1748,10 @@
    "trilobites:bienvillia-tetragonalis",
    "trilobites:ptychagnostus-atavus"
   ],
-  "count": 14
+  "count": 13
  },
  "PL": {
   "species": [
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:neocomites-neocomiensis",
    "ammonites:parawocklumeria-paradoxa",
@@ -1875,7 +1768,7 @@
    "trilobites:ptychagnostus-gibbus",
    "trilobites:serrodiscus-speciosus"
   ],
-  "count": 16
+  "count": 15
  },
  "ES": {
   "species": [
@@ -1902,8 +1795,6 @@
  "SJ": {
   "species": [
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
-   "ammonites:otoceras-boreale",
    "ammonites:otoceras-woodwardi",
    "ammonites:proptychites-candidus",
    "brachiopods:cancrinella-cancriniformis",
@@ -1920,7 +1811,7 @@
    "trilobites:serrodiscus-bellimarginatus",
    "trilobites:serrodiscus-speciosus"
   ],
-  "count": 18
+  "count": 16
  },
  "MA": {
   "species": [
@@ -2033,7 +1924,6 @@
   "species": [
    "ammonites:acutimitoceras-subbilobatum",
    "ammonites:amaltheus-margaritatus",
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:berriasella-oxycostata",
    "ammonites:calycoceras-newboldi",
@@ -2066,7 +1956,7 @@
    "trilobites:ampyx-priscus",
    "trilobites:dionide-mareki"
   ],
-  "count": 34
+  "count": 33
  },
  "VN": {
   "species": [
@@ -2074,7 +1964,6 @@
    "ammonites:clypeoceras-lenticulare",
    "ammonites:columbites-parisianus",
    "ammonites:cyrtopleurites-bicrenatus",
-   "ammonites:flemingites-ellipticus",
    "ammonites:flemingites-rursiradiatus",
    "ammonites:juvenites-orientalis",
    "ammonites:leiophyllites-laevis",
@@ -2083,10 +1972,8 @@
    "ammonites:paraceratites-trinodosus",
    "ammonites:preflorianites-radians",
    "ammonites:prionolobus-hsuyuchieni",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus",
    "brachiopods:athyris-concentrica",
    "brachiopods:athyris-spiriferoides",
    "brachiopods:atrypa-reticularis",
@@ -2101,7 +1988,7 @@
    "trilobites:lonchodomas-yohi",
    "trilobites:neseuretinus-birmanicus"
   ],
-  "count": 30
+  "count": 27
  },
  "EE": {
   "species": [
@@ -2132,7 +2019,6 @@
  "UA": {
   "species": [
    "ammonites:berriasella-berthei",
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:dactylioceras-commune",
    "ammonites:harpoceras-falciferum",
@@ -2152,7 +2038,7 @@
    "brachiopods:uncinunellina-wangenheimi",
    "trilobites:calymene-blumenbachii"
   ],
-  "count": 20
+  "count": 19
  },
  "UZ": {
   "species": [
@@ -2196,7 +2082,6 @@
    "ammonites:sturia-semiarata",
    "ammonites:tauroceras-scrobiculatum",
    "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus",
    "brachiopods:dielasma-elongatum",
    "brachiopods:enteletes-kayseri",
    "brachiopods:enteletes-meridionalis",
@@ -2213,7 +2098,7 @@
    "trilobites:aulacopleura-koninckii",
    "trilobites:neseuretinus-birmanicus"
   ],
-  "count": 44
+  "count": 43
  },
  "TR": {
   "species": [
@@ -2317,10 +2202,9 @@
    "ammonites:sturia-sansovinii",
    "ammonites:tirolites-cassianus",
    "ammonites:tirolites-idrianus",
-   "ammonites:tirolites-spinosus",
    "brachiopods:neospirifer-striatus"
   ],
-  "count": 16
+  "count": 15
  },
  "IL": {
   "species": [
@@ -2336,7 +2220,6 @@
   "species": [
    "ammonites:albanites-triadicus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:beyrichites-khanikofi",
    "ammonites:flemingites-muthensis",
@@ -2346,7 +2229,6 @@
    "ammonites:prionolobus-hsuyuchieni",
    "ammonites:procarnites-kokeni",
    "ammonites:pseudoceltites-angustecostatus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:sturia-sansovinii",
    "ammonites:subcolumbites-perrinismithi",
@@ -2355,7 +2237,7 @@
    "brachiopods:stringocephalus-burtini",
    "brachiopods:uncinunellina-timorensis"
   ],
-  "count": 20
+  "count": 18
  },
  "GR": {
   "species": [
@@ -2372,7 +2254,6 @@
    "ammonites:paraceratites-subnodosus",
    "ammonites:paraceratites-trinodosus",
    "ammonites:procarnites-kokeni",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:ptychites-flexuosus",
    "ammonites:sturia-sansovinii",
@@ -2380,12 +2261,11 @@
    "ammonites:subcolumbites-perrinismithi",
    "ammonites:tunglanites-alexi",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:linoproductus-lineatus",
    "brachiopods:martinia-elegans"
   ],
-  "count": 25
+  "count": 23
  },
  "JP": {
   "species": [
@@ -2393,7 +2273,6 @@
    "ammonites:albanites-triadicus",
    "ammonites:amaltheus-margaritatus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:columbites-costatus",
    "ammonites:cyclolobus-kraffti",
@@ -2407,7 +2286,6 @@
    "ammonites:paraceltites-elegans",
    "ammonites:paraceratites-trinodosus",
    "ammonites:procarnites-kokeni",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:subcolumbites-perrinismithi",
    "brachiopods:avonia-echidniformis",
@@ -2416,9 +2294,7 @@
    "brachiopods:cleiothyridina-subexpansa",
    "brachiopods:derbyia-crassa",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:echinoconchus-punctatus",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:linoproductus-lineatus",
    "brachiopods:martinia-elegans",
@@ -2443,13 +2319,12 @@
    "brachiopods:urushtenia-crenulata",
    "brachiopods:yakovlevia-mammatiformis"
   ],
-  "count": 53
+  "count": 49
  },
  "PK": {
   "species": [
    "ammonites:ambites-fuliginatus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:clypeoceras-lenticulare",
    "ammonites:columbites-parisianus",
@@ -2464,13 +2339,9 @@
    "ammonites:lytophiceras-chamunda",
    "ammonites:meekoceras-gracilitatis",
    "ammonites:prionolobus-impressus",
-   "ammonites:prionolobus-lilangensis",
    "ammonites:prionolobus-orbis",
-   "ammonites:prionolobus-plicatilis",
-   "ammonites:prionolobus-tulungensis",
    "ammonites:pseudoceltites-angustecostatus",
    "ammonites:pseudoceltites-multiplicatus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "brachiopods:acosarina-incisiva",
    "brachiopods:cancrinella-cancriniformis",
@@ -2479,11 +2350,9 @@
    "brachiopods:cleiothyridina-royssii",
    "brachiopods:cleiothyridina-subexpansa",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:dielasma-elongatum",
    "brachiopods:dielasma-moelleri",
    "brachiopods:enteletes-kayseri",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:hemiptychina-himalayensis",
    "brachiopods:linoproductus-cora",
@@ -2509,7 +2378,7 @@
    "brachiopods:uncinunellina-timorensis",
    "brachiopods:whitspakia-biplex"
   ],
-  "count": 61
+  "count": 54
  },
  "CL": {
   "species": [
@@ -2550,17 +2419,15 @@
    "ammonites:harpoceras-falciferum",
    "ammonites:hildoceras-bifrons",
    "ammonites:paraceratites-trinodosus",
-   "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus"
+   "ammonites:tirolites-cassianus"
   ],
-  "count": 6
+  "count": 5
  },
  "HU": {
   "species": [
    "ammonites:amaltheus-margaritatus",
    "ammonites:arcestes-tacitus",
    "ammonites:arpadites-arpadis",
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:harpoceras-falciferum",
    "ammonites:hildoceras-bifrons",
@@ -2580,16 +2447,14 @@
    "ammonites:sturia-semiarata",
    "ammonites:tirolites-cassianus",
    "ammonites:tirolites-idrianus",
-   "ammonites:tirolites-spinosus",
    "ammonites:witchellia-sayni",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:dielasma-elongatum",
    "brachiopods:martinia-warthi",
    "brachiopods:schizophoria-indica",
    "brachiopods:spiriferellina-cristata",
    "brachiopods:tyloplecta-yangtzeensis"
   ],
-  "count": 31
+  "count": 28
  },
  "TN": {
   "species": [
@@ -2617,10 +2482,9 @@
    "ammonites:procarnites-kokeni",
    "ammonites:protrachyceras-archelaus",
    "ammonites:stenopopanoceras-transiens",
-   "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus"
+   "ammonites:tirolites-cassianus"
   ],
-  "count": 10
+  "count": 9
  },
  "AO": {
   "species": [
@@ -2649,13 +2513,12 @@
    "ammonites:mortoniceras-inflatum",
    "ammonites:phylloceras-serum",
    "ammonites:prionolobus-impressus",
-   "ammonites:prionolobus-tulungensis",
    "ammonites:pterolytoceras-exoticum",
    "ammonites:virgatosphinctes-denseplicatus",
    "brachiopods:cleiothyridina-royssii",
    "brachiopods:dielasma-elongatum"
   ],
-  "count": 11
+  "count": 10
  },
  "PE": {
   "species": [
@@ -2696,11 +2559,10 @@
  },
  "YE": {
   "species": [
-   "ammonites:berriasella-moreti",
    "ammonites:berriasella-oppeli",
    "ammonites:berriasella-oxycostata"
   ],
-  "count": 3
+  "count": 2
  },
  "NP": {
   "species": [
@@ -2726,7 +2588,6 @@
    "ammonites:indojuvavites-angulatus",
    "ammonites:juvavites-xizangensis",
    "ammonites:metacarnites-hendersoni",
-   "ammonites:metacarnites-intermedius",
    "ammonites:metatibetites-acutus",
    "ammonites:nodotibetites-nodosus",
    "ammonites:ophiceras-demissum",
@@ -2742,13 +2603,12 @@
    "brachiopods:linoproductus-lineatus",
    "brachiopods:syringothyris-lydekkeri"
   ],
-  "count": 37
+  "count": 36
  },
  "ID": {
   "species": [
    "ammonites:albanites-arbanus",
    "ammonites:anasibirites-kingianus",
-   "ammonites:anasibirites-nevolini",
    "ammonites:anasibirites-onoi",
    "ammonites:cladiscites-crassestriatus",
    "ammonites:discophyllites-ebneri",
@@ -2773,7 +2633,6 @@
    "ammonites:procarnites-kokeni",
    "ammonites:propinacoceras-affine",
    "ammonites:pseudoceltites-angustecostatus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:sturia-sansovinii",
    "brachiopods:cleiothyridina-royssii",
@@ -2788,7 +2647,7 @@
    "brachiopods:stenoscisma-purdoni",
    "brachiopods:uncinunellina-timorensis"
   ],
-  "count": 41
+  "count": 39
  },
  "AL": {
   "species": [
@@ -2798,14 +2657,13 @@
    "ammonites:eophyllites-dieneri",
    "ammonites:paraceratites-subnodosus",
    "ammonites:procarnites-kokeni",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:sturia-sansovinii",
    "ammonites:subcolumbites-perrinismithi",
    "ammonites:tirolites-idrianus",
    "ammonites:tunglanites-alexi"
   ],
-  "count": 12
+  "count": 11
  },
  "OM": {
   "species": [
@@ -2814,7 +2672,6 @@
    "ammonites:anasibirites-onoi",
    "ammonites:anotoceras-nala",
    "ammonites:clypeoceras-lenticulare",
-   "ammonites:flemingites-ellipticus",
    "ammonites:flemingites-rursiradiatus",
    "ammonites:juvenites-orientalis",
    "ammonites:lytophiceras-chamunda",
@@ -2826,31 +2683,28 @@
    "ammonites:preflorianites-radians",
    "ammonites:procarnites-kokeni",
    "ammonites:pseudoceltites-angustecostatus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:tauroceras-scrobiculatum",
    "brachiopods:martinia-semiglobosa",
    "brachiopods:notothyris-mediterranea"
   ],
-  "count": 22
+  "count": 20
  },
  "TL": {
   "species": [
    "ammonites:anasibirites-onoi",
    "ammonites:metapronorites-timorensis",
    "ammonites:procarnites-kokeni",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "brachiopods:cleiothyridina-royssii",
    "brachiopods:linoproductus-cora",
    "brachiopods:stenoscisma-purdoni"
   ],
-  "count": 8
+  "count": 7
  },
  "HK": {
   "species": [
    "ammonites:sulciferites-hongkongensis",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:neoplicatifera-huangi",
    "brachiopods:neoplicatifera-sintanensis",
    "brachiopods:schizophoria-indica",
@@ -2858,7 +2712,7 @@
    "brachiopods:tyloplecta-yangtzeensis",
    "brachiopods:urushtenia-crenulata"
   ],
-  "count": 8
+  "count": 7
  },
  "CU": {
   "species": [
@@ -2878,7 +2732,6 @@
    "ammonites:protrachyceras-ladinum",
    "ammonites:tirolites-cassianus",
    "ammonites:tirolites-idrianus",
-   "ammonites:tirolites-spinosus",
    "brachiopods:cancrinella-cancriniformis",
    "brachiopods:enteletes-kayseri",
    "brachiopods:enteletes-meridionalis",
@@ -2890,12 +2743,11 @@
    "brachiopods:notothyris-exilis",
    "brachiopods:streptorhynchus-pelargonatus"
   ],
-  "count": 21
+  "count": 20
  },
  "LA": {
   "species": [
    "ammonites:paraceratites-trinodosus",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "brachiopods:cancrinella-cancriniformis",
    "brachiopods:cancrinella-koninckiana",
@@ -2912,7 +2764,7 @@
    "brachiopods:uncinunellina-timorensis",
    "brachiopods:urushtenia-crenulata"
   ],
-  "count": 17
+  "count": 16
  },
  "ME": {
   "species": [
@@ -2921,15 +2773,13 @@
    "ammonites:paraceratites-brembanus",
    "ammonites:paraceratites-subnodosus",
    "ammonites:proavites-hueffeli",
-   "ammonites:pseudosageceras-longilobatum",
    "ammonites:pseudosageceras-multilobatum",
    "ammonites:ptychites-flexuosus",
    "ammonites:ptychites-rugifer",
    "ammonites:sturia-sansovinii",
-   "ammonites:tirolites-cassianus",
-   "ammonites:tirolites-spinosus"
+   "ammonites:tirolites-cassianus"
   ],
-  "count": 12
+  "count": 10
  },
  "TJ": {
   "species": [
@@ -2946,22 +2796,19 @@
    "brachiopods:araxathyris-araxensis",
    "brachiopods:athyris-concentrica",
    "brachiopods:enteletes-meridionalis",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:laballa-slavini",
    "brachiopods:martinia-warthi",
    "brachiopods:squamularia-calori"
   ],
-  "count": 18
+  "count": 17
  },
  "AM": {
   "species": [
    "ammonites:lytophiceras-chamunda",
    "brachiopods:araxathyris-araxensis",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:dielasma-elongatum",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:hemiptychina-himalayensis",
    "brachiopods:linoproductus-cora",
@@ -2972,7 +2819,7 @@
    "brachiopods:tyloplecta-yangtzeensis",
    "brachiopods:uncinunellina-timorensis"
   ],
-  "count": 15
+  "count": 13
  },
  "AZ": {
   "species": [
@@ -2980,9 +2827,7 @@
    "ammonites:lytophiceras-chamunda",
    "brachiopods:araxathyris-araxensis",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:dictyoclostus-yangtzeensis",
    "brachiopods:fluctuaria-undata",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:phricodothyris-asiatica",
    "brachiopods:schizophoria-indica",
@@ -2990,7 +2835,7 @@
    "brachiopods:tyloplecta-yangtzeensis",
    "brachiopods:uncinunellina-timorensis"
   ],
-  "count": 13
+  "count": 11
  },
  "TH": {
   "species": [
@@ -3025,11 +2870,10 @@
   "species": [
    "ammonites:tirolites-cassianus",
    "ammonites:tirolites-idrianus",
-   "ammonites:tirolites-spinosus",
    "brachiopods:linoproductus-lineatus",
    "brachiopods:notothyris-mediterranea"
   ],
-  "count": 5
+  "count": 4
  },
  "VI": {
   "species": [
@@ -3048,7 +2892,6 @@
    "brachiopods:chonetes-substrophomenoides",
    "brachiopods:dictyoclostus-gratiosus",
    "brachiopods:enteletes-tschernyschewi",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:leptagonia-analoga",
    "brachiopods:linoproductus-lineatus",
@@ -3060,7 +2903,7 @@
    "brachiopods:streptorhynchus-pelargonatus",
    "brachiopods:uncinunellina-timorensis"
   ],
-  "count": 20
+  "count": 19
  },
  "JO": {
   "species": [
@@ -3120,13 +2963,12 @@
   "species": [
    "ammonites:paraceratites-trinodosus",
    "brachiopods:dictyoclostus-gratiosus",
-   "brachiopods:haydenella-chianensis",
    "brachiopods:haydenella-kiangsiensis",
    "brachiopods:spiriferellina-cristata",
    "brachiopods:tyloplecta-nankingensis",
    "brachiopods:urushtenia-crenulata"
   ],
-  "count": 7
+  "count": 6
  },
  "CO": {
   "species": [

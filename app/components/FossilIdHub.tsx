@@ -7,13 +7,23 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
  *
  * Flow: (0) where was it found — country, then state/province, skippable;
  * (1) what shape is it — picture cards pick the group; (2) 1–3 group-level
- * questions with pictures in words; (3) a shortlist of 3–8 similar species
- * with photos, age, locality and why each one matches.
+ * questions with pictures in words; (3) a shortlist of similar species.
+ *
+ * Results have TWO sections. Section 1, "In our photo archive", is the
+ * 2,606-species archive with photos, age, locality and a link to the live
+ * species detail page. Section 2, "Also in PBDB — not in our archive yet",
+ * is the PBDB-centred backbone: the top PBDB genera for the group that
+ * match the place (ranked by occurrence count in that place), with PBDB
+ * info only — name, rank, parent taxon, author, age range, occurrence
+ * count, distribution — and no photo. PBDB taxa carry NO prose
+ * description, so none is shown or invented; they are labelled
+ * "possible, needs more detail", never an exact ID.
  *
  * Honest promise only: the hub narrows to a few likely matches. It never
  * claims an exact species ID from a fragment. All data is static JSON built
- * at build time (species archive + PBDB occurrence enrichment); there is no
- * backend, no model training and no photo AI. Occurrence data: PBDB (CC-BY 4.0).
+ * at build time (species archive + PBDB occurrence enrichment + PBDB taxon
+ * pull); there is no backend, no model training and no photo AI.
+ * Occurrence and taxon data: PBDB (CC-BY 4.0).
  */
 
 type TraitMap = Record<string, string>;
@@ -46,6 +56,7 @@ type KeyJson = {
   shapes: ShapeDef[];
   questions: Record<string, QuestionDef[]>;
   traits: Record<string, Record<string, TraitMap>>;
+  traitLabels: Record<string, string>;
   countryNames: Record<string, string>;
 };
 
@@ -69,6 +80,8 @@ type PbEntry = {
   fm: string[];
   amn: number | null;
   amx: number | null;
+  syn?: string;
+  an?: string;
 };
 
 type IndexSpecies = {
@@ -90,16 +103,46 @@ type GroupIndex = {
   species: IndexSpecies[];
 };
 
+type PbdbGenus = {
+  n: string;
+  t: string;
+  r: string;
+  p: string;
+  a: string;
+  eag: number | null;
+  lag: number | null;
+  ei: string;
+  li: string;
+  noc: number;
+  co: Record<string, number>;
+  st: Record<string, Record<string, number>>;
+  sm: boolean;
+};
+
+type PbdbTaxaJson = {
+  version: number;
+  generated: string;
+  source: string;
+  groups: Record<string, { pbdb_taxon: string; pbdb_taxon_id: string; genera: PbdbGenus[] }>;
+};
+
 type Step = "location" | "shape" | "questions" | "results" | "other";
 
 type Scored = {
   sp: IndexSpecies;
   score: number;
   reasons: string[];
+  unknown: string[];
   commonness: string;
 };
 
+type PbdbMatch = {
+  g: PbdbGenus;
+  locCount: number;
+};
+
 const FOSSILID_URL = "https://www.reddit.com/r/fossilid/submit";
+const PBDB_SECTION_CAP = 10;
 
 function commonnessFor(noc: number): { label: string; points: number } {
   if (noc >= 100) return { label: "Common", points: 2 };
@@ -108,11 +151,35 @@ function commonnessFor(noc: number): { label: string; points: number } {
   return { label: "No PBDB record", points: 0 };
 }
 
+/** Compare state/province names ignoring accents and case: PBDB stores
+ * both "Quebec" and "Québec" for the same place. */
+function normState(s: string): string {
+  return s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
+function ageLabelForGenus(g: PbdbGenus): string {
+  const interval =
+    g.ei && g.li ? (g.ei === g.li ? g.ei : `${g.ei}–${g.li}`) : g.ei || g.li || "";
+  const ma =
+    g.eag != null && g.lag != null
+      ? `${Number(g.eag.toFixed(1))}–${Number(g.lag.toFixed(1))} Ma`
+      : "";
+  if (interval && ma) return `${interval} (${ma})`;
+  if (interval) return interval;
+  if (ma) return ma;
+  return "Age not in PBDB";
+}
+
 type Answer = { key: string; value: string; label: string };
 
 export default function FossilIdHub() {
   const [keyData, setKeyData] = useState<KeyJson | null>(null);
   const [countries, setCountries] = useState<CountriesJson | null>(null);
+  const [pbdbTaxa, setPbdbTaxa] = useState<PbdbTaxaJson | null>(null);
   const [loadError, setLoadError] = useState(false);
 
   const [step, setStep] = useState<Step>("location");
@@ -128,6 +195,8 @@ export default function FossilIdHub() {
   const [qIndex, setQIndex] = useState(0);
   const [answers, setAnswers] = useState<Answer[]>([]);
   const [results, setResults] = useState<Scored[] | null>(null);
+  const [pbdbResults, setPbdbResults] = useState<PbdbMatch[] | null>(null);
+  const [pbdbNote, setPbdbNote] = useState("");
   const [locationNote, setLocationNote] = useState("");
   const [shown, setShown] = useState(6);
 
@@ -168,6 +237,19 @@ export default function FossilIdHub() {
     [group, keyData]
   );
 
+  const ensurePbdbTaxa = useCallback(async (): Promise<PbdbTaxaJson | null> => {
+    if (pbdbTaxa) return pbdbTaxa;
+    try {
+      const r = await fetch("/id/pbdb-taxa.json");
+      if (!r.ok) return null;
+      const data = (await r.json()) as PbdbTaxaJson;
+      setPbdbTaxa(data);
+      return data;
+    } catch {
+      return null;
+    }
+  }, [pbdbTaxa]);
+
   const scoreSpecies = useCallback(
     (
       list: IndexSpecies[],
@@ -178,9 +260,11 @@ export default function FossilIdHub() {
       for (const a of traits) traitMap[a.key] = a.value;
       const traitLabels: Record<string, string> = {};
       for (const a of traits) traitLabels[a.key] = a.label;
+      const labelFor = (k: string) => keyData?.traitLabels?.[k] ?? k;
       const scored: Scored[] = list.map((sp) => {
         let score = 0;
         const reasons: string[] = [];
+        const unknown: string[] = [];
         const pb = sp.pb;
         const noc = pb?.noc ?? 0;
         const common = commonnessFor(noc);
@@ -193,7 +277,10 @@ export default function FossilIdHub() {
             reasons.push(
               `Recorded in ${keyData?.countryNames[loc.cc] ?? loc.cc}`
             );
-            if (loc.state && states.includes(loc.state)) {
+            if (
+              loc.state &&
+              states.some((s) => normState(s) === normState(loc.state))
+            ) {
               score += 2;
               reasons.push(`Recorded in ${loc.state}`);
             }
@@ -205,7 +292,13 @@ export default function FossilIdHub() {
             if (sp.t[k] === v) {
               score += 2;
               reasons.push(`Matches: ${traitLabels[k] ?? v}`);
+            } else if (sp.t[k] === undefined) {
+              unknown.push(labelFor(k));
             }
+          }
+        } else {
+          for (const k of Object.keys(traitMap)) {
+            unknown.push(labelFor(k));
           }
         }
 
@@ -215,6 +308,7 @@ export default function FossilIdHub() {
           sp,
           score,
           reasons,
+          unknown,
           commonness: common.label,
         };
       });
@@ -230,10 +324,66 @@ export default function FossilIdHub() {
     [keyData]
   );
 
+  /** Section 2: PBDB genera for the group, matched by place only (PBDB
+   * genera carry no trait data). Ranked by occurrence count in the chosen
+   * place, then by global occurrence count. Capped at PBDB_SECTION_CAP. */
+  function rankPbdbGenera(
+    taxa: PbdbTaxaJson | null,
+    grp: string,
+    loc: { cc: string; state: string } | null
+  ): { matches: PbdbMatch[]; note: string } {
+    const genera = taxa?.groups?.[grp]?.genera ?? [];
+    const groupLabel = keyData?.groups[grp]?.plural ?? "fossils";
+    if (genera.length === 0) return { matches: [], note: "" };
+    const normLocState = loc?.state ? normState(loc.state) : "";
+    const scored: PbdbMatch[] = [];
+    for (const g of genera) {
+      if (!loc) {
+        scored.push({ g, locCount: 0 });
+        continue;
+      }
+      const countryCount = g.co[loc.cc] ?? 0;
+      if (countryCount <= 0) continue;
+      let locCount = countryCount;
+      if (normLocState) {
+        const stateCounts = g.st[loc.cc] ?? {};
+        let stateCount = 0;
+        for (const [stName, n] of Object.entries(stateCounts)) {
+          if (normState(stName) === normLocState) stateCount += n;
+        }
+        if (stateCount <= 0) continue;
+        locCount = stateCount;
+      }
+      scored.push({ g, locCount });
+    }
+    scored.sort((a, b) => {
+      if (b.locCount !== a.locCount) return b.locCount - a.locCount;
+      if (b.g.noc !== a.g.noc) return b.g.noc - a.g.noc;
+      return a.g.n.localeCompare(b.g.n);
+    });
+    const top = scored.slice(0, PBDB_SECTION_CAP);
+    let note = "";
+    if (!loc) {
+      note = `No place given — these are the most common ${groupLabel} genera in PBDB worldwide.`;
+    } else if (top.length === 0) {
+      const place = normLocState
+        ? `${loc.state}, ${keyData?.countryNames[loc.cc] ?? loc.cc}`
+        : keyData?.countryNames[loc.cc] ?? loc.cc;
+      note = `None of the top PBDB genera are recorded from ${place} yet — these are the most common ${groupLabel} genera worldwide.`;
+      const fallback = [...genera]
+        .sort((a, b) => b.noc - a.noc || a.n.localeCompare(b.n))
+        .slice(0, PBDB_SECTION_CAP)
+        .map((g) => ({ g, locCount: 0 }));
+      return { matches: fallback, note };
+    }
+    return { matches: top, note };
+  }
+
   function computeResults(
     list: IndexSpecies[],
     loc: { cc: string; state: string } | null,
-    traits: Answer[]
+    traits: Answer[],
+    taxa: PbdbTaxaJson | null
   ) {
     const all = scoreSpecies(list, loc, traits);
     if (loc) {
@@ -243,18 +393,26 @@ export default function FossilIdHub() {
       if (inCountry.length > 0) {
         setLocationNote("");
         setResults(inCountry.slice(0, 12));
-        return;
+      } else {
+        setLocationNote(
+          `No ${keyData?.groups[group ?? ""]?.plural ?? "species"} in our archive are recorded from ${
+            keyData?.countryNames[loc.cc] ?? loc.cc
+          } yet — these are the most likely matches overall. Compare the photos, and ask the community if yours looks different.`
+        );
+        setResults(all.slice(0, 12));
       }
-      setLocationNote(
-        `No ${keyData?.groups[group ?? ""]?.plural ?? "species"} in our archive are recorded from ${
-          keyData?.countryNames[loc.cc] ?? loc.cc
-        } yet — these are the most likely matches overall. Compare the photos, and ask the community if yours looks different.`
-      );
+    } else {
+      setLocationNote("");
       setResults(all.slice(0, 12));
-      return;
     }
-    setLocationNote("");
-    setResults(all.slice(0, 12));
+    if (group) {
+      const { matches, note } = rankPbdbGenera(taxa, group, loc);
+      setPbdbResults(matches);
+      setPbdbNote(note);
+    } else {
+      setPbdbResults([]);
+      setPbdbNote("");
+    }
   }
 
   function pickShape(shape: ShapeDef) {
@@ -304,16 +462,17 @@ export default function FossilIdHub() {
       setQIndex(qIndex + 1);
       return;
     }
-    finish(nextAnswers);
+    void finish(nextAnswers);
   }
 
-  function finish(traits: Answer[]) {
+  async function finish(traits: Answer[]) {
     if (!groupIndex) return;
     const loc =
       !locationSkipped && country
         ? { cc: country, state: stateProv }
         : null;
-    computeResults(groupIndex.species, loc, traits);
+    const taxa = await ensurePbdbTaxa();
+    computeResults(groupIndex.species, loc, traits, taxa);
     setShown(6);
     setStep("results");
     setTimeout(() => {
@@ -332,6 +491,8 @@ export default function FossilIdHub() {
     setQIndex(0);
     setAnswers([]);
     setResults(null);
+    setPbdbResults(null);
+    setPbdbNote("");
     setLocationNote("");
     setShown(6);
   }
@@ -393,9 +554,19 @@ export default function FossilIdHub() {
                     ))}
                   </select>
                 </label>
-                {countryEntry && countryEntry.states.length > 0 ? (
+              </div>
+              {countryEntry && countryEntry.states.length > 0 ? (
+                <div className="fossil-id__state-block">
+                  <p className="fossil-id__state-title">
+                    Narrow it to a state or province? (optional — helps a lot)
+                  </p>
+                  <p className="fossil-id__state-hint">
+                    Pick a state if you know it — for example Texas, Montana
+                    or California. A fossil found in Texas is unlikely to be
+                    a species only recorded elsewhere.
+                  </p>
                   <label className="fossil-id__field">
-                    <span>State / province (optional)</span>
+                    <span>State / province</span>
                     <select
                       value={stateProv}
                       onChange={(e) => setStateProv(e.target.value)}
@@ -408,8 +579,8 @@ export default function FossilIdHub() {
                       ))}
                     </select>
                   </label>
-                ) : null}
-              </div>
+                </div>
+              ) : null}
               <div className="fossil-id__actions">
                 <button
                   type="button"
@@ -509,7 +680,7 @@ export default function FossilIdHub() {
                 <button
                   type="button"
                   className="fossil-id__btn"
-                  onClick={() => finish(answers)}
+                  onClick={() => void finish(answers)}
                 >
                   Skip to matches →
                 </button>
@@ -570,13 +741,15 @@ export default function FossilIdHub() {
                 Likely matches{groupLabel ? ` — ${groupLabel}` : ""}
               </h2>
               <p className="fossil-id__hint">
-                These are the closest matches in our archive — <strong>likely,
+                These are the closest matches — <strong>likely,
                 not certain</strong>. Compare the photos, check the age and the
                 place, and tap a species to see the full specimen page.
               </p>
               {locationNote ? (
                 <p className="fossil-id__note" role="status">{locationNote}</p>
               ) : null}
+
+              <h3 className="fossil-id__section-title">In our photo archive</h3>
               <div className="fossil-id__results">
                 {results.slice(0, shown).map((r) => {
                   const detailUrl = groupDef
@@ -609,12 +782,19 @@ export default function FossilIdHub() {
                           {r.sp.a || "Age not verified"}
                         </span>
                         <span className="fossil-id__card-meta">
-                          {pbCountries.length > 0
-                            ? `Recorded in: ${pbCountries
-                                .map((cc) => keyData.countryNames[cc] ?? cc)
-                                .join(", ")}`
-                            : "Occurrence data not in PBDB"}
+                          {r.sp.pb?.syn
+                            ? `PBDB lists this as a synonym of ${r.sp.pb.syn} — no separate occurrence record`
+                            : pbCountries.length > 0
+                              ? `Recorded in: ${pbCountries
+                                  .map((cc) => keyData.countryNames[cc] ?? cc)
+                                  .join(", ")}`
+                              : "Occurrence data not in PBDB"}
                         </span>
+                        {r.sp.pb?.an ? (
+                          <span className="fossil-id__card-meta">
+                            PBDB records under {r.sp.pb.an}
+                          </span>
+                        ) : null}
                         <span className="fossil-id__card-common">
                           {r.commonness}
                           {r.sp.pb && r.sp.pb.noc > 0
@@ -633,6 +813,11 @@ export default function FossilIdHub() {
                             ))}
                           </span>
                         ) : null}
+                        {r.unknown.length > 0 ? (
+                          <span className="fossil-id__unknown">
+                            {r.unknown.join(", ")}: not recorded for this genus
+                          </span>
+                        ) : null}
                       </span>
                     </a>
                   );
@@ -649,6 +834,64 @@ export default function FossilIdHub() {
                   </button>
                 </div>
               ) : null}
+
+              {pbdbResults && pbdbResults.length > 0 ? (
+                <>
+                  <h3 className="fossil-id__section-title">
+                    Also in PBDB — not in our archive yet
+                  </h3>
+                  <p className="fossil-id__hint">
+                    These genera match your group and place in the
+                    Paleobiology Database, but we don&apos;t have photos of
+                    them yet. They are <strong>possible matches — you will
+                    need more detail (or a photo) to confirm</strong>. No
+                    description is shown because PBDB does not publish one
+                    for these taxa.
+                  </p>
+                  {pbdbNote ? (
+                    <p className="fossil-id__note" role="status">{pbdbNote}</p>
+                  ) : null}
+                  <div className="fossil-id__pbdb-list">
+                    {pbdbResults.map((m) => {
+                      const g = m.g;
+                      const topCountries = Object.entries(g.co)
+                        .sort((a, b) => b[1] - a[1])
+                        .slice(0, 3)
+                        .map(([cc]) => keyData.countryNames[cc] ?? cc);
+                      return (
+                        <div key={g.t} className="fossil-id__pbdb-card">
+                          <span className="fossil-id__pbdb-name">
+                            <em>{g.n}</em>
+                            {g.a ? (
+                              <span className="fossil-id__pbdb-author"> {g.a}</span>
+                            ) : null}
+                          </span>
+                          <span className="fossil-id__pbdb-meta">
+                            Genus · {ageLabelForGenus(g)}
+                          </span>
+                          {g.p ? (
+                            <span className="fossil-id__pbdb-meta">
+                              Parent taxon: {g.p}
+                            </span>
+                          ) : null}
+                          <span className="fossil-id__pbdb-meta">
+                            {topCountries.length > 0
+                              ? `Recorded in: ${topCountries.join(", ")}`
+                              : "No country-coded occurrences in PBDB"}
+                          </span>
+                          <span className="fossil-id__pbdb-common">
+                            {g.noc} PBDB records · No photo yet — not in our archive
+                          </span>
+                          <span className="fossil-id__pbdb-tag">
+                            Possible match — needs more detail · PBDB {g.t}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </>
+              ) : null}
+
               <div className="fossil-id__foot">
                 <p>
                   Still not sure?{" "}
@@ -658,7 +901,7 @@ export default function FossilIdHub() {
                   — include where you found it and a coin for scale.
                 </p>
                 <p>
-                  Occurrence data:{" "}
+                  Occurrence and taxon data:{" "}
                   <a
                     href="https://paleobiodb.org"
                     target="_blank"
@@ -666,8 +909,9 @@ export default function FossilIdHub() {
                   >
                     Paleobiology Database (PBDB)
                   </a>
-                  , CC-BY 4.0. Photos and species data: Deep Time Studio fossil
-                  archive.
+                  , CC-BY 4.0. Taxon names, age ranges, occurrence counts and
+                  distributions in both sections come from PBDB. Photos and
+                  species data: Deep Time Studio fossil archive.
                 </p>
                 <p>
                   <button
