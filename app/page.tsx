@@ -5,9 +5,9 @@ import FossilIdHub from "./components/FossilIdHub";
 import { SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = {
-  title: "Deep Time Studio | What Fossil Is This? Identify Ammonites, Trilobites & Brachiopods",
+  title: "Free Fossil Identification | Largest Visual Fossil Database",
   description:
-    "Found a fossil? Answer three quick questions and compare it with 2,806 species with real specimen photos — ammonites, trilobites and brachiopods, with age and where each one has been found. Free, no sign-up, no photo upload.",
+    "Identify your fossil free and compare it with 2,806 species with real photos in the largest visual fossil database on the web. No sign-up, no limit.",
   keywords: [
     "what fossil is this",
     "fossil identification",
@@ -85,6 +85,33 @@ export default function HomePage() {
       />
       <SiteShell>
         <ArchiveBanner />
+        <section
+          aria-label="What fossil is this?"
+          style={{ maxWidth: 1060, margin: "0 auto", padding: "16px 0 4px" }}
+        >
+          <p
+            style={{
+              margin: "0 0 8px",
+              maxWidth: 640,
+              fontSize: "1.02rem",
+              lineHeight: 1.65,
+              color: "var(--text-secondary)",
+            }}
+          >
+            What fossil is this? Answer three quick questions and compare your
+            find with 2,806 species with real specimen photos — ammonites,
+            trilobites and brachiopods. Free online fossil identification, no
+            sign-up, no photo upload, no limit.
+          </p>
+          <p style={{ margin: 0 }}>
+            <a
+              href="/identify"
+              style={{ color: "#4ecdc4", fontWeight: 700 }}
+            >
+              Identify your fossil &rarr;
+            </a>
+          </p>
+        </section>
         <FossilIdHub />
       </SiteShell>
     </>

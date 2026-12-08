@@ -37,7 +37,7 @@ const orgSchema = {
       name: SITE_NAME,
       url: SITE_URL,
       description:
-        "A visual archive of 900+ trilobite species with fossil photographs, geological ages and scientific classification.",
+        "A visual archive of 913 trilobite species with fossil photographs, geological ages and scientific classification.",
       potentialAction: {
         "@type": "SearchAction",
         target: {
