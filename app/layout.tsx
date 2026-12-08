@@ -6,24 +6,24 @@ import AdsterraAds from "./components/AdsterraAds";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
+  title: "Deep Time Studio | Free Fossil Identification",
   description:
-    "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+    "Identify your fossil free with the largest visual fossil database on the web — 2,806 species with real specimen photos. No sign-up, no photo upload, no limit.",
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     locale: "en_US",
-    title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
+    title: "Deep Time Studio | Free Fossil Identification",
     description:
-      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+      "Identify your fossil free with the largest visual fossil database on the web — 2,806 species with real specimen photos. No sign-up, no photo upload, no limit.",
     url: SITE_URL,
     images: [{ url: `${SITE_URL}/trilobite-shop-cover.webp`, width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
+    title: "Deep Time Studio | Free Fossil Identification",
     description:
-      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+      "Identify your fossil free with the largest visual fossil database on the web — 2,806 species with real specimen photos. No sign-up, no photo upload, no limit.",
     images: [`${SITE_URL}/trilobite-shop-cover.webp`],
   },
 };
