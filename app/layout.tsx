@@ -37,7 +37,7 @@ const orgSchema = {
       name: SITE_NAME,
       url: SITE_URL,
       description:
-        "A visual archive of 913 trilobite species with fossil photographs, geological ages and scientific classification.",
+        "The largest visual fossil database on the web — 2,806 species with real specimen photos: ammonites, trilobites and brachiopods.",
       potentialAction: {
         "@type": "SearchAction",
         target: {
