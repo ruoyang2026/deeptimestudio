@@ -6,13 +6,14 @@
  * brachiopods). Update the numbers here, in FossilIdHub and in page.tsx
  * metadata whenever a new volume lands (see docs/id-classification.md).
  *
- * Layout: eyebrow + headline, then three equal category boxes (one or two
+ * Layout: eyebrow + headline, then three equal category boxes (one to four
  * representative photos each, no species-name captions), then a red
  * do-not-copy notice. The identification hub follows directly below.
  * Photos are real fossil specimens, no AIGC: Stephanoceras humphriesianum
- * (Jurassic ammonite, Wikimedia Commons open access); Palaeolenus douvillei
- * and Yunnanocephalus yunnanensis (Cambrian trilobites, shown side by side
- * with object-fit contain so both specimens stay complete and uncropped);
+ * (Jurassic ammonite, Wikimedia Commons open access); Palaeolenus douvillei,
+ * Yunnanocephalus yunnanensis, Elrathia kingii and Olenellus thompsoni
+ * (Cambrian trilobites, shown side by side with object-fit contain so every
+ * specimen stays complete and uncropped);
  * Atrypa reticularis and Atrypa desquamata (brachiopods, shown side by side)
  * from the Deep Time Studio archive. Headline is an h2: the ID hub below
  * keeps the page's single h1. Style matches the dark-navy homepage look
@@ -58,6 +59,16 @@ const BOXES: BannerBox[] = [
       {
         src: "/trilobites/yunnanocephalus-yunnanensis/06.webp",
         alt: "Yunnanocephalus yunnanensis, a Cambrian trilobite",
+        fit: "contain",
+      },
+      {
+        src: "/trilobites/elrathia-kingii/01.webp",
+        alt: "Elrathia kingii, a Cambrian trilobite",
+        fit: "contain",
+      },
+      {
+        src: "/trilobites/olenellus-thompsoni/01.webp",
+        alt: "Olenellus thompsoni, a Cambrian trilobite",
         fit: "contain",
       },
     ],
