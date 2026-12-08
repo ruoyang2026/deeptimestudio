@@ -76,27 +76,6 @@ const jsonLd = {
   ],
 };
 
-const ARCHIVE_CARDS = [
-  {
-    href: "/archive/ammonites",
-    count: "1,094 species",
-    title: "Ammonites",
-    desc: "Coiled and straight shells, Devonian to Cretaceous.",
-  },
-  {
-    href: "/archive/trilobites",
-    count: "913 species",
-    title: "Trilobites",
-    desc: "Segmented bodies, Cambrian to Permian.",
-  },
-  {
-    href: "/archive/brachiopods",
-    count: "599 species",
-    title: "Brachiopods",
-    desc: "Two-valved fan-shaped shells — growing to 799 soon.",
-  },
-];
-
 export default function HomePage() {
   return (
     <>
@@ -107,15 +86,6 @@ export default function HomePage() {
       <SiteShell>
         <ArchiveBanner />
         <FossilIdHub />
-        <section className="archive-cards" aria-label="Browse the fossil archive">
-          {ARCHIVE_CARDS.map((c) => (
-            <a key={c.href} className="archive-card" href={c.href}>
-              <span className="archive-card__count">{c.count}</span>
-              <span className="archive-card__title">{c.title}</span>
-              <span className="archive-card__desc">{c.desc}</span>
-            </a>
-          ))}
-        </section>
       </SiteShell>
     </>
   );
