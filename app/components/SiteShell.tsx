@@ -79,7 +79,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <p className="site-desc__badge">Deep Time Studio · Paleo Visual Archive</p>
             <h2 className="site-desc__title">The Largest Visual Fossil Database</h2>
             <p className="site-desc__sub">
-              2,606 ammonite, trilobite and brachiopod species with real specimen photos, ages and find locations — free to browse, and identify your own find.
+              2,806 ammonite, trilobite and brachiopod species with real specimen photos, ages and find locations — free to browse, and identify your own find.
             </p>
             <p className="site-legal">
               <Link href="/privacy" className={pathname === "/privacy" ? " is-active" : ""}>
