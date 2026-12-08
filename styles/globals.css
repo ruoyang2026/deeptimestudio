@@ -3647,3 +3647,158 @@ a.tri-pagination__btn:hover {
 .shop-steps li strong { color: var(--text-primary); }
 .shop-trust { margin: 0; font-size: 0.85rem; color: var(--text-tertiary); text-align: center; }
 @media (max-width: 720px) { .shop-grid { grid-template-columns: 1fr; } }
+
+/* ===== Fossil ID hub (homepage, 2026-12-08) =====
+ * Interactive "What fossil is this?" wizard: location -> shape ->
+ * 1-3 group questions -> shortlist of similar species. Pure client-side
+ * filtering over static JSON in public/id/; no backend. */
+.fossil-id { max-width: 1060px; margin: 0 auto; padding: 8px 0 32px; }
+.fossil-id__head { margin: 12px 0 20px; }
+.fossil-id__eyebrow { margin: 0 0 8px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-secondary); }
+.fossil-id__title { margin: 0 0 10px; font-size: 2.4rem; line-height: 1.15; color: var(--text-primary); }
+.fossil-id__sub { margin: 0; max-width: 640px; font-size: 1.02rem; line-height: 1.65; color: var(--text-secondary); }
+.fossil-id__sub strong { color: var(--text-primary); }
+.fossil-id__steps { display: flex; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.fossil-id__steps li { flex: 1; padding: 8px 10px; border-radius: 999px; border: 1px solid var(--border-default); background: var(--bg-surface); font-size: 0.8rem; color: var(--text-tertiary); text-align: center; white-space: nowrap; }
+.fossil-id__steps li.is-active { color: var(--accent-secondary); background: rgba(78, 205, 196, 0.12); border-color: rgba(78, 205, 196, 0.3); font-weight: 600; }
+.fossil-id__panel { border-radius: 16px; border: 1px solid var(--border-default); background: var(--bg-surface); padding: 24px; }
+.fossil-id__q { margin: 0 0 8px; font-size: 1.35rem; line-height: 1.3; color: var(--text-primary); }
+.fossil-id__q-text { margin: 0 0 16px; font-size: 1.05rem; line-height: 1.5; color: var(--text-primary); }
+.fossil-id__hint { margin: 0 0 16px; max-width: 640px; font-size: 0.92rem; line-height: 1.6; color: var(--text-secondary); }
+.fossil-id__hint strong { color: var(--text-primary); }
+.fossil-id__note { margin: 0 0 16px; padding: 12px 16px; border-radius: 12px; background: rgba(78, 205, 196, 0.08); border: 1px solid rgba(78, 205, 196, 0.25); font-size: 0.92rem; line-height: 1.6; color: var(--text-secondary); }
+.fossil-id__error, .fossil-id__loading { margin: 16px 0; font-size: 0.95rem; color: var(--text-secondary); }
+.fossil-id__fields { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 20px; }
+.fossil-id__field { display: flex; flex-direction: column; gap: 6px; min-width: 240px; flex: 1 1 240px; }
+.fossil-id__field span { font-size: 0.82rem; font-weight: 600; color: var(--text-secondary); }
+.fossil-id__field select { padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border-default); background: var(--bg-elevated); color: var(--text-primary); font-size: 0.95rem; font-family: inherit; outline: none; }
+.fossil-id__field select:focus { border-color: rgba(78, 205, 196, 0.5); box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.12); }
+.fossil-id__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.fossil-id__btn { display: inline-block; padding: 11px 22px; border-radius: 999px; border: 1px solid var(--border-default); background: var(--bg-elevated); color: var(--text-primary); font-size: 0.92rem; font-weight: 600; font-family: inherit; cursor: pointer; text-decoration: none; transition: opacity 0.15s ease, border-color 0.2s ease, transform 0.2s ease; }
+.fossil-id__btn:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+.fossil-id__btn--primary { border: none; background: linear-gradient(135deg, var(--accent-primary), #c73e58); color: #ffffff; box-shadow: 0 4px 16px rgba(232, 93, 117, 0.25); }
+.fossil-id__btn--primary:hover { opacity: 0.92; }
+.fossil-id__shapes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.fossil-id__shape { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 18px 16px; border-radius: 14px; border: 1px solid var(--border-default); background: var(--bg-elevated); color: var(--text-primary); font-family: inherit; text-align: left; cursor: pointer; transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease; }
+.fossil-id__shape:hover { border-color: rgba(78, 205, 196, 0.45); background: rgba(78, 205, 196, 0.07); transform: translateY(-2px); }
+.fossil-id__shape:disabled { opacity: 0.6; cursor: wait; }
+.fossil-id__shape-icon { font-size: 1.9rem; line-height: 1; }
+.fossil-id__shape-label { font-size: 0.98rem; font-weight: 700; }
+.fossil-id__shape-hint { font-size: 0.82rem; line-height: 1.5; color: var(--text-secondary); }
+.fossil-id__options { display: flex; flex-direction: column; gap: 10px; max-width: 560px; }
+.fossil-id__option { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 13px 18px; border-radius: 12px; border: 1px solid var(--border-default); background: var(--bg-elevated); color: var(--text-primary); font-family: inherit; text-align: left; cursor: pointer; transition: border-color 0.2s ease, background 0.2s ease; }
+.fossil-id__option:hover { border-color: rgba(78, 205, 196, 0.45); background: rgba(78, 205, 196, 0.07); }
+.fossil-id__option-label { font-size: 0.98rem; font-weight: 600; }
+.fossil-id__option-hint { font-size: 0.83rem; color: var(--text-secondary); }
+.fossil-id__results { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.fossil-id__card { display: block; border-radius: 14px; overflow: hidden; background: var(--bg-elevated); border: 1px solid var(--border-default); color: inherit; text-decoration: none; transition: transform 0.2s ease, border-color 0.2s ease; }
+.fossil-id__card:hover { transform: translateY(-3px); border-color: rgba(78, 205, 196, 0.35); }
+.fossil-id__card-img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--bg-base); }
+.fossil-id__card-body { display: flex; flex-direction: column; gap: 5px; padding: 14px 16px 16px; }
+.fossil-id__card-name { font-size: 1rem; line-height: 1.35; color: var(--text-primary); }
+.fossil-id__card-meta { font-size: 0.83rem; line-height: 1.5; color: var(--text-secondary); }
+.fossil-id__card-common { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; color: var(--accent-secondary); }
+.fossil-id__reasons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.fossil-id__reason { padding: 3px 9px; border-radius: 999px; background: rgba(78, 205, 196, 0.12); font-size: 0.76rem; color: var(--accent-secondary); }
+.fossil-id__foot { margin-top: 20px; font-size: 0.88rem; line-height: 1.65; color: var(--text-secondary); }
+.fossil-id__foot a { color: var(--accent-secondary); }
+@media (max-width: 900px) {
+  .fossil-id__shapes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fossil-id__results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .fossil-id__title { font-size: 1.9rem; }
+  .fossil-id__panel { padding: 18px; }
+  .fossil-id__steps li { font-size: 0.72rem; padding: 7px 6px; }
+  .fossil-id__results { grid-template-columns: 1fr; }
+  .fossil-id__shapes { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== Archive cards (homepage, 2026-12-08) ===== */
+.archive-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 1060px;
+  margin: 8px auto 32px;
+  padding: 0;
+}
+.archive-card {
+  display: block;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.archive-card:hover {
+  border-color: rgba(78, 205, 196, 0.4);
+}
+.archive-card__count {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  margin-bottom: 8px;
+}
+.archive-card__title {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.archive-card__desc {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+@media (max-width: 720px) {
+  .archive-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Fossil ID hub: print (ID chart, 2026-12-08) =====
+ * "Print my ID chart" prints only the match shortlist: one A4 page of
+ * photos + names + ages + localities. Navigation, banner, hub chrome and
+ * buttons are hidden; dark backgrounds are forced light so it prints clean. */
+@media print {
+  .sidebar-left,
+  .archive-banner,
+  .archive-cards,
+  .fossil-id__head,
+  .fossil-id__steps,
+  .fossil-id__actions,
+  .fossil-id__foot {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+  .fossil-id__panel {
+    background: #fff !important;
+    border: 1px solid #999 !important;
+    padding: 12px !important;
+  }
+  .fossil-id__q,
+  .fossil-id__hint,
+  .fossil-id__note {
+    color: #111 !important;
+  }
+  .fossil-id__card {
+    break-inside: avoid;
+    border: 1px solid #999 !important;
+    background: #fff !important;
+  }
+  .fossil-id__card-name,
+  .fossil-id__card-meta,
+  .fossil-id__card-common,
+  .fossil-id__reason {
+    color: #111 !important;
+  }
+}

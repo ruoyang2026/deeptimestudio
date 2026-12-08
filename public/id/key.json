@@ -1,0 +1,1250 @@
+{
+ "countryNames": {
+  "AE": "United Arab Emirates",
+  "AF": "Afghanistan",
+  "AM": "Armenia",
+  "AO": "Angola",
+  "AR": "Argentina",
+  "AT": "Austria",
+  "AU": "Australia",
+  "AZ": "Azerbaijan",
+  "BD": "Bangladesh",
+  "BE": "Belgium",
+  "BF": "Burkina Faso",
+  "BG": "Bulgaria",
+  "BI": "Burundi",
+  "BJ": "Benin",
+  "BO": "Bolivia",
+  "BR": "Brazil",
+  "BW": "Botswana",
+  "BY": "Belarus",
+  "CA": "Canada",
+  "CD": "DR Congo",
+  "CF": "Central African Republic",
+  "CG": "Congo",
+  "CH": "Switzerland",
+  "CI": "Côte d'Ivoire",
+  "CL": "Chile",
+  "CM": "Cameroon",
+  "CN": "China",
+  "CO": "Colombia",
+  "CU": "Cuba",
+  "CV": "Cape Verde",
+  "CZ": "Czech Republic",
+  "DE": "Germany",
+  "DJ": "Djibouti",
+  "DK": "Denmark",
+  "DZ": "Algeria",
+  "EC": "Ecuador",
+  "EE": "Estonia",
+  "EG": "Egypt",
+  "ER": "Eritrea",
+  "ES": "Spain",
+  "ET": "Ethiopia",
+  "FI": "Finland",
+  "FR": "France",
+  "GA": "Gabon",
+  "GB": "United Kingdom",
+  "GE": "Georgia",
+  "GH": "Ghana",
+  "GL": "Greenland",
+  "GN": "Guinea",
+  "GR": "Greece",
+  "GW": "Guinea-Bissau",
+  "HK": "Hong Kong",
+  "HR": "Croatia",
+  "HU": "Hungary",
+  "ID": "Indonesia",
+  "IE": "Ireland",
+  "IL": "Israel",
+  "IN": "India",
+  "IQ": "Iraq",
+  "IR": "Iran",
+  "IS": "Iceland",
+  "IT": "Italy",
+  "JM": "Jamaica",
+  "JO": "Jordan",
+  "JP": "Japan",
+  "KE": "Kenya",
+  "KG": "Kyrgyzstan",
+  "KH": "Cambodia",
+  "KM": "Comoros",
+  "KR": "South Korea",
+  "KW": "Kuwait",
+  "KZ": "Kazakhstan",
+  "LA": "Laos",
+  "LB": "Lebanon",
+  "LK": "Sri Lanka",
+  "LR": "Liberia",
+  "LS": "Lesotho",
+  "LT": "Lithuania",
+  "LV": "Latvia",
+  "LY": "Libya",
+  "MA": "Morocco",
+  "MD": "Moldova",
+  "MG": "Madagascar",
+  "ML": "Mali",
+  "MM": "Myanmar",
+  "MN": "Mongolia",
+  "MR": "Mauritania",
+  "MU": "Mauritius",
+  "MW": "Malawi",
+  "MX": "Mexico",
+  "MY": "Malaysia",
+  "MZ": "Mozambique",
+  "NA": "Namibia",
+  "NE": "Niger",
+  "NG": "Nigeria",
+  "NL": "Netherlands",
+  "NO": "Norway",
+  "NP": "Nepal",
+  "NZ": "New Zealand",
+  "OM": "Oman",
+  "PE": "Peru",
+  "PH": "Philippines",
+  "PK": "Pakistan",
+  "PL": "Poland",
+  "PT": "Portugal",
+  "PY": "Paraguay",
+  "QA": "Qatar",
+  "RE": "Réunion",
+  "RO": "Romania",
+  "RS": "Serbia",
+  "RU": "Russia",
+  "RW": "Rwanda",
+  "SA": "Saudi Arabia",
+  "SC": "Seychelles",
+  "SD": "Sudan",
+  "SE": "Sweden",
+  "SI": "Slovenia",
+  "SK": "Slovakia",
+  "SL": "Sierra Leone",
+  "SN": "Senegal",
+  "SO": "Somalia",
+  "SS": "South Sudan",
+  "ST": "São Tomé and Príncipe",
+  "SY": "Syria",
+  "SZ": "Eswatini",
+  "TD": "Chad",
+  "TG": "Togo",
+  "TH": "Thailand",
+  "TJ": "Tajikistan",
+  "TM": "Turkmenistan",
+  "TN": "Tunisia",
+  "TR": "Turkey",
+  "TW": "Taiwan",
+  "TZ": "Tanzania",
+  "UA": "Ukraine",
+  "UG": "Uganda",
+  "UK": "United Kingdom",
+  "US": "United States",
+  "UY": "Uruguay",
+  "UZ": "Uzbekistan",
+  "VE": "Venezuela",
+  "VN": "Vietnam",
+  "YE": "Yemen",
+  "YT": "Mayotte",
+  "ZA": "South Africa",
+  "ZM": "Zambia",
+  "ZW": "Zimbabwe"
+ },
+ "groups": {
+  "ammonites": {
+   "archive": "/archive/ammonites",
+   "detailBase": "/ammonites",
+   "label": "Ammonites",
+   "plural": "ammonites"
+  },
+  "brachiopods": {
+   "archive": "/archive/brachiopods",
+   "detailBase": "/brachiopods",
+   "label": "Brachiopods",
+   "plural": "brachiopods"
+  },
+  "trilobites": {
+   "archive": "/archive/trilobites",
+   "detailBase": "/species",
+   "label": "Trilobites",
+   "plural": "trilobites"
+  }
+ },
+ "note": "Hand-designed decision tree for the Deep Time Studio fossil-ID hub. Traits are genus-level, curated by hand — species in genera not listed here have unknown traits and are never excluded by a morphology answer (they simply get no trait bonus). Every question has a 'Not sure' option that skips trait scoring. Never auto-extract traits from the technical species descriptions.",
+ "questions": {
+  "ammonites": [
+   {
+    "id": "ribs",
+    "options": [
+     {
+      "hint": "Clear ridges you can feel with a finger",
+      "id": "strong",
+      "label": "Strong ribs",
+      "trait": {
+       "ribs": "strong"
+      }
+     },
+     {
+      "hint": "Almost smooth, or only faint lines",
+      "id": "smooth",
+      "label": "Faint or smooth",
+      "trait": {
+       "ribs": "smooth"
+      }
+     },
+     {
+      "hint": "Bumps, spines or knob-like ornaments",
+      "id": "knobs",
+      "label": "Spines or knobs",
+      "trait": {
+       "ribs": "knobs"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Does the shell have ribs?"
+   },
+   {
+    "id": "keel",
+    "options": [
+     {
+      "hint": "",
+      "id": "yes",
+      "label": "Yes, a clear ridge",
+      "trait": {
+       "keel": "yes"
+      }
+     },
+     {
+      "hint": "",
+      "id": "no",
+      "label": "No, the edge is rounded",
+      "trait": {
+       "keel": "no"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Is there a keel — a ridge running along the outer edge?"
+   },
+   {
+    "id": "whorl-shape",
+    "options": [
+     {
+      "hint": "Thick, almost ball-shaped whorls",
+      "id": "round",
+      "label": "Fat and round",
+      "trait": {
+       "whorlShape": "round"
+      }
+     },
+     {
+      "hint": "Thin, like a coin",
+      "id": "flat",
+      "label": "Flat and disc-like",
+      "trait": {
+       "whorlShape": "flat"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Is the shell fat and round, or flat and disc-like?"
+   }
+  ],
+  "brachiopods": [
+   {
+    "id": "outline",
+    "options": [
+     {
+      "hint": "About as wide as it is long",
+      "id": "round",
+      "label": "Round",
+      "trait": {
+       "outline": "round"
+      }
+     },
+     {
+      "hint": "Wing-like, stretched sideways",
+      "id": "wide",
+      "label": "Wider than long",
+      "trait": {
+       "outline": "wide"
+      }
+     },
+     {
+      "hint": "Stretched from hinge to front",
+      "id": "long",
+      "label": "Longer than wide",
+      "trait": {
+       "outline": "long"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "What is the shell outline?"
+   },
+   {
+    "id": "ornament",
+    "options": [
+     {
+      "hint": "No ribs, maybe fine growth lines only",
+      "id": "smooth",
+      "label": "Smooth",
+      "trait": {
+       "ornament": "smooth"
+      }
+     },
+     {
+      "hint": "Many thin ribs",
+      "id": "fine",
+      "label": "Finely ribbed",
+      "trait": {
+       "ornament": "fine"
+      }
+     },
+     {
+      "hint": "Few bold ribs",
+      "id": "strong",
+      "label": "Strongly ribbed",
+      "trait": {
+       "ornament": "strong"
+      }
+     },
+     {
+      "hint": "Spines sticking out of the shell",
+      "id": "spiny",
+      "label": "Spiny",
+      "trait": {
+       "ornament": "spiny"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Is the shell smooth or ribbed?"
+   },
+   {
+    "id": "fold",
+    "options": [
+     {
+      "hint": "A ridge down the middle of one valve",
+      "id": "fold",
+      "label": "Yes — a raised fold",
+      "trait": {
+       "fold": "fold"
+      }
+     },
+     {
+      "hint": "A dip down the middle of one valve",
+      "id": "sulcus",
+      "label": "Yes — a groove",
+      "trait": {
+       "fold": "sulcus"
+      }
+     },
+     {
+      "hint": "The middle is plain",
+      "id": "none",
+      "label": "Neither",
+      "trait": {
+       "fold": "none"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Is there a fold or a groove running down the middle?"
+   }
+  ],
+  "trilobites": [
+   {
+    "id": "eyes",
+    "options": [
+     {
+      "hint": "Big bulging eyes, easy to spot",
+      "id": "large",
+      "label": "Large and obvious",
+      "trait": {
+       "eyes": "large"
+      }
+     },
+     {
+      "hint": "Small crescent-shaped eyes",
+      "id": "small",
+      "label": "Small",
+      "trait": {
+       "eyes": "small"
+      }
+     },
+     {
+      "hint": "No eyes at all",
+      "id": "none",
+      "label": "None visible",
+      "trait": {
+       "eyes": "none"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "How big are the eyes?"
+   },
+   {
+    "id": "cephalon",
+    "options": [
+     {
+      "hint": "Smooth curved outline",
+      "id": "rounded",
+      "label": "Rounded",
+      "trait": {
+       "cephalon": "rounded"
+      }
+     },
+     {
+      "hint": "Corners drawn out into points or spines",
+      "id": "spiny",
+      "label": "Pointed or spiny",
+      "trait": {
+       "cephalon": "spiny"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Is the head shield rounded, or does it have spines or corners sticking out?"
+   },
+   {
+    "id": "pygidium",
+    "options": [
+     {
+      "hint": "",
+      "id": "large",
+      "label": "Large — about as big as the head",
+      "trait": {
+       "pygidium": "large"
+      }
+     },
+     {
+      "hint": "",
+      "id": "small",
+      "label": "Small — much smaller than the head",
+      "trait": {
+       "pygidium": "small"
+      }
+     },
+     {
+      "hint": "",
+      "id": "unsure",
+      "label": "Not sure",
+      "trait": null
+     }
+    ],
+    "text": "Is the tail shield large or small compared with the head?"
+   }
+  ]
+ },
+ "shapes": [
+  {
+   "group": "ammonites",
+   "hint": "Spirals like a snail shell, with chambers inside",
+   "icon": "🌀",
+   "id": "coiled",
+   "label": "Coiled shell",
+   "trait": {
+    "whorl": "coiled"
+   }
+  },
+  {
+   "group": "ammonites",
+   "hint": "A straight or gently curved tapering tube",
+   "icon": "📏",
+   "id": "straight",
+   "label": "Straight shell",
+   "trait": {
+    "whorl": "straight"
+   }
+  },
+  {
+   "group": "brachiopods",
+   "hint": "Two shells hinged together, often fan-shaped",
+   "icon": "🐚",
+   "id": "two-valved",
+   "label": "Two-valved shell",
+   "trait": null
+  },
+  {
+   "group": "trilobites",
+   "hint": "Head, jointed middle and tail — like an ancient bug",
+   "icon": "🪲",
+   "id": "segmented",
+   "label": "Segmented body",
+   "trait": null
+  },
+  {
+   "group": null,
+   "hint": "Small star- or disc-shaped pieces — the stem segments of a crinoid (sea lily)",
+   "icon": "⭐",
+   "id": "stem",
+   "label": "Star-shaped stem pieces",
+   "trait": null
+  },
+  {
+   "group": null,
+   "hint": "A different shape, or you are not sure what you are looking at",
+   "icon": "❓",
+   "id": "other",
+   "label": "Something else / not sure",
+   "trait": null
+  }
+ ],
+ "traits": {
+  "ammonites": {
+   "Acanthoceras": {
+    "keel": "no",
+    "ribs": "knobs",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Agoniatites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Anetoceras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Arcestes": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Baculites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "straight",
+    "whorlShape": "round"
+   },
+   "Berriasella": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Blanfordiceras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Cardioceras": {
+    "keel": "yes",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Ceratites": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Dactylioceras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Dipoloceras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Dombarites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Douvilleiceras": {
+    "keel": "no",
+    "ribs": "knobs",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Eocanites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Flemingites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Gattendorfia": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Goniatites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Gymnites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Hildoceras": {
+    "keel": "yes",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Himalayites": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Hoploscaphites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Juvavites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Leiophyllites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Lytoceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Mammites": {
+    "keel": "no",
+    "ribs": "knobs",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Manticoceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Meekoceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Metalegoceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Mortoniceras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Ophiceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Pachydiscus": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Paraceltites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Perisphinctes": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Phylloceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Placenticeras": {
+    "keel": "yes",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Platygoniatites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Protrachyceras": {
+    "keel": "no",
+    "ribs": "knobs",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Pseudotirolites": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Reticuloceras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Scaphites": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Schloenbachia": {
+    "keel": "yes",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "flat"
+   },
+   "Sciponoceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "straight",
+    "whorlShape": "round"
+   },
+   "Spiticeras": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Syngastrioceras": {
+    "keel": "no",
+    "ribs": "smooth",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Tirolites": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Trachyceras": {
+    "keel": "no",
+    "ribs": "knobs",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   },
+   "Virgatosphinctes": {
+    "keel": "no",
+    "ribs": "strong",
+    "whorl": "coiled",
+    "whorlShape": "round"
+   }
+  },
+  "brachiopods": {
+   "Acrospirifer": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Athyris": {
+    "fold": "sulcus",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Athyrisina": {
+    "fold": "sulcus",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Athyrisinopsis": {
+    "fold": "sulcus",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Atrypa": {
+    "fold": "sulcus",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Chonetes": {
+    "fold": "none",
+    "ornament": "fine",
+    "outline": "wide"
+   },
+   "Choristites": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Cleiothyridina": {
+    "fold": "fold",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Composita": {
+    "fold": "fold",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Crurithyris": {
+    "fold": "sulcus",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Cyrtiopsis": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Cyrtospirifer": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Desquamatia": {
+    "fold": "fold",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Dictyoclostus": {
+    "fold": "none",
+    "ornament": "spiny",
+    "outline": "long"
+   },
+   "Dielasma": {
+    "fold": "fold",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Gigantoproductus": {
+    "fold": "none",
+    "ornament": "spiny",
+    "outline": "round"
+   },
+   "Gypidula": {
+    "fold": "fold",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Indospirifer": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Leiorhynchus": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "round"
+   },
+   "Linoproductus": {
+    "fold": "none",
+    "ornament": "spiny",
+    "outline": "long"
+   },
+   "Marginifera": {
+    "fold": "none",
+    "ornament": "spiny",
+    "outline": "long"
+   },
+   "Martinia": {
+    "fold": "fold",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Neospirifer": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Notothyris": {
+    "fold": "fold",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Productus": {
+    "fold": "none",
+    "ornament": "spiny",
+    "outline": "long"
+   },
+   "Protathyris": {
+    "fold": "fold",
+    "ornament": "smooth",
+    "outline": "round"
+   },
+   "Pugnax": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "round"
+   },
+   "Reticulariopsis": {
+    "fold": "fold",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Rhipidomella": {
+    "fold": "sulcus",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Schizophoria": {
+    "fold": "sulcus",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Schuchertella": {
+    "fold": "none",
+    "ornament": "fine",
+    "outline": "wide"
+   },
+   "Spinatrypina": {
+    "fold": "sulcus",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Spirifer": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Squamularia": {
+    "fold": "fold",
+    "ornament": "fine",
+    "outline": "round"
+   },
+   "Stenoscisma": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "round"
+   },
+   "Striatifera": {
+    "fold": "none",
+    "ornament": "fine",
+    "outline": "long"
+   },
+   "Tenticospirifer": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "wide"
+   },
+   "Uncinulus": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "round"
+   },
+   "Uncinunellina": {
+    "fold": "fold",
+    "ornament": "strong",
+    "outline": "round"
+   }
+  },
+  "trilobites": {
+   "Agnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Amphoton": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Arthricocephalus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Asaphus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "large"
+   },
+   "Bergeronites": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Blackwelderia": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Burlingia": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Calymene": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Clavagnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Ctenopyge": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Dalmanites": {
+    "cephalon": "rounded",
+    "eyes": "large",
+    "pygidium": "small"
+   },
+   "Dionide": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Dorypyge": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Elrathia": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Encrinuroides": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Encrinurus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Eoredlichia": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Euloma": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Fuchouia": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Geragnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Hedinaspis": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Hypagnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Illaenus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "large"
+   },
+   "Kootenia": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Latiproetus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Lonchodomas": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Monkaspis": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Neseuretus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Olenellus": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Olenoides": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Olenus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Paradoxides": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Peronopsis": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Phacops": {
+    "cephalon": "rounded",
+    "eyes": "large",
+    "pygidium": "small"
+   },
+   "Proasaphiscus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Proceratopyge": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Pseudagnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Ptychagnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Redlichia": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Remopleurides": {
+    "cephalon": "rounded",
+    "eyes": "large",
+    "pygidium": "small"
+   },
+   "Symphysurus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "large"
+   },
+   "Teinistion": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Tomagnostus": {
+    "cephalon": "rounded",
+    "eyes": "none",
+    "pygidium": "large"
+   },
+   "Trinucleus": {
+    "cephalon": "rounded",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Walliserops": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   },
+   "Wutingaspis": {
+    "cephalon": "spiny",
+    "eyes": "small",
+    "pygidium": "small"
+   }
+  }
+ },
+ "version": 1
+}

@@ -8,6 +8,7 @@ import CommercialEntry from "./CommercialEntry";
 export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isCambrian = pathname === "/";
+  const isIdentify = pathname === "/identify";
   const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods");
   const isTrilobites = pathname.startsWith("/archive/trilobites") || pathname.startsWith("/species");
   const isAmmonites = pathname.startsWith("/archive/ammonites") || pathname.startsWith("/ammonites");
@@ -28,6 +29,9 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
           <nav className="menu-nav" aria-label="Site navigation">
             <Link href="/" className={`menu-item${isCambrian ? " is-active" : ""}`}>
               Discovery
+            </Link>
+            <Link href="/identify" className={`menu-item${isIdentify ? " is-active" : ""}`}>
+              Identify
             </Link>
             <div className="menu-group">
               <Link
@@ -73,10 +77,9 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
           <CommercialEntry />
           <div className="site-desc">
             <p className="site-desc__badge">Deep Time Studio · Paleo Visual Archive</p>
-            <h2 className="site-desc__title">Trilobites of the World</h2>
+            <h2 className="site-desc__title">The Largest Visual Fossil Database</h2>
             <p className="site-desc__sub">
-              Explore 900+ extinct species through rare fossil photography, geological ages,
-              and scientific classification — from Cambrian research to paleo art.
+              2,606 ammonite, trilobite and brachiopod species with real specimen photos, ages and find locations — free to browse, and identify your own find.
             </p>
             <p className="site-legal">
               <Link href="/privacy" className={pathname === "/privacy" ? " is-active" : ""}>
