@@ -78,7 +78,7 @@ const BOXES: BannerBox[] = [
     ],
     count: "999 species",
     title: "Brachiopods",
-    desc: "Two-valved fan-shaped shells, Cambrian to Triassic.",
+    desc: "Two-valved fan-shaped shells.",
   },
 ];
 

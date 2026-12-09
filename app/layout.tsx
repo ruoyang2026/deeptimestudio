@@ -2,28 +2,27 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "../styles/globals.css";
 import { SITE_URL, SITE_NAME } from "../lib/site";
-import AdsterraAds from "./components/AdsterraAds";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
+  title: "Deep Time Studio | Free Fossil Identification",
   description:
-    "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+    "Identify your fossil free with the largest visual fossil database on the web — 3,006 species with real specimen photos. No sign-up, no photo upload, no limit.",
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     locale: "en_US",
-    title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
+    title: "Deep Time Studio | Free Fossil Identification",
     description:
-      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+      "Identify your fossil free with the largest visual fossil database on the web — 3,006 species with real specimen photos. No sign-up, no photo upload, no limit.",
     url: SITE_URL,
     images: [{ url: `${SITE_URL}/trilobite-shop-cover.webp`, width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Deep Time Studio | Interactive 3D Trilobite & Ammonite Fossils",
+    title: "Deep Time Studio | Free Fossil Identification",
     description:
-      "Explore trilobites & ammonites in interactive 3D — 1:1 scale ancient seas, right in your browser. Food webs, fossil guides & build-your-own-world for kids, classrooms & fossil lovers.",
+      "Identify your fossil free with the largest visual fossil database on the web — 3,006 species with real specimen photos. No sign-up, no photo upload, no limit.",
     images: [`${SITE_URL}/trilobite-shop-cover.webp`],
   },
 };
@@ -37,7 +36,7 @@ const orgSchema = {
       name: SITE_NAME,
       url: SITE_URL,
       description:
-        "A visual archive of 900+ trilobite species with fossil photographs, geological ages and scientific classification.",
+        "The largest visual fossil database on the web — 3,006 species with real specimen photos: ammonites, trilobites and brachiopods.",
       potentialAction: {
         "@type": "SearchAction",
         target: {
@@ -77,7 +76,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         {children}
-        <AdsterraAds />
       </body>
     </html>
   );

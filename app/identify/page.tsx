@@ -6,7 +6,7 @@ import { SITE_URL } from "../../lib/site";
 export const metadata: Metadata = {
   title: "What Fossil Is This? Identify Your Fossil | Deep Time Studio",
   description:
-    "Found a fossil? Answer three quick questions and compare it with 3,006 species with real specimen photos — ammonites, trilobites and brachiopods, with age and where each one has been found. Free, no sign-up, no photo upload.",
+    "What fossil is this? Answer three quick questions and compare your find with 3,006 species with real specimen photos. Free, no sign-up, no limit.",
   keywords: [
     "what fossil is this",
     "fossil identification",
@@ -42,6 +42,71 @@ export const metadata: Metadata = {
 export default function IdentifyPage() {
   return (
     <SiteShell>
+      <section
+        aria-label="About this identification guide"
+        style={{ maxWidth: 1060, margin: "0 auto", padding: "16px 0 4px" }}
+      >
+        <p
+          style={{
+            margin: "0 0 12px",
+            maxWidth: 640,
+            fontSize: "1.02rem",
+            lineHeight: 1.65,
+            color: "var(--text-secondary)",
+          }}
+        >
+          Found a fossil and want to know what it is? Answer three quick
+          questions — its shape, a few visible details, and where you found
+          it — and we will narrow it to a few likely matches from 3,006
+          species with real specimen photos: ammonites, trilobites and
+          brachiopods. Free, no sign-up, no photo upload, no limit.
+        </p>
+        <p
+          style={{
+            margin: "0 0 12px",
+            maxWidth: 640,
+            fontSize: "1.02rem",
+            lineHeight: 1.65,
+            color: "var(--text-secondary)",
+          }}
+        >
+          Start with the shape: a coiled shell is usually an ammonite, a
+          segmented body a trilobite, and a two-valved fan-shaped shell a
+          brachiopod. If your find is a tooth or a bone, this guide does not
+          cover it — but the three groups below cover the most common marine
+          invertebrate fossils.
+        </p>
+        <p
+          style={{
+            margin: 0,
+            fontSize: "1.02rem",
+            lineHeight: 1.65,
+            color: "var(--text-secondary)",
+          }}
+        >
+          Browse the archives:{" "}
+          <a
+            href="/archive/ammonites"
+            style={{ color: "#4ecdc4", fontWeight: 700 }}
+          >
+            Ammonites — 1,094 species
+          </a>
+          {" · "}
+          <a
+            href="/archive/trilobites"
+            style={{ color: "#4ecdc4", fontWeight: 700 }}
+          >
+            Trilobites — 913 species
+          </a>
+          {" · "}
+          <a
+            href="/archive/brachiopods"
+            style={{ color: "#4ecdc4", fontWeight: 700 }}
+          >
+            Brachiopods — 999 species
+          </a>
+        </p>
+      </section>
       <FossilIdHub />
     </SiteShell>
   );
