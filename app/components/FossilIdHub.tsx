@@ -10,7 +10,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
  * questions with pictures in words; (3) a shortlist of similar species.
  *
  * Results have TWO sections. Section 1, "In our photo archive", is the
- * 2,806-species archive with photos, age, locality and a link to the live
+ * 3,006-species archive with photos, age, locality and a link to the live
  * species detail page. Section 2, "Also in PBDB — not in our archive yet",
  * is the PBDB-centred backbone: the top PBDB genera for the group that
  * match the place (ranked by occurrence count in that place), with PBDB
@@ -507,7 +507,7 @@ export default function FossilIdHub() {
         <h1 className="fossil-id__title">What fossil is this?</h1>
         <p className="fossil-id__sub">
           Answer three quick questions and compare your find with{" "}
-          <strong>2,806 species</strong> with real fossil photos — ammonites,
+          <strong>3,006 species</strong> with real fossil photos — ammonites,
           trilobites and brachiopods. No sign-up, no photo upload, free.
         </p>
       </div>
@@ -710,7 +710,7 @@ export default function FossilIdHub() {
                   Right now we can identify <strong>ammonites</strong> (coiled
                   or straight shells), <strong>trilobites</strong> (segmented
                   bodies) and <strong>brachiopods</strong> (two-valved
-                  fan-shaped shells) — 2,806 species with photos. If your
+                  fan-shaped shells) — 3,006 species with photos. If your
                   fossil is something else — a coral, a shark tooth, a plant —
                   the best next step is the community:
                 </p>

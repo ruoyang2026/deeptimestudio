@@ -48,6 +48,23 @@ TOC_FIRST_PAGE = 3
 TOC_LAST_PAGE = 9
 BRACHIOPOD_ORDER = "Brachiopoda"
 
+_ORIG_SLUGIFY = base.slugify
+
+
+def slugify(name: str) -> str:
+    """Binomial -> lowercase hyphen slug, keeping hyphenated epithets.
+
+    The shared parser stops at the first hyphen, so e.g. "Linoproductus
+    cora-lineatus" would collapse to "linoproductus-cora" and collide with the
+    distinct species "Linoproductus cora". Keep the full epithet here.
+    """
+    match = re.match(r"^([A-Z][a-z]+)\??\s+([a-z]+(?:-[a-z]+)*\??)", name)
+    if match:
+        return "{}-{}".format(
+            match.group(1).lower(), match.group(2).rstrip("?").lower()
+        )
+    return _ORIG_SLUGIFY(name)
+
 
 def volume_footer_re(volume_label: str) -> re.Pattern:
     return re.compile(
@@ -90,6 +107,7 @@ def main() -> int:
     base.TOC_LAST_PAGE = TOC_LAST_PAGE
     base.FOOTER_RE = volume_footer_re(args.volume_label)
     base.MIN_IMAGE_PIXELS = 4000
+    base.slugify = slugify
 
     project_root = os.path.dirname(SCRIPT_DIR)
     public_dir = os.path.join(project_root, "public")

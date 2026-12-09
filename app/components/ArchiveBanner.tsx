@@ -2,7 +2,7 @@
  * ArchiveBanner — homepage top banner (2026-12-08, visual refresh).
  * Replaces AmmoniteBanner (2026-11-28): the site is no longer ammonites-only.
  * The claim is the species count — it must always equal the live total across
- * the three groups (2,806 now: 1,094 ammonites + 913 trilobites + 799
+ * the three groups (3,006 now: 1,094 ammonites + 913 trilobites + 999
  * brachiopods). Update the numbers here, in FossilIdHub and in page.tsx
  * metadata whenever a new volume lands (see docs/id-classification.md).
  *
@@ -76,7 +76,7 @@ const BOXES: BannerBox[] = [
         fit: "cover",
       },
     ],
-    count: "799 species",
+    count: "999 species",
     title: "Brachiopods",
     desc: "Two-valved fan-shaped shells, Cambrian to Triassic.",
   },
@@ -86,7 +86,7 @@ export default function ArchiveBanner() {
   return (
     <section
       className="archive-banner"
-      aria-label="The largest visual fossil database on the web: 2,806 species"
+      aria-label="The largest visual fossil database on the web: 3,006 species"
       style={{
         background: "#0f172a",
         borderBottom: "1px solid rgba(148, 163, 184, 0.15)",
@@ -115,7 +115,7 @@ export default function ArchiveBanner() {
             letterSpacing: "-0.01em",
           }}
         >
-          The largest visual fossil database on the web &mdash; 2,806 species
+          The largest visual fossil database on the web &mdash; 3,006 species
           with real specimen photos
         </h2>
 
