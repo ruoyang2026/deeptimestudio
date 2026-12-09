@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "../styles/globals.css";
 import { SITE_URL, SITE_NAME } from "../lib/site";
-import AdsterraAds from "./components/AdsterraAds";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -77,7 +76,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         {children}
-        <AdsterraAds />
       </body>
     </html>
   );
