@@ -7,14 +7,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Deep Time Studio | Free Fossil Identification",
   description:
-    "Identify your fossil free with the largest visual fossil database on the web — 3,006 species with real specimen photos. No sign-up, no photo upload, no limit.",
+    "Identify your fossil free with the largest visual fossil database on the web — 3,206 species with real specimen photos. No sign-up, no photo upload, no limit.",
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     locale: "en_US",
     title: "Deep Time Studio | Free Fossil Identification",
     description:
-      "Identify your fossil free with the largest visual fossil database on the web — 3,006 species with real specimen photos. No sign-up, no photo upload, no limit.",
+      "Identify your fossil free with the largest visual fossil database on the web — 3,206 species with real specimen photos. No sign-up, no photo upload, no limit.",
     url: SITE_URL,
     images: [{ url: `${SITE_URL}/trilobite-shop-cover.webp`, width: 1200, height: 630, alt: SITE_NAME }],
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Deep Time Studio | Free Fossil Identification",
     description:
-      "Identify your fossil free with the largest visual fossil database on the web — 3,006 species with real specimen photos. No sign-up, no photo upload, no limit.",
+      "Identify your fossil free with the largest visual fossil database on the web — 3,206 species with real specimen photos. No sign-up, no photo upload, no limit.",
     images: [`${SITE_URL}/trilobite-shop-cover.webp`],
   },
 };
@@ -36,7 +36,7 @@ const orgSchema = {
       name: SITE_NAME,
       url: SITE_URL,
       description:
-        "The largest visual fossil database on the web — 3,006 species with real specimen photos: ammonites, trilobites and brachiopods.",
+        "The largest visual fossil database on the web — 3,206 species with real specimen photos: ammonites, trilobites and brachiopods.",
       potentialAction: {
         "@type": "SearchAction",
         target: {

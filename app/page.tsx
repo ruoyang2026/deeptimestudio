@@ -7,7 +7,7 @@ import { SITE_URL } from "../lib/site";
 export const metadata: Metadata = {
   title: "Free Fossil Identification | Largest Visual Fossil Database",
   description:
-    "Identify your fossil free and compare it with 3,006 species with real photos in the largest visual fossil database on the web. No sign-up, no limit.",
+    "Identify your fossil free and compare it with 3,206 species with real photos in the largest visual fossil database on the web. No sign-up, no limit.",
   keywords: [
     "what fossil is this",
     "fossil identification",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Deep Time Studio | What Fossil Is This?",
     description:
-      "The largest visual fossil database on the web — 3,006 species with real fossil photos. Identify your find in three quick steps: ammonites, trilobites and brachiopods.",
+      "The largest visual fossil database on the web — 3,206 species with real fossil photos. Identify your find in three quick steps: ammonites, trilobites and brachiopods.",
     type: "website",
     images: [
       {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Deep Time Studio | What Fossil Is This?",
     description:
-      "The largest visual fossil database on the web — 3,006 species with real fossil photos. Identify your find in three quick steps.",
+      "The largest visual fossil database on the web — 3,206 species with real fossil photos. Identify your find in three quick steps.",
     images: [`${SITE_URL}/trilobite-shop-cover.webp`],
   },
 };
@@ -55,13 +55,13 @@ const jsonLd = {
       url: SITE_URL,
       name: "Deep Time Studio",
       description:
-        "Free fossil identification and visual archive: 3,006 ammonite, trilobite and brachiopod species with real specimen photos, ages and find locations.",
+        "Free fossil identification and visual archive: 3,206 ammonite, trilobite and brachiopod species with real specimen photos, ages and find locations.",
     },
     {
       "@type": "WebPage",
       name: "Deep Time Studio — What Fossil Is This?",
       description:
-        "Identify a fossil in three quick steps: where it was found, what shape it is, and a few details. Compare it with 3,006 species with real fossil photos.",
+        "Identify a fossil in three quick steps: where it was found, what shape it is, and a few details. Compare it with 3,206 species with real fossil photos.",
       about: [
         { "@type": "Taxon", name: "Ammonoidea" },
         { "@type": "Taxon", name: "Trilobita" },
@@ -99,7 +99,7 @@ export default function HomePage() {
             }}
           >
             What fossil is this? Answer three quick questions and compare your
-            find with 3,006 species with real specimen photos — ammonites,
+            find with 3,206 species with real specimen photos — ammonites,
             trilobites and brachiopods. Free online fossil identification, no
             sign-up, no photo upload, no limit.
           </p>
