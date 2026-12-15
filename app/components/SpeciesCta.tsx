@@ -50,6 +50,94 @@ export function SpeciesAnswer({
   );
 }
 
+const GROUP_GUIDES: Record<Group, { href: string; label: string }[]> = {
+  trilobite: [
+    { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake trilobite: spotting casts and restorations" },
+    { href: "/guides/are-trilobites-rare", label: "Are trilobites rare?" },
+    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
+  ],
+  ammonite: [
+    { href: "/guides/ammonite-vs-nautilus", label: "Ammonite vs nautilus (and vs snail): key differences" },
+    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
+    { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
+  ],
+  brachiopod: [
+    { href: "/guides/brachiopod-vs-clam", label: "Brachiopod vs clam: how to tell them apart" },
+    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
+    { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil?" },
+  ],
+};
+
+const COMMON_GUIDES = [
+  { href: "/guides/is-this-a-fossil-or-a-rock", label: "Is this a fossil or a rock? How to tell" },
+  { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil? Dating a fossil find" },
+];
+
+/** Related guide links, shown inside the species next-step block. */
+export function RelatedGuides({ group }: { group: Group }) {
+  const seen = new Set<string>();
+  const guides = [...GROUP_GUIDES[group], ...COMMON_GUIDES].filter((g) => {
+    if (seen.has(g.href)) return false;
+    seen.add(g.href);
+    return true;
+  });
+  return (
+    <nav className="related-links" aria-label="Related fossil guides">
+      <h3 className="related-links__title">Related guides</h3>
+      <ul className="related-links__list">
+        {guides.map((g) => (
+          <li key={g.href}>
+            <Link href={g.href}>{g.label}</Link>
+          </li>
+        ))}
+        <li>
+          <Link href="/guides">All fossil identification guides</Link>
+        </li>
+      </ul>
+    </nav>
+  );
+}
+
+/** Related species links (same genus first, then same order). */
+export function RelatedSpecies({
+  items,
+  basePath,
+  heading,
+}: {
+  items: { slug: string; name: string }[];
+  basePath: string;
+  heading: string;
+}) {
+  if (!items.length) return null;
+  return (
+    <nav className="related-links" aria-label={heading}>
+      <h3 className="related-links__title">{heading}</h3>
+      <ul className="related-links__list related-links__list--species">
+        {items.map((s) => (
+          <li key={s.slug}>
+            <Link href={`${basePath}/${s.slug}`}>{s.name}</Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+/** Guide + identify links for archive pages. */
+export function ArchiveGuideLinks({ group }: { group: Group }) {
+  return (
+    <section className="archive-guides" aria-label="Fossil identification guides">
+      <h2 className="archive-guides__title">Not sure what you found?</h2>
+      <p className="archive-guides__copy">
+        <Link href="/identify">Identify your fossil free</Link> — answer three
+        quick questions and compare it with 3,206 species with real specimen
+        photos. Or start with a guide:
+      </p>
+      <RelatedGuides group={group} />
+    </section>
+  );
+}
+
 /** Next-step CTA at the end of every species page, linking to /identify. */
 export function SpeciesNextStep({ group }: { group: Group }) {
   return (
@@ -68,6 +156,7 @@ export function SpeciesNextStep({ group }: { group: Group }) {
       >
         Identify your fossil →
       </Link>
+      <RelatedGuides group={group} />
     </section>
   );
 }

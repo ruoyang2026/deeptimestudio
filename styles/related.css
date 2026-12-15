@@ -1,0 +1,15 @@
+/* GSC internal-linking additions (2026-12-15) */
+.related-links { margin-top: 22px; }
+.related-links__title { margin: 0 0 10px; font-size: 1rem; }
+.related-links__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.related-links__list a { color: var(--accent-secondary); text-decoration: none; line-height: 1.5; }
+.related-links__list a:hover { text-decoration: underline; }
+.related-links__list--species { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.related-links__list--species a { font-style: italic; }
+.archive-guides { max-width: 1060px; margin: 36px auto 8px; padding: 0 4px; }
+.archive-guides__title { margin: 0 0 8px; font-size: 1.3rem; }
+.archive-guides__copy { margin: 0; color: var(--text-secondary); line-height: 1.65; max-width: 640px; }
+.archive-guides__copy a { color: var(--accent-secondary); font-weight: 700; }
+.archive-guides .related-links { margin-top: 14px; }
+/* guide photos: equal-height rows so captions align */
+.guide__photo img { height: 220px; object-fit: cover; }
