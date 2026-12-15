@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { COLLECT_NODES, RANKED_NODES, nodeRank } from "../../lib/collectTrilobites";
-import { useOwned } from "./TrilobiteTree";
+import { COLLECT_NODES, RANKED_NODES, type CollectNode } from "../../lib/collectTrilobites";
+import { useOwned, OWNED_KEY } from "./TrilobiteTree";
 
 const STAGE_TITLES: Record<number, string> = {
   1: "Stage 1 — Starter (train your eye)",
@@ -10,17 +10,31 @@ const STAGE_TITLES: Record<number, string> = {
   3: "Stage 3 — Advanced (rarity and the finale)",
 };
 
-export default function CollectChecklist() {
-  const { owned, toggle } = useOwned();
-  const pct = Math.round((owned.length / COLLECT_NODES.length) * 100);
+export default function CollectChecklist({
+  nodes = COLLECT_NODES,
+  ranked = RANKED_NODES,
+  ownedKey = OWNED_KEY,
+  basePath = "/collect/trilobites",
+  completeTitle = "Trilobite Master",
+  stageTitles = STAGE_TITLES,
+}: {
+  nodes?: CollectNode[];
+  ranked?: CollectNode[];
+  ownedKey?: string;
+  basePath?: string;
+  completeTitle?: string;
+  stageTitles?: Record<number, string>;
+} = {}) {
+  const { owned, toggle } = useOwned(ownedKey);
+  const pct = Math.round((owned.length / nodes.length) * 100);
 
   return (
     <section className="collect-checklist" aria-label="Collection checklist">
       <div className="collect-checklist__head">
         <h2>Your collection path checklist</h2>
         <p>
-          {owned.length} of {COLLECT_NODES.length} nodes collected · {pct}%
-          {pct === 100 ? " — full tree. Trilobite Master." : ""}
+          {owned.length} of {nodes.length} nodes collected · {pct}%
+          {pct === 100 ? ` — full tree. ${completeTitle}.` : ""}
         </p>
         <div className="collect-progress" aria-hidden="true">
           <div className="collect-progress__bar" style={{ width: `${pct}%` }} />
@@ -28,9 +42,9 @@ export default function CollectChecklist() {
       </div>
       {[1, 2, 3].map((stage) => (
         <div key={stage}>
-          <h3>{STAGE_TITLES[stage]}</h3>
+          <h3>{stageTitles[stage]}</h3>
           <ul className="collect-checklist__list">
-            {RANKED_NODES.filter((n) => n.stage === stage).map((n) => (
+            {ranked.filter((n) => n.stage === stage).map((n) => (
               <li key={n.slug} className={owned.includes(n.slug) ? "is-owned" : ""}>
                 <label>
                   <input
@@ -38,8 +52,8 @@ export default function CollectChecklist() {
                     checked={owned.includes(n.slug)}
                     onChange={() => toggle(n.slug)}
                   />
-                  <span className="collect-checklist__rank">#{nodeRank(n.slug)}</span>
-                  <Link href={`/collect/trilobites/${n.slug}`}>
+                  <span className="collect-checklist__rank">#{ranked.findIndex((r) => r.slug === n.slug) + 1}</span>
+                  <Link href={`${basePath}/${n.slug}`}>
                     <em>{n.name}</em>
                   </Link>
                   <span className="collect-checklist__order">{n.order}</span>

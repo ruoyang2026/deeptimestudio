@@ -10,17 +10,17 @@ import {
 
 export const OWNED_KEY = "collect-trilobites-owned";
 
-export function useOwned() {
+export function useOwned(key: string = OWNED_KEY) {
   const [owned, setOwned] = useState<string[]>([]);
   useEffect(() => {
     try {
-      setOwned(JSON.parse(localStorage.getItem(OWNED_KEY) || "[]"));
+      setOwned(JSON.parse(localStorage.getItem(key) || "[]"));
     } catch {
       setOwned([]);
     }
     const onStorage = () => {
       try {
-        setOwned(JSON.parse(localStorage.getItem(OWNED_KEY) || "[]"));
+        setOwned(JSON.parse(localStorage.getItem(key) || "[]"));
       } catch {
         /* ignore */
       }
@@ -31,13 +31,13 @@ export function useOwned() {
       window.removeEventListener("storage", onStorage);
       window.removeEventListener("collect-owned-changed", onStorage);
     };
-  }, []);
+  }, [key]);
   const toggle = (slug: string) => {
     setOwned((prev) => {
       const next = prev.includes(slug)
         ? prev.filter((s) => s !== slug)
         : [...prev, slug];
-      localStorage.setItem(OWNED_KEY, JSON.stringify(next));
+      localStorage.setItem(key, JSON.stringify(next));
       window.dispatchEvent(new Event("collect-owned-changed"));
       return next;
     });

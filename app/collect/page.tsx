@@ -7,7 +7,7 @@ import SiteShell from "../components/SiteShell";
 export const metadata: Metadata = {
   title: `Collector's Guide: What Fossil to Buy First | ${SITE_NAME}`,
   description:
-    "A neutral collector's guide built on our 3,322-taxon photo archive: collection paths that assemble a whole fossil class order by order, with star ratings, sampled price bands and fake-checks. Start with the trilobite path.",
+    "A neutral collector's guide built on our 3,322-taxon photo archive: collection paths that assemble a whole fossil class order by order, with star ratings, sampled price bands and fake-checks. Start with the trilobite and ammonite paths.",
   alternates: { canonical: "/collect" },
   openGraph: {
     type: "website",
@@ -45,7 +45,7 @@ export default function CollectIndexPage() {
       <ul>
         <li>
           <strong>What to buy</strong> — collection paths per class, nodes
-          scored and ranked. Live now: trilobites.
+          scored and ranked. Live now: trilobites and ammonites.
         </li>
         <li>
           <strong>How to buy</strong> — fake-checks and condition checks on
@@ -72,8 +72,15 @@ export default function CollectIndexPage() {
           </p>
         </li>
         <li>
-          <span>Ammonite collection path — in preparation</span>
-          <p>Same model, built on 1,130 archived ammonite species.</p>
+          <Link href="/collect/ammonites">
+            The Ammonite Collection Path — 10 taxa, one per branch
+          </Link>
+          <p>
+            From Lyme Regis pyrite to the last Maastrichtian scaphites: an
+            interactive evolutionary tree over our 1,130 archived ammonite
+            species, with ranked buying cards, fake-checks for the Moroccan,
+            Madagascar and Russian markets, and budget prescriptions.
+          </p>
         </li>
         <li>
           <span>Shark tooth collection path — in preparation</span>

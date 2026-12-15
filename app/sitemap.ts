@@ -10,6 +10,7 @@ import { SITE_URL } from "../lib/site";
 import { GUIDES } from "../lib/guides";
 import { sharkTeeth } from "../lib/sharkTeeth";
 import { COLLECT_NODES } from "../lib/collectTrilobites";
+import { AMMONITE_NODES } from "../lib/collectAmmonites";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
@@ -71,6 +72,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...COLLECT_NODES.map((n) => ({
       url: `${SITE_URL}/collect/trilobites/${n.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    {
+      url: `${SITE_URL}/collect/ammonites`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...AMMONITE_NODES.map((n) => ({
+      url: `${SITE_URL}/collect/ammonites/${n.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

@@ -19,6 +19,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isGuides = pathname.startsWith("/guides");
   const isCollect = pathname.startsWith("/collect");
   const isCollectTrilobites = pathname.startsWith("/collect/trilobites");
+  const isCollectAmmonites = pathname.startsWith("/collect/ammonites");
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [collectOpen, setCollectOpen] = useState(false);
 
@@ -101,9 +102,12 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                   >
                     1. Trilobites
                   </Link>
-                  <span className="menu-item menu-item--sub is-disabled" aria-disabled="true">
-                    2. Ammonites · soon
-                  </span>
+                  <Link
+                    href="/collect/ammonites"
+                    className={`menu-item menu-item--sub${isCollectAmmonites ? " is-active" : ""}`}
+                  >
+                    2. Ammonites
+                  </Link>
                   <span className="menu-item menu-item--sub is-disabled" aria-disabled="true">
                     3. Shark Teeth · soon
                   </span>
