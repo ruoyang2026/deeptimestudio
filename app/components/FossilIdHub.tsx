@@ -551,8 +551,9 @@ export default function FossilIdHub() {
         <h1 className="fossil-id__title">What fossil is this?</h1>
         <p className="fossil-id__sub">
           Answer three quick questions and compare your find with{" "}
-          <strong>3,206 species</strong> with real fossil photos — ammonites,
-          trilobites and brachiopods. No sign-up, no photo upload, free.
+          <strong>3,286 taxa</strong> with real fossil photos — ammonites,
+          trilobites, brachiopods and fossil shark teeth. No sign-up, no
+          photo upload, free.
         </p>
       </div>
 
@@ -755,9 +756,10 @@ export default function FossilIdHub() {
                   Right now we can identify <strong>ammonites</strong> (coiled
                   or straight shells), <strong>trilobites</strong> (segmented
                   bodies) and <strong>brachiopods</strong> (two-valved
-                  fan-shaped shells) — 3,206 species with photos. If your
-                  fossil is something else — a coral, a shark tooth, a plant —
-                  the best next step is the community:
+                  fan-shaped shells) — 3,206 species with photos, and the
+                  archive also holds 80 fossil shark tooth taxa to browse. If
+                  your fossil is something else — a coral, a plant — the best
+                  next step is the community:
                 </p>
               )}
               <div className="fossil-id__actions">

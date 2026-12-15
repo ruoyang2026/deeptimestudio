@@ -84,7 +84,7 @@ const BOXES: BannerBox[] = [
     href: "/archive/shark-teeth",
     images: [
       {
-        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Megalodon_shark_tooth_fossil.jpg/1024px-Megalodon_shark_tooth_fossil.jpg",
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Megalodon_shark_tooth_fossil.jpg/960px-Megalodon_shark_tooth_fossil.jpg",
         alt: "Otodus megalodon fossil shark tooth",
         fit: "cover",
       },
