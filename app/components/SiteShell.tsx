@@ -18,12 +18,19 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isShop = pathname === "/shop";
   const isGuides = pathname.startsWith("/guides");
   const isCollect = pathname.startsWith("/collect");
+  const isCollectTrilobites = pathname.startsWith("/collect/trilobites");
   const [archiveOpen, setArchiveOpen] = useState(false);
+  const [collectOpen, setCollectOpen] = useState(false);
 
   // 进入 archive 相关页面时自动展开子菜单
   useEffect(() => {
     if (isArchive) setArchiveOpen(true);
   }, [isArchive]);
+
+  // 进入 collection 相关页面时自动展开子菜单
+  useEffect(() => {
+    if (isCollect) setCollectOpen(true);
+  }, [isCollect]);
 
   return (
     <div className="page-container">
@@ -77,9 +84,32 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <Link href="/guides" className={`menu-item${isGuides ? " is-active" : ""}`}>
               Guides
             </Link>
-            <Link href="/collect" className={`menu-item${isCollect ? " is-active" : ""}`}>
-              Collection
-            </Link>
+            <div className="menu-group">
+              <Link
+                href="/collect"
+                className={`menu-item menu-item--parent${isCollect ? " is-active" : ""}`}
+                onClick={() => setCollectOpen((v) => !v)}
+              >
+                <span>Collection</span>
+                <span className={`menu-caret${collectOpen ? " is-open" : ""}`}>▾</span>
+              </Link>
+              {collectOpen ? (
+                <div className="menu-sub">
+                  <Link
+                    href="/collect/trilobites"
+                    className={`menu-item menu-item--sub${isCollectTrilobites ? " is-active" : ""}`}
+                  >
+                    1. Trilobites
+                  </Link>
+                  <span className="menu-item menu-item--sub is-disabled" aria-disabled="true">
+                    2. Ammonites · soon
+                  </span>
+                  <span className="menu-item menu-item--sub is-disabled" aria-disabled="true">
+                    3. Shark Teeth · soon
+                  </span>
+                </div>
+              ) : null}
+            </div>
             <Link href="/shop" className={`menu-item${isShop ? " is-active" : ""}`}>
               Shop
             </Link>

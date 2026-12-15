@@ -1943,6 +1943,11 @@ a {
   border-radius: 6px;
 }
 
+.menu-item--sub.is-disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
 .red-btn {
   display: inline-flex;
   align-items: center;

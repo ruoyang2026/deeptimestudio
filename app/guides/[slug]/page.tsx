@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SiteShell from "../../components/SiteShell";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { GUIDES, getGuide, type GuidePhoto } from "../../../lib/guides";
@@ -123,6 +124,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      <SiteShell>
       <main className="page-shell guide">
         <nav className="tri-breadcrumb">
           <Link href="/">Home</Link>
@@ -241,6 +243,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
           CC BY 4.0.
         </p>
       </main>
+      </SiteShell>
     </>
   );
 }

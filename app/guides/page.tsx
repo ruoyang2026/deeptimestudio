@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SiteShell from "../components/SiteShell";
 import type { Metadata } from "next";
 import { GUIDES } from "../../lib/guides";
 import { SITE_URL, SITE_NAME } from "../../lib/site";
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
 
 export default function GuidesIndexPage() {
   return (
+    <SiteShell>
     <main className="page-shell guide">
       <nav className="tri-breadcrumb">
         <Link href="/">Home</Link>
@@ -60,5 +62,6 @@ export default function GuidesIndexPage() {
         </Link>
       </section>
     </main>
+    </SiteShell>
   );
 }
