@@ -35,7 +35,7 @@ export const GUIDES: Guide[] = [
           "Repeated structure: segments, ribs, chambers or growth lines that repeat at regular intervals point to a living organism. Ammonite chambers and trilobite body segments are classic examples.",
           "Texture: fossil shell often keeps fine growth lines or a pearly layer; fossil bone shows a spongy internal structure. Concretions and ironstone nodules are smooth or layered like an onion instead.",
           "Geology: fossils occur in sedimentary rock — limestone, shale, sandstone. A 'fossil' in granite or basalt is almost certainly not one, because those rocks formed from molten material.",
-          "Comparison: search for known specimens from the same rock type and region. Our archive holds 3,286 taxa with real specimen photos, so you can compare shape, symmetry and surface detail directly.",
+          "Comparison: search for known specimens from the same rock type and region. Our archive holds 3,322 taxa with real specimen photos, so you can compare shape, symmetry and surface detail directly.",
         ],
       },
       {
@@ -176,7 +176,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Compare with specimens",
         paragraphs: [
-          "Our archive documents 1,094 ammonite species with specimen photos, from smooth Jurassic forms to strongly ribbed Cretaceous ones. Rib spacing, whorl shape and how much of the inner whorls show in the center (the umbilicus) are the features to compare first.",
+          "Our archive documents 1,130 ammonite species with specimen photos, from smooth Jurassic forms to strongly ribbed Cretaceous ones. Rib spacing, whorl shape and how much of the inner whorls show in the center (the umbilicus) are the features to compare first.",
         ],
       },
     ],
@@ -238,7 +238,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Narrowing it down",
         paragraphs: [
-          "Species-level identification is where precision comes from. Many ammonite species lived for only a few million years, so a confident species match effectively dates the rock. Our species pages list the geological age and distribution recorded for each of the 3,286 archived taxa, and the free identification guide narrows a find to a few likely matches to compare.",
+          "Species-level identification is where precision comes from. Many ammonite species lived for only a few million years, so a confident species match effectively dates the rock. Our species pages list the geological age and distribution recorded for each of the 3,322 archived taxa, and the free identification guide narrows a find to a few likely matches to compare.",
           "Be wary of exact ages quoted without a formation or species behind them. 'About 400 million years old' for a Devonian trilobite is honest; a precise figure for an unidentified loose fossil is not.",
         ],
       },
@@ -366,7 +366,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Start with identification",
         paragraphs: [
-          "Every value factor depends on knowing what you have. Our free guide narrows ammonites, trilobites and brachiopods to a few likely matches among 3,206 photographed species, which is the necessary first step before any price comparison means anything.",
+          "Every value factor depends on knowing what you have. Our free guide narrows ammonites, trilobites and brachiopods to a few likely matches among 3,242 photographed species, which is the necessary first step before any price comparison means anything.",
         ],
       },
     ],
@@ -476,7 +476,7 @@ export const GUIDES: Guide[] = [
         heading: "The three signatures",
         paragraphs: [],
         list: [
-          "Ammonite: a planispiral coil divided into chambers, often ribbed, sometimes with frilly suture lines where chamber walls meet the shell. Extinct cephalopods, Devonian to end-Cretaceous. Archive: 1,094 species.",
+          "Ammonite: a planispiral coil divided into chambers, often ribbed, sometimes with frilly suture lines where chamber walls meet the shell. Extinct cephalopods, Devonian to end-Cretaceous. Archive: 1,130 species.",
           "Trilobite: an oval, segmented exoskeleton divided lengthwise into three lobes, with a distinct head shield (cephalon), jointed thorax and tail shield (pygidium). Marine arthropods, Cambrian to end-Permian. Archive: 913 species.",
           "Brachiopod: two valves, top and bottom, each symmetric across its own midline, often ribbed with a straight hinge. Lophophorates, Cambrian to present, dominant in Paleozoic seas. Archive: 1,199 species.",
         ],
@@ -497,7 +497,7 @@ export const GUIDES: Guide[] = [
         ["Symmetry clue", "Spiral coil in one plane", "Mirror symmetry, head–thorax–tail", "Each valve symmetric across midline"],
         ["Time range", "~400–66 Ma", "~521–252 Ma", "Cambrian–present, mostly Paleozoic"],
         ["Animal group", "Cephalopod mollusk", "Arthropod", "Lophophorate"],
-        ["Archive species", "1,094", "913", "1,199"],
+        ["Archive species", "1,130", "913", "1,199"],
       ],
     },
     photos: [

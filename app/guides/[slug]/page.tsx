@@ -196,7 +196,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
         <section className="species-cta" aria-label="Identify your fossil">
           <h2 className="species-cta__title">Identify your fossil free</h2>
           <p className="species-cta__copy">
-            Answer three quick questions and compare your find with 3,206
+            Answer three quick questions and compare your find with 3,242
             species with real specimen photos — ammonites, trilobites and
             brachiopods. No sign-up, no photo upload, no limit.
           </p>
@@ -236,7 +236,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
 
         <p className="guide__source">
           Species counts and specimen photos: Deep Time Studio visual fossil
-          database (3,286 taxa). Occurrence and age data in the
+          database (3,322 taxa). Occurrence and age data in the
           identification guide draw on the Paleobiology Database (PBDB),
           CC BY 4.0.
         </p>

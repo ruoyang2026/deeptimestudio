@@ -2,7 +2,7 @@
  "title": "ammonites — Species Database",
  "version": "1.3",
  "source": "Ammonite Visual Database (English edition), non-NIMRF species; images hotlinked from Wikimedia Commons, open-access journals, USGS and Yale Peabody Museum | NIMRF Ammonite Visual Database Vol. 1 (National Rock, Mineral and Fossil Specimen Resource Sharing Platform, nimrf.net.cn) | NIMRF Ammonite Visual Database Vol. 2 (National Rock, Mineral and Fossil Specimen Resource Sharing Platform, nimrf.net.cn) | NIMRF Ammonite Visual Database Vol. 3 (National Rock, Mineral and Fossil Specimen Resource Sharing Platform, nimrf.net.cn)",
- "total_species": 1094,
+ "total_species": 1130,
  "species": [
   {
    "id": "am001",
@@ -30715,6 +30715,1638 @@
     }
    ],
    "cover": "ammonites/xinjiangites-brevis/01.webp"
+  },
+  {
+   "id": "amsup01",
+   "slug": "promicroceras-planicosta",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Promicroceras planicosta",
+   "classification": "Order Ammonitida / Family Eoderoceratidae / Genus Promicroceras",
+   "genus": "Promicroceras",
+   "genus_author": "",
+   "species": "planicosta",
+   "species_author": "(Sowerby 1814)",
+   "species_etymology": "",
+   "age": "Jurassic, Sinemurian (199.5–192.9 Ma, PBDB)",
+   "distribution": "United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Collector-market taxon: Lyme Regis, UK commercial material. PBDB occurrence records: 7 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/promicroceras-planicosta/01.webp",
+     "width": 1097,
+     "height": 1200,
+     "caption": "Photo: Christina Lutz via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/1324007842"
+    },
+    {
+     "file": "ammonites/promicroceras-planicosta/02.webp",
+     "width": 1200,
+     "height": 893,
+     "caption": "Photo: Christina Lutz via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/1323883233"
+    },
+    {
+     "file": "ammonites/promicroceras-planicosta/03.webp",
+     "width": 1200,
+     "height": 893,
+     "caption": "Photo: Christina Lutz via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/1323883608"
+    },
+    {
+     "file": "ammonites/promicroceras-planicosta/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Asteroceras_blakei_and_Promicroceras_planicosta,_Early_Jurassic,_Marson_Magna,_Somerset,_England,_in_a_memorial_stone_-_Natural_History_Museum,_London_-_DSC05189.jpg"
+    }
+   ],
+   "cover": "ammonites/promicroceras-planicosta/01.webp"
+  },
+  {
+   "id": "amsup02",
+   "slug": "mammites-nodosoides",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Mammites nodosoides",
+   "classification": "Order Ammonitida / Family Acanthoceratidae / Genus Mammites",
+   "genus": "Mammites",
+   "genus_author": "",
+   "species": "nodosoides",
+   "species_author": "(Schlüter 1871)",
+   "species_etymology": "",
+   "age": "Cretaceous, Turonian (93.9–89.8 Ma, PBDB)",
+   "distribution": "USA, France, Egypt, Brazil, Germany (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Collector-market taxon: Moroccan commercial material. PBDB occurrence records: 41 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/mammites-nodosoides/01.webp",
+     "width": 1200,
+     "height": 901,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Acanthoceratidae_-_Mammites_nodosoides.JPG"
+    },
+    {
+     "file": "ammonites/mammites-nodosoides/02.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Antonov via Wikimedia Commons (Public domain). Source: https://commons.wikimedia.org/wiki/File:Morrowites_Turonian_Morocco.PNG"
+    },
+    {
+     "file": "ammonites/mammites-nodosoides/03.webp",
+     "width": 900,
+     "height": 1200,
+     "caption": "Photo: Antonov via Wikimedia Commons (Public domain). Source: https://commons.wikimedia.org/wiki/File:Mammites_nodosoides_Turonian_Morocco.PNG"
+    }
+   ],
+   "cover": "ammonites/mammites-nodosoides/01.webp"
+  },
+  {
+   "id": "amsup03",
+   "slug": "mantelliceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Mantelliceras sp.",
+   "classification": "Order Ammonitida / Family Acanthoceratidae / Genus Mantelliceras",
+   "genus": "Mantelliceras",
+   "genus_author": "(Hyatt 1903)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Albian to Cenomanian (106.3–93.9 Ma, PBDB)",
+   "distribution": "United Kingdom, France, USA, Germany, Angola (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). Collector-market taxon: Moroccan commercial material. PBDB occurrence records: 198 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/mantelliceras-sp/01.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Acanthoceratidae_-_Mantelliceras_cantianum.JPG"
+    },
+    {
+     "file": "ammonites/mantelliceras-sp/02.webp",
+     "width": 1200,
+     "height": 902,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Gasteropods_-_Ammonites_-_Mantelliceras_tuberculatum.JPG"
+    },
+    {
+     "file": "ammonites/mantelliceras-sp/03.webp",
+     "width": 1200,
+     "height": 902,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Acanthoceratidae_-_Mantelliceras_mantelli.jpg"
+    },
+    {
+     "file": "ammonites/mantelliceras-sp/04.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Antonov via Wikimedia Commons (Public domain). Source: https://commons.wikimedia.org/wiki/File:Mantelliceras_sp_2_madagascar.PNG"
+    },
+    {
+     "file": "ammonites/mantelliceras-sp/05.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Antonov via Wikimedia Commons (Public domain). Source: https://commons.wikimedia.org/wiki/File:Mantelliceras_sp_madagascar.PNG"
+    },
+    {
+     "file": "ammonites/mantelliceras-sp/06.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: ノボホショコロトソ via Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:Mantelliceras_japonicum.jpg"
+    }
+   ],
+   "cover": "ammonites/mantelliceras-sp/01.webp"
+  },
+  {
+   "id": "amsup04",
+   "slug": "asteroceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Asteroceras sp.",
+   "classification": "Order Ammonitida / Family Asteroceratidae / Genus Asteroceras",
+   "genus": "Asteroceras",
+   "genus_author": "Hyatt 1867",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Hettangian to Toarcian (201.4–174.7 Ma, PBDB)",
+   "distribution": "USA, Canada, Austria, Germany, United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). Collector-market taxon: Charmouth, UK commercial material. PBDB occurrence records: 91 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/asteroceras-sp/01.webp",
+     "width": 1200,
+     "height": 953,
+     "caption": "Photo:  via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Asteroceras_obtusum_-_212686.jpeg"
+    },
+    {
+     "file": "ammonites/asteroceras-sp/02.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Dlloyd via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Ammonite_Asteroceras.jpg"
+    },
+    {
+     "file": "ammonites/asteroceras-sp/03.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Asteroceras_sp.,_Early_Early_Jurassic,_Frodingham_Ironstone_Formation,_Scunthorpe,_England_-_Houston_Museum_of_Natural_Science_-_DSC01894.JPG"
+    },
+    {
+     "file": "ammonites/asteroceras-sp/04.webp",
+     "width": 1200,
+     "height": 1198,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Arietitidae_-_Asteroceras_stellare-001.JPG"
+    },
+    {
+     "file": "ammonites/asteroceras-sp/05.webp",
+     "width": 1200,
+     "height": 902,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Arietitidae_-_Asteroceras_stellare.JPG"
+    },
+    {
+     "file": "ammonites/asteroceras-sp/06.webp",
+     "width": 1200,
+     "height": 804,
+     "caption": "Photo: Futureman1199 via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Asteroceras_obtusum_(fossil).jpg"
+    }
+   ],
+   "cover": "ammonites/asteroceras-sp/01.webp"
+  },
+  {
+   "id": "amsup05",
+   "slug": "quenstedtoceras-lamberti",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Quenstedtoceras lamberti",
+   "classification": "Order Ammonitida / Family Cardioceratidae / Genus Quenstedtoceras",
+   "genus": "Quenstedtoceras",
+   "genus_author": "",
+   "species": "lamberti",
+   "species_author": "(Sowerby 1880)",
+   "species_etymology": "",
+   "age": "Jurassic, Callovian to Oxfordian (165.3–159 Ma, PBDB)",
+   "distribution": "France, Germany, United Kingdom, Russia, Poland (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Collector-market taxon: Russian pyrite commercial material. PBDB occurrence records: 7 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/quenstedtoceras-lamberti/01.webp",
+     "width": 1200,
+     "height": 1031,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442479549"
+    },
+    {
+     "file": "ammonites/quenstedtoceras-lamberti/02.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442480006"
+    },
+    {
+     "file": "ammonites/quenstedtoceras-lamberti/03.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442480006"
+    },
+    {
+     "file": "ammonites/quenstedtoceras-lamberti/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442480006"
+    }
+   ],
+   "cover": "ammonites/quenstedtoceras-lamberti/01.webp"
+  },
+  {
+   "id": "amsup06",
+   "slug": "eubostrychoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Eubostrychoceras sp.",
+   "classification": "Order Ammonitida / Family Nostoceratidae / Genus Eubostrychoceras",
+   "genus": "Eubostrychoceras",
+   "genus_author": "(Matsumoto 1967)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Turonian to Campanian (93.9–72.2 Ma, PBDB genus range)",
+   "distribution": "Not verified",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Eubostrychoceras indopacificum. Photographs are not claimed as that species. Collector-market taxon: Madagascar commercial material. Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/eubostrychoceras-sp/01.webp",
+     "width": 861,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Eubostrychoceras_japonicum_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC06990.JPG"
+    },
+    {
+     "file": "ammonites/eubostrychoceras-sp/02.webp",
+     "width": 898,
+     "height": 1200,
+     "caption": "Photo: Momotarou2012 via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Eubostrychoceras_japonicum.jpg"
+    },
+    {
+     "file": "ammonites/eubostrychoceras-sp/03.webp",
+     "width": 663,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Eubostrychoceras_japonicum_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC06988.JPG"
+    },
+    {
+     "file": "ammonites/eubostrychoceras-sp/04.webp",
+     "width": 730,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Eubostrychoceras_japonicum_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC06991.JPG"
+    },
+    {
+     "file": "ammonites/eubostrychoceras-sp/05.webp",
+     "width": 743,
+     "height": 1200,
+     "caption": "Photo: Yusuke Muramiya, Hiroaki Inose, Fumiaki Utagawa, Daisuke Aiba, Hisao Ando, Hikaru Omori, Chisato Suzuki, Iwaki Natural History Association via Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:Eubostrychoceras_indopacificum.jpg"
+    }
+   ],
+   "cover": "ammonites/eubostrychoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup07",
+   "slug": "crioceratites-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Crioceratites sp.",
+   "classification": "Order Ammonitida / Family Crioceratitidae / Genus Crioceratites",
+   "genus": "Crioceratites",
+   "genus_author": "Leveillé 1837",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Tithonian to Cenomanian (149.2–93.9 Ma, PBDB)",
+   "distribution": "France, Slovakia, Georgia, Italy (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Crioceratites nolani. Photographs are not claimed as that species. Collector-market taxon: French commercial material. PBDB occurrence records: 406 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/crioceratites-sp/01.webp",
+     "width": 1014,
+     "height": 1200,
+     "caption": "Photo: Ghedo via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Crioceratites_duvali_4632.jpg"
+    },
+    {
+     "file": "ammonites/crioceratites-sp/02.webp",
+     "width": 1200,
+     "height": 1060,
+     "caption": "Photo: Didier Descouens via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Crioceratites_emerici_MHNT.PAL.2004.024.jpg"
+    },
+    {
+     "file": "ammonites/crioceratites-sp/03.webp",
+     "width": 1200,
+     "height": 944,
+     "caption": "Photo: Woudloper via Wikimedia Commons (CC BY-SA 1.0). Source: https://commons.wikimedia.org/wiki/File:Crioceratites_sp.jpg"
+    },
+    {
+     "file": "ammonites/crioceratites-sp/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Cangadoba via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Crioceratites_Duvali_(3)_-_pht.jpg"
+    },
+    {
+     "file": "ammonites/crioceratites-sp/05.webp",
+     "width": 890,
+     "height": 1200,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Crioceratites_duvali_5678.jpg"
+    },
+    {
+     "file": "ammonites/crioceratites-sp/06.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Lubman04 via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Crioceratites_sp..JPG"
+    }
+   ],
+   "cover": "ammonites/crioceratites-sp/01.webp"
+  },
+  {
+   "id": "amsup08",
+   "slug": "puzosia-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Puzosia sp.",
+   "classification": "Order Ammonitida / Family Desmoceratidae / Genus Puzosia",
+   "genus": "Puzosia",
+   "genus_author": "(Bayle 1878)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Hauterivian to Campanian (132.6–72.2 Ma, PBDB)",
+   "distribution": "France, USA, Angola, Canada, Greenland (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). Collector-market taxon: Madagascar commercial material. PBDB occurrence records: 268 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/puzosia-sp/01.webp",
+     "width": 1200,
+     "height": 801,
+     "caption": "Photo: Natural History Museum of Los Angeles County via GBIF (LACM) (CC BY 4.0). Source: https://www.gbif.org/occurrence/2012636263"
+    },
+    {
+     "file": "ammonites/puzosia-sp/02.webp",
+     "width": 1200,
+     "height": 801,
+     "caption": "Photo: Natural History Museum of Los Angeles County via GBIF (LACM) (CC BY 4.0). Source: https://www.gbif.org/occurrence/2012636263"
+    },
+    {
+     "file": "ammonites/puzosia-sp/03.webp",
+     "width": 1200,
+     "height": 801,
+     "caption": "Photo: Natural History Museum of Los Angeles County via GBIF (LACM) (CC BY 4.0). Source: https://www.gbif.org/occurrence/2012640525"
+    },
+    {
+     "file": "ammonites/puzosia-sp/04.webp",
+     "width": 1200,
+     "height": 881,
+     "caption": "Photo: Leah Mock via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351464327"
+    },
+    {
+     "file": "ammonites/puzosia-sp/05.webp",
+     "width": 1200,
+     "height": 801,
+     "caption": "Photo: Natural History Museum of Los Angeles County via GBIF (LACM) (CC BY 4.0). Source: https://www.gbif.org/occurrence/2012636263"
+    }
+   ],
+   "cover": "ammonites/puzosia-sp/01.webp"
+  },
+  {
+   "id": "amsup09",
+   "slug": "kosmoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Kosmoceras sp.",
+   "classification": "Order Ammonitida / Family Kosmoceratidae / Genus Kosmoceras",
+   "genus": "Kosmoceras",
+   "genus_author": "Waagen 1869",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Callovian to Valanginian (165.3–132.6 Ma, PBDB)",
+   "distribution": "Chile (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). Collector-market taxon: Russian/UK Callovian commercial material. PBDB occurrence records: 61 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/kosmoceras-sp/01.webp",
+     "width": 1030,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1988045281"
+    }
+   ],
+   "cover": "ammonites/kosmoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup10",
+   "slug": "drakeoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Drakeoceras sp.",
+   "classification": "Order Ammonitida / Family Brancoceratidae / Genus Drakeoceras",
+   "genus": "Drakeoceras",
+   "genus_author": "(Young 1957)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Albian (106.3–100.5 Ma, PBDB)",
+   "distribution": "USA (PBDB occurrence records)",
+   "synonyms": "Sold as Mortoniceras",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Drakeoceras drakei. Photographs are not claimed as that species. Collector-market taxon: Texas, USA commercial material (sold as Mortoniceras). PBDB occurrence records: 4 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/drakeoceras-sp/01.webp",
+     "width": 1200,
+     "height": 1200,
+     "caption": "Photo: JJonahJackalope via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Ammonite_fossil,_Tellus_Science_Museum.jpg"
+    }
+   ],
+   "cover": "ammonites/drakeoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup11",
+   "slug": "arnioceras-semicostatum",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Arnioceras semicostatum",
+   "classification": "Order Ammonitida / Family Arietitidae / Genus Arnioceras",
+   "genus": "Arnioceras",
+   "genus_author": "",
+   "species": "semicostatum",
+   "species_author": "(Young and Bird 1828)",
+   "species_etymology": "",
+   "age": "Jurassic, Sinemurian (199.5–192.9 Ma, PBDB)",
+   "distribution": "Chile, United Kingdom, Germany, Hungary, Luxembourg (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 28 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/arnioceras-semicostatum/01.webp",
+     "width": 1200,
+     "height": 795,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4508949582"
+    },
+    {
+     "file": "ammonites/arnioceras-semicostatum/02.webp",
+     "width": 1200,
+     "height": 750,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4508949582"
+    }
+   ],
+   "cover": "ammonites/arnioceras-semicostatum/01.webp"
+  },
+  {
+   "id": "amsup12",
+   "slug": "androgynoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Androgynoceras sp.",
+   "classification": "Order Ammonitida / Family Liparoceratidae / Genus Androgynoceras",
+   "genus": "Androgynoceras",
+   "genus_author": "Hyatt 1867",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Pliensbachian (192.9–184.2 Ma, PBDB)",
+   "distribution": "Serbia, United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Androgynoceras lataecosta. Photographs are not claimed as that species. PBDB occurrence records: 66 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/androgynoceras-sp/01.webp",
+     "width": 1200,
+     "height": 1019,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1946528910"
+    },
+    {
+     "file": "ammonites/androgynoceras-sp/02.webp",
+     "width": 1200,
+     "height": 1013,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1946528910"
+    },
+    {
+     "file": "ammonites/androgynoceras-sp/03.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Liparoceratidae_-_Androgynoceras_species.JPG"
+    },
+    {
+     "file": "ammonites/androgynoceras-sp/04.webp",
+     "width": 1200,
+     "height": 854,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Androgynoceras_sp._-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05249.JPG"
+    },
+    {
+     "file": "ammonites/androgynoceras-sp/05.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442479353"
+    },
+    {
+     "file": "ammonites/androgynoceras-sp/06.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442479353"
+    }
+   ],
+   "cover": "ammonites/androgynoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup13",
+   "slug": "tragophylloceras-sp",
+   "page": null,
+   "order": "Phylloceratida",
+   "scientific_name": "Tragophylloceras sp.",
+   "classification": "Order Phylloceratida / Family Juraphyllitidae / Genus Tragophylloceras",
+   "genus": "Tragophylloceras",
+   "genus_author": "Hyatt 1900",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Hettangian to Toarcian (201.4–174.7 Ma, PBDB)",
+   "distribution": "Canada, France, United Kingdom, Ukraine, Denmark (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 92 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/tragophylloceras-sp/01.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442478771"
+    },
+    {
+     "file": "ammonites/tragophylloceras-sp/02.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442478459"
+    },
+    {
+     "file": "ammonites/tragophylloceras-sp/03.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442481596"
+    }
+   ],
+   "cover": "ammonites/tragophylloceras-sp/01.webp"
+  },
+  {
+   "id": "amsup14",
+   "slug": "hyphantoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Hyphantoceras sp.",
+   "classification": "Order Ammonitida / Family Nostoceratidae / Genus Hyphantoceras",
+   "genus": "Hyphantoceras",
+   "genus_author": "Yabe 1904",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Coniacian to Santonian (89.8–83.6 Ma, PBDB)",
+   "distribution": "Japan, USA (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Hyphantoceras oshimai. Photographs are not claimed as that species. PBDB occurrence records: 2 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/hyphantoceras-sp/01.webp",
+     "width": 1200,
+     "height": 482,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Hyphantoceras_sp.JPG"
+    },
+    {
+     "file": "ammonites/hyphantoceras-sp/02.webp",
+     "width": 1200,
+     "height": 970,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Hyphantoceras_cf_reussianum_56.jpg"
+    },
+    {
+     "file": "ammonites/hyphantoceras-sp/03.webp",
+     "width": 1200,
+     "height": 1170,
+     "caption": "Photo: Eurhinosaurus via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Hyphantoceras_reussianum_MfN.jpg"
+    },
+    {
+     "file": "ammonites/hyphantoceras-sp/04.webp",
+     "width": 900,
+     "height": 1200,
+     "caption": "Photo: ノボホショコロトソ via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Hyphantoceras_in_Toyohashi_02.jpg"
+    },
+    {
+     "file": "ammonites/hyphantoceras-sp/05.webp",
+     "width": 736,
+     "height": 1200,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Hyphantoceras_reussianum.jpg"
+    }
+   ],
+   "cover": "ammonites/hyphantoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup15",
+   "slug": "discoscaphites-conradi",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Discoscaphites conradi",
+   "classification": "Order Ammonitida / Family Scaphitidae / Genus Discoscaphites",
+   "genus": "Discoscaphites",
+   "genus_author": "",
+   "species": "conradi",
+   "species_author": "(Morton 1834)",
+   "species_etymology": "",
+   "age": "Cretaceous, Maastrichtian (72.2–66 Ma, PBDB)",
+   "distribution": "USA (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 75 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/discoscaphites-conradi/01.webp",
+     "width": 1200,
+     "height": 893,
+     "caption": "Photo: Madeleine Prangley via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351340572"
+    },
+    {
+     "file": "ammonites/discoscaphites-conradi/02.webp",
+     "width": 1200,
+     "height": 1116,
+     "caption": "Photo: Jessica Utrup via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351340299"
+    },
+    {
+     "file": "ammonites/discoscaphites-conradi/03.webp",
+     "width": 1200,
+     "height": 881,
+     "caption": "Photo: Madeleine Prangley via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351340314"
+    },
+    {
+     "file": "ammonites/discoscaphites-conradi/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Madeleine Prangley via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351340274"
+    },
+    {
+     "file": "ammonites/discoscaphites-conradi/05.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Madeleine Prangley via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351340118"
+    }
+   ],
+   "cover": "ammonites/discoscaphites-conradi/01.webp"
+  },
+  {
+   "id": "amsup16",
+   "slug": "pachydiscus-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Pachydiscus sp.",
+   "classification": "Order Ammonitida / Family Pachydiscidae / Genus Pachydiscus",
+   "genus": "Pachydiscus",
+   "genus_author": "Zittel 1884",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Turonian to Danian (93.9–61.66 Ma, PBDB)",
+   "distribution": "USA, France, Belgium, Japan, Antarctica (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 443 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/pachydiscus-sp/01.webp",
+     "width": 1181,
+     "height": 1200,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Pachydiscus_catarinae.jpg"
+    },
+    {
+     "file": "ammonites/pachydiscus-sp/02.webp",
+     "width": 1200,
+     "height": 1044,
+     "caption": "Photo: Günter Seggebäing, Coesfeld via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:20160527_Pachydiscus,_Campan,_Coesfelder_Berg_(DSC05412).jpg"
+    },
+    {
+     "file": "ammonites/pachydiscus-sp/03.webp",
+     "width": 1200,
+     "height": 911,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Pachydiscus_duelmensis,_Dulmen,_Germany_-_Museum_fur_Naturkunde,_Berlin_-_DSC00084.JPG"
+    },
+    {
+     "file": "ammonites/pachydiscus-sp/04.webp",
+     "width": 1200,
+     "height": 923,
+     "caption": "Photo: Anaj7 via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Muzeum_Broumovska,_zkamen%C4%9Blina_(01).jpg"
+    },
+    {
+     "file": "ammonites/pachydiscus-sp/05.webp",
+     "width": 1200,
+     "height": 1133,
+     "caption": "Photo: Momotarou2012 via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Pachydiscus_japonicus.jpg"
+    },
+    {
+     "file": "ammonites/pachydiscus-sp/06.webp",
+     "width": 900,
+     "height": 1200,
+     "caption": "Photo: Wikipek via Wikimedia Commons (CC BY 3.0). Source: https://commons.wikimedia.org/wiki/File:Pachydiscus_neubergicus.jpg"
+    }
+   ],
+   "cover": "ammonites/pachydiscus-sp/01.webp"
+  },
+  {
+   "id": "amsup17",
+   "slug": "jeletzkytes-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Jeletzkytes sp.",
+   "classification": "Order Ammonitida / Family Scaphitidae / Genus Jeletzkytes",
+   "genus": "Jeletzkytes",
+   "genus_author": "Riccardi 1983",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Campanian to Maastrichtian (83.6–66 Ma, PBDB)",
+   "distribution": "USA (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 91 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/jeletzkytes-sp/01.webp",
+     "width": 1200,
+     "height": 864,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978673091"
+    },
+    {
+     "file": "ammonites/jeletzkytes-sp/02.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Jessica Utrup via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351386362"
+    },
+    {
+     "file": "ammonites/jeletzkytes-sp/03.webp",
+     "width": 1200,
+     "height": 893,
+     "caption": "Photo: Madeleine Prangley via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351386831"
+    },
+    {
+     "file": "ammonites/jeletzkytes-sp/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Madeleine Prangley via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351386834"
+    }
+   ],
+   "cover": "ammonites/jeletzkytes-sp/01.webp"
+  },
+  {
+   "id": "amsup18",
+   "slug": "cardioceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Cardioceras sp.",
+   "classification": "Order Ammonitida / Family Cardioceratidae / Genus Cardioceras",
+   "genus": "Cardioceras",
+   "genus_author": "",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Callovian to Kimmeridgian (165.3–149.2 Ma, PBDB)",
+   "distribution": "United Kingdom, France, Svalbard, Canada, Russia (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 155 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/cardioceras-sp/01.webp",
+     "width": 1200,
+     "height": 881,
+     "caption": "Photo: Leah Mock via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/1039209586"
+    },
+    {
+     "file": "ammonites/cardioceras-sp/02.webp",
+     "width": 722,
+     "height": 1200,
+     "caption": "Photo: Jessica Utrup via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/812165867"
+    }
+   ],
+   "cover": "ammonites/cardioceras-sp/01.webp"
+  },
+  {
+   "id": "amsup19",
+   "slug": "speetoniceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Speetoniceras sp.",
+   "classification": "Order Ammonitida / Family Polyptychitidae / Genus Speetoniceras",
+   "genus": "Speetoniceras",
+   "genus_author": "(Spath 1924)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Hauterivian (132.6–125.77 Ma, PBDB)",
+   "distribution": "Russia, Greenland (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 5 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/speetoniceras-sp/01.webp",
+     "width": 1187,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Speetoniceras_sp.,_Late_Jurassic_to_Early_Cretaceous,_Volga_River,_Russia_-_Houston_Museum_of_Natural_Science_-_DSC01890.JPG"
+    },
+    {
+     "file": "ammonites/speetoniceras-sp/02.webp",
+     "width": 1132,
+     "height": 1200,
+     "caption": "Photo: Kora27 via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D0%BD%D0%B0%D1%82_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F_%D0%92%D0%A1%D0%95%D0%93%D0%95%D0%98,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_2H1A0181WI.jpg"
+    },
+    {
+     "file": "ammonites/speetoniceras-sp/03.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Speetoniceras_sp.,_Late_Jurassic_to_Early_Cretaceous,_Volga_River,_Russia_-_Houston_Museum_of_Natural_Science_-_DSC01902.JPG"
+    },
+    {
+     "file": "ammonites/speetoniceras-sp/04.webp",
+     "width": 1200,
+     "height": 908,
+     "caption": "Photo: Woudloper via Wikimedia Commons (CC BY-SA 1.0). Source: https://commons.wikimedia.org/wiki/File:Speetoniceras_versicolor_Shilovka.jpg"
+    },
+    {
+     "file": "ammonites/speetoniceras-sp/05.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Speetoniceras_sp.,_Late_Jurassic_to_Early_Cretaceous,_Volga_River,_Russia_-_Houston_Museum_of_Natural_Science_-_DSC01906.JPG"
+    },
+    {
+     "file": "ammonites/speetoniceras-sp/06.webp",
+     "width": 1100,
+     "height": 1200,
+     "caption": "Photo: Dr. Bernd Gross via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Speetoniceras_vesicolor_Ammonit_NHM_Wien.jpg"
+    }
+   ],
+   "cover": "ammonites/speetoniceras-sp/01.webp"
+  },
+  {
+   "id": "amsup20",
+   "slug": "sphenodiscus-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Sphenodiscus sp.",
+   "classification": "Order Ammonitida / Family Sphenodiscidae / Genus Sphenodiscus",
+   "genus": "Sphenodiscus",
+   "genus_author": "(Owen 1852)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Campanian to Danian (83.6–61.66 Ma, PBDB)",
+   "distribution": "USA, Mexico, Nigeria, Jordan, Egypt (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Sphenodiscus lenticularis. Photographs are not claimed as that species. PBDB occurrence records: 36 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/sphenodiscus-sp/01.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Ra'ike (see also: de:Benutzer:Ra'ike) via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Ammonit_(sphenodiscus_lenticularis)_-_Obere_Kreide,_Unteres_Maastrichtium_-_Fox_Hills_Formation,_South_Dakota,_USA.jpg"
+    },
+    {
+     "file": "ammonites/sphenodiscus-sp/02.webp",
+     "width": 1114,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Sphenodiscus_%26_Hoploscaphites,_Late_Late_Cretaceous,_Fox_Hills_Formation,_Bear_Creek,_Mantry,_South_Dakota,_USA_-_Houston_Museum_of_Natural_Science_-_DSC01911.JPG"
+    },
+    {
+     "file": "ammonites/sphenodiscus-sp/03.webp",
+     "width": 900,
+     "height": 1200,
+     "caption": "Photo: Eunostos via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Aragonite,_galerie_de_min%C3%A9ralogie_du_Mus%C3%A9um_national_d%27histoire_naturelle.jpg"
+    },
+    {
+     "file": "ammonites/sphenodiscus-sp/04.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Sphenodiscus_-_opalized.jpg"
+    },
+    {
+     "file": "ammonites/sphenodiscus-sp/05.webp",
+     "width": 1200,
+     "height": 907,
+     "caption": "Photo: James St. John via Wikimedia Commons (CC BY 2.0). Source: https://commons.wikimedia.org/wiki/File:Sphenodiscus_pleurisepta_(fossil_ammonite)_(Fox_Hills_Formation,_Upper_Cretaceous;_Wyoming,_USA).jpg"
+    },
+    {
+     "file": "ammonites/sphenodiscus-sp/06.webp",
+     "width": 1200,
+     "height": 964,
+     "caption": "Photo: Kevmin via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Sphenodiscus_species1.jpg"
+    }
+   ],
+   "cover": "ammonites/sphenodiscus-sp/01.webp"
+  },
+  {
+   "id": "amsup21",
+   "slug": "garantiana-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Garantiana sp.",
+   "classification": "Order Ammonitida / Family Stephanoceratidae / Genus Garantiana",
+   "genus": "Garantiana",
+   "genus_author": "Maschke 1907",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Bajocian to Bathonian (170.9–165.3 Ma, PBDB)",
+   "distribution": "Germany, France, United Kingdom, Iran (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 60 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/garantiana-sp/01.webp",
+     "width": 1200,
+     "height": 1045,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442479195"
+    },
+    {
+     "file": "ammonites/garantiana-sp/02.webp",
+     "width": 1200,
+     "height": 881,
+     "caption": "Photo: Leah Mock via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351364314"
+    }
+   ],
+   "cover": "ammonites/garantiana-sp/01.webp"
+  },
+  {
+   "id": "amsup22",
+   "slug": "proplanulites-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Proplanulites sp.",
+   "classification": "Order Ammonitida / Family Perisphinctidae / Genus Proplanulites",
+   "genus": "Proplanulites",
+   "genus_author": "",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Callovian (165.3–161.5 Ma, PBDB)",
+   "distribution": "France, United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Proplanulites koenigi. Photographs are not claimed as that species. PBDB occurrence records: 12 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/proplanulites-sp/01.webp",
+     "width": 1015,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Proplanulites_koenigi_-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05127.JPG"
+    },
+    {
+     "file": "ammonites/proplanulites-sp/02.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Jessica Utrup via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/3695706308"
+    },
+    {
+     "file": "ammonites/proplanulites-sp/03.webp",
+     "width": 1200,
+     "height": 881,
+     "caption": "Photo: Leah Mock via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/5939073301"
+    }
+   ],
+   "cover": "ammonites/proplanulites-sp/01.webp"
+  },
+  {
+   "id": "amsup23",
+   "slug": "sigaloceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Sigaloceras sp.",
+   "classification": "Order Ammonitida / Family Kosmoceratidae / Genus Sigaloceras",
+   "genus": "Sigaloceras",
+   "genus_author": "Hyatt 1900",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Callovian (165.3–161.5 Ma, PBDB)",
+   "distribution": "Not verified",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Sigaloceras calloviense. Photographs are not claimed as that species. PBDB occurrence records: 1 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/sigaloceras-sp/01.webp",
+     "width": 787,
+     "height": 511,
+     "caption": "Photo: Russell D. White via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/4950950349"
+    },
+    {
+     "file": "ammonites/sigaloceras-sp/02.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Chillibilli via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Sigaloceras.jpg"
+    },
+    {
+     "file": "ammonites/sigaloceras-sp/03.webp",
+     "width": 1200,
+     "height": 881,
+     "caption": "Photo: Leah Mock via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/5939073307"
+    }
+   ],
+   "cover": "ammonites/sigaloceras-sp/01.webp"
+  },
+  {
+   "id": "amsup24",
+   "slug": "physodoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Physodoceras sp.",
+   "classification": "Order Ammonitida / Family Aspidoceratidae / Genus Physodoceras",
+   "genus": "Physodoceras",
+   "genus_author": "(Hyatt 1900)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Oxfordian to Berriasian (161.5–137.05 Ma, PBDB)",
+   "distribution": "Italy (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Physodoceras wolfi. Photographs are not claimed as that species. PBDB occurrence records: 56 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/physodoceras-sp/01.webp",
+     "width": 1200,
+     "height": 1164,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Physodoceras_sp.jpg"
+    },
+    {
+     "file": "ammonites/physodoceras-sp/02.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442478100"
+    },
+    {
+     "file": "ammonites/physodoceras-sp/03.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442478100"
+    }
+   ],
+   "cover": "ammonites/physodoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup25",
+   "slug": "grammoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Grammoceras sp.",
+   "classification": "Order Ammonitida / Family Hildoceratidae / Genus Grammoceras",
+   "genus": "Grammoceras",
+   "genus_author": "",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Sinemurian to Aalenian (199.5–170.9 Ma, PBDB)",
+   "distribution": "Canada, United Kingdom, Russia, France, Chile (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 93 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/grammoceras-sp/01.webp",
+     "width": 1126,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978672074"
+    },
+    {
+     "file": "ammonites/grammoceras-sp/02.webp",
+     "width": 1200,
+     "height": 1027,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978672910"
+    },
+    {
+     "file": "ammonites/grammoceras-sp/03.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1900181362"
+    },
+    {
+     "file": "ammonites/grammoceras-sp/04.webp",
+     "width": 1180,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978674493"
+    },
+    {
+     "file": "ammonites/grammoceras-sp/05.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442479010"
+    }
+   ],
+   "cover": "ammonites/grammoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup26",
+   "slug": "ludwigia-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Ludwigia sp.",
+   "classification": "Order Ammonitida / Family Graphoceratidae / Genus Ludwigia",
+   "genus": "Ludwigia",
+   "genus_author": "Bayle 1878",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Toarcian to Bajocian (184.2–168.2 Ma, PBDB)",
+   "distribution": "Hungary, India, Germany, USA, Spain (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 98 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/ludwigia-sp/01.webp",
+     "width": 1200,
+     "height": 1172,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Ludwigia_sp._-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05149.JPG"
+    },
+    {
+     "file": "ammonites/ludwigia-sp/02.webp",
+     "width": 1083,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Ludwigia_sp._-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05262.JPG"
+    },
+    {
+     "file": "ammonites/ludwigia-sp/03.webp",
+     "width": 1200,
+     "height": 887,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Ludwigia_sp._-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05144.JPG"
+    },
+    {
+     "file": "ammonites/ludwigia-sp/04.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Ludwigia_(ammonite)_-_Naturmuseum_Freiburg_-_DSC06746.jpg"
+    }
+   ],
+   "cover": "ammonites/ludwigia-sp/01.webp"
+  },
+  {
+   "id": "amsup27",
+   "slug": "crucilobiceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Crucilobiceras sp.",
+   "classification": "Order Ammonitida / Family Eoderoceratidae / Genus Crucilobiceras",
+   "genus": "Crucilobiceras",
+   "genus_author": "Buckman 1920",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Sinemurian to Pliensbachian (199.5–184.2 Ma, PBDB)",
+   "distribution": "Canada, United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). PBDB occurrence records: 16 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/crucilobiceras-sp/01.webp",
+     "width": 1200,
+     "height": 1143,
+     "caption": "Photo: The Trustees of the Natural History Museum, London via GBIF (NHMUK) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1055594343"
+    },
+    {
+     "file": "ammonites/crucilobiceras-sp/02.webp",
+     "width": 903,
+     "height": 1200,
+     "caption": "Photo: The Trustees of the Natural History Museum, London via GBIF (NHMUK) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1055708762"
+    },
+    {
+     "file": "ammonites/crucilobiceras-sp/03.webp",
+     "width": 708,
+     "height": 1200,
+     "caption": "Photo: The Trustees of the Natural History Museum, London via GBIF (NHMUK) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1055594343"
+    },
+    {
+     "file": "ammonites/crucilobiceras-sp/04.webp",
+     "width": 903,
+     "height": 1200,
+     "caption": "Photo: The Trustees of the Natural History Museum, London via GBIF (NHMUK) (CC BY 4.0). Source: https://www.gbif.org/occurrence/1055708762"
+    }
+   ],
+   "cover": "ammonites/crucilobiceras-sp/01.webp"
+  },
+  {
+   "id": "amsup28",
+   "slug": "phylloceras-velledae",
+   "page": null,
+   "order": "Phylloceratida",
+   "scientific_name": "Phylloceras velledae",
+   "classification": "Order Phylloceratida / Family Phylloceratidae / Genus Phylloceras",
+   "genus": "Phylloceras",
+   "genus_author": "",
+   "species": "velledae",
+   "species_author": "(Michelin 1834)",
+   "species_etymology": "",
+   "age": "Cretaceous, Aptian to Cenomanian (119.57–93.9 Ma, PBDB)",
+   "distribution": "France, Madagascar, South Africa, Mexico, Switzerland (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 43 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/phylloceras-velledae/01.webp",
+     "width": 1200,
+     "height": 1067,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442477657"
+    }
+   ],
+   "cover": "ammonites/phylloceras-velledae/01.webp"
+  },
+  {
+   "id": "amsup29",
+   "slug": "desmoceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Desmoceras sp.",
+   "classification": "Order Ammonitida / Family Desmoceratidae / Genus Desmoceras",
+   "genus": "Desmoceras",
+   "genus_author": "Zittel 1884",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Cretaceous, Hauterivian to Campanian (132.6–72.2 Ma, PBDB)",
+   "distribution": "Not verified",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Desmoceras latidorsatus. Photographs are not claimed as that species. PBDB occurrence records: 320 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/desmoceras-sp/01.webp",
+     "width": 1110,
+     "height": 1200,
+     "caption": "Photo: See original uncropped file via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Desmoceras_fossil_cropped.png"
+    },
+    {
+     "file": "ammonites/desmoceras-sp/02.webp",
+     "width": 830,
+     "height": 1200,
+     "caption": "Photo: Remove cropped from file name and see original file via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Gasteropods_-_Ammonites_-_Desmoceras_sp._cropped.jpg"
+    },
+    {
+     "file": "ammonites/desmoceras-sp/03.webp",
+     "width": 1200,
+     "height": 1200,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Ammonitida_-_Desmoceras_latidorsatum,_Salzburg,_Haus_der_Natur.jpg"
+    },
+    {
+     "file": "ammonites/desmoceras-sp/04.webp",
+     "width": 1200,
+     "height": 903,
+     "caption": "Photo: Hectonichus via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Gasteropods_-_Ammonites_-_Desmoceras_sp..JPG"
+    },
+    {
+     "file": "ammonites/desmoceras-sp/05.webp",
+     "width": 1200,
+     "height": 801,
+     "caption": "Photo: Natural History Museum of Los Angeles County via GBIF (LACM) (CC BY 4.0). Source: https://www.gbif.org/occurrence/2012634870"
+    }
+   ],
+   "cover": "ammonites/desmoceras-sp/01.webp"
+  },
+  {
+   "id": "amsup30",
+   "slug": "pleuroceras-solare",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Pleuroceras solare",
+   "classification": "Order Ammonitida / Family Liparoceratidae / Genus Pleuroceras",
+   "genus": "Pleuroceras",
+   "genus_author": "",
+   "species": "solare",
+   "species_author": "(Phillips 1829)",
+   "species_etymology": "",
+   "age": "Jurassic, Pliensbachian (192.9–184.2 Ma, PBDB)",
+   "distribution": "Spain, Germany, France, Algeria, United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 24 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/pleuroceras-solare/01.webp",
+     "width": 1115,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978673526"
+    },
+    {
+     "file": "ammonites/pleuroceras-solare/02.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978674961"
+    },
+    {
+     "file": "ammonites/pleuroceras-solare/03.webp",
+     "width": 934,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978673204"
+    }
+   ],
+   "cover": "ammonites/pleuroceras-solare/01.webp"
+  },
+  {
+   "id": "amsup31",
+   "slug": "lytoceras-fimbriatum",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Lytoceras fimbriatum",
+   "classification": "Order Ammonitida / Family Lytoceratidae / Genus Lytoceras",
+   "genus": "Lytoceras",
+   "genus_author": "",
+   "species": "fimbriatum",
+   "species_author": "(Sowerby 1817)",
+   "species_etymology": "",
+   "age": "Jurassic, Sinemurian to Aalenian (199.5–170.9 Ma, PBDB)",
+   "distribution": "France, Hungary, Morocco, Turkey, United Kingdom (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 201 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/lytoceras-fimbriatum/01.webp",
+     "width": 1103,
+     "height": 1200,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Lytoceras_fimbriatum.JPG"
+    },
+    {
+     "file": "ammonites/lytoceras-fimbriatum/02.webp",
+     "width": 1002,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Lytoceras_fimbriatum_-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05248.JPG"
+    },
+    {
+     "file": "ammonites/lytoceras-fimbriatum/03.webp",
+     "width": 878,
+     "height": 1200,
+     "caption": "Photo: Daderot via Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Lytoceras_fimbriatum_-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05116.JPG"
+    },
+    {
+     "file": "ammonites/lytoceras-fimbriatum/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442480001"
+    },
+    {
+     "file": "ammonites/lytoceras-fimbriatum/05.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442480001"
+    },
+    {
+     "file": "ammonites/lytoceras-fimbriatum/06.webp",
+     "width": 1200,
+     "height": 1068,
+     "caption": "Photo: Ghedo via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Lytoceras_fimbriatum_76689.jpg"
+    }
+   ],
+   "cover": "ammonites/lytoceras-fimbriatum/01.webp"
+  },
+  {
+   "id": "amsup32",
+   "slug": "baculites-compressus",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Baculites compressus",
+   "classification": "Order Ammonitida / Family Baculitidae / Genus Baculites",
+   "genus": "Baculites",
+   "genus_author": "",
+   "species": "compressus",
+   "species_author": "Say 1920",
+   "species_etymology": "",
+   "age": "Cretaceous, Campanian (83.6–72.2 Ma, PBDB)",
+   "distribution": "USA, Canada (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 27 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/baculites-compressus/01.webp",
+     "width": 1200,
+     "height": 893,
+     "caption": "Photo: Christina Lutz via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/351286313"
+    },
+    {
+     "file": "ammonites/baculites-compressus/02.webp",
+     "width": 818,
+     "height": 1200,
+     "caption": "Photo: Christina Lutz via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/1325586551"
+    }
+   ],
+   "cover": "ammonites/baculites-compressus/01.webp"
+  },
+  {
+   "id": "amsup33",
+   "slug": "hoploscaphites-nodosus",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Hoploscaphites nodosus",
+   "classification": "Order Ammonitida / Family Scaphitidae / Genus Hoploscaphites",
+   "genus": "Hoploscaphites",
+   "genus_author": "",
+   "species": "nodosus",
+   "species_author": "(Owen 1852)",
+   "species_etymology": "",
+   "age": "Cretaceous, Campanian to Maastrichtian (83.6–66 Ma, PBDB)",
+   "distribution": "USA, Canada (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 15 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/hoploscaphites-nodosus/01.webp",
+     "width": 1200,
+     "height": 1130,
+     "caption": "Photo:  via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Hoploscaphites_ammonite.jpg"
+    },
+    {
+     "file": "ammonites/hoploscaphites-nodosus/02.webp",
+     "width": 1200,
+     "height": 1200,
+     "caption": "Photo: H. Zell via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Hoploscaphites_Discoscaphites_01.jpg"
+    },
+    {
+     "file": "ammonites/hoploscaphites-nodosus/03.webp",
+     "width": 1200,
+     "height": 989,
+     "caption": "Photo: Stickpen via Wikimedia Commons (Public domain). Source: https://commons.wikimedia.org/wiki/File:Hoploscaphitesnodosus.jpg"
+    },
+    {
+     "file": "ammonites/hoploscaphites-nodosus/04.webp",
+     "width": 1186,
+     "height": 1200,
+     "caption": "Photo: Maya Juman via GBIF (YPM) (CC0). Source: https://www.gbif.org/occurrence/1413725546"
+    }
+   ],
+   "cover": "ammonites/hoploscaphites-nodosus/01.webp"
+  },
+  {
+   "id": "amsup34",
+   "slug": "dactylioceras-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Dactylioceras sp.",
+   "classification": "Order Ammonitida / Family Dactylioceratidae / Genus Dactylioceras",
+   "genus": "Dactylioceras",
+   "genus_author": "(Hyatt 1867)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Hettangian to Bajocian (201.4–168.2 Ma, PBDB)",
+   "distribution": "France, Canada, Slovakia (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: license-clean photographs were located at genus level; the commercial species is Dactylioceras tenuicostatum. Photographs are not claimed as that species. PBDB occurrence records: 498 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/dactylioceras-sp/01.webp",
+     "width": 1200,
+     "height": 1152,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978672998"
+    },
+    {
+     "file": "ammonites/dactylioceras-sp/02.webp",
+     "width": 1168,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978674503"
+    },
+    {
+     "file": "ammonites/dactylioceras-sp/03.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442478160"
+    },
+    {
+     "file": "ammonites/dactylioceras-sp/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442478598"
+    }
+   ],
+   "cover": "ammonites/dactylioceras-sp/01.webp"
+  },
+  {
+   "id": "amsup35",
+   "slug": "dactylioceras-athleticum",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Dactylioceras athleticum",
+   "classification": "Order Ammonitida / Family Dactylioceratidae / Genus Dactylioceras",
+   "genus": "Dactylioceras",
+   "genus_author": "",
+   "species": "athleticum",
+   "species_author": "(Simpson 1855)",
+   "species_etymology": "",
+   "age": "Jurassic, Pliensbachian to Toarcian (192.9–174.7 Ma, PBDB)",
+   "distribution": "Canada, United Kingdom, Germany, France, Indonesia (PBDB occurrence records)",
+   "synonyms": "",
+   "diagnosis": "Not verified",
+   "remarks": "PBDB occurrence records: 20 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/dactylioceras-athleticum/01.webp",
+     "width": 1200,
+     "height": 1200,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/4978676749"
+    },
+    {
+     "file": "ammonites/dactylioceras-athleticum/02.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442114412"
+    },
+    {
+     "file": "ammonites/dactylioceras-athleticum/03.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: National Museum of Natural History Luxembourg via GBIF (MNHNL) (CC BY 4.0). Source: https://www.gbif.org/occurrence/6442114412"
+    },
+    {
+     "file": "ammonites/dactylioceras-athleticum/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Takkk via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Ammonites_Dactylio_Ceras_Commune_Schleifhausen_Germany_Jura.jpg"
+    },
+    {
+     "file": "ammonites/dactylioceras-athleticum/05.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Christian Reinboth via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Ammonitenbank.jpg"
+    }
+   ],
+   "cover": "ammonites/dactylioceras-athleticum/01.webp"
+  },
+  {
+   "id": "amsup36",
+   "slug": "perisphinctes-sp",
+   "page": null,
+   "order": "Ammonitida",
+   "scientific_name": "Perisphinctes sp.",
+   "classification": "Order Ammonitida / Family Perisphinctidae / Genus Perisphinctes",
+   "genus": "Perisphinctes",
+   "genus_author": "(Waagen 1869)",
+   "species": "sp.",
+   "species_author": "",
+   "species_etymology": "",
+   "age": "Jurassic, Callovian to Berriasian (165.3–141 Ma, PBDB)",
+   "distribution": "France, United Kingdom, Chile, Saudi Arabia, Spain (PBDB occurrence records)",
+   "synonyms": "Also sold as Kranosphinctes",
+   "diagnosis": "Not verified",
+   "remarks": "Genus-level entry: commercial material is sold at genus level (spp.). Collector-market taxon: Madagascar commercial material (also sold as Kranosphinctes). PBDB occurrence records: 495 (Paleobiology Database, CC BY 4.0). Added 2026-12-16 from the commercial-market supplement (license-clean museum/Commons photographs, self-hosted).",
+   "images": [
+    {
+     "file": "ammonites/perisphinctes-sp/01.webp",
+     "width": 1183,
+     "height": 1200,
+     "caption": "Photo: Masur via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Perisphinctes_ammonite.jpg"
+    },
+    {
+     "file": "ammonites/perisphinctes-sp/02.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: porshunta via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Perisphinctes_sp.3_-_Jurasico.JPG"
+    },
+    {
+     "file": "ammonites/perisphinctes-sp/03.webp",
+     "width": 1200,
+     "height": 900,
+     "caption": "Photo: Bildoj via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Perisphingtes_Kunfluejoj.JPG"
+    },
+    {
+     "file": "ammonites/perisphinctes-sp/04.webp",
+     "width": 1200,
+     "height": 800,
+     "caption": "Photo: Tylwyth Eldar via Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:Gaillac_-_Mus%C3%A9um_d%27histoire_naturelle_111.jpg"
+    },
+    {
+     "file": "ammonites/perisphinctes-sp/05.webp",
+     "width": 1200,
+     "height": 1058,
+     "caption": "Photo: Ghedoghedo via Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Perisphinctes_cf_choffati.JPG"
+    },
+    {
+     "file": "ammonites/perisphinctes-sp/06.webp",
+     "width": 1200,
+     "height": 1175,
+     "caption": "Photo: Armin Reindl via Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:Perisphinctes_schoepflini.png"
+    }
+   ],
+   "cover": "ammonites/perisphinctes-sp/01.webp"
   }
  ]
 }

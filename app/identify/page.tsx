@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/identify" },
   title: "What Fossil Is This? Identify Your Fossil | Deep Time Studio",
   description:
-    "What fossil is this? Answer three quick questions and compare your find with 3,206 species with real specimen photos. Free, no sign-up, no limit.",
+    "What fossil is this? Answer three quick questions and compare your find with 3,242 species with real specimen photos. Free, no sign-up, no limit.",
   keywords: [
     "what fossil is this",
     "fossil identification",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "What Fossil Is This? | Deep Time Studio",
     description:
-      "Identify your fossil in three quick steps against 3,206 species with real fossil photos — ammonites, trilobites and brachiopods.",
+      "Identify your fossil in three quick steps against 3,242 species with real fossil photos — ammonites, trilobites and brachiopods.",
     type: "website",
     images: [
       {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "What Fossil Is This? | Deep Time Studio",
     description:
-      "Identify your fossil in three quick steps against 3,206 species with real fossil photos.",
+      "Identify your fossil in three quick steps against 3,242 species with real fossil photos.",
     images: [`${SITE_URL}/trilobite-shop-cover.webp`],
   },
 };
@@ -58,7 +58,7 @@ export default function IdentifyPage() {
         >
           Found a fossil and want to know what it is? Answer three quick
           questions — its shape, a few visible details, and where you found
-          it — and we will narrow it to a few likely matches from 3,206
+          it — and we will narrow it to a few likely matches from 3,242
           species with real specimen photos: ammonites, trilobites and
           brachiopods. Free, no sign-up, no photo upload, no limit.
         </p>
@@ -90,7 +90,7 @@ export default function IdentifyPage() {
             href="/archive/ammonites"
             style={{ color: "#4ecdc4", fontWeight: 700 }}
           >
-            Ammonites — 1,094 species
+            Ammonites — 1,130 species
           </a>
           {" · "}
           <a
