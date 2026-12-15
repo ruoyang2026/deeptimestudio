@@ -37,7 +37,10 @@ export default function CollectChecklist({
           {pct === 100 ? ` — full tree. ${completeTitle}.` : ""}
         </p>
         <div className="collect-progress" aria-hidden="true">
-          <div className="collect-progress__bar" style={{ width: `${pct}%` }} />
+          <div
+            className={`collect-progress__bar${pct === 0 ? " is-empty" : ""}`}
+            style={{ width: `${pct}%` }}
+          />
         </div>
       </div>
       {[1, 2, 3].map((stage) => (

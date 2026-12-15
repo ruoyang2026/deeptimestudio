@@ -110,26 +110,24 @@ export default function AmmoniteNodePage({ params }: { params: { slug: string } 
         {composite(n).toFixed(1)} / 5. {n.why}
       </p>
 
-      <figure className="guide__figure">
+      <figure className="collect-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
+          className="collect-hero-img"
           src={`/${n.cover}`}
           alt={`${n.name} ammonite fossil specimen`}
           width={n.coverSize[0]}
           height={n.coverSize[1]}
-          style={{
-            maxWidth: "100%",
-            width: `min(100%, ${n.coverSize[0]}px)`,
-            height: "auto",
-            objectFit: "contain",
-          }}
         />
-        <figcaption>
-          Archive specimen photo — see the{" "}
-          <Link href={`/ammonites/${n.slug}`}>{n.name} archive page</Link> for
-          more photos and credits.
-        </figcaption>
       </figure>
+      <p className="guide__source">
+        Archive specimen photo. Compare any purchase against the full photo
+        set on the{" "}
+        <Link href={`/ammonites/${n.slug}`}>
+          <em>{n.name}</em> archive page
+        </Link>
+        . {n.ageLabel} · {n.locality}.
+      </p>
 
       <h2>Why this rank</h2>
       <p>{n.rankReason}</p>
@@ -169,7 +167,8 @@ export default function AmmoniteNodePage({ params }: { params: { slug: string } 
         </table>
       </div>
 
-      <div className="collect-price-card">
+      <div className="collect-price">
+        <span className="collect-price__label">Price guidance — sampled, not a valuation</span>
         <h2>What it costs</h2>
         {n.price.low != null ? (
           <p>
@@ -194,14 +193,14 @@ export default function AmmoniteNodePage({ params }: { params: { slug: string } 
         </p>
       </div>
 
-      <div className="collect-fake-card">
+      <section className="collect-fake" aria-label="Fake-check">
         <h2>Fake-check: before you pay</h2>
         <ol>
           {n.fakeChecks.map((c) => (
             <li key={c}>{c}</li>
           ))}
         </ol>
-      </div>
+      </section>
 
       <h2>Alternate for this branch</h2>
       <p>

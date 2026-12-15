@@ -1,6 +1,6 @@
 /* Collector's Guide (/collect) — trilobite collection path v1, polish 2026-12-15 */
 .collect { max-width: 1060px; }
-.collect p a, .collect li a, .collect td a, .collect dd a {
+.collect p a, .collect li a, .collect td a, .collect dd a, .collect figcaption a {
   color: var(--accent-secondary, #4ecdc4);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -48,7 +48,8 @@
 .collect-fake li { margin: 8px 0; }
 .collect-checklist { margin: 36px 0; }
 .collect-progress { height: 10px; border-radius: 6px; background: var(--bg-elevated, #e7e5e4); overflow: hidden; width: 100%; }
-.collect-progress__bar { height: 100%; background: linear-gradient(90deg, #d97706, #eab308); transition: width 0.3s; }
+.collect-progress__bar { height: 100%; min-width: 0; background: linear-gradient(90deg, #d97706, #eab308); transition: width 0.3s; }
+.collect-progress__bar.is-empty { display: none; }
 .collect-checklist__list { list-style: none; padding: 0; margin: 8px 0 18px; display: grid; gap: 8px; }
 .collect-checklist__list li { border: 1px solid var(--border-default, #e7e5e4); border-radius: 10px; padding: 10px 14px; }
 .collect-checklist__list li.is-owned { border-color: #eab308; background: rgba(234, 179, 8, 0.07); }

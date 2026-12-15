@@ -40,9 +40,9 @@ function Stars({ value }: { value: number }) {
 
 const BUDGETS = [
   {
-    title: "$100 starter prescription",
+    title: "Starter 3 prescription (typical ~$126)",
     slugs: ["promicroceras-planicosta", "dactylioceras-athleticum", "perisphinctes-sp"],
-    note: "Three low fake-risk nodes: Lyme Regis pyrite, a Whitby snakestone and a small Madagascar Perisphinctes. Buy in this order and train your eye on labels before spending more.",
+    note: "Three low fake-risk nodes: Lyme Regis pyrite, a Whitby snakestone and a small Madagascar Perisphinctes. At sampled low-end prices the trio starts at $33, so a sub-$100 start is possible; typical pieces run ~$126. Buy in this order and train your eye on labels before spending more.",
   },
   {
     title: "$500 core prescription",
