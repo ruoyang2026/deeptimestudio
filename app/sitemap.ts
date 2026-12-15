@@ -9,6 +9,7 @@ import {
 import { SITE_URL } from "../lib/site";
 import { GUIDES } from "../lib/guides";
 import { sharkTeeth } from "../lib/sharkTeeth";
+import { COLLECT_NODES } from "../lib/collectTrilobites";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
@@ -58,6 +59,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+    {
+      url: `${SITE_URL}/collect`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/collect/trilobites`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...COLLECT_NODES.map((n) => ({
+      url: `${SITE_URL}/collect/trilobites/${n.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     ...GUIDES.map((g) => ({
       url: `${SITE_URL}/guides/${g.slug}`,
       changeFrequency: "monthly" as const,
