@@ -8,6 +8,7 @@ import {
 } from "../lib/updates";
 import { SITE_URL } from "../lib/site";
 import { GUIDES } from "../lib/guides";
+import { sharkTeeth } from "../lib/sharkTeeth";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
@@ -33,6 +34,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/archive/brachiopods`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/archive/shark-teeth`,
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -91,6 +97,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
       lastModified: lastModifiedForSlug(b.slug),
+    });
+  }
+
+  for (const t of sharkTeeth) {
+    entries.push({
+      url: `${SITE_URL}/shark-teeth/${t.slug}`,
+      changeFrequency: "monthly",
+      priority: 0.7,
     });
   }
 

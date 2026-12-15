@@ -9,10 +9,11 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isCambrian = pathname === "/";
   const isIdentify = pathname === "/identify";
-  const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods");
+  const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods") || pathname.startsWith("/shark-teeth");
   const isTrilobites = pathname.startsWith("/archive/trilobites") || pathname.startsWith("/species");
   const isAmmonites = pathname.startsWith("/archive/ammonites") || pathname.startsWith("/ammonites");
   const isBrachiopods = pathname.startsWith("/archive/brachiopods") || pathname.startsWith("/brachiopods");
+  const isSharkTeeth = pathname.startsWith("/archive/shark-teeth") || pathname.startsWith("/shark-teeth");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
   const isGuides = pathname.startsWith("/guides");
@@ -63,6 +64,12 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                   >
                     3. Brachiopods
                   </Link>
+                  <Link
+                    href="/archive/shark-teeth"
+                    className={`menu-item menu-item--sub${isSharkTeeth ? " is-active" : ""}`}
+                  >
+                    4. Shark Teeth
+                  </Link>
                 </div>
               ) : null}
             </div>
@@ -83,7 +90,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <p className="site-desc__badge">Deep Time Studio · Paleo Visual Archive</p>
             <h2 className="site-desc__title">The Largest Visual Fossil Database</h2>
             <p className="site-desc__sub">
-              3,206 ammonite, trilobite and brachiopod species with real specimen photos, ages and find locations — free to browse, and identify your own find.
+              3,286 taxa — ammonites, trilobites, brachiopods and fossil shark teeth with real specimen photos, ages and find locations — free to browse, and identify your own find.
             </p>
             <p className="site-legal">
               <Link href="/privacy" className={pathname === "/privacy" ? " is-active" : ""}>

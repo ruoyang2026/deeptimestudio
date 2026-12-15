@@ -2,8 +2,8 @@
  * ArchiveBanner — homepage top banner (2026-12-08, visual refresh).
  * Replaces AmmoniteBanner (2026-11-28): the site is no longer ammonites-only.
  * The claim is the species count — it must always equal the live total across
- * the three groups (3,206 now: 1,094 ammonites + 913 trilobites + 1,199
- * brachiopods). Update the numbers here, in FossilIdHub and in page.tsx
+ * the four groups (3,286 taxa now: 1,094 ammonites + 913 trilobites + 1,199
+ * brachiopods + 80 shark tooth taxa). Update the numbers here, in FossilIdHub and in page.tsx
  * metadata whenever a new volume lands (see docs/id-classification.md).
  *
  * Layout: eyebrow + headline, then three equal category boxes (one to four
@@ -80,13 +80,26 @@ const BOXES: BannerBox[] = [
     title: "Brachiopods",
     desc: "Two-valved fan-shaped shells.",
   },
+  {
+    href: "/archive/shark-teeth",
+    images: [
+      {
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Megalodon_shark_tooth_fossil.jpg/1024px-Megalodon_shark_tooth_fossil.jpg",
+        alt: "Otodus megalodon fossil shark tooth",
+        fit: "cover",
+      },
+    ],
+    count: "80 taxa · 332 photos",
+    title: "Fossil Shark Teeth",
+    desc: "Megalodon to mako, with specimen photos.",
+  },
 ];
 
 export default function ArchiveBanner() {
   return (
     <section
       className="archive-banner"
-      aria-label="The largest visual fossil database on the web: 3,206 species"
+      aria-label="The largest visual fossil database on the web: 3,286 taxa"
       style={{
         background: "#0f172a",
         borderBottom: "1px solid rgba(148, 163, 184, 0.15)",
@@ -115,7 +128,7 @@ export default function ArchiveBanner() {
             letterSpacing: "-0.01em",
           }}
         >
-          The largest visual fossil database on the web &mdash; 3,206 species
+          The largest visual fossil database on the web &mdash; 3,286 taxa
           with real specimen photos
         </h2>
 

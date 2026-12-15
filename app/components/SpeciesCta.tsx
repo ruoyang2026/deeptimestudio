@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-type Group = "trilobite" | "ammonite" | "brachiopod";
+type Group = "trilobite" | "ammonite" | "brachiopod" | "shark";
 
 function clean(value: string | undefined): string {
   const v = (value || "").trim();
@@ -31,11 +31,18 @@ export function SpeciesAnswer({
   const ageText = clean(age);
   const distText = clean(distribution);
   const article = group === "ammonite" ? "an" : "a";
-  const parts: string[] = [
-    ageText
-      ? `${name} is ${article} ${group} from the ${ageText}`
-      : `${name} is ${article} ${group} fossil`,
-  ];
+  const parts: string[] =
+    group === "shark"
+      ? [
+          ageText
+            ? `${name} is a shark tooth taxon recorded from the ${ageText}`
+            : `${name} is a fossil shark tooth taxon`,
+        ]
+      : [
+          ageText
+            ? `${name} is ${article} ${group} from the ${ageText}`
+            : `${name} is ${article} ${group} fossil`,
+        ];
   if (distText && distText.length <= 90) parts.push(`recorded from ${distText}`);
   const lead = `${parts.join(", ")}.`;
   const photos =
@@ -60,6 +67,11 @@ const GROUP_GUIDES: Record<Group, { href: string; label: string }[]> = {
     { href: "/guides/ammonite-vs-nautilus", label: "Ammonite vs nautilus (and vs snail): key differences" },
     { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
     { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
+  ],
+  shark: [
+    { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake fossils: how to spot a forgery" },
+    { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
+    { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil?" },
   ],
   brachiopod: [
     { href: "/guides/brachiopod-vs-clam", label: "Brachiopod vs clam: how to tell them apart" },
@@ -130,7 +142,7 @@ export function ArchiveGuideLinks({ group }: { group: Group }) {
       <h2 className="archive-guides__title">Not sure what you found?</h2>
       <p className="archive-guides__copy">
         <Link href="/identify">Identify your fossil free</Link> — answer three
-        quick questions and compare it with 3,206 species with real specimen
+        quick questions and compare it with 3,286 taxa with real specimen
         photos. Or start with a guide:
       </p>
       <RelatedGuides group={group} />
@@ -145,7 +157,7 @@ export function SpeciesNextStep({ group }: { group: Group }) {
       <h2 className="species-cta__title">Found a fossil like this one?</h2>
       <p className="species-cta__copy">
         Identify yours free — answer three quick questions and compare it with
-        3,206 species with real specimen photos. No sign-up, no photo upload,
+        3,286 taxa with real specimen photos. No sign-up, no photo upload,
         no limit. It narrows your find to a few likely matches.
       </p>
       <Link
