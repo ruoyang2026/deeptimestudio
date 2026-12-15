@@ -11,6 +11,7 @@ import {
 } from "../../../lib/collectTrilobites";
 import TrilobiteTree from "../../components/TrilobiteTree";
 import CollectChecklist from "../../components/CollectChecklist";
+import SiteShell from "../../components/SiteShell";
 
 export const metadata: Metadata = {
   title: `Trilobite Collection Path: What to Buy First, Ranked | ${SITE_NAME}`,
@@ -105,6 +106,7 @@ export default function TrilobiteCollectPage() {
   };
 
   return (
+    <SiteShell>
     <main className="page-shell guide collect">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
@@ -170,7 +172,9 @@ export default function TrilobiteCollectPage() {
                 <td><Stars value={n.stars.fakeCheckEase} /></td>
                 <td><Stars value={n.stars.displayAppeal} /></td>
                 <td>
-                  {n.price.low != null ? `$${n.price.low}–$${n.price.high}` : "see card"}
+                  {n.price.low != null ? `$${n.price.low}–$${n.price.high}` : (
+                    <span className="collect-noprice">No honest price band — see card</span>
+                  )}
                 </td>
               </tr>
             ))}
@@ -181,9 +185,9 @@ export default function TrilobiteCollectPage() {
       <ul className="collect-cards">
         {RANKED_NODES.map((n) => (
           <li key={n.slug} className="collect-card">
-            <Link href={`/collect/trilobites/${n.slug}`}>
+            <Link href={`/collect/trilobites/${n.slug}`} className="collect-card__imgwrap" style={{ display: "block" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/${n.cover}`} alt={`${n.name} trilobite fossil`} loading="lazy" />
+              <img src={`/${n.cover}`} alt={`${n.name} trilobite fossil`} loading="lazy" width={n.coverSize[0]} height={n.coverSize[1]} />
             </Link>
             <div className="collect-card__body">
               <span className="collect-card__rank">
@@ -228,6 +232,9 @@ export default function TrilobiteCollectPage() {
               {low > 0 ? (
                 <p>
                   <strong>Sampled total: ${low}–${high}</strong>
+                  {nodes.some((n) => n.price.low == null)
+                    ? " (excludes Terataspis grandis, which has no honest price band)"
+                    : ""}
                 </p>
               ) : null}
               <p>{b.note}</p>
@@ -276,5 +283,6 @@ export default function TrilobiteCollectPage() {
         Rarity evidence cites PBDB occurrence records. We sell no specimens.
       </p>
     </main>
+    </SiteShell>
   );
 }

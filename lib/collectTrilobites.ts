@@ -21,6 +21,7 @@ export type CollectNode = {
   ageLabel: string;
   locality: string;
   cover: string;
+  coverSize: [number, number]; // native px, prevents hero upscale + layout shift
   why: string; // one-line evolutionary significance
   rankReason: string;
   stars: StarSet;
@@ -97,7 +98,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 507,
     ageLabel: "Middle Cambrian (Drumian), ~507 Ma",
     locality: "Wheeler Shale, Utah, USA",
-    cover: "trilobites/elrathia-kingii/01.webp",
+    cover: "trilobites/elrathia-kingii/06.webp",
+    coverSize: [450, 467],
     why: "The textbook Cambrian trilobite — Ptychopariida is the archetypal early trilobite body plan, and Elrathia is its most available ambassador.",
     rankReason:
       "Rank #1 because it is the safest first purchase in the hobby: abundant, cheap, almost never faked, and instantly recognisable. Buy this first and train your eye before spending real money.",
@@ -131,7 +133,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 514,
     ageLabel: "Early Cambrian (Stage 4), ~514 Ma",
     locality: "Pioche Shale, Nevada, USA",
-    cover: "trilobites/olenellus-gilberti/01.webp",
+    cover: "trilobites/olenellus-gilberti/04.webp",
+    coverSize: [324, 515],
     why: "Redlichiida is where the trilobite story starts — Olenellus shows the primitive, many-segmented body before trilobites diversified.",
     rankReason:
       "The path's starting point in deep time. Slightly harder to find complete than Elrathia, which is exactly why it is step two, not step one.",
@@ -165,6 +168,7 @@ export const COLLECT_NODES: CollectNode[] = [
     ageLabel: "Late Cambrian (Guzhangian), ~497 Ma",
     locality: "Alum Shale, Sweden",
     cover: "trilobites/agnostus-pisiformis/01.webp",
+    coverSize: [288, 564],
     why: "Agnostida is the odd branch — tiny, blind, two-segmented, possibly not even true trilobites. Every complete tree needs its weird cousin.",
     rankReason:
       "Cheap, charming, and it teaches the key lesson early: not every trilobite looks like a trilobite. A perfect third purchase.",
@@ -197,7 +201,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 388,
     ageLabel: "Middle Devonian (Givetian), ~388 Ma",
     locality: "Hamilton Group, New York, USA",
-    cover: "trilobites/eldredgeops-rana/01.webp",
+    cover: "trilobites/eldredgeops-rana/06.webp",
+    coverSize: [327, 484],
     why: "Phacopida gave trilobites their famous schizochroal eyes — big calcite lenses you can see with the naked eye. Eldredgeops is the accessible classic.",
     rankReason:
       "The eye node. Once you own a phacopid you understand why trilobite eyes are famous, and New York material is honest and plentiful.",
@@ -230,7 +235,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 515,
     ageLabel: "Early Cambrian (Stage 3), ~515 Ma",
     locality: "China (archive); Kootenia also from Utah, USA",
-    cover: "trilobites/kootenia-yui/01.webp",
+    cover: "trilobites/kootenia-yui/03.webp",
+    coverSize: [562, 946],
     why: "Corynexochida is one of the great Cambrian radiations — 139 species in our archive alone. Kootenia is its market-facing representative.",
     rankReason:
       "Fills the second Cambrian branch. Market pieces are usually labelled Kootenia sp. from Utah; buy the genus, verify against the archive photos.",
@@ -263,7 +269,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 453,
     ageLabel: "Late Ordovician (Katian), ~453 Ma",
     locality: "Manitoba, Canada",
-    cover: "trilobites/isotelus-rex/01.webp",
+    cover: "trilobites/isotelus-rex/02.webp",
+    coverSize: [400, 569],
     why: "Asaphida produced the largest trilobites ever — Isotelus rex is the giant of the class and the Ordovician's flagship.",
     rankReason:
       "The size node. You are buying scale and Ordovician dominance; expect to pay for both, and buy smaller Isotelus species if budget matters.",
@@ -296,7 +303,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 407,
     ageLabel: "Early Devonian (Pragian), ~407 Ma",
     locality: "Morocco (also Czech Republic)",
-    cover: "trilobites/dicranurus-monstrosus/01.webp",
+    cover: "trilobites/dicranurus-monstrosus/06.webp",
+    coverSize: [759, 756],
     why: "Odontopleurida turned defence into sculpture — Dicranurus, with its curled head horns, is the order's icon.",
     rankReason:
       "Your first Moroccan purchase, deliberately placed after you have trained your eye on honest US material. The horns are worth it; the restoration risk is the tuition.",
@@ -329,7 +337,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 400,
     ageLabel: "Early–Middle Devonian, ~400 Ma",
     locality: "New York / Ontario",
-    cover: "trilobites/terataspis-grandis/01.webp",
+    cover: "trilobites/terataspis-grandis/02.webp",
+    coverSize: [335, 263],
     why: "Lichida are the ornate giants of the Devonian — Terataspis is North America's legendary lichid, mostly known from fragments.",
     rankReason:
       "An advanced node: complete specimens are museum territory, so most collectors buy a fine fragment or a Moroccan lichid instead. The path is honest about that.",
@@ -362,7 +371,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 494,
     ageLabel: "Late Cambrian (Jiangshanian), ~494 Ma",
     locality: "Guangxi/Guizhou, China (archive)",
-    cover: "trilobites/palaeoharpes-primigenius/01.webp",
+    cover: "trilobites/palaeoharpes-primigenius/04.webp",
+    coverSize: [617, 615],
     why: "Harpetida wore a wide perforated brim like a hat — a sensory sieve unlike anything else in the class. Our archive holds just 2 harpetid species.",
     rankReason:
       "The connoisseur node: scarce in our archive and scarce on the market. Market harpetids are usually Moroccan Harpes — buy the order, not necessarily this species.",
@@ -395,7 +405,8 @@ export const COLLECT_NODES: CollectNode[] = [
     ma: 428,
     ageLabel: "Silurian (Homerian), ~428 Ma",
     locality: "Czech Republic",
-    cover: "trilobites/aulacopleura-koninckii/01.webp",
+    cover: "trilobites/aulacopleura-koninckii/04.webp",
+    coverSize: [318, 400],
     why: "Proetida is the last order standing — the only trilobites to survive into the Permian. This node closes the tree at the extinction.",
     rankReason:
       "The finale. Czech proetids are obtainable and elegant, and owning the survivor order completes the story from Cambrian dawn to Permian end.",

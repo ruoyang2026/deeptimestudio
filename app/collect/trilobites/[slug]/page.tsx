@@ -2,8 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SITE_URL, SITE_NAME } from "../../../../lib/site";
+import SiteShell from "../../../components/SiteShell";
 import {
   COLLECT_NODES,
+  RANKED_NODES,
   STAR_LABELS,
   STAR_WEIGHTS,
   composite,
@@ -61,6 +63,7 @@ export default function CollectCardPage({
   const n = getNode(params.slug);
   if (!n) notFound();
   const rank = nodeRank(n.slug);
+  const next = RANKED_NODES[rank] ?? null; // rank is 1-based; next node or null
   const dims = Object.keys(STAR_LABELS) as (keyof StarSet)[];
 
   const breadcrumb = {
@@ -84,6 +87,7 @@ export default function CollectCardPage({
   };
 
   return (
+    <SiteShell>
     <main className="page-shell guide collect">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
@@ -107,8 +111,16 @@ export default function CollectCardPage({
         (composite {composite(n).toFixed(1)} / 5). {n.rankReason}
       </p>
 
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="collect-hero-img" src={`/${n.cover}`} alt={`${n.name} trilobite fossil specimen`} />
+      <figure className="collect-hero">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          className="collect-hero-img"
+          src={`/${n.cover}`}
+          alt={`${n.name} trilobite fossil specimen`}
+          width={n.coverSize[0]}
+          height={n.coverSize[1]}
+        />
+      </figure>
       <p className="guide__source">
         Archive specimen photo. Compare any purchase against the full photo
         set on the{" "}
@@ -119,6 +131,7 @@ export default function CollectCardPage({
       </p>
 
       <div className="collect-price">
+        <span className="collect-price__label">Price guidance — sampled, not a valuation</span>
         {n.price.low != null ? (
           <>
             <strong>
@@ -172,6 +185,7 @@ export default function CollectCardPage({
       </div>
       <p>{n.pbdbOccurrences} Occurrence data: Paleobiology Database (CC BY 4.0).</p>
 
+      <section className="collect-fake" aria-label="Fake-check">
       <h2>Fake-check: three things to verify</h2>
       <ol>
         {n.fakeChecks.map((c) => (
@@ -185,6 +199,7 @@ export default function CollectCardPage({
         </Link>
         .
       </p>
+      </section>
 
       <h2>Alternate for this order</h2>
       <p>
@@ -204,15 +219,25 @@ export default function CollectCardPage({
         ))}
       </dl>
 
-      <nav className="guide__related" aria-label="Collection path">
+      <nav className="collect-next" aria-label="Collection path">
         <Link href="/collect/trilobites">
-          ← Back to the trilobite collection path (tree, ranking, checklist)
+          ← Back to the trilobite collection path
         </Link>
+        {next ? (
+          <Link href={`/collect/trilobites/${next.slug}`}>
+            Next node #{rank + 1}: <em>{next.name}</em> →
+          </Link>
+        ) : (
+          <Link href="/collect/trilobites">
+            Path complete — review the full tree and checklist →
+          </Link>
+        )}
       </nav>
       <p className="guide__source">
         We sell no specimens and take no commission on this page. Prices
         sampled {n.price.sampled}; markets move — re-check before buying.
       </p>
     </main>
+    </SiteShell>
   );
 }

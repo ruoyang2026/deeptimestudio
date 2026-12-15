@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME } from "../../lib/site";
 import { RANKED_NODES, composite } from "../../lib/collectTrilobites";
+import SiteShell from "../components/SiteShell";
 
 export const metadata: Metadata = {
   title: `Collector's Guide: What Fossil to Buy First | ${SITE_NAME}`,
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
 export default function CollectIndexPage() {
   const top = RANKED_NODES[0];
   return (
+    <SiteShell>
     <main className="page-shell guide collect">
       <nav className="tri-breadcrumb">
         <Link href="/">Home</Link>
@@ -101,5 +103,6 @@ export default function CollectIndexPage() {
         coverage counts are our archive&apos;s photo-documented species.
       </p>
     </main>
+    </SiteShell>
   );
 }

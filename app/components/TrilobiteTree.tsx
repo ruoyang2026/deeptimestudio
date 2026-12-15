@@ -46,7 +46,7 @@ export function useOwned() {
 }
 
 const W = 1040;
-const ROW_H = 46;
+const ROW_H = 54;
 const TOP = 64;
 const LEFT = 168;
 const RIGHT = 24;
@@ -80,14 +80,9 @@ export default function TrilobiteTree() {
         aria-label="Trilobite evolutionary tree with collection path nodes"
       >
         <defs>
-          <linearGradient id="collectTrunk" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#d97706" />
-            <stop offset="55%" stopColor="#b45309" />
-            <stop offset="100%" stopColor="#7c2d12" />
-          </linearGradient>
           {COLLECT_NODES.map((n) => (
             <clipPath key={n.slug} id={`clip-${n.slug}`}>
-              <circle r="17" />
+              <circle r="21" />
             </clipPath>
           ))}
         </defs>
@@ -109,19 +104,9 @@ export default function TrilobiteTree() {
             </text>
           </g>
         ))}
-        <text x={x(252)} y={H - 8} textAnchor="middle" className="collect-tree__ma">
+        <text x={W - 2} y={H - 8} textAnchor="end" className="collect-tree__ma">
           252 Ma · extinction
         </text>
-
-        {/* trunk */}
-        <path
-          d={`M ${x(541)} ${TOP + 10} C ${x(520)} ${TOP + 60}, ${x(500)} ${H - 90}, ${x(252)} ${H - 52}`}
-          fill="none"
-          stroke="url(#collectTrunk)"
-          strokeWidth="5"
-          strokeLinecap="round"
-          opacity="0.55"
-        />
 
         {TRILOBITE_ORDERS.map((o, i) => {
           const cy = TOP + i * ROW_H + ROW_H / 2;
@@ -144,23 +129,26 @@ export default function TrilobiteTree() {
               />
               <circle cx={x(o.fromMa)} cy={cy} r="3.5" className="collect-tree__origin" />
               {node ? (
-                <Link href={`/collect/trilobites/${node.slug}`}>
+                <Link href={`/collect/trilobites/${node.slug}`} aria-label={`${node.name}, rank ${nodeRank(node.slug)} buying card`}>
                   <g transform={`translate(${x(node.ma)},${cy})`} className="collect-tree__node">
-                    <circle r="20" className={isOwned ? "collect-tree__ring collect-tree__ring--owned" : "collect-tree__ring"} />
+                    <circle r="24" className={isOwned ? "collect-tree__ring collect-tree__ring--owned" : "collect-tree__ring"} />
                     <image
                       href={`/${node.cover}`}
-                      x="-17"
-                      y="-17"
-                      width="34"
-                      height="34"
+                      x="-21"
+                      y="-21"
+                      width="42"
+                      height="42"
                       preserveAspectRatio="xMidYMid slice"
                       clipPath={`url(#clip-${node.slug})`}
                     />
-                    <circle cx="15" cy="-15" r="9" className="collect-tree__rank-bg" />
-                    <text x="15" y="-11.5" textAnchor="middle" className="collect-tree__rank">
+                    <circle cx="18" cy="-18" r="10" className="collect-tree__rank-bg" />
+                    <text x="18" y="-14.5" textAnchor="middle" className="collect-tree__rank">
                       {nodeRank(node.slug)}
                     </text>
                     <title>{`${node.name} — ${node.order}, rank #${nodeRank(node.slug)}${isOwned ? " (in your collection)" : ""}`}</title>
+                    <text y="39" textAnchor="middle" className="collect-tree__node-name">
+                      {node.name}
+                    </text>
                   </g>
                 </Link>
               ) : null}
@@ -170,7 +158,7 @@ export default function TrilobiteTree() {
       </svg>
       <p className="collect-tree__legend">
         Branch length = order&apos;s approximate geological range. Photo nodes are the
-        10 collection-path species (number = recommendation rank). Click a node for
+        10 collection-path species (number = recommendation rank). Hover a node for its name, click for
         its buying card; tick it off in the checklist below and the ring turns gold.
       </p>
     </div>
