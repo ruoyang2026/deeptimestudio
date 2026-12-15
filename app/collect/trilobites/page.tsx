@@ -254,9 +254,7 @@ export default function TrilobiteCollectPage() {
         </dd>
         <dt>Are Moroccan trilobites fake?</dt>
         <dd>
-          Mostly real fossils with undisclosed restoration. Our path places
-          the Moroccan node sixth, after honest US material has trained your
-          eye, and its card lists the UV and horn checks that price
+          Mostly real fossils with undisclosed restoration. Our path places the Moroccan node in Stage 2, after honest US material has trained your eye, and its card lists the UV and horn checks that price
           restoration honestly.
         </dd>
       </dl>
