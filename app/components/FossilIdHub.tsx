@@ -128,6 +128,18 @@ type PbdbTaxaJson = {
 
 type Step = "location" | "shape" | "questions" | "results" | "other";
 
+/** Umami custom event; no-op when analytics is absent/disabled. */
+function trackEvent(name: string, data?: Record<string, string>) {
+  const w = window as unknown as {
+    umami?: { track: (n: string, d?: Record<string, string>) => void };
+  };
+  try {
+    w.umami?.track(name, data);
+  } catch {
+    /* analytics must never break identification */
+  }
+}
+
 type Scored = {
   sp: IndexSpecies;
   score: number;
@@ -201,6 +213,12 @@ export default function FossilIdHub() {
   const [shown, setShown] = useState(6);
 
   const resultsRef = useRef<HTMLDivElement>(null);
+  const startedRef = useRef(false);
+  function markStarted() {
+    if (startedRef.current) return;
+    startedRef.current = true;
+    trackEvent("identify_start");
+  }
 
   useEffect(() => {
     let cancelled = false;
@@ -384,14 +402,16 @@ export default function FossilIdHub() {
     loc: { cc: string; state: string } | null,
     traits: Answer[],
     taxa: PbdbTaxaJson | null
-  ) {
+  ): number {
     const all = scoreSpecies(list, loc, traits);
+    let resultCount = 0;
     if (loc) {
       const inCountry = all.filter(
         (r) => r.sp.pb && r.sp.pb.co[loc.cc] !== undefined
       );
       if (inCountry.length > 0) {
         setLocationNote("");
+        resultCount = Math.min(inCountry.length, 12);
         setResults(inCountry.slice(0, 12));
       } else {
         setLocationNote(
@@ -399,10 +419,12 @@ export default function FossilIdHub() {
             keyData?.countryNames[loc.cc] ?? loc.cc
           } yet — these are the most likely matches overall. Compare the photos, and ask the community if yours looks different.`
         );
+        resultCount = Math.min(all.length, 12);
         setResults(all.slice(0, 12));
       }
     } else {
       setLocationNote("");
+      resultCount = Math.min(all.length, 12);
       setResults(all.slice(0, 12));
     }
     if (group) {
@@ -413,6 +435,7 @@ export default function FossilIdHub() {
       setPbdbResults([]);
       setPbdbNote("");
     }
+    return resultCount;
   }
 
   function pickShape(shape: ShapeDef) {
@@ -472,7 +495,11 @@ export default function FossilIdHub() {
         ? { cc: country, state: stateProv }
         : null;
     const taxa = await ensurePbdbTaxa();
-    computeResults(groupIndex.species, loc, traits, taxa);
+    const resultCount = computeResults(groupIndex.species, loc, traits, taxa);
+    trackEvent("identify_result", {
+      candidates: resultCount === 0 ? "0" : resultCount <= 5 ? "1-5" : "6+",
+      group: group ?? "",
+    });
     setShown(6);
     setStep("results");
     setTimeout(() => {
@@ -481,6 +508,7 @@ export default function FossilIdHub() {
   }
 
   function startOver() {
+    startedRef.current = false;
     setStep("location");
     setCountry("");
     setStateProv("");
@@ -585,7 +613,7 @@ export default function FossilIdHub() {
                 <button
                   type="button"
                   className="fossil-id__btn fossil-id__btn--primary"
-                  onClick={() => setStep("shape")}
+                  onClick={() => { markStarted(); setStep("shape"); }}
                 >
                   Continue →
                 </button>
@@ -593,6 +621,7 @@ export default function FossilIdHub() {
                   type="button"
                   className="fossil-id__btn"
                   onClick={() => {
+                    markStarted();
                     setLocationSkipped(true);
                     setStep("shape");
                   }}

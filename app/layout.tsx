@@ -72,6 +72,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           defer
           src="https://cloud.umami.is/script.js"
           data-website-id="7848ff99-fcd0-4682-ac62-2495b27f4dc5"
+          data-domains="deep-time-studio.com,www.deep-time-studio.com"
         />
       </head>
       <body>

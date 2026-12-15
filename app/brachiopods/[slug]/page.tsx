@@ -15,6 +15,7 @@ import {
   brachiopods,
   type Brachiopod,
 } from "../../../lib/brachiopods";
+import { SpeciesAnswer, SpeciesNextStep } from "../../components/SpeciesCta";
 
 export const dynamicParams = false;
 
@@ -188,6 +189,14 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
         </div>
       </header>
 
+      <SpeciesAnswer
+        name={t.scientific_name}
+        group="brachiopod"
+        age={t.age}
+        distribution={t.distribution}
+        photoCount={t.images.length}
+      />
+
       <section className="tri-gallery">
         {t.images.map((img, i) => (
           <figure key={img.file} className="tri-gallery__item">
@@ -215,6 +224,8 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
           </div>
         ))}
       </section>
+
+      <SpeciesNextStep group="brachiopod" />
 
       <nav className="tri-pager">
         {prev ? (

@@ -304,6 +304,8 @@ function ProductCard({ p }: { p: ShopProduct }) {
       rel="noopener noreferrer"
       className="shop-card"
       aria-label={`${p.title} — ${p.price} on Gumroad`}
+      data-umami-event="shop_click"
+      data-umami-event-product={p.id}
     >
       <div
         className={`shop-card__img ${p.portrait ? "shop-card__img--portrait" : "shop-card__img--landscape"}`}
