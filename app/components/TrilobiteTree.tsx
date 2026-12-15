@@ -46,7 +46,9 @@ export function useOwned() {
 }
 
 const W = 1040;
-const ROW_H = 54;
+// 70px rows: node photo (r=24) + name label below (baseline +39) must clear
+// the next row's photo top (ROW_H - 24 = +46) so labels are never occluded.
+const ROW_H = 70;
 const TOP = 64;
 const LEFT = 168;
 const RIGHT = 24;

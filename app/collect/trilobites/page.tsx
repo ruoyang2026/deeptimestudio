@@ -229,15 +229,27 @@ export default function TrilobiteCollectPage() {
                   </li>
                 ))}
               </ol>
-              {low > 0 ? (
-                <p>
-                  <strong>Sampled total: ${low}–${high}</strong>
-                  {nodes.some((n) => n.price.low == null)
-                    ? " (excludes Terataspis grandis, which has no honest price band)"
-                    : ""}
-                </p>
-              ) : null}
               <p>{b.note}</p>
+              <div className="collect-budget__footer">
+                {low > 0 ? (
+                  <p>
+                    <strong>Sampled total: ${low}–${high}</strong>
+                    {nodes.some((n) => n.price.low == null)
+                      ? " (excludes Terataspis grandis, which has no honest price band)"
+                      : ""}
+                  </p>
+                ) : null}
+                <p>
+                  {nodes.length} species · {new Set(nodes.map((n) => n.order)).size}{" "}
+                  orders ·{" "}
+                  {(() => {
+                    const stages = [...new Set(nodes.map((n) => n.stage))].sort();
+                    return stages.length === 1
+                      ? `Stage ${stages[0]} of the path`
+                      : `Stages ${stages[0]}–${stages[stages.length - 1]} of the path`;
+                  })()}
+                </p>
+              </div>
             </div>
           );
         })}
