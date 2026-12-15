@@ -1,7 +1,9 @@
 import SiteShell from "../../components/SiteShell";
 import DiscoveryArchive from "../../components/DiscoveryArchive";
+import { ArchiveGuideLinks } from "../../components/SpeciesCta";
 
 export const metadata = {
+  alternates: { canonical: "/archive/trilobites" },
   title: "Trilobites of the World | 913 Fossil Species Database & Paleo Visual Archive",
   description:
     "Explore 913 trilobite species from the Cambrian to Permian periods. High-resolution fossil photographs, classification, and geological data for research, paleo art, and design inspiration.",
@@ -39,6 +41,7 @@ export default function TrilobiteArchivePage({ searchParams }: PageProps) {
         age={searchParams?.age}
         page={searchParams?.page}
       />
+      <ArchiveGuideLinks group="trilobite" />
     </SiteShell>
   );
 }

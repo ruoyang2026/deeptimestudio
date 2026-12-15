@@ -5,6 +5,7 @@ import FossilIdHub from "./components/FossilIdHub";
 import { SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Free Fossil Identification | Largest Visual Fossil Database",
   description:
     "Identify your fossil free and compare it with 3,206 species with real photos in the largest visual fossil database on the web. No sign-up, no limit.",

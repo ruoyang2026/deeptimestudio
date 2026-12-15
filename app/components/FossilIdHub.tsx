@@ -2,6 +2,22 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+const regionNames =
+  typeof Intl !== "undefined" && "DisplayNames" in Intl
+    ? new Intl.DisplayNames(["en"], { type: "region" })
+    : null;
+
+/** Country label: fall back to Intl region names when data only has a code. */
+function countryLabel(cc: string, name: string): string {
+  if (name && name !== cc && name.length > 2) return name;
+  try {
+    return regionNames?.of(cc) ?? name ?? cc;
+  } catch {
+    return name || cc;
+  }
+}
+
+
 /**
  * FossilIdHub — the homepage fossil-identification wizard.
  *
@@ -577,7 +593,7 @@ export default function FossilIdHub() {
                     <option value="">Select a country…</option>
                     {countries.countries.map((c) => (
                       <option key={c.cc} value={c.cc}>
-                        {c.name} ({c.n} species recorded)
+                        {countryLabel(c.cc, c.name)} ({c.n} species recorded)
                       </option>
                     ))}
                   </select>
@@ -599,7 +615,7 @@ export default function FossilIdHub() {
                       value={stateProv}
                       onChange={(e) => setStateProv(e.target.value)}
                     >
-                      <option value="">Anywhere in {countryEntry.name}</option>
+                      <option value="">Anywhere in {countryLabel(countryEntry.cc, countryEntry.name)}</option>
                       {countryEntry.states.map((s) => (
                         <option key={s} value={s}>
                           {s}

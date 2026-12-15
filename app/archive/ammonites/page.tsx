@@ -1,10 +1,12 @@
 import SiteShell from "../../components/SiteShell";
 import AmmonitesArchive from "../../components/AmmonitesArchive";
+import { ArchiveGuideLinks } from "../../components/SpeciesCta";
 import { ammonites } from "../../../lib/ammonites";
 
 const TOTAL = ammonites.length;
 
 export const metadata = {
+  alternates: { canonical: "/archive/ammonites" },
   title: `Ammonites of the World | ${TOTAL} Species Database & Paleo Visual Archive`,
   description:
     `Explore ${TOTAL} ammonite species from the Ordovician to the Cretaceous. Fossil photographs, classification, geological ages and distribution data for research, paleo art, and design inspiration.`,
@@ -42,6 +44,7 @@ export default function AmmoniteArchivePage({ searchParams }: PageProps) {
         age={searchParams?.age}
         page={searchParams?.page}
       />
+      <ArchiveGuideLinks group="ammonite" />
     </SiteShell>
   );
 }

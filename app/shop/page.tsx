@@ -3,6 +3,7 @@ import ShopGrid, { SHOP_ALL, shopProductJsonLd } from "../components/ShopGrid";
 import { SITE_URL, SITE_NAME } from "../../lib/site";
 
 export const metadata = {
+  alternates: { canonical: "/shop" },
   title: "Shop Fossil Packs, Units & Visual Databases | Deep Time Studio",
   description:
     "Fossil units for kids (NGSS 3-LS4-1, Grades 3–5), an interactive 3D Triassic ocean, and rare fossil visual databases for collectors and paleo artists. Instant download on Gumroad.",

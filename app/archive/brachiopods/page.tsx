@@ -1,10 +1,12 @@
 import SiteShell from "../../components/SiteShell";
 import BrachiopodsArchive from "../../components/BrachiopodsArchive";
+import { ArchiveGuideLinks } from "../../components/SpeciesCta";
 import { brachiopods } from "../../../lib/brachiopods";
 
 const TOTAL = brachiopods.length;
 
 export const metadata = {
+  alternates: { canonical: "/archive/brachiopods" },
   title: `Brachiopods of the World | ${TOTAL} Species Database & Paleo Visual Archive`,
   description:
     `Explore ${TOTAL} brachiopod species from the Cambrian to the Triassic. Fossil photographs, classification, geological ages and distribution data for research, paleo art, and design inspiration.`,
@@ -42,6 +44,7 @@ export default function BrachiopodArchivePage({ searchParams }: PageProps) {
         age={searchParams?.age}
         page={searchParams?.page}
       />
+      <ArchiveGuideLinks group="brachiopod" />
     </SiteShell>
   );
 }

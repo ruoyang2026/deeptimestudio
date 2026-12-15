@@ -13,7 +13,7 @@ import {
   SITE_NAME,
   trilobites,
 } from "../../../lib/trilobites";
-import { SpeciesAnswer, SpeciesNextStep } from "../../components/SpeciesCta";
+import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 
 export const dynamicParams = false;
 
@@ -63,6 +63,16 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
     ? `A ${period} trilobite species documented with fossil photographs and geological data.`
     : "A trilobite species documented with fossil photographs and geological data.";
 
+  const relatedPool = trilobites.filter(
+    (s) => s.slug !== t.slug && isDrillable(s.slug)
+  );
+  const related = [
+    ...relatedPool.filter((s) => t.genus && s.genus === t.genus),
+    ...relatedPool.filter((s) => !(t.genus && s.genus === t.genus) && s.order === t.order),
+  ]
+    .slice(0, 6)
+    .map((s) => ({ slug: s.slug, name: s.scientific_name }));
+
   const pageUrl = `${SITE_URL}/species/${t.slug}`;
   const cover = getCover(t);
   const schema = {
@@ -109,7 +119,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
       {
         "@type": "ListItem",
         position: 2,
-        name: t.order,
+        name: "Trilobites",
+        item: `${SITE_URL}/archive/trilobites`,
       },
       {
         "@type": "ListItem",
@@ -147,7 +158,7 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
       />
       <main className="page-shell tri-detail">
       <nav className="tri-breadcrumb">
-        <Link href="/">All trilobites</Link>
+        <Link href="/archive/trilobites">All trilobites</Link>
         <span className="tri-breadcrumb__sep">/</span>
         <span>{t.order}</span>
         <span className="tri-breadcrumb__sep">/</span>
@@ -205,6 +216,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
           </div>
         ))}
       </section>
+
+      <RelatedSpecies items={related} basePath="/species" heading="Related trilobite species" />
 
       <SpeciesNextStep group="trilobite" />
 

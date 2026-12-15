@@ -15,7 +15,7 @@ import {
   brachiopods,
   type Brachiopod,
 } from "../../../lib/brachiopods";
-import { SpeciesAnswer, SpeciesNextStep } from "../../components/SpeciesCta";
+import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 
 export const dynamicParams = false;
 
@@ -81,6 +81,16 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
   const period = topPeriod(t.age);
   const ageText = t.age && !/^not verified$/i.test(t.age.trim()) ? t.age : "";
   const description = describeBrachiopod(t);
+
+  const relatedPool = brachiopods.filter(
+    (s) => s.slug !== t.slug && isDrillable(s.slug)
+  );
+  const related = [
+    ...relatedPool.filter((s) => t.genus && s.genus === t.genus),
+    ...relatedPool.filter((s) => !(t.genus && s.genus === t.genus) && s.order === t.order),
+  ]
+    .slice(0, 6)
+    .map((s) => ({ slug: s.slug, name: s.scientific_name }));
 
   const pageUrl = `${SITE_URL}/brachiopods/${t.slug}`;
   const cover = getCover(t);
@@ -224,6 +234,8 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
           </div>
         ))}
       </section>
+
+      <RelatedSpecies items={related} basePath="/brachiopods" heading="Related brachiopod species" />
 
       <SpeciesNextStep group="brachiopod" />
 

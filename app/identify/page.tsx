@@ -4,6 +4,7 @@ import FossilIdHub from "../components/FossilIdHub";
 import { SITE_URL } from "../../lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/identify" },
   title: "What Fossil Is This? Identify Your Fossil | Deep Time Studio",
   description:
     "What fossil is this? Answer three quick questions and compare your find with 3,206 species with real specimen photos. Free, no sign-up, no limit.",
