@@ -1,0 +1,64 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { GUIDES } from "../../lib/guides";
+import { SITE_URL, SITE_NAME } from "../../lib/site";
+
+export const metadata: Metadata = {
+  title: `Fossil Identification Guides | ${SITE_NAME}`,
+  description:
+    "Plain-language guides to identifying fossils: fossil or rock, brachiopod vs clam, ammonite vs nautilus, fossil age, real vs fake trilobites and fossil value — with specimen photos from 3,206 archived species.",
+  alternates: { canonical: "/guides" },
+  openGraph: {
+    type: "website",
+    title: "Fossil Identification Guides",
+    description:
+      "Answer-first fossil guides with real specimen photos: identification, comparisons, age, authenticity and value.",
+    url: `${SITE_URL}/guides`,
+    siteName: SITE_NAME,
+    locale: "en_US",
+  },
+};
+
+export default function GuidesIndexPage() {
+  return (
+    <main className="page-shell guide">
+      <nav className="tri-breadcrumb">
+        <Link href="/">Home</Link>
+        <span className="tri-breadcrumb__sep">/</span>
+        <span>Guides</span>
+      </nav>
+      <p className="guide__kicker">Fossil identification guides</p>
+      <h1 className="guide__title">Fossil questions, answered with specimens</h1>
+      <p className="guide__answer">
+        Short, answer-first guides to the questions fossil finders actually
+        ask — backed by specimen photos from our archive of 3,206 ammonite,
+        trilobite and brachiopod species. Start with a guide, then compare
+        your find in the free identification tool.
+      </p>
+      <ul className="guides-index">
+        {GUIDES.map((g) => (
+          <li key={g.slug}>
+            <Link href={`/guides/${g.slug}`}>{g.title}</Link>
+            <p>{g.description}</p>
+          </li>
+        ))}
+      </ul>
+      <section className="species-cta" aria-label="Identify your fossil">
+        <h2 className="species-cta__title">Identify your fossil free</h2>
+        <p className="species-cta__copy">
+          Answer three quick questions and compare your find with 3,206
+          species with real specimen photos. No sign-up, no photo upload, no
+          limit.
+        </p>
+        <Link
+          href="/identify"
+          className="species-cta__btn"
+          data-umami-event="guide_to_identify"
+          data-umami-event-guide="index"
+        >
+          Identify your fossil →
+        </Link>
+      </section>
+    </main>
+  );
+}

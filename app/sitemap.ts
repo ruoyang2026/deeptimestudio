@@ -7,6 +7,7 @@ import {
   UPDATES_LAST_GENERATED,
 } from "../lib/updates";
 import { SITE_URL } from "../lib/site";
+import { GUIDES } from "../lib/guides";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
@@ -46,6 +47,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+    {
+      url: `${SITE_URL}/guides`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...GUIDES.map((g) => ({
+      url: `${SITE_URL}/guides/${g.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     {
       url: `${SITE_URL}/privacy`,
       changeFrequency: "yearly",

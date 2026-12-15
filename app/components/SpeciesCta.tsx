@@ -30,10 +30,11 @@ export function SpeciesAnswer({
 }) {
   const ageText = clean(age);
   const distText = clean(distribution);
+  const article = group === "ammonite" ? "an" : "a";
   const parts: string[] = [
     ageText
-      ? `${name} is a ${group} from the ${ageText}`
-      : `${name} is a ${group} fossil`,
+      ? `${name} is ${article} ${group} from the ${ageText}`
+      : `${name} is ${article} ${group} fossil`,
   ];
   if (distText && distText.length <= 90) parts.push(`recorded from ${distText}`);
   const lead = `${parts.join(", ")}.`;

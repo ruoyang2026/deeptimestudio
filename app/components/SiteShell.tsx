@@ -15,6 +15,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isBrachiopods = pathname.startsWith("/archive/brachiopods") || pathname.startsWith("/brachiopods");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
+  const isGuides = pathname.startsWith("/guides");
   const [archiveOpen, setArchiveOpen] = useState(false);
 
   // 进入 archive 相关页面时自动展开子菜单
@@ -65,6 +66,9 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                 </div>
               ) : null}
             </div>
+            <Link href="/guides" className={`menu-item${isGuides ? " is-active" : ""}`}>
+              Guides
+            </Link>
             <Link href="/shop" className={`menu-item${isShop ? " is-active" : ""}`}>
               Shop
             </Link>

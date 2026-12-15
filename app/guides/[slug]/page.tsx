@@ -1,0 +1,246 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { GUIDES, getGuide, type GuidePhoto } from "../../../lib/guides";
+import { SITE_URL, SITE_NAME } from "../../../lib/site";
+import {
+  getBySlug as getTrilobite,
+  getCover as trilobiteCover,
+  imgSrc as trilobiteImg,
+} from "../../../lib/trilobites";
+import {
+  getBySlug as getAmmonite,
+  getCover as ammoniteCover,
+  imgSrc as ammoniteImg,
+} from "../../../lib/ammonites";
+import {
+  getBySlug as getBrachiopod,
+  getCover as brachiopodCover,
+  imgSrc as brachiopodImg,
+} from "../../../lib/brachiopods";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return GUIDES.map((g) => ({ slug: g.slug }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const g = getGuide(params.slug);
+  if (!g) return {};
+  return {
+    title: `${g.title} | ${SITE_NAME}`,
+    description: g.description,
+    alternates: { canonical: `/guides/${g.slug}` },
+    openGraph: {
+      type: "article",
+      title: g.title,
+      description: g.description,
+      url: `${SITE_URL}/guides/${g.slug}`,
+      siteName: SITE_NAME,
+      locale: "en_US",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: g.title,
+      description: g.description,
+    },
+  };
+}
+
+function resolvePhoto(p: GuidePhoto): { src: string; href: string; name: string } | null {
+  if (p.group === "trilobite") {
+    const t = getTrilobite(p.slug);
+    if (!t) return null;
+    const cover = trilobiteCover(t) || t.images[0]?.file;
+    return cover
+      ? { src: trilobiteImg(cover), href: `/species/${t.slug}`, name: t.scientific_name }
+      : null;
+  }
+  if (p.group === "ammonite") {
+    const t = getAmmonite(p.slug);
+    if (!t) return null;
+    const cover = ammoniteCover(t) || t.images[0]?.file;
+    return cover
+      ? { src: ammoniteImg(cover), href: `/ammonites/${t.slug}`, name: t.scientific_name }
+      : null;
+  }
+  const t = getBrachiopod(p.slug);
+  if (!t) return null;
+  const cover = brachiopodCover(t) || t.images[0]?.file;
+  return cover
+    ? { src: brachiopodImg(cover), href: `/brachiopods/${t.slug}`, name: t.scientific_name }
+    : null;
+}
+
+export default function GuidePage({ params }: { params: { slug: string } }) {
+  const g = getGuide(params.slug);
+  if (!g) notFound();
+  const pageUrl = `${SITE_URL}/guides/${g.slug}`;
+  const photos = g.photos
+    .map((p) => ({ ...p, resolved: resolvePhoto(p) }))
+    .filter((p) => p.resolved !== null);
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": pageUrl,
+    url: pageUrl,
+    headline: g.title,
+    description: g.description,
+    isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+  };
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: g.faq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: "Guides", item: `${SITE_URL}/guides` },
+      { "@type": "ListItem", position: 3, name: g.title, item: pageUrl },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <main className="page-shell guide">
+        <nav className="tri-breadcrumb">
+          <Link href="/">Home</Link>
+          <span className="tri-breadcrumb__sep">/</span>
+          <Link href="/guides">Guides</Link>
+          <span className="tri-breadcrumb__sep">/</span>
+          <span>{g.title}</span>
+        </nav>
+
+        <p className="guide__kicker">Fossil identification guide</p>
+        <h1 className="guide__title">{g.title}</h1>
+        <p className="guide__answer">{g.answer}</p>
+
+        {photos.length > 0 ? (
+          <section className="guide__photos" aria-label="Specimen photos">
+            {photos.map((p) => (
+              <figure key={`${p.group}-${p.slug}`} className="guide__photo">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.resolved!.src} alt={p.resolved!.name} loading="lazy" />
+                <figcaption>
+                  {p.caption}{" "}
+                  <Link href={p.resolved!.href}>View species →</Link>
+                </figcaption>
+              </figure>
+            ))}
+          </section>
+        ) : null}
+
+        {g.table ? (
+          <>
+            <h2>{g.table.caption}</h2>
+            <div className="guide__table-wrap">
+              <table className="guide__table">
+                <thead>
+                  <tr>
+                    {g.table.headers.map((h) => (
+                      <th key={h}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {g.table.rows.map((row, i) => (
+                    <tr key={i}>
+                      {row.map((cell, j) => (
+                        <td key={j}>{cell}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        ) : null}
+
+        {g.sections.map((s) => (
+          <section key={s.heading}>
+            <h2>{s.heading}</h2>
+            {s.paragraphs.map((para, i) => (
+              <p key={i}>{para}</p>
+            ))}
+            {s.list ? (
+              <ul>
+                {s.list.map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
+        ))}
+
+        <section className="species-cta" aria-label="Identify your fossil">
+          <h2 className="species-cta__title">Identify your fossil free</h2>
+          <p className="species-cta__copy">
+            Answer three quick questions and compare your find with 3,206
+            species with real specimen photos — ammonites, trilobites and
+            brachiopods. No sign-up, no photo upload, no limit.
+          </p>
+          <Link
+            href="/identify"
+            className="species-cta__btn"
+            data-umami-event="guide_to_identify"
+            data-umami-event-guide={g.slug}
+          >
+            Identify your fossil →
+          </Link>
+        </section>
+
+        <h2>Frequently asked questions</h2>
+        <dl className="guide__faq">
+          {g.faq.map((f) => (
+            <div key={f.q}>
+              <dt>{f.q}</dt>
+              <dd>{f.a}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <nav className="guide__related" aria-label="Related guides">
+          <h2>Related guides</h2>
+          <ul>
+            {g.related.map((slug) => {
+              const r = getGuide(slug);
+              return r ? (
+                <li key={slug}>
+                  <Link href={`/guides/${r.slug}`}>{r.title}</Link>
+                </li>
+              ) : null;
+            })}
+          </ul>
+        </nav>
+
+        <p className="guide__source">
+          Species counts and specimen photos: Deep Time Studio visual fossil
+          database (3,206 species). Occurrence and age data in the
+          identification guide draw on the Paleobiology Database (PBDB),
+          CC BY 4.0.
+        </p>
+      </main>
+    </>
+  );
+}
