@@ -11,6 +11,7 @@ import {
   type SharkTaxon,
 } from "../../../lib/sharkTeeth";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
+import { imageObject } from "../../../lib/imageSchema";
 
 export const dynamicParams = false;
 
@@ -76,14 +77,16 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
     url: pageUrl,
     name: `${t.scientific_name} — Fossil Shark Tooth`,
     description,
-    image: t.images.map((img, i) => ({
-      "@type": "ImageObject",
-      contentUrl: img.src,
-      name: sharkImageAlt(t),
-      caption: `Photo ${i + 1} · ${img.attribution} · ${img.license}`,
-      license: img.page_url,
-      creditText: img.attribution,
-    })),
+    image: t.images.map((img, i) =>
+      imageObject({
+        contentUrl: img.src.startsWith("http") ? img.src : `${SITE_URL}${img.src}`,
+        name: sharkImageAlt(t),
+        caption: `Photo ${i + 1} · ${img.attribution} · ${img.license}`,
+        credit: img.attribution,
+        license: img.license,
+        sourceUrl: img.page_url,
+      })
+    ),
     about: { "@type": "Taxon", name: t.scientific_name, parentTaxon: t.genus },
     temporalCoverage: t.age,
     isPartOf: { "@type": "WebSite", name: "Deep Time Studio", url: SITE_URL },

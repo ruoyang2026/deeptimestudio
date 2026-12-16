@@ -16,6 +16,7 @@ import {
   type Brachiopod,
 } from "../../../lib/brachiopods";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
+import { imageObject } from "../../../lib/imageSchema";
 
 export const dynamicParams = false;
 
@@ -93,7 +94,6 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
     .map((s) => ({ slug: s.slug, name: s.scientific_name }));
 
   const pageUrl = `${SITE_URL}/brachiopods/${t.slug}`;
-  const cover = getCover(t);
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemPage",
@@ -101,17 +101,13 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
     url: pageUrl,
     name: `${t.scientific_name} — Brachiopod Fossil`,
     description,
-    image: [
-      ...(cover
-        ? [{ "@type": "ImageObject", contentUrl: absImg(cover), name: t.scientific_name }]
-        : []),
-      ...t.images.map((img, i) => ({
-        "@type": "ImageObject",
+    image: t.images.map((img, i) =>
+      imageObject({
         contentUrl: absImg(img.file),
         name: speciesImageAlt(t.scientific_name, t.age, t.distribution),
-        caption: `Photo ${i + 1}`,
-      })),
-    ],
+        caption: img.caption ? `Photo ${i + 1} · ${img.caption}` : `Photo ${i + 1}`,
+      })
+    ),
     about: {
       "@type": "Taxon",
       name: t.scientific_name,
