@@ -4,21 +4,21 @@ import { ArchiveGuideLinks } from "../../components/SpeciesCta";
 
 export const metadata = {
   alternates: { canonical: "/archive/trilobites" },
-  title: "Trilobites of the World | 913 Fossil Species Database & Paleo Visual Archive",
+  title: "Trilobites of the World | 983 Fossil Species Database & Paleo Visual Archive",
   description:
-    "Explore 913 trilobite species from the Cambrian to Permian periods. High-resolution fossil photographs, classification, and geological data for research, paleo art, and design inspiration.",
+    "Explore 983 trilobite species from the Cambrian to Permian periods. High-resolution fossil photographs, classification, and geological data for research, paleo art, and design inspiration.",
   openGraph: {
     type: "website",
-    title: "Trilobites of the World | 913 Fossil Species Database & Paleo Visual Archive",
+    title: "Trilobites of the World | 983 Fossil Species Database & Paleo Visual Archive",
     description:
-      "Explore 913 trilobite species from the Cambrian to Permian periods. High-resolution fossil photographs, classification, and geological data for research, paleo art, and design inspiration.",
+      "Explore 983 trilobite species from the Cambrian to Permian periods. High-resolution fossil photographs, classification, and geological data for research, paleo art, and design inspiration.",
     images: [{ url: "/trilobite-shop-cover.webp", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Trilobites of the World | Deep Time Studio",
     description:
-      "Explore 913 trilobite species with fossil photographs, geological ages and scientific classification.",
+      "Explore 983 trilobite species with fossil photographs, geological ages and scientific classification.",
     images: ["/trilobite-shop-cover.webp"],
   },
 };

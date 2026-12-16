@@ -35,7 +35,7 @@ export const GUIDES: Guide[] = [
           "Repeated structure: segments, ribs, chambers or growth lines that repeat at regular intervals point to a living organism. Ammonite chambers and trilobite body segments are classic examples.",
           "Texture: fossil shell often keeps fine growth lines or a pearly layer; fossil bone shows a spongy internal structure. Concretions and ironstone nodules are smooth or layered like an onion instead.",
           "Geology: fossils occur in sedimentary rock — limestone, shale, sandstone. A 'fossil' in granite or basalt is almost certainly not one, because those rocks formed from molten material.",
-          "Comparison: search for known specimens from the same rock type and region. Our archive holds 3,322 taxa with real specimen photos, so you can compare shape, symmetry and surface detail directly.",
+          "Comparison: search for known specimens from the same rock type and region. Our archive holds 3,392 taxa with real specimen photos, so you can compare shape, symmetry and surface detail directly.",
         ],
       },
       {
@@ -238,7 +238,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Narrowing it down",
         paragraphs: [
-          "Species-level identification is where precision comes from. Many ammonite species lived for only a few million years, so a confident species match effectively dates the rock. Our species pages list the geological age and distribution recorded for each of the 3,322 archived taxa, and the free identification guide narrows a find to a few likely matches to compare.",
+          "Species-level identification is where precision comes from. Many ammonite species lived for only a few million years, so a confident species match effectively dates the rock. Our species pages list the geological age and distribution recorded for each of the 3,392 archived taxa, and the free identification guide narrows a find to a few likely matches to compare.",
           "Be wary of exact ages quoted without a formation or species behind them. 'About 400 million years old' for a Devonian trilobite is honest; a precise figure for an unidentified loose fossil is not.",
         ],
       },
@@ -301,7 +301,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Restoration is a spectrum",
         paragraphs: [
-          "Between 'untouched' and 'fake' lies most of the market: real trilobites with cracks glued, missing spines rebuilt, or part of the shell sculpted. Ask sellers what percentage is original and whether restoration is disclosed. Our archive's 913 trilobite species pages show documented specimens you can use as an anatomical reference for what a species should look like.",
+          "Between 'untouched' and 'fake' lies most of the market: real trilobites with cracks glued, missing spines rebuilt, or part of the shell sculpted. Ask sellers what percentage is original and whether restoration is disclosed. Our archive's 983 trilobite species pages show documented specimens you can use as an anatomical reference for what a species should look like.",
         ],
       },
     ],
@@ -366,7 +366,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Start with identification",
         paragraphs: [
-          "Every value factor depends on knowing what you have. Our free guide narrows ammonites, trilobites and brachiopods to a few likely matches among 3,242 photographed species, which is the necessary first step before any price comparison means anything.",
+          "Every value factor depends on knowing what you have. Our free guide narrows ammonites, trilobites and brachiopods to a few likely matches among 3,312 photographed species, which is the necessary first step before any price comparison means anything.",
         ],
       },
     ],
@@ -429,7 +429,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Judging your specimen",
         paragraphs: [
-          "Identify the species first, then judge completeness. Our archive documents 913 trilobite species with specimen photos and recorded ages and distributions, which gives a reference for what a complete example of your species should look like and where it occurs.",
+          "Identify the species first, then judge completeness. Our archive documents 983 trilobite species with specimen photos and recorded ages and distributions, which gives a reference for what a complete example of your species should look like and where it occurs.",
         ],
       },
     ],
@@ -451,7 +451,7 @@ export const GUIDES: Guide[] = [
     faq: [
       {
         q: "How many trilobite species are there?",
-        a: "More than 20,000 species have been described, spanning the Cambrian to the end-Permian extinction about 252 million years ago. Our photo archive covers 913 of them.",
+        a: "More than 20,000 species have been described, spanning the Cambrian to the end-Permian extinction about 252 million years ago. Our photo archive covers 983 of them.",
       },
       {
         q: "Why are some complete trilobites inexpensive?",
@@ -477,7 +477,7 @@ export const GUIDES: Guide[] = [
         paragraphs: [],
         list: [
           "Ammonite: a planispiral coil divided into chambers, often ribbed, sometimes with frilly suture lines where chamber walls meet the shell. Extinct cephalopods, Devonian to end-Cretaceous. Archive: 1,130 species.",
-          "Trilobite: an oval, segmented exoskeleton divided lengthwise into three lobes, with a distinct head shield (cephalon), jointed thorax and tail shield (pygidium). Marine arthropods, Cambrian to end-Permian. Archive: 913 species.",
+          "Trilobite: an oval, segmented exoskeleton divided lengthwise into three lobes, with a distinct head shield (cephalon), jointed thorax and tail shield (pygidium). Marine arthropods, Cambrian to end-Permian. Archive: 983 species.",
           "Brachiopod: two valves, top and bottom, each symmetric across its own midline, often ribbed with a straight hinge. Lophophorates, Cambrian to present, dominant in Paleozoic seas. Archive: 1,199 species.",
         ],
       },
@@ -497,7 +497,7 @@ export const GUIDES: Guide[] = [
         ["Symmetry clue", "Spiral coil in one plane", "Mirror symmetry, head–thorax–tail", "Each valve symmetric across midline"],
         ["Time range", "~400–66 Ma", "~521–252 Ma", "Cambrian–present, mostly Paleozoic"],
         ["Animal group", "Cephalopod mollusk", "Arthropod", "Lophophorate"],
-        ["Archive species", "1,130", "913", "1,199"],
+        ["Archive species", "1,130", "983", "1,199"],
       ],
     },
     photos: [

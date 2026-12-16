@@ -26,7 +26,7 @@ function countryLabel(cc: string, name: string): string {
  * questions with pictures in words; (3) a shortlist of similar species.
  *
  * Results have TWO sections. Section 1, "In our photo archive", is the
- * 3,242-species archive with photos, age, locality and a link to the live
+ * 3,312-species archive with photos, age, locality and a link to the live
  * species detail page. Section 2, "Also in PBDB — not in our archive yet",
  * is the PBDB-centred backbone: the top PBDB genera for the group that
  * match the place (ranked by occurrence count in that place), with PBDB
@@ -551,7 +551,7 @@ export default function FossilIdHub() {
         <h1 className="fossil-id__title">What fossil is this?</h1>
         <p className="fossil-id__sub">
           Answer three quick questions and compare your find with{" "}
-          <strong>3,322 taxa</strong> with real fossil photos — ammonites,
+          <strong>3,392 taxa</strong> with real fossil photos — ammonites,
           trilobites, brachiopods and fossil shark teeth. No sign-up, no
           photo upload, free.
         </p>
@@ -756,7 +756,7 @@ export default function FossilIdHub() {
                   Right now we can identify <strong>ammonites</strong> (coiled
                   or straight shells), <strong>trilobites</strong> (segmented
                   bodies) and <strong>brachiopods</strong> (two-valved
-                  fan-shaped shells) — 3,242 species with photos, and the
+                  fan-shaped shells) — 3,312 species with photos, and the
                   archive also holds 80 fossil shark tooth taxa to browse. If
                   your fossil is something else — a coral, a plant — the best
                   next step is the community:

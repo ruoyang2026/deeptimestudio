@@ -1,6 +1,6 @@
 // Trilobite collection path data (Collector's Guide, v1 2026-12-15).
 // Taxonomy skeleton: Adrain orders / PBDB hierarchy. Coverage counts are our
-// archive's photo-documented species per order (913 total). Prices are sampled
+// archive's photo-documented species per order (983 total). Prices are sampled
 // ranges with source type + sample size + date — never point valuations.
 
 export type StarSet = {
@@ -74,18 +74,18 @@ export const TRILOBITE_ORDERS: {
   toMa: number;
   archiveSpecies: number;
 }[] = [
-  { order: "Redlichiida", fromMa: 521, toMa: 497, archiveSpecies: 98 },
-  { order: "Corynexochida", fromMa: 521, toMa: 470, archiveSpecies: 139 },
-  { order: "Ptychopariida", fromMa: 521, toMa: 458, archiveSpecies: 118 },
+  { order: "Redlichiida", fromMa: 521, toMa: 497, archiveSpecies: 104 },
+  { order: "Corynexochida", fromMa: 521, toMa: 470, archiveSpecies: 146 },
+  { order: "Ptychopariida", fromMa: 521, toMa: 458, archiveSpecies: 119 },
   { order: "Agnostida", fromMa: 521, toMa: 458, archiveSpecies: 123 },
-  { order: "Asaphida", fromMa: 497, toMa: 444, archiveSpecies: 162 },
+  { order: "Asaphida", fromMa: 497, toMa: 444, archiveSpecies: 170 },
   { order: "Harpetida", fromMa: 497, toMa: 387, archiveSpecies: 2 },
-  { order: "Phacopida", fromMa: 485, toMa: 359, archiveSpecies: 114 },
-  { order: "Lichida", fromMa: 485, toMa: 387, archiveSpecies: 20 },
-  { order: "Odontopleurida", fromMa: 485, toMa: 387, archiveSpecies: 20 },
-  { order: "Proetida", fromMa: 485, toMa: 252, archiveSpecies: 26 },
-  { order: "Trinucleida", fromMa: 485, toMa: 444, archiveSpecies: 11 },
-  { order: "Olenida", fromMa: 497, toMa: 444, archiveSpecies: 20 },
+  { order: "Phacopida", fromMa: 485, toMa: 359, archiveSpecies: 144 },
+  { order: "Lichida", fromMa: 485, toMa: 387, archiveSpecies: 25 },
+  { order: "Odontopleurida", fromMa: 485, toMa: 387, archiveSpecies: 23 },
+  { order: "Proetida", fromMa: 485, toMa: 252, archiveSpecies: 31 },
+  { order: "Trinucleida", fromMa: 485, toMa: 444, archiveSpecies: 15 },
+  { order: "Olenida", fromMa: 497, toMa: 444, archiveSpecies: 21 },
 ];
 
 export const COLLECT_NODES: CollectNode[] = [
@@ -180,14 +180,14 @@ export const COLLECT_NODES: CollectNode[] = [
       fakeCheckEase: "Too small and cheap to fake; risk is mislabelled species, not forgery.",
       displayAppeal: "Millimetre-scale — needs a loupe or macro photo to appreciate.",
     },
-    price: { low: 9, high: 27, typical: "~$20", source: "asking prices, thin evidence, n=2", sampled: "2026-12-15", note: "Swedish Alum Shale material, often several individuals per slab." },
+    price: { low: 9, high: 27, typical: "~$20", source: "asking prices, thin evidence, n=2", sampled: "2026-12-15", note: "Swedish Alum Shale material, often several individuals per slab. Specialist-only and tiny — the mainstream buyable agnostid is Itagnostus interstrictus (see alternate)." },
     pbdbOccurrences: "PBDB: 25 occurrence records; genus Agnostus 108.",
     fakeChecks: [
       "Head and tail shields should be near-identical in size — that symmetry is the agnostid signature.",
       "Check the label: several Agnostus-like genera are sold under this name.",
       "Slabs with many individuals are normal for this species, not a sign of assembly.",
     ],
-    alternate: { slug: "agnostus-inexpectans", name: "Agnostus inexpectans", note: "Chinese agnostid in our archive, same order, same lesson." },
+    alternate: { slug: "itagnostus-interstrictus", name: "Itagnostus interstrictus", note: "The agnostid dealers actually stock (often labelled Peronopsis, misspelt Perenopsis) — in our archive, same order, same lesson." },
     faq: [
       { q: "Are agnostids really trilobites?", a: "They are classified with trilobites, but their tiny two-segmented blind body is so different that some researchers place them outside the true trilobites. That debate is exactly why one belongs in a collection." },
     ],
@@ -248,14 +248,14 @@ export const COLLECT_NODES: CollectNode[] = [
       fakeCheckEase: "Composites exist because complete pieces are valuable; check segment continuity.",
       displayAppeal: "Robust, spiny pygidium — distinctive silhouette.",
     },
-    price: { low: 800, high: 1400, typical: "~$1,000", source: "GENUS PROXY asking prices, Utah Kootenia, n=2; zero K. yui listings found", sampled: "2026-12-15", note: "No species-level market exists for the Chinese K. yui. Band is for complete Utah Kootenia (e.g. K. randolphi) — buy the genus, verify against archive photos." },
+    price: { low: 800, high: 1400, typical: "~$1,000", source: "GENUS PROXY asking prices, Utah Kootenia spencei (specialist channels, 4/12); zero K. yui listings found", sampled: "2026-12-16", note: "No mainstream market exists for the Chinese K. yui — the commercial Kootenia is Utah K. spencei from the Spence Shale. Band is for complete Utah pieces; our archive entry is genus-level (Kootenia sp.) because clean photos do not confirm the species." },
     pbdbOccurrences: "PBDB: 5 occurrence records for K. yui; genus Kootenia 215.",
     fakeChecks: [
       "Pygidial spines are frequently restored — look for texture and colour breaks at spine bases.",
       "Check that cephalon and pygidium proportions match archive photos of the genus.",
       "A 'complete' Kootenia at Elrathia prices is a composite until proven otherwise.",
     ],
-    alternate: { slug: "oryctocephalus-indicus", name: "Oryctocephalus indicus", note: "Widespread corynexochid in our archive, same order." },
+    alternate: { slug: "kootenia-sp", name: "Kootenia sp. (commercial K. spencei)", note: "The buyable proxy for this node — Utah Spence Shale material; archive entry is genus-level, photos labelled as such." },
     faq: [
       { q: "Why is Kootenia more expensive than Elrathia?", a: "Both are Cambrian, but complete Kootenia specimens are far scarcer — most finds are partial, so complete pieces carry a premium and a composite risk." },
     ],
@@ -273,23 +273,23 @@ export const COLLECT_NODES: CollectNode[] = [
     coverSize: [400, 569],
     why: "Asaphida produced the largest trilobites ever — Isotelus rex is the giant of the class and the Ordovician's flagship.",
     rankReason:
-      "The size node. You are buying scale and Ordovician dominance; expect to pay for both, and buy smaller Isotelus species if budget matters.",
+      "The size node — but buy the proxy, not the name: I. rex is museum-only, so this node is collected as Isotelus maximus (see alternate). You are buying scale and Ordovician dominance.",
     stars: { representativeness: 5, rarity: 4, priceFriendliness: 2, fakeCheckEase: 3, displayAppeal: 5 },
     evidence: {
-      representativeness: "Asaphida is our archive's largest order (162 species) and ruled Ordovician seas.",
+      representativeness: "Asaphida is our archive's largest order (170 species) and ruled Ordovician seas.",
       rarity: "Large complete Isotelus is genuinely scarce; fragments are common, giants are not.",
       priceFriendliness: "The most expensive node in the core stage — size is priced by the centimetre.",
       fakeCheckEase: "Restoration is common on large pieces; undisclosed filler is the risk, not full fakes.",
       displayAppeal: "Nothing else on the path has this presence on a shelf.",
     },
-    price: { low: 650, high: 900, typical: "~$750", source: "GENUS PROXY asking prices, inflated Isotelus gigas, n=3; no I. rex sale found", sampled: "2026-12-15", note: "I. rex itself is a museum giant with no open market. Band is for large complete Isotelus relatives; true giants at auction estimate far higher." },
+    price: { low: 95, high: 175, typical: "~$135", source: "GENUS PROXY asking prices, Isotelus maximus/gigas/sp., 6/12 mainstream channels; no I. rex sale found (replicas $24–50 only)", sampled: "2026-12-16", note: "I. rex itself is a museum holotype with no ordinary market — do not buy this node, buy its proxy: Isotelus maximus from Ohio / Walcott-Rust, New York. Inflated giants ask far above this band." },
     pbdbOccurrences: "PBDB: 1 occurrence record for I. rex; genus Isotelus 1,145.",
     fakeChecks: [
       "Run a fingertip over the shell: filler and paint feel smoother than fossil calcite.",
       "Check the doublure (underside rim) — restored margins show as uniform colour.",
       "Ask for the restoration percentage in writing; honest dealers state it.",
     ],
-    alternate: { slug: "nileus-armadilloformis", name: "Nileus armadilloformis", note: "Smaller asaphid in our archive — same order, gentler price." },
+    alternate: { slug: "isotelus-maximus", name: "Isotelus maximus", note: "The buyable proxy for this node — Ohio / New York material in our archive, same genus, honest price band above." },
     faq: [
       { q: "What is the largest trilobite you can buy?", a: "Isotelus species from Canada and the US Midwest are the largest regularly traded trilobites; complete giants are rare and priced accordingly." },
     ],
@@ -350,14 +350,14 @@ export const COLLECT_NODES: CollectNode[] = [
       fakeCheckEase: "Fragments are honest; 'complete' cheap lichids are composites.",
       displayAppeal: "Even a pygidium fragment is a display piece.",
     },
-    price: { low: null, high: null, typical: "no complete specimen has ever been found", source: "zero genuine listings; replicas only ($320–499, not fossil prices)", sampled: "2026-12-15", note: "Buy a genuine fragment or a Moroccan lichid relative instead. Any complete Terataspis offered is a replica or composite." },
+    price: { low: null, high: null, typical: "no complete specimen has ever been found", source: "zero genuine listings; replicas only ($320–499, not fossil prices)", sampled: "2026-12-15", note: "Fragments only: no complete Terataspis has ever been found, so there is no honest complete-specimen price band. Buy a genuine fragment, or collect this node as a buyable lichid relative (Arctinurus boltoni / Acanthopyge, see alternate). Any complete Terataspis offered is a replica or composite." },
     pbdbOccurrences: "PBDB: 0 species-level occurrence records (1 at genus level).",
     fakeChecks: [
       "Be suspicious of completeness: a full lichid at a fragment price is assembled.",
       "Tubercle patterns should be irregular and biological, not stamped-uniform.",
       "Matrix should match the claimed locality's rock type.",
     ],
-    alternate: { slug: "hoplolichoides-conicotuberculatus", name: "Hoplolichoides conicotuberculatus", note: "Baltic lichid in our archive — same order, different market." },
+    alternate: { slug: "arctinurus-boltoni", name: "Arctinurus boltoni", note: "The buyable lichid proxy (with Moroccan Acanthopyge) — complete specimens trade openly; in our archive with specimen photos." },
     faq: [
       { q: "Can you buy a complete Terataspis?", a: "Almost never — complete specimens are museum-grade rarities. Collectors typically buy a quality fragment or a Moroccan lichid relative." },
     ],
@@ -379,21 +379,21 @@ export const COLLECT_NODES: CollectNode[] = [
     stars: { representativeness: 4, rarity: 4, priceFriendliness: 2, fakeCheckEase: 2, displayAppeal: 4 },
     evidence: {
       representativeness: "The brimmed harpetid head is a one-off experiment in trilobite evolution.",
-      rarity: "Only 2 of our 913 archive species are harpetids — the archive mirrors market scarcity.",
+      rarity: "Only 2 of our 983 archive species are harpetids — the archive mirrors market scarcity.",
       priceFriendliness: "Moroccan Harpes pieces are mid-to-high; Chinese material rarely trades openly.",
       fakeCheckEase: "Moroccan brims are frequently restored at the edges; perforations should be crisp and irregular.",
       displayAppeal: "Instantly recognisable silhouette; photographs beautifully.",
     },
-    price: { low: 300, high: 750, typical: "~$400", source: "HARPETID PROXY asking prices, Moroccan Harpes/Aristoharpes, n=4; zero Palaeoharpes listings", sampled: "2026-12-15", note: "No open market for the Chinese species. Band is for Moroccan harpetids — buy the order, check the brim." },
+    price: { low: 185, high: 425, typical: "~$300", source: "HARPETID PROXY asking prices, Moroccan Scotoharpes perradiatus, 4/12 mainstream channels; zero Palaeoharpes listings", sampled: "2026-12-16", note: "No open market for the Chinese species — the harpetid you can actually buy is Moroccan Scotoharpes perradiatus. It is not in our archive yet: no license-clean photographs exist (buy-and-photograph candidate), so verify against the Scotoharpes vetustus archive photos and check the brim." },
     pbdbOccurrences: "PBDB: 1 occurrence record; genus Palaeoharpes 3.",
     fakeChecks: [
       "Brim perforations: natural pits vary in size; drilled or moulded pits are uniform.",
       "Brim edge is the classic restoration zone — check for filler colour change.",
       "Ask whether the brim is natural, repaired, or reconstructed, and get it in writing.",
     ],
-    alternate: { slug: "scotoharpes-vetustus", name: "Scotoharpes vetustus", note: "The only other harpetid in our archive." },
+    alternate: { slug: "scotoharpes-vetustus", name: "Scotoharpes vetustus", note: "The only other harpetid in our archive — use it as the visual reference for the buyable Moroccan Scotoharpes perradiatus, which has no clean photos yet." },
     faq: [
-      { q: "Why are harpetid trilobites hard to find?", a: "Harpetids were never abundant and their thin brims preserve poorly — our 913-species archive contains just two harpetid species." },
+      { q: "Why are harpetid trilobites hard to find?", a: "Harpetids were never abundant and their thin brims preserve poorly — our 983-species archive contains just two harpetid species." },
     ],
   },
   {
@@ -418,7 +418,7 @@ export const COLLECT_NODES: CollectNode[] = [
       fakeCheckEase: "Czech preparation is generally honest; check for repaired genal angles.",
       displayAppeal: "Small, refined, classic proportions — a quiet ending piece.",
     },
-    price: { low: 42, high: 70, typical: "~$54", source: "asking prices (traded as konincki), n=3", sampled: "2026-12-15", note: "Czech material, mostly EU sellers." },
+    price: { low: 42, high: 70, typical: "~$54", source: "asking prices (traded as konincki), n=3", sampled: "2026-12-15", note: "Czech Barrandian material, mostly EU specialist sellers — a niche, tiny trilobite, not a mainstream listing. Buy from Czech-material specialists and expect small specimens." },
     pbdbOccurrences: "PBDB: 8 occurrence records; genus Aulacopleura 70.",
     fakeChecks: [
       "Genal angles and pygidial margin are the repair points on Czech material.",
