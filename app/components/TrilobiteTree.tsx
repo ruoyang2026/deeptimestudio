@@ -71,7 +71,12 @@ const PERIODS = [
 export default function TrilobiteTree() {
   const { owned } = useOwned();
   const H = TOP + TRILOBITE_ORDERS.length * ROW_H + 34;
-  const nodeByOrder = new Map(COLLECT_NODES.map((n) => [n.order, n]));
+  const nodesByOrder = new Map<string, typeof COLLECT_NODES>();
+  for (const n of COLLECT_NODES) {
+    const arr = nodesByOrder.get(n.order) ?? [];
+    arr.push(n);
+    nodesByOrder.set(n.order, arr);
+  }
 
   return (
     <div className="collect-tree-wrap">
@@ -112,8 +117,7 @@ export default function TrilobiteTree() {
 
         {TRILOBITE_ORDERS.map((o, i) => {
           const cy = TOP + i * ROW_H + ROW_H / 2;
-          const node = nodeByOrder.get(o.order);
-          const isOwned = node ? owned.includes(node.slug) : false;
+          const nodes = nodesByOrder.get(o.order) ?? [];
           return (
             <g key={o.order}>
               <text x={LEFT - 12} y={cy - 2} textAnchor="end" className="collect-tree__order">
@@ -127,11 +131,13 @@ export default function TrilobiteTree() {
                 x2={x(o.toMa)}
                 y1={cy}
                 y2={cy}
-                className={node ? "collect-tree__branch collect-tree__branch--path" : "collect-tree__branch"}
+                className={nodes.length ? "collect-tree__branch collect-tree__branch--path" : "collect-tree__branch"}
               />
               <circle cx={x(o.fromMa)} cy={cy} r="3.5" className="collect-tree__origin" />
-              {node ? (
-                <Link href={`/collect/trilobites/${node.slug}`} aria-label={`${node.name}, rank ${nodeRank(node.slug)} buying card`}>
+              {nodes.map((node) => {
+                const isOwned = owned.includes(node.slug);
+                return (
+                <Link key={node.slug} href={`/collect/trilobites/${node.slug}`} aria-label={`${node.name}, rank ${nodeRank(node.slug)} buying card`}>
                   <g transform={`translate(${x(node.ma)},${cy})`} className="collect-tree__node">
                     <circle r="24" className={isOwned ? "collect-tree__ring collect-tree__ring--owned" : "collect-tree__ring"} />
                     <image
@@ -153,7 +159,8 @@ export default function TrilobiteTree() {
                     </text>
                   </g>
                 </Link>
-              ) : null}
+                );
+              })}
             </g>
           );
         })}

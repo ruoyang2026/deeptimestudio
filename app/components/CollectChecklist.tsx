@@ -26,14 +26,17 @@ export default function CollectChecklist({
   stageTitles?: Record<number, string>;
 } = {}) {
   const { owned, toggle } = useOwned(ownedKey);
-  const pct = Math.round((owned.length / nodes.length) * 100);
+  const ownedCount = owned.filter((slug) =>
+    nodes.some((n) => n.slug === slug),
+  ).length;
+  const pct = Math.round((ownedCount / nodes.length) * 100);
 
   return (
     <section className="collect-checklist" aria-label="Collection checklist">
       <div className="collect-checklist__head">
         <h2>Your collection path checklist</h2>
         <p>
-          {owned.length} of {nodes.length} nodes collected · {pct}%
+          {ownedCount} of {nodes.length} nodes collected · {pct}%
           {pct === 100 ? ` — full tree. ${completeTitle}.` : ""}
         </p>
         <div className="collect-progress" aria-hidden="true">

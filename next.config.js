@@ -39,6 +39,21 @@ const nextConfig = {
               : "/guides/is-this-a-fossil-or-a-rock",
         permanent: false,
       })),
+      // Trilobite collection path v2 (2026-12-16): retired v1 node cards
+      // redirect to the nearest buyable v2 node; the species themselves
+      // remain in the archive as alternates.
+      ...[
+        ["agnostus-pisiformis", "itagnostus-interstrictus"],
+        ["kootenia-yui", "kootenia-sp"],
+        ["isotelus-rex", "asaphus-expansus"],
+        ["terataspis-grandis", "arctinurus-boltoni"],
+        ["palaeoharpes-primigenius", "arctinurus-boltoni"],
+        ["aulacopleura-koninckii", "gerastos-granulosus"],
+      ].map(([from, to]) => ({
+        source: `/collect/trilobites/${from}`,
+        destination: `/collect/trilobites/${to}`,
+        permanent: false,
+      })),
       {
         source: "/periods/:slug",
         destination: "/guides",

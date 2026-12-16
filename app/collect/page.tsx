@@ -61,12 +61,13 @@ export default function CollectIndexPage() {
       <ul className="guides-index">
         <li>
           <Link href="/collect/trilobites">
-            The Trilobite Collection Path — 10 species, one per order
+            The Trilobite Collection Path — 10 buyable species, 9 orders
           </Link>
           <p>
             From Cambrian Olenellus to the last proetids: an interactive
             evolutionary tree over our 983 photo-documented trilobite species,
-            with ranked buying cards and budget prescriptions. Current #1
+            rebuilt in v2 (2026-12-16) around taxa collectors can actually
+            buy, with ranked buying cards and budget prescriptions. Current #1
             recommendation: <em>{top.name}</em> ({composite(top).toFixed(1)} /
             5).
           </p>
