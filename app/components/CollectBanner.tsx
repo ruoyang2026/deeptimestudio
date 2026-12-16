@@ -4,8 +4,10 @@
  * database banner, above the identify section. H2 (the ID hub keeps the
  * page H1), server-rendered. Node photos/prices come from
  * lib/collectTrilobites so they cannot drift from the path pages; images
- * are the self-hosted archive covers, no AI specimens. The gold path line
- * means price/difficulty rising left to right — labelled as such.
+ * are the self-hosted archive covers, no AI specimens. The gold path
+ * runs from cheap starters to a centerpiece; prices are not strictly
+ * monotonic, so the caption says "from ~$20 starters to a ~$1,250
+ * centerpiece" rather than claiming a steady rise.
  */
 import Link from "next/link";
 import { COLLECT_NODES } from "../../lib/collectTrilobites";
@@ -18,6 +20,20 @@ const PATH_SLUGS = [
   "eldredgeops-rana",
   "dicranurus-monstrosus",
 ];
+
+/* Banner-only image overrides: Gerastos node cover (01) is a dark close
+   crop that reads as spines in a small circle; archive photo 02 is
+   brighter with complete specimens — crop to the upper one. */
+const PATH_IMAGE: Record<
+  string,
+  { src: string; size: [number, number]; objectPosition: string }
+> = {
+  "gerastos-granulosus": {
+    src: "trilobites/gerastos-granulosus/02.webp",
+    size: [1024, 865],
+    objectPosition: "68% 38%",
+  },
+};
 
 const PERIOD: Record<string, string> = {
   "elrathia-kingii": "Cambrian",
@@ -66,7 +82,7 @@ export default function CollectBanner() {
               <path d="M60 128 C 300 60, 650 30, 945 14" className="collect-path__branch" />
               <path d="M60 128 C 320 110, 620 78, 945 52" className="collect-path__branch" />
               <path d="M60 128 C 340 132, 640 116, 945 96" className="collect-path__branch" />
-              {/* gold collection path, rising = price & difficulty */}
+              {/* gold collection path: starters (left) to centerpiece (right) */}
               <path d="M60 124 C 260 118, 420 96, 580 74 S 850 34, 945 18" className="collect-path__gold" />
             </svg>
             <ol className="collect-path__nodes">
@@ -83,12 +99,17 @@ export default function CollectBanner() {
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={`/${n.cover}`}
+                      src={`/${PATH_IMAGE[n.slug]?.src ?? n.cover}`}
                       alt={`${n.name} trilobite fossil`}
                       loading="lazy"
                       decoding="async"
-                      width={n.coverSize[0]}
-                      height={n.coverSize[1]}
+                      width={PATH_IMAGE[n.slug]?.size[0] ?? n.coverSize[0]}
+                      height={PATH_IMAGE[n.slug]?.size[1] ?? n.coverSize[1]}
+                      style={
+                        PATH_IMAGE[n.slug]
+                          ? { objectPosition: PATH_IMAGE[n.slug].objectPosition }
+                          : undefined
+                      }
                     />
                   </Link>
                   <span className="collect-path__name">
@@ -102,8 +123,8 @@ export default function CollectBanner() {
             </ol>
           </div>
           <figcaption className="collect-path__caption">
-            Cambrian &rarr; Devonian branches &middot; price &amp; difficulty
-            rise along the path &middot; typical asking prices, sampled
+            Six branches of the evolution tree &middot; from ~$20 starters
+            to a ~$1,250 centerpiece &middot; typical asking prices, sampled
             2026-12
           </figcaption>
         </figure>
