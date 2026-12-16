@@ -41,11 +41,13 @@ function Stars({ value }: { value: number }) {
 const BUDGETS = [
   {
     title: "Starter 3 prescription (typical ~$70)",
+    contents: "3 of the 4 Stage 1 nodes — Olenellus joins in Core 6",
     slugs: ["elrathia-kingii", "itagnostus-interstrictus", "gerastos-granulosus"],
     note: "Three orders for pocket money: Utah shale twice, then bulk Moroccan Gerastos as your first low-stakes lesson in restoration. Train your eye before spending more.",
   },
   {
     title: "Core 6 prescription (typical ~$215)",
+    contents: "Stage 1 complete + 2 of the 4 Stage 2 nodes",
     slugs: [
       "elrathia-kingii",
       "itagnostus-interstrictus",
@@ -58,6 +60,7 @@ const BUDGETS = [
   },
   {
     title: "Full-path prescription (all 10 nodes, typical ~$2,895)",
+    contents: "Stages 1–3 complete",
     slugs: RANKED_NODES.map((n) => n.slug),
     note: "All ten nodes across nine orders. The total is dominated by complete Kootenia and Dicranurus; Arctinurus is budgeted as a partial — complete pieces auction far higher, and the card says so.",
   },
@@ -138,8 +141,11 @@ export default function TrilobiteCollectPage() {
         around trilobites collectors can actually buy: Itagnostus, Gerastos,
         Flexicalymene, Asaphus and Arctinurus join; Isotelus rex, Terataspis
         and Palaeoharpes are demoted to alternates with the honest reason on
-        each card. Harpetida (2 archive species, no buyable clean-photo
-        taxon) keeps its branch on the tree without a node.
+        each card. Harpetida (2 archive species; buyable Scotoharpes
+        perradiatus has no license-clean photo), Trinucleida and Olenida
+        keep their branches on the tree without a node in the 10-node path.
+        Branch counts sum to 923 — 60 further species are order-uncertain
+        and not plotted (983 total).
       </p>
 
       <TrilobiteTree />
@@ -259,13 +265,7 @@ export default function TrilobiteCollectPage() {
                 ) : null}
                 <p>
                   {nodes.length} species · {new Set(nodes.map((n) => n.order)).size}{" "}
-                  orders ·{" "}
-                  {(() => {
-                    const stages = [...new Set(nodes.map((n) => n.stage))].sort();
-                    return stages.length === 1
-                      ? `Stage ${stages[0]} of the path`
-                      : `Stages ${stages[0]}–${stages[stages.length - 1]} of the path`;
-                  })()}
+                  orders · {b.contents}
                 </p>
               </div>
             </div>

@@ -169,6 +169,13 @@ export default function TrilobiteTree() {
         Branch length = order&apos;s approximate geological range. Photo nodes are the
         10 collection-path species (number = recommendation rank). Hover a node for its name, click for
         its buying card; tick it off in the checklist below and the ring turns gold.
+        Branch counts sum to 923: 60 further archive species are
+        order-uncertain and not plotted (983 total). Harpetida (2 archive
+        species; the buyable Scotoharpes perradiatus has no license-clean
+        photo and is not in the archive), Trinucleida and Olenida keep
+        their branches without a node in the 10-node path — Trinucleida is
+        the first expansion candidate, with buyable Cryptolithus bellulus
+        already in the archive.
       </p>
     </div>
   );
