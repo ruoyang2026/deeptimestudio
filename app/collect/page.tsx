@@ -20,10 +20,46 @@ export const metadata: Metadata = {
   },
 };
 
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "What fossil should I buy first?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Start with Elrathia kingii — a complete Cambrian trilobite from Utah, typically ~$20 asking, almost never faked — then follow the evolution tree. A trilobite starter set of Elrathia, Itagnostus and Gerastos typically totals ~$70 and covers three orders.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How much should a beginner spend on a first fossil?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Honest starter material is cheap: complete trilobites and split ammonites start at $10-40 asking. Sampled asking-price bands with source and date are shown on every node card in the Collector's Guide.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you sell fossils?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "No. Deep Time Studio sells no specimens, so its collection-path rankings, price bands and fake-checks are neutral.",
+      },
+    },
+  ],
+};
+
 export default function CollectIndexPage() {
   const top = RANKED_NODES[0];
   return (
     <SiteShell>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+    />
     <main className="page-shell guide collect">
       <nav className="tri-breadcrumb">
         <Link href="/">Home</Link>
@@ -103,6 +139,33 @@ export default function CollectIndexPage() {
         appeal 15%. Scores are our editorial judgement; the evidence under
         them is real and dated.
       </p>
+
+      <h2>Collector questions</h2>
+      <dl className="guide__faq">
+        <dt>What fossil should I buy first?</dt>
+        <dd>
+          Start with <em>Elrathia kingii</em> — a complete Cambrian trilobite
+          from Utah, typically ~$20 asking, almost never faked — then follow
+          the evolution tree: our trilobite starter 3 (Elrathia, Itagnostus,
+          Gerastos) typically totals ~$70 and covers three orders. The full
+          ranked path is on the{" "}
+          <Link href="/collect/trilobites">trilobite collection path</Link>;
+          ammonite beginners start on the{" "}
+          <Link href="/collect/ammonites">ammonite collection path</Link>.
+        </dd>
+        <dt>How much should a beginner spend on a first fossil?</dt>
+        <dd>
+          Honest starter material is cheap: complete trilobites and split
+          ammonites start at $10–40 asking. Every node card here shows a
+          sampled asking-price band with its source and date, so you can tell
+          a fair price from an inflated one before you pay.
+        </dd>
+        <dt>Do you sell fossils?</dt>
+        <dd>
+          No. We sell no specimens, so the rankings, price bands and
+          fake-checks in this guide are neutral — no inventory to push.
+        </dd>
+      </dl>
       <p className="guide__source">
         Method note: prices are sampled ranges from public sold and asking
         listings, labelled by source type with sample size and date on each

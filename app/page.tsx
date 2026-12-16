@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SiteShell from "./components/SiteShell";
 import ArchiveBanner from "./components/ArchiveBanner";
+import CollectBanner from "./components/CollectBanner";
 import FossilIdHub from "./components/FossilIdHub";
 import { SITE_URL } from "../lib/site";
 
@@ -86,6 +87,7 @@ export default function HomePage() {
       />
       <SiteShell>
         <ArchiveBanner />
+        <CollectBanner />
         <section
           aria-label="What fossil is this?"
           style={{ maxWidth: 1060, margin: "0 auto", padding: "16px 0 4px" }}

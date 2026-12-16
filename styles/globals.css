@@ -3888,3 +3888,71 @@ a.tri-pagination__btn:hover {
 .guides-index a { color: var(--text-primary); font-weight: 700; font-size: 1.05rem; text-decoration: none; }
 .guides-index a:hover { color: var(--accent-secondary); }
 .guides-index p { margin: 6px 0 0; }
+
+/* Homepage Collector's Guide banner (2026-12-16) */
+.collect-banner {
+  background: linear-gradient(180deg, #0f172a 0%, #111c33 100%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  padding: 30px 20px 26px;
+}
+.collect-banner__inner { max-width: 1100px; margin: 0 auto; }
+.collect-banner__eyebrow {
+  color: #f5c451; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 10px;
+}
+.collect-banner__title {
+  margin: 0 0 12px; font-size: clamp(24px, 3.4vw, 34px);
+  line-height: 1.2; color: #e2e8f0; letter-spacing: -0.01em;
+}
+.collect-banner__sub {
+  margin: 0; max-width: 780px; font-size: 1.02rem; line-height: 1.65;
+  color: var(--text-secondary);
+}
+.collect-path { margin: 26px 0 6px; }
+.collect-path__track { position: relative; overflow-x: auto; padding: 58px 4px 4px; scrollbar-width: thin; }
+.collect-path__line {
+  position: absolute; left: 4px; right: 4px; top: 8px;
+  width: calc(100% - 8px); height: 150px; min-width: 640px;
+  pointer-events: none;
+}
+.collect-path__branch { fill: none; stroke: rgba(78, 205, 196, 0.16); stroke-width: 1.5; }
+.collect-path__gold {
+  fill: none; stroke: #f5c451; stroke-width: 2.5;
+  stroke-dasharray: 7 6; stroke-linecap: round; opacity: 0.9;
+}
+.collect-path__nodes {
+  position: relative; display: flex; justify-content: space-between;
+  gap: 12px; min-width: 640px; list-style: none; margin: 0; padding: 0;
+}
+.collect-path__node {
+  flex: 1 1 0; min-width: 96px; display: flex; flex-direction: column;
+  align-items: center; text-align: center;
+}
+.collect-path__circle {
+  display: block; width: 92px; height: 92px; border-radius: 50%;
+  overflow: hidden; border: 2px solid #f5c451; background: #1e293b;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+.collect-path__circle img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.collect-path__circle:hover { border-color: #ffd97a; }
+.collect-path__name { margin-top: 10px; font-size: 13px; font-weight: 700; color: #e2e8f0; line-height: 1.3; }
+.collect-path__meta { margin-top: 2px; font-size: 11.5px; color: #94a3b8; line-height: 1.35; }
+.collect-path__caption { margin-top: 14px; font-size: 12px; color: var(--text-tertiary); }
+.collect-banner__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.collect-banner__cta {
+  display: inline-block; padding: 12px 20px; border-radius: 10px;
+  border: 1px solid rgba(245, 196, 81, 0.55); color: #f5c451;
+  font-weight: 700; text-decoration: none; font-size: 0.98rem;
+}
+.collect-banner__cta:hover { background: rgba(245, 196, 81, 0.1); }
+.collect-banner__cta--primary { background: #f5c451; color: #0f172a; }
+.collect-banner__cta--primary:hover { background: #ffd97a; }
+.collect-banner__stats {
+  margin: 16px 0 0; font-size: 13.5px; line-height: 1.6; color: #94a3b8;
+}
+.collect-banner__stats a { color: #4ecdc4; }
+@media (max-width: 640px) {
+  .collect-banner { padding: 24px 16px 22px; }
+  .collect-path__circle { width: 76px; height: 76px; }
+  .collect-path__name { font-size: 12px; }
+}
