@@ -3956,3 +3956,68 @@ a.tri-pagination__btn:hover {
   .collect-path__circle { width: 76px; height: 76px; }
   .collect-path__name { font-size: 12px; }
 }
+
+/* Taxonomy staircase + evolution bridge (trilobite species pages) */
+.tax-stair { margin: 14px 0 4px; max-width: 640px; }
+.tax-step {
+  position: relative; display: flex; gap: 10px; align-items: baseline;
+  background: var(--bg-elevated); border: 1px solid var(--border-default);
+  border-left: 5px solid rgba(245, 196, 81, 0.55); border-radius: 3px;
+  padding: 3px 10px; margin: 0 0 6px;
+}
+.tax-step__rank {
+  font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--text-tertiary); width: 84px; flex: 0 0 84px;
+}
+.tax-step__name { font-weight: 700; font-size: 13px; color: var(--text-primary); }
+.tax-step--1 { width: 100%; margin-left: 0; }
+.tax-step--2 { width: 88%; margin-left: 12%; }
+.tax-step--3 { width: 76%; margin-left: 24%; }
+.tax-step--4 { width: 64%; margin-left: 36%; }
+.tax-step--5 { width: 52%; margin-left: 48%; }
+.tax-step--6 { width: 46%; margin-left: 54%; }
+.tax-step--self { background: rgba(245, 196, 81, 0.14); border-color: rgba(245, 196, 81, 0.6); }
+.tax-step--self .tax-step__name { font-style: italic; color: #f5c451; }
+.tax-step:not(.tax-step--1)::before {
+  content: ""; position: absolute; top: -7px; height: 7px;
+  border-left: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong);
+  border-bottom-left-radius: 4px;
+}
+.tax-step--2::before { left: -13.6%; width: 13.6%; }
+.tax-step--3::before { left: -15.8%; width: 15.8%; }
+.tax-step--4::before { left: -18.8%; width: 18.8%; }
+.tax-step--5::before { left: -23.1%; width: 23.1%; }
+.tax-step--6::before { left: -26.1%; width: 26.1%; }
+
+.evo-bridge { margin: 28px 0 8px; }
+.evo-bridge__title { font-size: 1.25rem; margin: 0 0 12px; color: var(--text-primary); }
+.evo-bridge__row { display: flex; gap: 8px; align-items: stretch; }
+.evo-bridge__slot { flex: 1; position: relative; text-align: center; }
+.evo-bridge__arrow {
+  position: absolute; left: -11px; top: 58px; font-size: 15px; color: #f5c451; z-index: 1;
+}
+.evo-bridge__when {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--text-tertiary); margin-bottom: 4px;
+}
+.evo-card {
+  background: var(--bg-elevated); border: 1px solid var(--border-default);
+  border-radius: 8px; padding: 7px; height: calc(100% - 20px);
+}
+.evo-card a { color: inherit; text-decoration: none; display: block; }
+.evo-card img { width: 100%; height: 108px; object-fit: contain; }
+.evo-card__name { font-style: italic; font-weight: 700; font-size: 13px; margin-top: 4px; color: var(--text-primary); }
+.evo-card__epoch { font-size: 11px; color: var(--text-secondary); }
+.evo-card--self { border: 2px solid #f5c451; background: rgba(245, 196, 81, 0.08); }
+
+@media (max-width: 760px) {
+  .evo-bridge__row { flex-direction: column; }
+  .evo-bridge__arrow { display: none; }
+  .tax-step__rank { width: 72px; flex-basis: 72px; }
+  .tax-step__name { font-size: 12px; }
+  .tax-step--2 { width: 92%; margin-left: 8%; }
+  .tax-step--3 { width: 84%; margin-left: 16%; }
+  .tax-step--4 { width: 76%; margin-left: 24%; }
+  .tax-step--5 { width: 68%; margin-left: 32%; }
+  .tax-step--6 { width: 62%; margin-left: 38%; }
+}

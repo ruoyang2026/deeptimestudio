@@ -14,6 +14,8 @@ import {
   trilobites,
 } from "../../../lib/trilobites";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
+import { TaxonomyStaircase, EvolutionBridge } from "../../components/TaxonomyBridge";
+import { getTaxonomyEntry } from "../../../lib/trilobiteBridge";
 import { imageObject } from "../../../lib/imageSchema";
 
 export const dynamicParams = false;
@@ -59,6 +61,7 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
   const t = getBySlug(params.slug);
   if (!t || !isDrillable(t.slug)) notFound();
   const { prev, next } = getPrevNext(t.slug);
+  const taxonomy = getTaxonomyEntry(t.slug);
   const period = topPeriod(t.age);
   const description = period
     ? `A ${period} trilobite species documented with fossil photographs and geological data.`
@@ -177,6 +180,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
         </div>
       </header>
 
+      {taxonomy ? <TaxonomyStaircase entry={taxonomy} speciesName={t.scientific_name} /> : null}
+
       <SpeciesAnswer
         name={t.scientific_name}
         group="trilobite"
@@ -212,6 +217,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
           </div>
         ))}
       </section>
+
+      {taxonomy ? <EvolutionBridge entry={taxonomy} /> : null}
 
       <RelatedSpecies items={related} basePath="/species" heading="Related trilobite species" />
 
