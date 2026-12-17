@@ -169,9 +169,6 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
           <div>
             <div className="tri-detail__order">{t.order}</div>
             <h1 className="tri-detail__title">{t.scientific_name}</h1>
-            {t.classification ? (
-              <p className="tri-detail__taxonomy">{t.classification}</p>
-            ) : null}
           </div>
           <div className="tri-detail__chips">
             {t.age ? <span className="tri-chip">{t.age}</span> : null}
