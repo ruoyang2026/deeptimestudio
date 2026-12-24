@@ -37,7 +37,7 @@ const nextConfig = {
             : slug === "ammonite"
               ? "/guides/ammonite-vs-nautilus"
               : "/guides/is-this-a-fossil-or-a-rock",
-        permanent: false,
+        permanent: true,
       })),
       // Trilobite collection path v2 (2026-12-16): retired v1 node cards
       // redirect to the nearest buyable v2 node; the species themselves
@@ -52,12 +52,12 @@ const nextConfig = {
       ].map(([from, to]) => ({
         source: `/collect/trilobites/${from}`,
         destination: `/collect/trilobites/${to}`,
-        permanent: false,
+        permanent: true,
       })),
       {
         source: "/periods/:slug",
         destination: "/guides",
-        permanent: false,
+        permanent: true,
       },
     ];
   },
