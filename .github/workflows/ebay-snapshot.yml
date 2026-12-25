@@ -1,0 +1,38 @@
+name: eBay snapshot
+
+on:
+  schedule:
+    - cron: "0 3 * * 4"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ebay-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Sample eBay listings
+        env:
+          EBAY_APP_ID: ${{ secrets.EBAY_APP_ID }}
+          EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
+        run: node scripts/ebay-snapshot.mjs
+      - name: Commit snapshot if changed
+        run: |
+          if git diff --quiet -- data/ebay-snapshots.json; then
+            echo "No snapshot changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ebay-snapshots.json
+          git commit -m "data: eBay snapshot $(date -u +%F)"
+          git push
