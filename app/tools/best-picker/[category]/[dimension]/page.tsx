@@ -12,7 +12,7 @@ export function generateMetadata({ params }: { params: { category: string; dimen
   if (!category || !dimension) return {};
   return {
     title: `${dimension.label} ${category.label} to Buy — Best Picker | ${SITE_NAME}`,
-    description: `${dimension.blurb} Ranked ${category.label.toLowerCase()} picks with sampled price bands and live eBay listings.`,
+    description: `${dimension.blurb} Ranked ${category.label.toLowerCase()} picks with sampled typical prices and live eBay listings.`,
     alternates: { canonical: `/tools/best-picker/${category.id}/${dimension.id}` },
   };
 }
@@ -58,7 +58,7 @@ export default function DimensionPage({
         ))}
       </section>
       <p className="td-footer">
-        Listing counts and price bands sampled from eBay on 2026-12-25
+        Listing counts and typical prices sampled from eBay on 2026-12-25
         (asking prices, USD).
       </p>
     </>

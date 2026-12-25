@@ -7,13 +7,13 @@ import { PriceBand } from "../components/PickCard";
 export const metadata: Metadata = {
   title: `Fossils for Sale — Best Tools for Shopping Fossils | ${SITE_NAME}`,
   description:
-    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — across 3,392 species with photos. Ranked picks, sampled price bands and live eBay listings.",
+    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — across 3,392 species with photos. Ranked picks, sampled typical prices and live eBay listings.",
   alternates: { canonical: "/tools" },
   openGraph: {
     type: "website",
     title: "Best Tools for Shopping Fossils",
     description:
-      "What to buy, what to pay, and where it's listed right now — ranked fossil picks with honest price bands.",
+      "What to buy, what to pay, and where it's listed right now — ranked fossil picks with honest typical prices.",
     url: `${SITE_URL}/tools`,
     siteName: SITE_NAME,
     locale: "en_US",
@@ -39,7 +39,7 @@ export default function ToolsHome() {
           <p>
             The best trilobites, ammonites and shark teeth to buy, ranked:
             Most Popular by live listing volume, Hottest, biggest,
-            most dramatic — with honest price bands and live listings.
+            most dramatic — with honest typical prices and live listings.
           </p>
         </Link>
         <Link href="/tools/price-checker" className="td-tool">

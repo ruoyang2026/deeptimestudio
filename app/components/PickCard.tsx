@@ -1,4 +1,4 @@
-// Pick card — name, origin · age, listed volume, price band, rank, eBay button.
+// Pick card — name, origin · age, listed volume, typical/from price, rank, eBay button.
 // No audit metadata, no seller check: list recommendations only.
 import { ebaySearchUrl, type Pick } from "../../lib/toolsDemo";
 
@@ -18,33 +18,15 @@ export function PriceBand({ pick }: { pick: Pick }) {
       </div>
     );
   }
-  if (pick.low === null || pick.high === null) {
-    // Median sampled, band not sampled yet: show typical only, never invent a range.
-    return (
-      <div className="td-price">
-        <div className="td-price__row">
-          <span className="td-price__typical">Typical {pick.typical}</span>
-        </div>
-      </div>
-    );
-  }
-  // Log scale $4–$2,000 so cheap and showpiece bands both read clearly.
-  const pct = (v: number) =>
-    Math.min(100, Math.max(0, ((Math.log10(v) - 0.6) / 2.7) * 100));
-  const left = pct(Math.max(pick.low, 4));
-  const width = Math.max(pct(pick.high) - left, 4);
+  // Only typical + sampled entry price. No low–high range: the high end is
+  // usually a showpiece outlier (e.g. megalodon $8–$749) and misleads.
   return (
     <div className="td-price">
       <div className="td-price__row">
         <span className="td-price__typical">
-          Typical {pick.typical} · from ${pick.low}
+          Typical {pick.typical}
+          {pick.low !== null ? ` · from $${pick.low}` : ""}
         </span>
-        <span className="td-price__range">
-          ${pick.low}–${pick.high.toLocaleString()}
-        </span>
-      </div>
-      <div className="td-price__bar" aria-hidden="true">
-        <span style={{ left: `${left}%`, width: `${width}%` }} />
       </div>
     </div>
   );

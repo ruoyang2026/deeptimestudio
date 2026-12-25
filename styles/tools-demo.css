@@ -84,9 +84,6 @@ a.td-nav-group--link:hover, a.td-nav-group--link.is-active { color: var(--text-p
 
 .td-price__row { display: flex; justify-content: space-between; align-items: baseline; }
 .td-price__typical { font-weight: 800; font-size: 1.05rem; }
-.td-price__range { color: var(--muted, #9fb0c3); font-size: 0.85rem; }
-.td-price__bar { position: relative; height: 8px; border-radius: 999px; background: rgba(159, 176, 195, 0.18); margin: 6px 0; }
-.td-price__bar span { position: absolute; top: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #4ecdc4, #e94f64); }
 .td-price__note { margin: 0; font-size: 0.72rem; color: var(--muted, #9fb0c3); opacity: 0.75; }
 
 .td-footer { margin: 34px 4px 10px; font-size: 0.78rem; color: var(--muted, #9fb0c3); opacity: 0.8; }

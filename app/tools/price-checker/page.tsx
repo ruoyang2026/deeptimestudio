@@ -66,7 +66,10 @@ export default function PriceCheckerPage() {
                   {[p.origin, p.age].filter(Boolean).join(" · ")}
                 </p>
               ) : null}
-              <p className="td-price__typical">Typical {p.typical}</p>
+              <p className="td-price__typical">
+                Typical {p.typical}
+                {p.low !== null ? ` · from $${p.low}` : ""}
+              </p>
               {p.listed ? (
                 <p className="td-card__listed">
                   {p.listedLabel ?? p.listed.toLocaleString()} listed on eBay
