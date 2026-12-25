@@ -70,8 +70,9 @@ export default function GuidesIndexPage() {
         <h2 className="species-cta__title">Identify your fossil free</h2>
         <p className="species-cta__copy">
           Answer three quick questions and compare your find with 3,312
-          species with real specimen photos. No sign-up, no photo upload, no
-          limit.
+          species with real specimen photos — ammonites, trilobites and
+          brachiopods (shark tooth identification coming soon). No sign-up,
+          no photo upload, no limit.
         </p>
         <Link
           href="/identify"

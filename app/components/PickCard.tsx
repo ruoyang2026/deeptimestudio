@@ -1,6 +1,7 @@
 // Pick card — name, origin · age, listed volume, typical/from price, rank, eBay button.
 // No audit metadata, no seller check: list recommendations only.
-import { ebaySearchUrl, type Pick } from "../../lib/toolsDemo";
+import Link from "next/link";
+import { ebaySearchUrl, pickDetailHref, type Pick } from "../../lib/toolsDemo";
 
 export function OriginAge({ pick }: { pick: Pick }) {
   const parts = [pick.origin, pick.age].filter(Boolean);
@@ -43,11 +44,26 @@ export default function PickCard({
   dealLabel?: string; // e.g. "from $6 vs typical ~$30" (Discount shelf)
   ebaySort?: "price-asc"; // discount cards: cheapest listings first
 }) {
+  const detailHref = pickDetailHref(pick.slug);
+  const coverImg = (
+    /* eslint-disable-next-line @next/next/no-img-element */
+    <img src={pick.cover.startsWith("http") ? pick.cover : `/${pick.cover}`} alt={`${pick.name} fossil specimen`} loading="lazy" />
+  );
   return (
     <article className="td-card">
       <div className="td-card__img">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={pick.cover.startsWith("http") ? pick.cover : `/${pick.cover}`} alt={`${pick.name} fossil specimen`} loading="lazy" />
+        {detailHref ? (
+          <Link
+            href={detailHref}
+            aria-label={`${pick.name} — photos, price and fossils for sale`}
+            data-umami-event="pick_to_species"
+            data-umami-event-species={pick.slug}
+          >
+            {coverImg}
+          </Link>
+        ) : (
+          coverImg
+        )}
         {rank !== undefined ? (
           <span className="td-card__rank">#{rank}</span>
         ) : null}
@@ -57,7 +73,17 @@ export default function PickCard({
       </div>
       <div className="td-card__body">
         <h3 className="td-card__name">
-          <em>{pick.name}</em>
+          {detailHref ? (
+            <Link
+              href={detailHref}
+              data-umami-event="pick_to_species"
+              data-umami-event-species={pick.slug}
+            >
+              <em>{pick.name}</em>
+            </Link>
+          ) : (
+            <em>{pick.name}</em>
+          )}
         </h3>
         <OriginAge pick={pick} />
         <p className="td-card__hook">{pick.hook}</p>
@@ -76,6 +102,8 @@ export default function PickCard({
           href={ebaySearchUrl(pick.ebayQuery, ebaySort)}
           target="_blank"
           rel="sponsored nofollow noopener"
+          data-umami-event="pick_to_ebay"
+          data-umami-event-species={pick.slug}
         >
           See on eBay →
         </a>

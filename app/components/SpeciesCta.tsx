@@ -142,7 +142,7 @@ export function ArchiveGuideLinks({ group }: { group: Group }) {
       <h2 className="archive-guides__title">Not sure what you found?</h2>
       <p className="archive-guides__copy">
         <Link href="/identify">Identify your fossil free</Link> — answer three
-        quick questions and compare it with 3,392 taxa with real specimen
+        quick questions and compare it with 3,312 species with real specimen
         photos. Or start with a guide:
       </p>
       <RelatedGuides group={group} />
@@ -157,7 +157,7 @@ export function SpeciesNextStep({ group }: { group: Group }) {
       <h2 className="species-cta__title">Found a fossil like this one?</h2>
       <p className="species-cta__copy">
         Identify yours free — answer three quick questions and compare it with
-        3,392 taxa with real specimen photos. No sign-up, no photo upload,
+        3,312 species with real specimen photos. No sign-up, no photo upload,
         no limit. It narrows your find to a few likely matches.
       </p>
       <Link

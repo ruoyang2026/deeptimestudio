@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
   description:
-    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live eBay listings across 3,392 species with photos.",
+    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live eBay listings across 3,392 taxa with photos.",
   keywords: [
     "fossils for sale",
     "buy fossils online",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
     description:
-      "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,392 species with photos.",
+      "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,392 taxa with photos.",
     type: "website",
     images: [
       {
@@ -74,7 +74,7 @@ const jsonLd = {
       "@type": "WebPage",
       name: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
       description:
-        "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,392 species with photos.",
+        "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,392 taxa with photos.",
       about: [
         { "@type": "Taxon", name: "Ammonoidea" },
         { "@type": "Taxon", name: "Trilobita" },

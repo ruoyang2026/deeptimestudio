@@ -17,28 +17,21 @@ import {
 } from "../../../lib/ammonites";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 import { imageObject } from "../../../lib/imageSchema";
+import SpeciesEbayCta from "../../components/SpeciesEbayCta";
+import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
 
 export const dynamicParams = false;
 
-function truncate(text: string, max: number): string {
-  if (text.length <= max) return text;
-  const cut = text.slice(0, max);
-  const space = cut.lastIndexOf(" ");
-  return `${cut.slice(0, space > 0 ? space : max).trimEnd()}…`;
-}
-
 function describeAmmonite(t: Ammonite): string {
-  const period = topPeriod(t.age);
-  const parts = [
-    period
-      ? `A ${period} ammonite, ${t.scientific_name}`
-      : `${t.scientific_name}, an ammonite fossil`,
-  ];
-  if (t.genus) parts.push(`genus ${t.genus}`);
-  if (t.distribution) parts.push(`from ${t.distribution}`);
-  let text = `${parts.join(" ")}.`;
-  if (t.diagnosis) text += ` ${t.diagnosis}`;
-  return truncate(text, 200);
+  return speciesDescription({
+    name: t.scientific_name,
+    groupLabel: "ammonite",
+    period: topPeriod(t.age),
+    distribution: t.distribution,
+    classification: t.classification,
+    photoCount: t.images.length,
+    tail: shoppingTail(t.slug, t.scientific_name),
+  });
 }
 
 export function generateStaticParams() {
@@ -202,6 +195,8 @@ export default function AmmonitePage({ params }: { params: { slug: string } }) {
         distribution={t.distribution}
         photoCount={t.images.length}
       />
+
+      <SpeciesEbayCta slug={t.slug} name={t.scientific_name} group="ammonite" />
 
       <section className="tri-gallery">
         {t.images.map((img, i) => (

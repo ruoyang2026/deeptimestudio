@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/identify" },
   title: "What Fossil Is This? Identify Your Fossil | Deep Time Studio",
   description:
-    "What fossil is this? Answer three quick questions and compare your find with 3,312 species with real specimen photos. Free, no sign-up, no limit.",
+    "What fossil is this? Answer three quick questions and compare your find with 3,312 species with real specimen photos — ammonites, trilobites and brachiopods. Free, no sign-up, no limit.",
   keywords: [
     "what fossil is this",
     "fossil identification",
@@ -73,9 +73,10 @@ export default function IdentifyPage() {
         >
           Start with the shape: a coiled shell is usually an ammonite, a
           segmented body a trilobite, and a two-valved fan-shaped shell a
-          brachiopod. If your find is a tooth or a bone, this guide does not
-          cover it — but the three groups below cover the most common marine
-          invertebrate fossils.
+          brachiopod. Shark teeth are not covered yet — shark tooth
+          identification is coming soon, and the archive already holds 80
+          fossil shark tooth taxa to browse. The three groups below cover
+          the most common marine invertebrate fossils.
         </p>
         <p
           style={{

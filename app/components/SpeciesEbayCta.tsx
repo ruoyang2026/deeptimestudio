@@ -1,0 +1,60 @@
+// eBay purchase entry on every species page (2026-12-26): shortest path
+// from archive traffic to a live listing. Link goes through the shared
+// ePN builder (campid in lib/affiliate.ts). Species in the sampled
+// recommendation pool also show Typical ~$X · from $Y (2026-12-25 sample,
+// lib/toolsDemo.ts) — no price ranges. Known zero-listing genera
+// (Kootenia / Helicoprion / Terataspis, sampled 2026-12-25) get no button:
+// sending buyers to an empty search burns trust.
+import { ebaySearchUrl } from "../../lib/affiliate";
+import { sampledPrice } from "../../lib/toolsDemo";
+
+const ZERO_LISTED_GENERA = ["kootenia", "helicoprion", "terataspis"];
+
+export default function SpeciesEbayCta({
+  slug,
+  name,
+  group,
+}: {
+  slug: string;
+  name: string;
+  group: "trilobite" | "ammonite" | "brachiopod" | "shark";
+}) {
+  const genus = slug.split("-")[0]?.toLowerCase() || "";
+  if (ZERO_LISTED_GENERA.includes(genus)) return null;
+
+  const query =
+    group === "shark" ? `${name} tooth fossil` : `${name.replace(/ sp\.$/, "")} fossil`;
+  const sampled = sampledPrice(slug, name);
+
+  return (
+    <section className="species-ebay" aria-label={`${name} fossils for sale`}>
+      <div className="species-ebay__text">
+        <p className="species-ebay__title">
+          {group === "shark" ? `${name} teeth for sale` : `${name} fossils for sale`}
+        </p>
+        {sampled ? (
+          <p className="species-ebay__price">
+            Typical ~${sampled.typical.toLocaleString()}
+            {sampled.low !== null ? ` · from $${sampled.low.toLocaleString()}` : ""}
+            {sampled.listed > 0
+              ? ` · ${sampled.listedLabel ?? sampled.listed.toLocaleString()} listed on eBay`
+              : ""}
+          </p>
+        ) : (
+          <p className="species-ebay__price">Check live listings and current prices on eBay.</p>
+        )}
+      </div>
+      <a
+        className="td-ebay-btn species-ebay__btn"
+        href={ebaySearchUrl(query)}
+        target="_blank"
+        rel="sponsored nofollow noopener"
+        data-umami-event="species_to_ebay"
+        data-umami-event-group={group}
+        data-umami-event-species={slug}
+      >
+        See {name} fossils for sale on eBay →
+      </a>
+    </section>
+  );
+}

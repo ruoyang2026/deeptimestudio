@@ -4026,3 +4026,14 @@ a.tri-pagination__btn:hover {
   .tax-step--5 { width: 68%; margin-left: 32%; }
   .tax-step--6 { width: 62%; margin-left: 38%; }
 }
+
+/* Species-page eBay entry (2026-12-26) */
+.species-ebay {
+  margin: 20px 0 4px; padding: 18px 20px; border-radius: 16px;
+  border: 1px solid var(--border-default); background: var(--bg-elevated);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px;
+  justify-content: space-between;
+}
+.species-ebay__title { margin: 0; font-weight: 700; font-size: 1.05rem; color: var(--text-primary); }
+.species-ebay__price { margin: 4px 0 0; color: var(--text-secondary); font-size: 0.95rem; }
+.species-ebay__btn { margin-top: 0; }

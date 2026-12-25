@@ -12,17 +12,25 @@ import {
 } from "../../../lib/sharkTeeth";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 import { imageObject } from "../../../lib/imageSchema";
+import SpeciesEbayCta from "../../components/SpeciesEbayCta";
+import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
 
 export const dynamicParams = false;
 
 function describe(t: SharkTaxon): string {
-  const parts = [
-    `${t.scientific_name}${t.common_name ? ` (${t.common_name})` : ""} fossil shark tooth identification: ${t.images.length} specimen photo${t.images.length === 1 ? "" : "s"}`,
-  ];
-  if (t.age) parts.push(`recorded ${t.age}`);
-  if (t.pbdb_occurrences) parts.push(`${t.pbdb_occurrences} PBDB occurrence records`);
-  if (t.synonyms.length) parts.push(`also sold as ${t.synonyms.join(", ")}`);
-  return `${parts.join(", ")}.`.slice(0, 300);
+  return speciesDescription({
+    name: t.common_name ? `${t.scientific_name} (${t.common_name})` : t.scientific_name,
+    groupLabel: "fossil shark tooth",
+    distribution: t.distribution,
+    extra: [
+      t.age ? `Recorded ${t.age}` : "",
+      t.synonyms.length ? `also sold as ${t.synonyms.join(", ")}` : "",
+    ]
+      .filter(Boolean)
+      .join(", "),
+    photoCount: t.images.length,
+    tail: shoppingTail(t.slug, t.scientific_name, true),
+  });
 }
 
 export function generateStaticParams() {
@@ -166,6 +174,8 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
           age={t.age}
           photoCount={t.images.length}
         />
+
+        <SpeciesEbayCta slug={t.slug} name={t.scientific_name} group="shark" />
 
         <section className="tri-gallery">
           {t.images.map((img, i) => (

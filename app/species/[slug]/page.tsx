@@ -17,6 +17,8 @@ import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components
 import { TaxonomyStaircase, EvolutionBridge } from "../../components/TaxonomyBridge";
 import { getTaxonomyEntry } from "../../../lib/trilobiteBridge";
 import { imageObject } from "../../../lib/imageSchema";
+import SpeciesEbayCta from "../../components/SpeciesEbayCta";
+import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
 
 export const dynamicParams = false;
 
@@ -28,9 +30,15 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const t = getBySlug(params.slug);
   if (!t) return {};
   const period = topPeriod(t.age);
-  const description = period
-    ? `A ${period} trilobite species documented with fossil photographs and geological data.`
-    : "A trilobite species documented with fossil photographs and geological data.";
+  const description = speciesDescription({
+    name: t.scientific_name,
+    groupLabel: "trilobite",
+    period,
+    distribution: t.distribution,
+    classification: t.classification,
+    photoCount: t.images.length,
+    tail: shoppingTail(t.slug, t.scientific_name),
+  });
   const cover = getCover(t);
   const ogImage = cover
     ? { url: `${SITE_URL}/${cover}`, alt: t.scientific_name }
@@ -63,9 +71,15 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
   const { prev, next } = getPrevNext(t.slug);
   const taxonomy = getTaxonomyEntry(t.slug);
   const period = topPeriod(t.age);
-  const description = period
-    ? `A ${period} trilobite species documented with fossil photographs and geological data.`
-    : "A trilobite species documented with fossil photographs and geological data.";
+  const description = speciesDescription({
+    name: t.scientific_name,
+    groupLabel: "trilobite",
+    period,
+    distribution: t.distribution,
+    classification: t.classification,
+    photoCount: t.images.length,
+    tail: shoppingTail(t.slug, t.scientific_name),
+  });
 
   const relatedPool = trilobites.filter(
     (s) => s.slug !== t.slug && isDrillable(s.slug)
@@ -186,6 +200,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
         distribution={t.distribution}
         photoCount={t.images.length}
       />
+
+      <SpeciesEbayCta slug={t.slug} name={t.scientific_name} group="trilobite" />
 
       <section className="tri-gallery">
         {t.images.map((img, i) => (

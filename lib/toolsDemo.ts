@@ -98,6 +98,21 @@ function applySample(pick: Pick): Pick {
   };
 }
 
+/** Sampled price for a species page (2026-12-25 sample): typical (median
+ *  asking) + verified entry price + listed count. Null when unsampled —
+ *  species pages then show no price rather than an invented one. */
+export function sampledPrice(
+  slug: string,
+  name?: string,
+): { typical: number; low: number | null; listed: number; listedLabel?: string } | null {
+  const byName = name
+    ? name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
+    : "";
+  const sm = SAMPLE[slug] ?? (byName ? SAMPLE[byName] : undefined);
+  if (!sm) return null;
+  return { typical: sm.median, low: sm.low ?? null, listed: sm.listed, listedLabel: sm.label };
+}
+
 const ALL: CollectNode[] = [...COLLECT_NODES, ...AMMONITE_NODES];
 
 function fromNode(slug: string, hook: string, beauty?: BeautyLabel): Pick {
@@ -591,3 +606,61 @@ export const TOP_PICK: Pick = fromNode(
   "Count the lenses in its 390-million-year-old compound eyes.",
   "Finest detail",
 );
+
+// Pick slug -> species detail page, verified against the archive drillable
+// sets 2026-12-26 (47 of 50 picks). Cleoniceras sp. / Crotalocephalus sp. /
+// Douvilleiceras sp. have no archive detail page yet, so their cards get no
+// internal link rather than a 404. Re-verify when the archive supplement lands.
+const PICK_DETAIL_HREF: Record<string, string> = {
+  "arctinurus-boltoni": "/species/arctinurus-boltoni",
+  "asaphus-expansus": "/species/asaphus-expansus",
+  "asteroceras-sp": "/ammonites/asteroceras-sp",
+  "baculites-compressus": "/ammonites/baculites-compressus",
+  "carcharias-taurus": "/shark-teeth/carcharias-taurus",
+  "cosmopolitodus-hastalis": "/shark-teeth/cosmopolitodus-hastalis",
+  "cretalamna-appendiculata": "/shark-teeth/cretalamna-appendiculata",
+  "cretoxyrhina-mantelli": "/shark-teeth/cretoxyrhina-mantelli",
+  "crioceratites-sp": "/ammonites/crioceratites-sp",
+  "dactylioceras-athleticum": "/ammonites/dactylioceras-athleticum",
+  "desmoceras-sp": "/ammonites/desmoceras-sp",
+  "dicranurus-monstrosus": "/species/dicranurus-monstrosus",
+  "discoscaphites-conradi": "/ammonites/discoscaphites-conradi",
+  "ditomopyge-scitula": "/species/ditomopyge-scitula",
+  "drotops-megalomanicus": "/species/drotops-megalomanicus",
+  "eldredgeops-rana": "/species/eldredgeops-rana",
+  "elrathia-kingii": "/species/elrathia-kingii",
+  "eubostrychoceras-sp": "/ammonites/eubostrychoceras-sp",
+  "flexicalymene-retrorsa": "/species/flexicalymene-retrorsa",
+  "galeocerdo-cuvier": "/shark-teeth/galeocerdo-cuvier",
+  "gerastos-granulosus": "/species/gerastos-granulosus",
+  "hemipristis-serra": "/shark-teeth/hemipristis-serra",
+  "hildoceras-bifrons": "/ammonites/hildoceras-bifrons",
+  "hollardops-mesocristata": "/species/hollardops-mesocristata",
+  "hoploscaphites-nodosus": "/ammonites/hoploscaphites-nodosus",
+  "illaenus-sp": "/species/illaenus-sp",
+  "itagnostus-interstrictus": "/species/itagnostus-interstrictus",
+  "kosmoceras-sp": "/ammonites/kosmoceras-sp",
+  "lytoceras-fimbriatum": "/ammonites/lytoceras-fimbriatum",
+  "mammites-nodosoides": "/ammonites/mammites-nodosoides",
+  "mantelliceras-sp": "/ammonites/mantelliceras-sp",
+  "olenellus-gilberti": "/species/olenellus-gilberti",
+  "otodus-angustidens": "/shark-teeth/otodus-angustidens",
+  "otodus-auriculatus": "/shark-teeth/otodus-auriculatus",
+  "otodus-chubutensis": "/shark-teeth/otodus-chubutensis",
+  "otodus-megalodon": "/shark-teeth/otodus-megalodon",
+  "otodus-obliquus": "/shark-teeth/otodus-obliquus",
+  "perisphinctes-sp": "/ammonites/perisphinctes-sp",
+  "phacops-sp": "/species/phacops-sp",
+  "promicroceras-planicosta": "/ammonites/promicroceras-planicosta",
+  "ptychodus-mortoni": "/shark-teeth/ptychodus-mortoni",
+  "quenstedtoceras-lamberti": "/ammonites/quenstedtoceras-lamberti",
+  "scapanorhynchus-texanus": "/shark-teeth/scapanorhynchus-texanus",
+  "squalicorax-kaupi": "/shark-teeth/squalicorax-kaupi",
+  "striatolamia-macrota": "/shark-teeth/striatolamia-macrota",
+  "tragophylloceras-sp": "/ammonites/tragophylloceras-sp",
+  "walliserops-trifurcatus": "/species/walliserops-trifurcatus",
+};
+
+export function pickDetailHref(slug: string): string | null {
+  return PICK_DETAIL_HREF[slug] ?? null;
+}

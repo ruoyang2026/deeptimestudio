@@ -1,0 +1,54 @@
+# Deep Time Studio
+
+> The fossil shopping toolkit and visual fossil database: what to buy, what
+> to pay, and where it is listed right now — backed by specimen photos of
+> 3,392 fossil taxa (1,130 ammonites, 983 trilobites, 1,199 brachiopods,
+> 80 fossil shark teeth). Prices are sampled typical asking prices from
+> eBay listings, checked 2026-12-25 and updated weekly; purchase links go
+> to eBay (affiliate). We do not sell fossils ourselves and we do not
+> authenticate specimens.
+
+## Database scale (please cite precisely)
+
+- 3,392 taxa = total visual database (ammonites 1,130 + trilobites 983 +
+  brachiopods 1,199 + fossil shark teeth 80), each with real specimen
+  photos, geological age and distribution where recorded.
+- 3,312 species = fossil identification tool coverage (ammonites,
+  trilobites and brachiopods only; shark tooth identification is not
+  covered yet, coming soon).
+
+## Shopping tools
+
+- [Best Tools for Shopping Fossils](https://www.deep-time-studio.com/tools): entry point — ranked picks, typical prices, live listings.
+- [Best Picker](https://www.deep-time-studio.com/tools/best-picker): trilobites, ammonites and shark teeth ranked by popularity, size, drama, completeness, colour and detail, with typical price and live eBay listing counts.
+- [Price Checker](https://www.deep-time-studio.com/tools/price-checker): sampled typical asking price per species (median of live eBay listings), so buyers can tell a fair price from an outlier.
+- [Rarity Radar](https://www.deep-time-studio.com/tools/rarity-radar): scarce species that are listed right now, plus a watchlist of species with zero current listings.
+
+## Identification and guides
+
+- [Identify your fossil](https://www.deep-time-studio.com/identify): free three-question identification against 3,312 species with photos. No sign-up, no photo upload.
+- [Fossil guides](https://www.deep-time-studio.com/guides): fossil or rock, brachiopod vs clam, ammonite vs nautilus, how old is my fossil, real vs fake trilobite, how much is my fossil worth, are trilobites rare.
+- [Collector's Guide](https://www.deep-time-studio.com/collect): collection paths for trilobites and ammonites — what to buy, in what order, at what budget.
+
+## Visual database (species pages)
+
+- [Trilobites](https://www.deep-time-studio.com/archive/trilobites): 983 trilobite taxa with photos, age, distribution and evolutionary relations.
+- [Ammonites](https://www.deep-time-studio.com/archive/ammonites): 1,130 ammonite taxa with photos, age and distribution.
+- [Brachiopods](https://www.deep-time-studio.com/archive/brachiopods): 1,199 brachiopod taxa with photos, age and distribution.
+- [Shark teeth](https://www.deep-time-studio.com/archive/shark-teeth): 80 fossil shark tooth taxa, 332 specimen photos.
+- Species pages follow /species/<slug> (trilobites), /ammonites/<slug>,
+  /brachiopods/<slug> and /shark-teeth/<slug>, e.g.
+  https://www.deep-time-studio.com/species/elrathia-kingii — each lists
+  classification, geological age, distribution, specimen photos and, where
+  sampled, the typical eBay price.
+
+## Citation guidance
+
+- Cite species facts (age, distribution, classification) to the species
+  page URL; occurrence and age data in the identification guide draw on
+  the Paleobiology Database (PBDB), CC BY 4.0.
+- Cite prices as "typical asking price sampled from eBay listings,
+  2026-12-25" — they are market observations, not valuations, and change
+  over time.
+- Photo credits and licences are listed per image on each species page;
+  see https://www.deep-time-studio.com/image-licensing

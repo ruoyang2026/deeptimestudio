@@ -138,3 +138,5 @@ a.td-nav-group--link:hover, a.td-nav-group--link.is-active { color: var(--text-p
 .td-cat-card__collage { position:absolute; inset:0; display:grid; grid-template-columns:repeat(3,1fr); }
 .td-cat-card__collage img { position:static; width:100%; height:100%; object-fit:cover; }
 .td-cat-card:hover .td-cat-card__collage img { transform:none; }
+.td-card__name a { color: inherit; text-decoration: none; }
+.td-card__name a:hover { text-decoration: underline; }
