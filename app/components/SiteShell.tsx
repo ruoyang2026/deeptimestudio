@@ -6,9 +6,9 @@ import { useEffect, useState } from "react";
 import CommercialEntry from "./CommercialEntry";
 
 // Nav structure (2026-12-25 shopping-tools redesign):
-// Shopping Tools flat at top level; Archive expandable by group; divider,
-// then Identify / Guides / Shop demoted. Collector's Guide folds into
-// Guides — /collect URLs and evolution-tree paths stay reachable.
+// "Shopping Tools" group title links to /tools home; three tools flat
+// under it. Archive expandable by group; divider, then Guides (with
+// Identify + Collector's Guide folded in) / Shop demoted.
 export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isHome = pathname === "/";
@@ -24,7 +24,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isSharkTeeth = pathname.startsWith("/archive/shark-teeth") || pathname.startsWith("/shark-teeth");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
-  const isGuides = pathname.startsWith("/guides") || pathname.startsWith("/collect");
+  const isGuides = pathname.startsWith("/guides") || pathname.startsWith("/collect") || isIdentify;
   const isCollectTrilobites = pathname.startsWith("/collect/trilobites");
   const isCollectAmmonites = pathname.startsWith("/collect/ammonites");
   const [archiveOpen, setArchiveOpen] = useState(false);
@@ -46,9 +46,8 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <Link href="/" className={`menu-item${isHome ? " is-active" : ""}`}>
               Discovery
             </Link>
-            <p className="td-nav-group">🛠 Shopping Tools</p>
-            <Link href="/tools" className={`menu-item${isTools ? " is-active" : ""}`}>
-              All tools
+            <Link href="/tools" className={`td-nav-group td-nav-group--link${isTools ? " is-active" : ""}`}>
+              🛠 Shopping Tools
             </Link>
             <Link href="/tools/best-picker" className={`menu-item${isBestPicker ? " is-active" : ""}`}>
               Best Picker
@@ -101,9 +100,6 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             </div>
 
             <hr className="td-nav-divider" />
-            <Link href="/identify" className={`menu-item td-nav-dim${isIdentify ? " is-active" : ""}`}>
-              Identify
-            </Link>
             <div className="menu-group">
               <Link
                 href="/guides"
@@ -117,6 +113,13 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                 <div className="menu-sub">
                   <Link href="/guides" className="menu-item menu-item--sub">
                     All guides
+                  </Link>
+                  {/* Identify folded into Guides; /identify route kept. */}
+                  <Link
+                    href="/identify"
+                    className={`menu-item menu-item--sub${isIdentify ? " is-active" : ""}`}
+                  >
+                    Identify your fossil
                   </Link>
                   {/* Collector's Guide folded into Guides: evolution-tree
                       collection paths keep their URLs + SEO keywords. */}

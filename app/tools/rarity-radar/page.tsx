@@ -27,16 +27,19 @@ const WATCHLIST = [
     name: "Kootenia",
     note: "Cambrian trilobite, a collection-path classic — zero genuine listings at last check.",
     query: "Kootenia fossil",
+    cover: "/trilobites/kootenia-yui/01.webp",
   },
   {
     name: "Helicoprion",
     note: "The spiral-toothed Permian shark relative. Tooth whorls surface rarely and sell fast.",
     query: "Helicoprion fossil",
+    cover: "/images/shark-teeth/helicoprion-bessonowi/01.webp",
   },
   {
     name: "Terataspis grandis",
     note: "Giant spiny Devonian trilobite from New York — no listings at last check.",
     query: "Terataspis grandis fossil",
+    cover: "/trilobites/terataspis-grandis/02.webp",
   },
 ];
 
@@ -44,6 +47,13 @@ export default function RarityRadarPage() {
   return (
     <>
       <section className="td-hero">
+        <figure className="td-hero__img">
+          {/* Helicoprion tooth whorl — archive specimen; the spiral that
+              almost never lists is exactly what this page watches for. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/shark-teeth/helicoprion-bessonowi/01.webp" alt="Helicoprion spiral tooth whorl fossil" />
+          <figcaption>Helicoprion tooth whorl · 0 listed at last check</figcaption>
+        </figure>
         <p className="td-hero__kicker">Rarity Radar</p>
         <h1>Rare fossils for sale — when they finally appear</h1>
         <p className="td-hero__sub">
@@ -57,6 +67,10 @@ export default function RarityRadarPage() {
       <section className="td-grid" aria-label="Rare fossil watchlist">
         {WATCHLIST.map((w) => (
           <article key={w.name} className="td-card">
+            <div className="td-card__img">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={w.cover} alt={`${w.name} fossil specimen`} loading="lazy" />
+            </div>
             <div className="td-card__body">
               <h2 className="td-card__name"><em>{w.name}</em></h2>
               <p className="td-card__hook">{w.note}</p>

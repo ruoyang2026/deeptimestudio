@@ -35,6 +35,13 @@ export default function PriceCheckerPage() {
   return (
     <>
       <section className="td-hero">
+        <figure className="td-hero__img">
+          {/* Dicranurus monstrosus — archive specimen, typical ~$1,300:
+              the showpiece end of the price spectrum this page anchors. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/trilobites/dicranurus-monstrosus/06.webp" alt="Dicranurus monstrosus trilobite fossil with long spines" />
+          <figcaption>Dicranurus monstrosus · typical ~$1,300</figcaption>
+        </figure>
         <p className="td-hero__kicker">Price Checker</p>
         <h1>Fossil price checker: am I overpaying?</h1>
         <p className="td-hero__sub">
@@ -48,6 +55,10 @@ export default function PriceCheckerPage() {
       <section className="td-grid" aria-label="Sampled typical prices">
         {picks.map((p) => (
           <article key={p.slug} className="td-card">
+            <div className="td-card__img">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.cover.startsWith("http") ? p.cover : `/${p.cover}`} alt={`${p.name} fossil specimen`} loading="lazy" />
+            </div>
             <div className="td-card__body">
               <h2 className="td-card__name"><em>{p.name}</em></h2>
               {p.origin || p.age ? (
