@@ -27,7 +27,7 @@ export default function ToolsDemoShell({
               href="/tools-demo/picker"
               className={`menu-item${pathname === "/tools-demo/picker" ? " is-active" : ""}`}
             >
-              First Fossil Picker
+              Best Picker
             </Link>
             <span className="menu-item is-disabled" aria-disabled="true">
               Price Checker · soon

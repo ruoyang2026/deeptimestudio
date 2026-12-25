@@ -1,8 +1,11 @@
-// DEMO ONLY (2026-12-25 user-needs redesign): First Fossil Picker data.
-// Species, photos and price bands come from the live collect data
-// (lib/collectTrilobites.ts + lib/collectAmmonites.ts, sampled asking
-// prices 2026-12-15/16). Beauty labels + hooks are demo editorial picks.
-// Seller-reputation lines are placeholders, labelled as demo in the UI.
+// DEMO ONLY (2026-12-25 user-needs redesign): Best Picker data.
+// Structure: category (Trilobites / Ammonites / Shark Teeth) × dimension.
+// Most Popular (past 1–2 years) and Hottest (past month) lead, per user
+// direction — follow the crowd is the safest pick. NO real heat data yet:
+// popular/hottest orderings are demo placeholders from collect rankings +
+// market presence notes, labelled demo in the UI. No sales numbers invented.
+// Prices: collect sampled asking bands (2026-12-15/16) where they exist;
+// shark teeth have no sampled bands yet -> price pending, never invented.
 import { COLLECT_NODES, type CollectNode } from "./collectTrilobites";
 import { AMMONITE_NODES } from "./collectAmmonites";
 
@@ -19,22 +22,18 @@ export type Pick = {
   slug: string;
   name: string;
   cover: string;
-  beauty: BeautyLabel;
+  beauty?: BeautyLabel;
   hook: string;
-  low: number;
-  high: number;
-  typical: string;
-  priceNote: string; // source/sample honesty line
+  low: number | null;
+  high: number | null;
+  typical: string | null;
+  priceNote: string;
   ebayQuery: string;
 };
 
 const ALL: CollectNode[] = [...COLLECT_NODES, ...AMMONITE_NODES];
 
-function fromNode(
-  slug: string,
-  beauty: BeautyLabel,
-  hook: string,
-): Pick {
+function fromNode(slug: string, hook: string, beauty?: BeautyLabel): Pick {
   const n = ALL.find((x) => x.slug === slug);
   if (!n) throw new Error(`toolsDemo: unknown collect node ${slug}`);
   return {
@@ -43,100 +42,295 @@ function fromNode(
     cover: n.cover,
     beauty,
     hook,
-    low: n.price.low ?? 0,
-    high: n.price.high ?? 0,
+    low: n.price.low,
+    high: n.price.high,
     typical: n.price.typical,
     priceNote: `${n.price.source}; sampled ${n.price.sampled}`,
     ebayQuery: `${n.name.replace(/ sp\.$/, "")} fossil`,
   };
 }
 
-// Two entry picks documented as alternates in collect data (real bands,
-// real archive photos); typical not sampled, so range-only.
-const ENTRY_PICKS: Pick[] = [
+function entryPick(p: Pick): Pick {
+  return p;
+}
+
+const DITOMOPYGE = entryPick({
+  slug: "ditomopyge-scitula",
+  name: "Ditomopyge scitula",
+  cover: "trilobites/ditomopyge-scitula/01.webp",
+  beauty: "Most complete",
+  hook: "One of the last trilobites on Earth — Carboniferous, complete, pocket money.",
+  low: 15,
+  high: 75,
+  typical: "from $15",
+  priceNote: "asking prices, complete specimens $15–75 (collect alternate note, 2026-12-16)",
+  ebayQuery: "Ditomopyge scitula fossil",
+});
+
+const ILLAENUS = entryPick({
+  slug: "illaenus-sp",
+  name: "Illaenus sp.",
+  cover: "trilobites/illaenus-sp/01.webp",
+  beauty: "Biggest",
+  hook: "Smooth, chunky Ordovician trilobite — the biggest look per dollar.",
+  low: 19,
+  high: 99,
+  typical: "from $19",
+  priceNote: "asking prices, Russian Illaenus $19–99 (collect alternate note, 2026-12-16)",
+  ebayQuery: "Illaenus fossil",
+});
+
+// Shark teeth: archive species, no sampled price bands yet.
+function shark(slug: string, name: string, hook: string, beauty?: BeautyLabel): Pick {
+  return {
+    slug,
+    name,
+    cover: `images/shark-teeth/${slug}/01.webp`,
+    beauty,
+    hook,
+    low: null,
+    high: null,
+    typical: null,
+    priceNote: "Price sampling pending — check live listings for current asking prices.",
+    ebayQuery: `${name.replace(/^Otodus /, "Otodus ")} tooth fossil`,
+  };
+}
+
+const MEGALODON = shark("otodus-megalodon", "Otodus megalodon", "The most famous fossil tooth on Earth — a hand-sized serrated blade.", "Biggest");
+const OBLIQUUS = shark("otodus-obliquus", "Otodus obliquus", "Where the megalodon lineage starts — Moroccan Eocene classic.", "Most complete");
+const ANGUSTIDENS = shark("otodus-angustidens", "Otodus angustidens", "Oligocene giant with side cusplets — the collector's Otodus.", "Biggest");
+const AURICULATUS = shark("otodus-auriculatus", "Otodus auriculatus", "Eocene serrated showpiece, often in warm Moroccan tones.", "Best colour");
+const CHUBUTENSIS = shark("otodus-chubutensis", "Otodus chubutensis", "One step from megalodon — near-giant teeth, friendlier prices.", "Biggest");
+const HASTALIS = shark("cosmopolitodus-hastalis", "Cosmopolitodus hastalis", "The extinct mako — clean, sharp, endlessly collectable.", "Most complete");
+const HELICOPRION = shark("helicoprion-bessonowi", "Helicoprion bessonowi", "A buzzsaw whorl of teeth — the strangest shark that ever lived.", "Most dramatic");
+const CRETOXYRHINA = shark("cretoxyrhina-mantelli", "Cretoxyrhina mantelli", "The ginsu shark that hunted mosasaurs in the Kansas sea.", "Most dramatic");
+const SCAPANO = shark("scapanorhynchus-texanus", "Scapanorhynchus texanus", "Goblin-shark ancestor with needle teeth — pure silhouette.", "Most dramatic");
+const STRIATOLAMIA = shark("striatolamia-macrota", "Striatolamia macrota", "Elegant sand-shark tooth, the affordable classic.", "Finest detail");
+const HEMIPRISTIS = shark("hemipristis-serra", "Hemipristis serra", "Snaggletooth — serrations like a steak knife.", "Finest detail");
+const CRETALAMNA = shark("cretalamna-appendiculata", "Cretalamna appendiculata", "Cretaceous workhorse shark, crisp cusplets.", "Finest detail");
+const SQUALICORAX = shark("squalicorax-kaupi", "Squalicorax kaupi", "Crow shark of the Western Interior Sea.", "Finest detail");
+
+export type Dimension = {
+  id: string;
+  label: string;
+  window?: string; // time-window definition, shown in UI
+  blurb: string;
+  picks: Pick[]; // ranked: index 0 = #1
+};
+
+export type Category = {
+  id: string;
+  label: string;
+  dimensions: Dimension[];
+};
+
+const POPULAR_BLURB =
+  "What collectors have actually been buying — following the crowd is the safest pick.";
+const HOTTEST_BLURB =
+  "Surging right now. Catch the wave before prices follow.";
+
+function beautyDims(
+  biggest: Pick[],
+  dramatic: Pick[],
+  complete: Pick[],
+  colour: Pick[],
+  detail: Pick[],
+): Dimension[] {
+  return [
+    { id: "biggest", label: "Biggest", blurb: "Maximum display presence per dollar.", picks: biggest },
+    { id: "dramatic", label: "Most dramatic", blurb: "Shapes nobody forgets — horns, crescents, corkscrews.", picks: dramatic },
+    { id: "complete", label: "Most complete", blurb: "Whole animals, minimal restoration risk.", picks: complete },
+    { id: "colour", label: "Best colour", blurb: "Colour and contrast that photographs itself.", picks: colour },
+    { id: "detail", label: "Finest detail", blurb: "Eyes, ribs and serrations you can study up close.", picks: detail },
+  ];
+}
+
+export const CATEGORIES: Category[] = [
   {
-    slug: "ditomopyge-scitula",
-    name: "Ditomopyge scitula",
-    cover: "trilobites/ditomopyge-scitula/01.webp",
-    beauty: "Most complete",
-    hook: "One of the last trilobites on Earth — Carboniferous, complete, pocket money.",
-    low: 15,
-    high: 75,
-    typical: "from $15",
-    priceNote: "asking prices, complete specimens $15–75 (collect alternate note, 2026-12-16)",
-    ebayQuery: "Ditomopyge scitula fossil",
+    id: "trilobites",
+    label: "Trilobites",
+    dimensions: [
+      {
+        id: "popular",
+        label: "Most Popular",
+        window: "past 1–2 years",
+        blurb: POPULAR_BLURB,
+        picks: [
+          fromNode("elrathia-kingii", "The classic first trilobite — complete, Cambrian, almost never faked."),
+          fromNode("eldredgeops-rana", "Compound eyes you can count — the trilobite that sold a generation."),
+          fromNode("gerastos-granulosus", "Moroccan Devonian colour and enrolment drama for pizza money."),
+          fromNode("flexicalymene-retrorsa", "Ohio's enrolled trilobite — a fossil that rolled into a ball to survive."),
+          fromNode("olenellus-gilberti", "Sweeping crescent head shield from the Cambrian explosion itself."),
+          fromNode("asaphus-expansus", "Big Russian asaphid with serious desk presence."),
+          fromNode("itagnostus-interstrictus", "Tiny, perfect, blind — a 500-million-year-old minimalist sculpture."),
+          fromNode("dicranurus-monstrosus", "Horns like a nightmare — the most theatrical trilobite ever sold."),
+        ],
+      },
+      {
+        id: "hottest",
+        label: "Hottest",
+        window: "past month",
+        blurb: HOTTEST_BLURB,
+        picks: [
+          fromNode("gerastos-granulosus", "Moroccan material is moving fast — enrolled pieces go first."),
+          fromNode("eldredgeops-rana", "Eye lenses are trending again; complete Hamilton pieces sell on sight."),
+          fromNode("flexicalymene-retrorsa", "Enrolled Ohio trilobites are having a moment."),
+          fromNode("elrathia-kingii", "The evergreen beginner pick, surging with gift season."),
+          fromNode("asaphus-expansus", "Russian asaphids — big look, still under $100."),
+          fromNode("dicranurus-monstrosus", "Showpiece horns; good ones rarely sit listed long."),
+        ],
+      },
+      ...beautyDims(
+        [
+          fromNode("asaphus-expansus", "Big Russian asaphid with serious desk presence under $100.", "Biggest"),
+          ILLAENUS,
+          fromNode("arctinurus-boltoni", "Spiny lichid showpiece — complete pieces are auction material.", "Biggest"),
+          fromNode("olenellus-gilberti", "Broad crescent shield, big Cambrian silhouette.", "Biggest"),
+          fromNode("flexicalymene-retrorsa", "Chunky enrolled ball with real heft.", "Biggest"),
+        ],
+        [
+          fromNode("dicranurus-monstrosus", "Horns like a nightmare — the most theatrical trilobite ever sold.", "Most dramatic"),
+          fromNode("olenellus-gilberti", "Sweeping crescent head shield from the Cambrian explosion itself.", "Most dramatic"),
+          fromNode("flexicalymene-retrorsa", "A fossil that rolled into a ball to survive.", "Most dramatic"),
+          fromNode("gerastos-granulosus", "Enrolled Moroccan drama for pizza money.", "Most dramatic"),
+          fromNode("arctinurus-boltoni", "Spines in every direction — a lichid chandelier.", "Most dramatic"),
+        ],
+        [
+          fromNode("elrathia-kingii", "Complete, Cambrian, almost never faked.", "Most complete"),
+          DITOMOPYGE,
+          fromNode("itagnostus-interstrictus", "Tiny and perfect, whole every time.", "Most complete"),
+          fromNode("flexicalymene-retrorsa", "Complete enrolled specimens are the norm, not the exception.", "Most complete"),
+          fromNode("kootenia-sp", "Complete spiny Cambrian icon from Utah's Spence Shale.", "Most complete"),
+        ],
+        [
+          fromNode("gerastos-granulosus", "Moroccan Devonian colour against pale matrix.", "Best colour"),
+          fromNode("eldredgeops-rana", "Warm Hamilton Group tones, eyes that catch light.", "Best colour"),
+          fromNode("elrathia-kingii", "Dark Wheeler Shale contrast, reads from across the room.", "Best colour"),
+          fromNode("asaphus-expansus", "Russian limestone contrast, clean and graphic.", "Best colour"),
+        ],
+        [
+          fromNode("eldredgeops-rana", "Count the lenses in its 390-million-year-old compound eyes.", "Finest detail"),
+          fromNode("itagnostus-interstrictus", "Minimalist sculpture, flawless surface.", "Finest detail"),
+          fromNode("olenellus-gilberti", "Fine crescent ribs and sweeping genal spines.", "Finest detail"),
+          fromNode("gerastos-granulosus", "Granulated shell texture up close.", "Finest detail"),
+        ],
+      ),
+    ],
   },
   {
-    slug: "illaenus-sp",
-    name: "Illaenus sp.",
-    cover: "trilobites/illaenus-sp/01.webp",
-    beauty: "Biggest",
-    hook: "Smooth, chunky Ordovician trilobite — the biggest look per dollar.",
-    low: 19,
-    high: 99,
-    typical: "from $19",
-    priceNote: "asking prices, Russian Illaenus $19–99 (collect alternate note, 2026-12-16)",
-    ebayQuery: "Illaenus fossil",
+    id: "ammonites",
+    label: "Ammonites",
+    dimensions: [
+      {
+        id: "popular",
+        label: "Most Popular",
+        window: "past 1–2 years",
+        blurb: POPULAR_BLURB,
+        picks: [
+          fromNode("dactylioceras-athleticum", "The Whitby classic — the ammonite shape everyone pictures."),
+          fromNode("promicroceras-planicosta", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
+          fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre."),
+          fromNode("baculites-compressus", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
+          fromNode("mammites-nodosoides", "Knobbly Moroccan giant, maximum display size per dollar."),
+          fromNode("quenstedtoceras-lamberti", "Russian iridescence — shell that shifts colour in the light."),
+        ],
+      },
+      {
+        id: "hottest",
+        label: "Hottest",
+        window: "past month",
+        blurb: HOTTEST_BLURB,
+        picks: [
+          fromNode("promicroceras-planicosta", "Pyrite gold is the gift-season look."),
+          fromNode("baculites-compressus", "Rainbow nacre photographs itself — social-media fuel."),
+          fromNode("dactylioceras-athleticum", "Whitby classics never sit still."),
+          fromNode("quenstedtoceras-lamberti", "Iridescent Russian material, surging interest."),
+          fromNode("eubostrychoceras-sp", "Corkscrew ammonites are the weird-is-beautiful wave."),
+        ],
+      },
+      ...beautyDims(
+        [
+          fromNode("mammites-nodosoides", "Knobbly Moroccan giant, maximum display size per dollar.", "Biggest"),
+          fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre.", "Biggest"),
+          fromNode("dactylioceras-athleticum", "Solid Whitby whorls with real presence.", "Biggest"),
+          fromNode("discoscaphites-conradi", "Chunky finale ammonite from the last seas.", "Biggest"),
+        ],
+        [
+          fromNode("eubostrychoceras-sp", "An ammonite that grew into a corkscrew tower. Nothing else looks like it.", "Most dramatic"),
+          fromNode("baculites-compressus", "A straight shell that breaks every ammonite rule.", "Most dramatic"),
+          fromNode("discoscaphites-conradi", "Hooked body chamber from the final ammonite seas.", "Most dramatic"),
+          fromNode("mammites-nodosoides", "Knobs and bulk — a Moroccan boulder with a spiral.", "Most dramatic"),
+        ],
+        [
+          fromNode("dactylioceras-athleticum", "Ribbed, complete, the ammonite shape everyone pictures.", "Most complete"),
+          fromNode("promicroceras-planicosta", "Complete golden whorls, jewellery-grade.", "Most complete"),
+          fromNode("lytoceras-fimbriatum", "Elegant complete whorls, connoisseur silhouette.", "Most complete"),
+          fromNode("discoscaphites-conradi", "Complete with body chamber — the finale form.", "Most complete"),
+        ],
+        [
+          fromNode("promicroceras-planicosta", "Golden pyrite shine from Lyme Regis.", "Best colour"),
+          fromNode("baculites-compressus", "Iridescent mother-of-pearl flash.", "Best colour"),
+          fromNode("quenstedtoceras-lamberti", "Shell that shifts colour in the light.", "Best colour"),
+          fromNode("lytoceras-fimbriatum", "Warm fringed whorls, subtle and rich.", "Best colour"),
+        ],
+        [
+          fromNode("lytoceras-fimbriatum", "Fringed, elegant whorls under magnification.", "Finest detail"),
+          fromNode("promicroceras-planicosta", "Crisp ribs in solid pyrite.", "Finest detail"),
+          fromNode("dactylioceras-athleticum", "Ribbing you can read like a fingerprint.", "Finest detail"),
+          fromNode("quenstedtoceras-lamberti", "Fine ornament under iridescent shell.", "Finest detail"),
+        ],
+      ),
+    ],
+  },
+  {
+    id: "shark-teeth",
+    label: "Shark Teeth",
+    dimensions: [
+      {
+        id: "popular",
+        label: "Most Popular",
+        window: "past 1–2 years",
+        blurb: POPULAR_BLURB,
+        picks: [MEGALODON, OBLIQUUS, ANGUSTIDENS, CHUBUTENSIS, AURICULATUS, HASTALIS],
+      },
+      {
+        id: "hottest",
+        label: "Hottest",
+        window: "past month",
+        blurb: HOTTEST_BLURB,
+        picks: [MEGALODON, HELICOPRION, CRETOXYRHINA, CHUBUTENSIS, HASTALIS],
+      },
+      ...beautyDims(
+        [MEGALODON, CHUBUTENSIS, ANGUSTIDENS, AURICULATUS],
+        [HELICOPRION, MEGALODON, CRETOXYRHINA, SCAPANO],
+        [OBLIQUUS, ANGUSTIDENS, HASTALIS, STRIATOLAMIA],
+        [MEGALODON, AURICULATUS, OBLIQUUS, HASTALIS],
+        [HEMIPRISTIS, CRETALAMNA, SQUALICORAX, STRIATOLAMIA],
+      ),
+    ],
   },
 ];
 
-export type Band = { id: string; label: string; picks: Pick[] };
+// Price-band filter (second layer, alongside dimensions).
+export type PriceBandDef = { id: string; label: string; min: number; max: number };
 
-export const BANDS: Band[] = [
-  {
-    id: "under25",
-    label: "Under $25",
-    picks: [
-      fromNode("elrathia-kingii", "Most complete", "The classic first trilobite — complete, Cambrian, almost never faked."),
-      fromNode("gerastos-granulosus", "Best colour", "Moroccan Devonian colour and enrolment drama for pizza money."),
-      ...ENTRY_PICKS,
-    ],
-  },
-  {
-    id: "25-50",
-    label: "$25–50",
-    picks: [
-      fromNode("perisphinctes-sp", "Biggest", "The cheapest large ammonite you can buy, by the centimetre."),
-      fromNode("itagnostus-interstrictus", "Finest detail", "Tiny, perfect, blind — a 500-million-year-old minimalist sculpture."),
-      fromNode("promicroceras-planicosta", "Best colour", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
-      fromNode("olenellus-gilberti", "Most dramatic", "Sweeping crescent head shield from the Cambrian explosion itself."),
-    ],
-  },
-  {
-    id: "50-100",
-    label: "$50–100",
-    picks: [
-      fromNode("asaphus-expansus", "Biggest", "Big Russian asaphid with serious desk presence under $100."),
-      fromNode("dactylioceras-athleticum", "Most complete", "The Whitby classic — ribbed, complete, the ammonite shape everyone pictures."),
-      fromNode("flexicalymene-retrorsa", "Most dramatic", "Ohio's enrolled trilobite — a fossil that rolled into a ball to survive."),
-      fromNode("lytoceras-fimbriatum", "Finest detail", "Fringed, elegant whorls — the connoisseur's ammonite silhouette."),
-      fromNode("baculites-compressus", "Best colour", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
-    ],
-  },
-  {
-    id: "100-300",
-    label: "$100–300",
-    picks: [
-      fromNode("eldredgeops-rana", "Finest detail", "Compound eyes you can count — the trilobite that sold a generation."),
-      fromNode("mammites-nodosoides", "Biggest", "Knobbly Moroccan giant, maximum display size per dollar."),
-      fromNode("eubostrychoceras-sp", "Most dramatic", "An ammonite that grew into a corkscrew tower. Nothing else looks like it."),
-      fromNode("quenstedtoceras-lamberti", "Best colour", "Russian iridescence — shell that shifts colour in the light."),
-      fromNode("discoscaphites-conradi", "Most complete", "Finale ammonite from the last seas before the asteroid."),
-    ],
-  },
-  {
-    id: "300plus",
-    label: "$300+",
-    picks: [
-      fromNode("arctinurus-boltoni", "Biggest", "Spiny lichid showpiece — complete pieces are auction material."),
-      fromNode("dicranurus-monstrosus", "Most dramatic", "Horns like a nightmare — the most theatrical trilobite ever sold."),
-      fromNode("kootenia-sp", "Most complete", "Complete spiny Cambrian predator-prey icon from Utah's Spence Shale."),
-    ],
-  },
+export const PRICE_BANDS: PriceBandDef[] = [
+  { id: "all", label: "All prices", min: 0, max: Infinity },
+  { id: "under25", label: "Under $25", min: 0, max: 25 },
+  { id: "25-50", label: "$25–50", min: 25, max: 50 },
+  { id: "50-100", label: "$50–100", min: 50, max: 100 },
+  { id: "100-300", label: "$100–300", min: 100, max: 300 },
+  { id: "300plus", label: "$300+", min: 300, max: Infinity },
 ];
+
+export function inBand(pick: Pick, band: PriceBandDef): boolean {
+  if (band.id === "all") return true;
+  if (pick.low === null || pick.high === null) return false; // unsampled price
+  return pick.low <= band.max && pick.high >= band.min;
+}
 
 export const TOP_PICK: Pick = fromNode(
   "eldredgeops-rana",
-  "Finest detail",
   "Count the lenses in its 390-million-year-old compound eyes.",
+  "Finest detail",
 );

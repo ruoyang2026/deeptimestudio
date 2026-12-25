@@ -19,11 +19,11 @@ export default function ToolsDemoHome() {
       <section className="td-tools" aria-label="Shopping tools">
         <Link href="/tools-demo/picker" className="td-tool">
           <span className="td-tool__icon" aria-hidden="true">🎯</span>
-          <h2>First Fossil Picker</h2>
+          <h2>Best Picker</h2>
           <p>
-            First fossil? Set a budget, get 3–5 beautiful picks per price
-            band — biggest, most dramatic, most complete — with honest price
-            bands and live listings.
+            The best trilobites, ammonites and shark teeth to buy, ranked:
+            Most Popular (past 1–2 years), Hottest (past month), biggest,
+            most dramatic — with honest price bands and live listings.
           </p>
         </Link>
         <div className="td-tool" aria-disabled="true">

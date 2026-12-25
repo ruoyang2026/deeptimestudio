@@ -84,3 +84,17 @@
 .td-price__note { margin: 0; font-size: 0.72rem; color: var(--muted, #9fb0c3); opacity: 0.75; }
 
 .td-footer { margin: 34px 4px 10px; font-size: 0.78rem; color: var(--muted, #9fb0c3); opacity: 0.8; }
+
+/* Best Picker: category / dimension layers + rank badge */
+.td-cats { display:flex; gap:.5rem; flex-wrap:wrap; margin:1rem 0 .6rem; }
+.td-cat { color:var(--text-primary,#eef3f8); font-size:1.05rem; font-weight:700; padding:.55rem 1.1rem; border-radius:999px; border:2px solid var(--border-default,#24344d); background:transparent; cursor:pointer; }
+.td-cat.is-active { background:var(--accent-secondary,#4ecdc4); border-color:var(--accent-secondary,#4ecdc4); color:#0d1526; }
+.td-dims { display:flex; gap:.45rem; flex-wrap:wrap; margin:.4rem 0; }
+.td-dim { color:var(--text-primary,#eef3f8); padding:.45rem .8rem; border-radius:999px; border:1px solid var(--border-default,#24344d); background:transparent; cursor:pointer; display:inline-flex; gap:.4rem; align-items:baseline; }
+.td-dim.is-active { background:var(--text-primary,#eef3f8); color:#0d1526; }
+.td-dim--hot { font-weight:700; border-color:var(--accent-secondary,#4ecdc4); }
+.td-dim__window { font-size:.72rem; opacity:.75; font-weight:400; }
+.td-dim-blurb { margin:.6rem 0 1rem; }
+.td-empty { padding:1.2rem; border:1px dashed var(--border-default,#24344d); border-radius:.6rem; }
+.td-card__rank { position:absolute; top:.5rem; left:.5rem; background:var(--accent-secondary,#4ecdc4); color:#0d1526; font-weight:800; padding:.15rem .55rem; border-radius:999px; font-size:.9rem; }
+.td-card__img { position:relative; }
