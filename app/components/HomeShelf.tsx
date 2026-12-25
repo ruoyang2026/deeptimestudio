@@ -80,11 +80,23 @@ export default function HomeShelf() {
   const hottestPicks = rankedTop4("hottest");
   const popularPicks = rankedTop4("popular");
 
-  // Discount: All = every category group (2 each, max 6); single
-  // category = only that group.
-  const discountGroups = isAll
-    ? DISCOUNT_GROUPS
-    : DISCOUNT_GROUPS.filter((g) => g.categoryId === catId);
+  // Discount: All = 4 cards, one row — best deal per category (3) plus
+  // the smallest-ratio runner-up across categories (1); single category
+  // = that category's best deals only.
+  const discountPicks = isAll
+    ? (() => {
+        const best = DISCOUNT_GROUPS.map((g) => ({
+          group: g,
+          deal: g.deals[0],
+        }));
+        const runnerUp = DISCOUNT_GROUPS.flatMap((g) =>
+          g.deals.slice(1).map((deal) => ({ group: g, deal })),
+        ).sort((a, b) => a.deal.ratio - b.deal.ratio)[0];
+        return runnerUp ? [...best, runnerUp] : best;
+      })()
+    : DISCOUNT_GROUPS.filter((g) => g.categoryId === catId).flatMap((g) =>
+        g.deals.map((deal) => ({ group: g, deal })),
+      );
 
   // Rare: All = mixed in-stock scarce; single category = that category
   // only (may be empty — shown honestly, never padded).
@@ -170,21 +182,14 @@ export default function HomeShelf() {
           grab the low end before it goes. Asking prices, sampled
           2026-12-25.
         </p>
-        <div className="td-discount-groups">
-          {discountGroups.map((group) => (
-            <div key={group.categoryId} className="td-discount-group">
-              <h3 className="td-discount-group__label">
-                {group.categoryLabel}
-              </h3>
-              {group.deals.map(({ pick }) => (
-                <PickCard
-                  key={pick.slug}
-                  pick={pick}
-                  dealLabel={`${group.categoryLabel} · from $${pick.low} vs typical ${pick.typical}`}
-                  ebaySort="price-asc"
-                />
-              ))}
-            </div>
+        <div className="td-grid td-grid--row">
+          {discountPicks.map(({ group, deal: { pick } }) => (
+            <PickCard
+              key={pick.slug}
+              pick={pick}
+              dealLabel={`${group.categoryLabel} · from $${pick.low} vs typical ${pick.typical}`}
+              ebaySort="price-asc"
+            />
           ))}
         </div>
       </section>

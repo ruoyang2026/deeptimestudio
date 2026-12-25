@@ -129,12 +129,8 @@ a.td-nav-group--link:hover, a.td-nav-group--link.is-active { color: var(--text-p
 .td-hero--compact h1 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); margin: 2px 0 6px; }
 .td-hero--compact .td-hero__sub { font-size: 1rem; margin: 0; }
 .td-card__deal { color: #ffd166; font-weight: 800; margin: 4px 0 2px; }
-/* Discount: one column per category, up to 2 best deals each */
-.td-discount-groups { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; align-items:start; }
-@media (max-width:1100px){ .td-discount-groups{grid-template-columns:repeat(2,1fr);} }
-@media (max-width:640px){ .td-discount-groups{grid-template-columns:1fr;} }
-.td-discount-group { display:flex; flex-direction:column; gap:18px; }
-.td-discount-group__label { margin:0; font-size:1.05rem; }
+/* Discount cards use the same td-grid--row as every other shelf row;
+   category stays in the card deal label, no oversized group columns. */
 
 /* Homepage filter: All + 3 categories, controls all four shelf rows */
 .td-cat-cards--home { grid-template-columns:repeat(4,1fr); }
