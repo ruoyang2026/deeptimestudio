@@ -1,0 +1,23 @@
+import type { Metadata } from "next";
+import BestPicker from "../../components/BestPicker";
+import { SITE_URL, SITE_NAME } from "../../../lib/site";
+
+export const metadata: Metadata = {
+  title: `Best Picker — The Best Fossils to Buy, Ranked | ${SITE_NAME}`,
+  description:
+    "The best trilobites, ammonites and shark teeth to buy, ranked by live eBay listing volume — Most Popular, Hottest, biggest, most dramatic, most complete, best colour, finest detail — with sampled price bands and one-click live listings.",
+  alternates: { canonical: "/tools/best-picker" },
+  openGraph: {
+    type: "website",
+    title: "Best Picker — The Best Fossils to Buy, Ranked",
+    description:
+      "Follow the crowd, or follow your eyes: ranked fossil picks with honest price bands and live listings.",
+    url: `${SITE_URL}/tools/best-picker`,
+    siteName: SITE_NAME,
+    locale: "en_US",
+  },
+};
+
+export default function BestPickerPage() {
+  return <BestPicker />;
+}

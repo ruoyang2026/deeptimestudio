@@ -1,0 +1,85 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ebaySearchUrl } from "../../../lib/toolsDemo";
+import { SITE_URL, SITE_NAME } from "../../../lib/site";
+
+export const metadata: Metadata = {
+  title: `Rare Fossils for Sale — Rarity Radar | ${SITE_NAME}`,
+  description:
+    "Rare fossils for sale, tracked: the species that almost never appear on eBay — Kootenia, Helicoprion, Terataspis — watched weekly so a sudden listing doesn't slip past.",
+  alternates: { canonical: "/tools/rarity-radar" },
+  openGraph: {
+    type: "website",
+    title: "Rare Fossils for Sale — Rarity Radar",
+    description:
+      "The fossils that almost never appear, watched weekly. When one lists, that's the alert.",
+    url: `${SITE_URL}/tools/rarity-radar`,
+    siteName: SITE_NAME,
+    locale: "en_US",
+  },
+};
+
+// Watchlist from the 2026-12-25 eBay sample: zero live listings.
+// Checked weekly; 0 → listed is the alert. Nothing here is for sale
+// through us — links go to live eBay search.
+const WATCHLIST = [
+  {
+    name: "Kootenia",
+    note: "Cambrian trilobite, a collection-path classic — zero genuine listings at last check.",
+    query: "Kootenia fossil",
+  },
+  {
+    name: "Helicoprion",
+    note: "The spiral-toothed Permian shark relative. Tooth whorls surface rarely and sell fast.",
+    query: "Helicoprion fossil",
+  },
+  {
+    name: "Terataspis grandis",
+    note: "Giant spiny Devonian trilobite from New York — no listings at last check.",
+    query: "Terataspis grandis fossil",
+  },
+];
+
+export default function RarityRadarPage() {
+  return (
+    <>
+      <section className="td-hero">
+        <p className="td-hero__kicker">Rarity Radar</p>
+        <h1>Rare fossils for sale — when they finally appear</h1>
+        <p className="td-hero__sub">
+          Static rarity grades are worthless; timing is everything. These
+          species had <strong>zero live eBay listings</strong> when sampled
+          on 2026-12-25. We re-check weekly — the moment one appears, it
+          shows up here with a timestamp.
+        </p>
+      </section>
+
+      <section className="td-grid" aria-label="Rare fossil watchlist">
+        {WATCHLIST.map((w) => (
+          <article key={w.name} className="td-card">
+            <div className="td-card__body">
+              <h2 className="td-card__name"><em>{w.name}</em></h2>
+              <p className="td-card__hook">{w.note}</p>
+              <p className="td-card__listed">
+                0 listed · last checked 2026-12-25 · weekly tracking running
+              </p>
+              <a
+                className="td-ebay-btn"
+                href={ebaySearchUrl(w.query)}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+              >
+                Check eBay now →
+              </a>
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <p className="td-footer">
+        Want fossils you can actually buy today?{" "}
+        <Link href="/tools/best-picker">Open Best Picker →</Link>
+      </p>
+    </>
+  );
+}

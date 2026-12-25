@@ -5,9 +5,17 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import CommercialEntry from "./CommercialEntry";
 
+// Nav structure (2026-12-25 shopping-tools redesign):
+// Shopping Tools flat at top level; Archive expandable by group; divider,
+// then Identify / Guides / Shop demoted. Collector's Guide folds into
+// Guides — /collect URLs and evolution-tree paths stay reachable.
 export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isCambrian = pathname === "/";
+  const isHome = pathname === "/";
+  const isTools = pathname === "/tools";
+  const isBestPicker = pathname.startsWith("/tools/best-picker");
+  const isPriceChecker = pathname.startsWith("/tools/price-checker");
+  const isRarityRadar = pathname.startsWith("/tools/rarity-radar");
   const isIdentify = pathname === "/identify";
   const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods") || pathname.startsWith("/shark-teeth");
   const isTrilobites = pathname.startsWith("/archive/trilobites") || pathname.startsWith("/species");
@@ -16,41 +24,50 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isSharkTeeth = pathname.startsWith("/archive/shark-teeth") || pathname.startsWith("/shark-teeth");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
-  const isGuides = pathname.startsWith("/guides");
-  const isCollect = pathname.startsWith("/collect");
+  const isGuides = pathname.startsWith("/guides") || pathname.startsWith("/collect");
   const isCollectTrilobites = pathname.startsWith("/collect/trilobites");
   const isCollectAmmonites = pathname.startsWith("/collect/ammonites");
   const [archiveOpen, setArchiveOpen] = useState(false);
-  const [collectOpen, setCollectOpen] = useState(false);
+  const [guidesOpen, setGuidesOpen] = useState(false);
 
-  // 进入 archive 相关页面时自动展开子菜单
   useEffect(() => {
     if (isArchive) setArchiveOpen(true);
   }, [isArchive]);
 
-  // 进入 collection 相关页面时自动展开子菜单
   useEffect(() => {
-    if (isCollect) setCollectOpen(true);
-  }, [isCollect]);
+    if (isGuides) setGuidesOpen(true);
+  }, [isGuides]);
 
   return (
     <div className="page-container">
       <aside className="sidebar-left">
         <div className="sidebar-left__top">
           <nav className="menu-nav" aria-label="Site navigation">
-            <Link href="/" className={`menu-item${isCambrian ? " is-active" : ""}`}>
+            <Link href="/" className={`menu-item${isHome ? " is-active" : ""}`}>
               Discovery
             </Link>
-            <Link href="/identify" className={`menu-item${isIdentify ? " is-active" : ""}`}>
-              Identify
+            <p className="td-nav-group">🛠 Shopping Tools</p>
+            <Link href="/tools" className={`menu-item${isTools ? " is-active" : ""}`}>
+              All tools
             </Link>
+            <Link href="/tools/best-picker" className={`menu-item${isBestPicker ? " is-active" : ""}`}>
+              Best Picker
+            </Link>
+            <Link href="/tools/price-checker" className={`menu-item${isPriceChecker ? " is-active" : ""}`}>
+              Price Checker
+            </Link>
+            <Link href="/tools/rarity-radar" className={`menu-item${isRarityRadar ? " is-active" : ""}`}>
+              Rarity Radar
+            </Link>
+
+            <p className="td-nav-group">📚 Archive</p>
             <div className="menu-group">
               <Link
                 href="/archive/trilobites"
                 className={`menu-item menu-item--parent${isArchive ? " is-active" : ""}`}
                 onClick={() => setArchiveOpen((v) => !v)}
               >
-                <span>Archive</span>
+                <span>Browse species</span>
                 <span className={`menu-caret${archiveOpen ? " is-open" : ""}`}>▾</span>
               </Link>
               {archiveOpen ? (
@@ -59,7 +76,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                     href="/archive/trilobites"
                     className={`menu-item menu-item--sub${isTrilobites ? " is-active" : ""}`}
                   >
-                    1. Trilobite
+                    1. Trilobites
                   </Link>
                   <Link
                     href="/archive/ammonites"
@@ -82,42 +99,52 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                 </div>
               ) : null}
             </div>
-            <Link href="/guides" className={`menu-item${isGuides ? " is-active" : ""}`}>
-              Guides
+
+            <hr className="td-nav-divider" />
+            <Link href="/identify" className={`menu-item td-nav-dim${isIdentify ? " is-active" : ""}`}>
+              Identify
             </Link>
             <div className="menu-group">
               <Link
-                href="/collect"
-                className={`menu-item menu-item--parent${isCollect ? " is-active" : ""}`}
-                onClick={() => setCollectOpen((v) => !v)}
+                href="/guides"
+                className={`menu-item menu-item--parent td-nav-dim${isGuides ? " is-active" : ""}`}
+                onClick={() => setGuidesOpen((v) => !v)}
               >
-                <span>Collection</span>
-                <span className={`menu-caret${collectOpen ? " is-open" : ""}`}>▾</span>
+                <span>Guides</span>
+                <span className={`menu-caret${guidesOpen ? " is-open" : ""}`}>▾</span>
               </Link>
-              {collectOpen ? (
+              {guidesOpen ? (
                 <div className="menu-sub">
+                  <Link href="/guides" className="menu-item menu-item--sub">
+                    All guides
+                  </Link>
+                  {/* Collector's Guide folded into Guides: evolution-tree
+                      collection paths keep their URLs + SEO keywords. */}
+                  <Link
+                    href="/collect"
+                    className={`menu-item menu-item--sub${pathname === "/collect" ? " is-active" : ""}`}
+                  >
+                    Collector&apos;s Guide
+                  </Link>
                   <Link
                     href="/collect/trilobites"
                     className={`menu-item menu-item--sub${isCollectTrilobites ? " is-active" : ""}`}
                   >
-                    1. Trilobites
+                    Trilobite collection path
                   </Link>
                   <Link
                     href="/collect/ammonites"
                     className={`menu-item menu-item--sub${isCollectAmmonites ? " is-active" : ""}`}
                   >
-                    2. Ammonites
+                    Ammonite collection path
                   </Link>
-                  <span className="menu-item menu-item--sub is-disabled" aria-disabled="true">
-                    3. Shark Teeth · soon
-                  </span>
                 </div>
               ) : null}
             </div>
-            <Link href="/shop" className={`menu-item${isShop ? " is-active" : ""}`}>
+            <Link href="/shop" className={`menu-item td-nav-dim${isShop ? " is-active" : ""}`}>
               Shop
             </Link>
-            <Link href="/updates" className={`menu-item${isUpdates ? " is-active" : ""}`}>
+            <Link href="/updates" className={`menu-item td-nav-dim${isUpdates ? " is-active" : ""}`}>
               What&apos;s New
             </Link>
           </nav>

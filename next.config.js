@@ -59,6 +59,23 @@ const nextConfig = {
         destination: "/guides",
         permanent: true,
       },
+      // Shopping tools promoted from demo (2026-12-25): old demo URLs
+      // 308 to the production routes.
+      {
+        source: "/tools-demo",
+        destination: "/tools",
+        permanent: true,
+      },
+      {
+        source: "/tools-demo/picker",
+        destination: "/tools/best-picker",
+        permanent: true,
+      },
+      {
+        source: "/tools-demo/picker/:category/:dimension",
+        destination: "/tools/best-picker/:category/:dimension",
+        permanent: true,
+      },
     ];
   },
 };

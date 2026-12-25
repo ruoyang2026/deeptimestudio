@@ -45,6 +45,27 @@ export default function GuidesIndexPage() {
           </li>
         ))}
       </ul>
+      <section aria-label="Collector's Guide">
+        <h2>Collector&apos;s Guide — collection paths</h2>
+        <p>
+          Building a collection order by order along the evolution tree,
+          with star ratings and sampled price bands:
+        </p>
+        <ul className="guides-index">
+          <li>
+            <Link href="/collect">Collector&apos;s Guide: what fossil to buy first</Link>
+            <p>The full guide — what to buy, how to buy, where to buy.</p>
+          </li>
+          <li>
+            <Link href="/collect/trilobites">Trilobite collection path</Link>
+            <p>Ten ranked nodes across nine trilobite orders.</p>
+          </li>
+          <li>
+            <Link href="/collect/ammonites">Ammonite collection path</Link>
+            <p>Ranked ammonite nodes from starter to showpiece.</p>
+          </li>
+        </ul>
+      </section>
       <section className="species-cta" aria-label="Identify your fossil">
         <h2 className="species-cta__title">Identify your fossil free</h2>
         <p className="species-cta__copy">

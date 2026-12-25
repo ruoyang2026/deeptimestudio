@@ -3,6 +3,7 @@ import Script from "next/script";
 import "../styles/globals.css";
 import "../styles/related.css";
 import "../styles/collect.css";
+import "../styles/tools-demo.css";
 import { SITE_URL, SITE_NAME } from "../lib/site";
 
 export const metadata: Metadata = {
