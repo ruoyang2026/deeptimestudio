@@ -449,8 +449,13 @@ export const PRICE_BANDS: PriceBandDef[] = [
 
 export function inBand(pick: Pick, band: PriceBandDef): boolean {
   if (band.id === "all") return true;
-  if (pick.low === null || pick.high === null) return false; // unsampled price
-  return pick.low <= band.max && pick.high >= band.min;
+  // Filter by typical (median) price, not band overlap: a species whose
+  // listings span $6–240 but typically sells ~$30 belongs in $25–50 only,
+  // otherwise every wide-band species appears in every budget.
+  if (pick.typical === null) return false; // no typical price -> hidden when a band is selected
+  const typicalValue = Number(pick.typical.replace(/[^0-9.]/g, ""));
+  if (!Number.isFinite(typicalValue) || typicalValue <= 0) return false;
+  return typicalValue >= band.min && typicalValue < band.max;
 }
 
 export const TOP_PICK: Pick = fromNode(
