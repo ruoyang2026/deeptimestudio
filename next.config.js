@@ -59,6 +59,41 @@ const nextConfig = {
         destination: "/guides",
         permanent: true,
       },
+      // GSC 404 cleanup (2026-12-25 export): legacy pre-pivot sections.
+      {
+        source: "/triassic-marine/:slug",
+        destination: "/guides/is-this-a-fossil-or-a-rock",
+        permanent: true,
+      },
+      {
+        source: "/archive/amphibians",
+        destination: "/archive/trilobites",
+        permanent: true,
+      },
+      {
+        source: "/species",
+        destination: "/archive/trilobites",
+        permanent: true,
+      },
+      {
+        source: "/fashion/:slug",
+        destination: "/shop",
+        permanent: true,
+      },
+      {
+        source: "/fossil-fashion-design-inspiration",
+        destination: "/shop",
+        permanent: true,
+      },
+      // Shark gallery React keys once serialized "<src>-<index>" into the
+      // RSC payload and Google crawled them as image URLs (…/01.webp-0).
+      // The key is fixed; redirect the already-discovered fake URLs to
+      // the real image so they resolve instead of 404ing.
+      {
+        source: "/images/shark-teeth/:slug/:file(\\d+\\.webp)-:idx(\\d+)",
+        destination: "/images/shark-teeth/:slug/:file",
+        permanent: true,
+      },
       // Shopping tools promoted from demo (2026-12-25): old demo URLs
       // 308 to the production routes.
       {

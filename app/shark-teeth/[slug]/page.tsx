@@ -169,7 +169,7 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
 
         <section className="tri-gallery">
           {t.images.map((img, i) => (
-            <figure key={`${img.src}-${i}`} className="tri-gallery__item">
+            <figure key={`photo-${i}`} className="tri-gallery__item">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={img.src}

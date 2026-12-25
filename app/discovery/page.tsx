@@ -1,4 +1,4 @@
-import { redirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 
 type PageProps = {
   searchParams?: {
@@ -14,5 +14,5 @@ export default function DiscoveryPage({ searchParams }: PageProps) {
   if (searchParams?.order) sp.set("order", searchParams.order);
   if (searchParams?.age) sp.set("age", searchParams.age);
   const s = sp.toString();
-  redirect(s ? `/archive/trilobites?${s}` : "/archive/trilobites");
+  permanentRedirect(s ? `/archive/trilobites?${s}` : "/archive/trilobites");
 }
