@@ -1,6 +1,8 @@
 import SiteShell from "../../components/SiteShell";
 import SharkTeethArchive from "../../components/SharkTeethArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
+import SpeciesIndex from "../../components/SpeciesIndex";
+import { sharkTeeth } from "../../../lib/sharkTeeth";
 import { SHARK_TOTAL, SHARK_PHOTOS } from "../../../lib/sharkTeeth";
 
 export const metadata = {
@@ -25,6 +27,7 @@ export default function SharkTeethArchivePage({ searchParams }: PageProps) {
   return (
     <SiteShell>
       <SharkTeethArchive q={searchParams?.q} tier={searchParams?.tier} page={searchParams?.page} />
+      <SpeciesIndex title="Shark tooth taxa index" basePath="/shark-teeth" items={sharkTeeth.map(t=>({slug:t.slug,name:t.scientific_name}))} />
       <ArchiveGuideLinks group="shark" />
     </SiteShell>
   );

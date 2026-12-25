@@ -1,6 +1,7 @@
 import SiteShell from "../../components/SiteShell";
 import AmmonitesArchive from "../../components/AmmonitesArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
+import SpeciesIndex from "../../components/SpeciesIndex";
 import { ammonites } from "../../../lib/ammonites";
 
 const TOTAL = ammonites.length;
@@ -44,6 +45,7 @@ export default function AmmoniteArchivePage({ searchParams }: PageProps) {
         age={searchParams?.age}
         page={searchParams?.page}
       />
+      <SpeciesIndex title="Ammonite species index" basePath="/ammonites" items={ammonites.map(t=>({slug:t.slug,name:t.scientific_name}))} />
       <ArchiveGuideLinks group="ammonite" />
     </SiteShell>
   );

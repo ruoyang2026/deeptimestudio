@@ -1,6 +1,7 @@
 import SiteShell from "../../components/SiteShell";
 import BrachiopodsArchive from "../../components/BrachiopodsArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
+import SpeciesIndex from "../../components/SpeciesIndex";
 import { brachiopods } from "../../../lib/brachiopods";
 
 const TOTAL = brachiopods.length;
@@ -44,6 +45,7 @@ export default function BrachiopodArchivePage({ searchParams }: PageProps) {
         age={searchParams?.age}
         page={searchParams?.page}
       />
+      <SpeciesIndex title="Brachiopod species index" basePath="/brachiopods" items={brachiopods.map(t=>({slug:t.slug,name:t.scientific_name}))} />
       <ArchiveGuideLinks group="brachiopod" />
     </SiteShell>
   );

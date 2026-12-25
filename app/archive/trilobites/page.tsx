@@ -1,6 +1,8 @@
 import SiteShell from "../../components/SiteShell";
 import DiscoveryArchive from "../../components/DiscoveryArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
+import SpeciesIndex from "../../components/SpeciesIndex";
+import { trilobites } from "../../../lib/trilobites";
 
 export const metadata = {
   alternates: { canonical: "/archive/trilobites" },
@@ -41,6 +43,7 @@ export default function TrilobiteArchivePage({ searchParams }: PageProps) {
         age={searchParams?.age}
         page={searchParams?.page}
       />
+      <SpeciesIndex title="Trilobite species index" basePath="/species" items={trilobites.map(t=>({slug:t.slug,name:t.scientific_name}))} />
       <ArchiveGuideLinks group="trilobite" />
     </SiteShell>
   );
