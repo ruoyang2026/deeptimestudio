@@ -36,7 +36,9 @@ export function PriceBand({ pick }: { pick: Pick }) {
   return (
     <div className="td-price">
       <div className="td-price__row">
-        <span className="td-price__typical">Typical {pick.typical}</span>
+        <span className="td-price__typical">
+          Typical {pick.typical} · from ${pick.low}
+        </span>
         <span className="td-price__range">
           ${pick.low}–${pick.high.toLocaleString()}
         </span>
@@ -51,9 +53,11 @@ export function PriceBand({ pick }: { pick: Pick }) {
 export default function PickCard({
   pick,
   rank,
+  dealLabel,
 }: {
   pick: Pick;
   rank?: number;
+  dealLabel?: string; // e.g. "from $6 vs typical ~$30" (Below Typical shelf)
 }) {
   return (
     <article className="td-card">
@@ -78,6 +82,7 @@ export default function PickCard({
             {(pick.listedLabel ?? pick.listed.toLocaleString())} listed on eBay now
           </p>
         ) : null}
+        {dealLabel ? <p className="td-card__deal">{dealLabel}</p> : null}
         <PriceBand pick={pick} />
         {pick.listed === 0 ? (
           <p className="td-card__listed">No listings right now</p>

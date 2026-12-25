@@ -1,16 +1,22 @@
 import type { Metadata } from "next";
 import SiteShell from "./components/SiteShell";
 import ArchiveBanner from "./components/ArchiveBanner";
-import CollectBanner from "./components/CollectBanner";
-import FossilIdHub from "./components/FossilIdHub";
+import HomeShelf from "./components/HomeShelf";
 import { SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: "Fossil Identification & Collection Path | Deep Time Studio",
+  title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
   description:
-    "What fossil is this? Free ID vs 3,312 species, 3,392 taxa with real photos, no sign-up. What to buy first? A ranked collection path on the evolution tree.",
+    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live eBay listings across 3,392 species with photos.",
   keywords: [
+    "fossils for sale",
+    "buy fossils online",
+    "trilobite for sale",
+    "ammonite for sale",
+    "megalodon tooth for sale",
+    "best fossils to buy",
+    "fossil prices",
     "what fossil is this",
     "fossil identification",
     "identify my fossil",
@@ -31,9 +37,9 @@ export const metadata: Metadata = {
     "fossil evolution tree",
   ],
   openGraph: {
-    title: "Fossil Identification & Collection Path | Deep Time Studio",
+    title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
     description:
-      "What fossil is this? Free ID against 3,312 species in the largest visual fossil database — 3,392 taxa with real photos, no sign-up. We don't sell fossils: follow a ranked collection path on the evolution tree.",
+      "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,392 species with photos.",
     type: "website",
     images: [
       {
@@ -62,13 +68,13 @@ const jsonLd = {
       url: SITE_URL,
       name: "Deep Time Studio",
       description:
-        "Free fossil identification against 3,312 species in the largest visual fossil database: 3,392 taxa (ammonites, trilobites, brachiopods and fossil shark teeth) with real specimen photos, plus a ranked fossil collection path on the evolution tree. We don't sell fossils.",
+        "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live listings across 3,392 taxa (ammonites, trilobites, brachiopods and fossil shark teeth) with real specimen photos.",
     },
     {
       "@type": "WebPage",
-      name: "Fossil Identification & Collection Path | Deep Time Studio",
+      name: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
       description:
-        "What fossil is this? Identify it free against 3,312 species (3,392 taxa with real fossil photos), no sign-up. What fossil should you buy first? Follow a ranked collection path on the evolution tree.",
+        "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,392 species with photos.",
       about: [
         { "@type": "Taxon", name: "Ammonoidea" },
         { "@type": "Taxon", name: "Trilobita" },
@@ -78,7 +84,7 @@ const jsonLd = {
     {
       "@type": "Organization",
       name: "Deep Time Studio",
-      description: "Free fossil identification and visual archive",
+      description: "Fossil shopping tools and visual archive",
     },
   ],
 };
@@ -91,9 +97,8 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <SiteShell>
+        <HomeShelf />
         <ArchiveBanner />
-        <CollectBanner />
-        <FossilIdHub />
       </SiteShell>
     </>
   );

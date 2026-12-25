@@ -35,7 +35,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const description = describe(t);
   const ogImage = { url: t.cover, alt: sharkImageAlt(t) };
   return {
-    title: `${t.scientific_name}${t.common_name ? ` (${t.common_name})` : ""} Shark Tooth Fossil | Identification & Photos`,
+    title: `${t.scientific_name}${t.common_name ? ` (${t.common_name})` : ""} — Photos, Price & Fossils for Sale | Deep Time Studio`,
     description,
     alternates: { canonical: `/shark-teeth/${t.slug}` },
     openGraph: {

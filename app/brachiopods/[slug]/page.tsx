@@ -54,12 +54,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     ? { url: absImg(cover), alt: t.scientific_name }
     : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: SITE_NAME };
   return {
-    title: `${t.scientific_name} | Brachiopods of the World`,
+    title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
     description,
     alternates: { canonical: `/brachiopods/${t.slug}` },
     openGraph: {
       type: "article",
-      title: `${t.scientific_name} | Brachiopods of the World`,
+      title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
       description,
       url: `${SITE_URL}/brachiopods/${t.slug}`,
       siteName: SITE_NAME,

@@ -36,12 +36,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     ? { url: `${SITE_URL}/${cover}`, alt: t.scientific_name }
     : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: SITE_NAME };
   return {
-    title: `${t.scientific_name} | Trilobites of the World`,
+    title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
     description,
     alternates: { canonical: `/species/${t.slug}` },
     openGraph: {
       type: "article",
-      title: `${t.scientific_name} | Trilobites of the World`,
+      title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
       description,
       url: `${SITE_URL}/species/${t.slug}`,
       siteName: SITE_NAME,
