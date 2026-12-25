@@ -214,11 +214,15 @@ const HOPLOSCAPHITES = entryPick({
 
 // Rare but buyable (homepage Rare shelf): sampled listed <= 15 and > 0,
 // checked 2026-12-25. Zero-listing watchlist species stay on Rarity Radar.
-export const RARE_IN_STOCK: Pick[] = [
-  WALLISEROPS,
-  fromNode("asaphus-expansus", "Big Russian asaphid with serious desk presence — only a handful listed."),
-  fromNode("olenellus-gilberti", "Broad crescent shield from the Cambrian explosion — scarce on eBay."),
-  HOPLOSCAPHITES,
+// categoryId lets the homepage filter scope the Rare row per category;
+// shark teeth currently have no sampled species at <=15 listed, so that
+// filter honestly shows none rather than padding with common species.
+export type RarePick = Pick & { categoryId: string };
+export const RARE_IN_STOCK: RarePick[] = [
+  { ...WALLISEROPS, categoryId: "trilobites" },
+  { ...fromNode("asaphus-expansus", "Big Russian asaphid with serious desk presence — only a handful listed."), categoryId: "trilobites" },
+  { ...fromNode("olenellus-gilberti", "Broad crescent shield from the Cambrian explosion — scarce on eBay."), categoryId: "trilobites" },
+  { ...HOPLOSCAPHITES, categoryId: "ammonites" },
 ];
 
 // Round-2 additions (2026-12-25): genus-level cards, archive same-genus covers

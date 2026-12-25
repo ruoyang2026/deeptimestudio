@@ -138,3 +138,10 @@ a.td-nav-group--link:hover, a.td-nav-group--link.is-active { color: var(--text-p
 @media (max-width:640px){ .td-discount-groups{grid-template-columns:1fr;} }
 .td-discount-group { display:flex; flex-direction:column; gap:18px; }
 .td-discount-group__label { margin:0; font-size:1.05rem; }
+
+/* Homepage filter: All + 3 categories, controls all four shelf rows */
+.td-cat-cards--home { grid-template-columns:repeat(4,1fr); }
+@media (max-width:900px){ .td-cat-cards--home{grid-template-columns:repeat(2,1fr);} }
+.td-cat-card__collage { position:absolute; inset:0; display:grid; grid-template-columns:repeat(3,1fr); }
+.td-cat-card__collage img { position:static; width:100%; height:100%; object-fit:cover; }
+.td-cat-card:hover .td-cat-card__collage img { transform:none; }

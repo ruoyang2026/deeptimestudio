@@ -7,6 +7,11 @@
 // species with listings > 0; zero-listing watchlist lives on Rarity
 // Radar). Hottest mirrors volume until the weekly snapshot series is
 // long enough (tracking started 2026-12-25, labelled honestly).
+// Filter: All (default) / Trilobites / Ammonites / Shark Teeth controls
+// ALL four rows. All mixes categories (Hottest/Most Popular = top 4 by
+// listed volume across categories; Discount keeps per-category groups;
+// Rare mixes in-stock scarce species). A single category switches every
+// row to that category only — short rows stay short, never padded.
 import { useState } from "react";
 import Link from "next/link";
 import { CATEGORIES, RARE_IN_STOCK, type Pick } from "../../lib/toolsDemo";
@@ -48,10 +53,44 @@ const DISCOUNT_GROUPS: {
 }).filter((g) => g.deals.length > 0);
 
 export default function HomeShelf() {
-  const [catId, setCatId] = useState(CATEGORIES[0].id);
-  const category = CATEGORIES.find((c) => c.id === catId) ?? CATEGORIES[0];
-  const popular = category.dimensions.find((d) => d.id === "popular");
-  const hottest = category.dimensions.find((d) => d.id === "hottest");
+  const [catId, setCatId] = useState<string>("all");
+  const isAll = catId === "all";
+  const category = CATEGORIES.find((c) => c.id === catId) ?? null;
+  const scopeLabel = isAll ? "All categories" : category!.label;
+
+  // Hottest / Most Popular: single category = that category's ranked
+  // picks; All = cross-category top 4 by sampled listed volume (dedupe
+  // by slug; unsampled picks with listed=null rank last).
+  const rankedTop4 = (dimId: string): Pick[] => {
+    if (!isAll) {
+      const dim = category!.dimensions.find((d) => d.id === dimId);
+      return (dim?.picks ?? []).slice(0, 4);
+    }
+    const seen = new Map<string, Pick>();
+    for (const cat of CATEGORIES) {
+      const dim = cat.dimensions.find((d) => d.id === dimId);
+      for (const pick of dim?.picks ?? []) {
+        if (!seen.has(pick.slug)) seen.set(pick.slug, pick);
+      }
+    }
+    return [...seen.values()]
+      .sort((a, b) => (b.listed ?? -1) - (a.listed ?? -1))
+      .slice(0, 4);
+  };
+  const hottestPicks = rankedTop4("hottest");
+  const popularPicks = rankedTop4("popular");
+
+  // Discount: All = every category group (2 each, max 6); single
+  // category = only that group.
+  const discountGroups = isAll
+    ? DISCOUNT_GROUPS
+    : DISCOUNT_GROUPS.filter((g) => g.categoryId === catId);
+
+  // Rare: All = mixed in-stock scarce; single category = that category
+  // only (may be empty — shown honestly, never padded).
+  const rarePicks = isAll
+    ? RARE_IN_STOCK
+    : RARE_IN_STOCK.filter((p) => p.categoryId === catId);
 
   return (
     <>
@@ -63,8 +102,24 @@ export default function HomeShelf() {
         </p>
       </section>
 
-      {/* Category tabs */}
-      <div className="td-cat-cards" role="tablist" aria-label="Category">
+      {/* Category tabs: All (default) + three categories; controls all rows */}
+      <div className="td-cat-cards td-cat-cards--home" role="tablist" aria-label="Category">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={isAll}
+          className={`td-cat-card${isAll ? " is-active" : ""}`}
+          onClick={() => setCatId("all")}
+        >
+          <span className="td-cat-card__collage" aria-hidden="true">
+            {CATEGORIES.map((c) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img key={c.id} src={`/${c.hero}`} alt="" />
+            ))}
+          </span>
+          <span className="td-cat-card__label">All</span>
+          <span className="td-cat-card__tagline">Best of every category</span>
+        </button>
         {CATEGORIES.map((c) => (
           <button
             key={c.id}
@@ -83,7 +138,7 @@ export default function HomeShelf() {
       </div>
 
       {/* First row: Hottest Top 4 */}
-      <section className="td-dim-row" aria-label={`${category.label} hottest`}>
+      <section className="td-dim-row" aria-label={`${scopeLabel} hottest`}>
         <div className="td-dim-row__head">
           <h2>⚡ Hottest <span className="td-dim__window">tracking started 2026-12-25</span></h2>
           <Link className="td-more-btn" href="/tools/best-picker">
@@ -95,7 +150,7 @@ export default function HomeShelf() {
           trend series builds, Hottest mirrors listing volume.
         </p>
         <div className="td-grid td-grid--row">
-          {(hottest?.picks ?? []).slice(0, 4).map((pick, i) => (
+          {hottestPicks.map((pick, i) => (
             <PickCard key={pick.slug} pick={pick} rank={i + 1} />
           ))}
         </div>
@@ -110,13 +165,13 @@ export default function HomeShelf() {
           </Link>
         </div>
         <p className="td-dim-blurb">
-          The best entry-price deals in each category — sampled far under
+          The best entry-price deals — sampled far under
           the typical price. Buttons open eBay sorted cheapest first —
           grab the low end before it goes. Asking prices, sampled
           2026-12-25.
         </p>
         <div className="td-discount-groups">
-          {DISCOUNT_GROUPS.map((group) => (
+          {discountGroups.map((group) => (
             <div key={group.categoryId} className="td-discount-group">
               <h3 className="td-discount-group__label">
                 {group.categoryLabel}
@@ -135,10 +190,10 @@ export default function HomeShelf() {
       </section>
 
       {/* Third row: Most Popular Top 4 */}
-      <section className="td-dim-row" aria-label={`${category.label} most popular`}>
+      <section className="td-dim-row" aria-label={`${scopeLabel} most popular`}>
         <div className="td-dim-row__head">
           <h2>🔥 Most Popular <span className="td-dim__window">past 1–2 years</span></h2>
-          <Link className="td-more-btn" href={`/tools/best-picker/${category.id}/popular`}>
+          <Link className="td-more-btn" href={isAll ? "/tools/best-picker" : `/tools/best-picker/${category!.id}/popular`}>
             See all →
           </Link>
         </div>
@@ -147,7 +202,7 @@ export default function HomeShelf() {
           safest pick. Sampled 2026-12-25.
         </p>
         <div className="td-grid td-grid--row">
-          {(popular?.picks ?? []).slice(0, 4).map((pick, i) => (
+          {popularPicks.map((pick, i) => (
             <PickCard key={pick.slug} pick={pick} rank={i + 1} />
           ))}
         </div>
@@ -165,8 +220,14 @@ export default function HomeShelf() {
           Scarce species that actually have live listings right now —
           counts checked 2026-12-25, re-checked weekly.
         </p>
+        {rarePicks.length === 0 ? (
+          <p className="td-empty">
+            No scarce {scopeLabel.toLowerCase()} with live listings in the
+            2026-12-25 sample — re-checked weekly on Rarity Radar.
+          </p>
+        ) : (
         <div className="td-grid td-grid--row">
-          {RARE_IN_STOCK.map((pick) => (
+          {rarePicks.map((pick) => (
             <PickCard
               key={pick.slug}
               pick={pick}
@@ -174,6 +235,7 @@ export default function HomeShelf() {
             />
           ))}
         </div>
+        )}
       </section>
     </>
   );
