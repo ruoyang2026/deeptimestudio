@@ -54,10 +54,12 @@ export default function PickCard({
   pick,
   rank,
   dealLabel,
+  ebaySort,
 }: {
   pick: Pick;
   rank?: number;
-  dealLabel?: string; // e.g. "from $6 vs typical ~$30" (Below Typical shelf)
+  dealLabel?: string; // e.g. "from $6 vs typical ~$30" (Discount shelf)
+  ebaySort?: "price-asc"; // discount cards: cheapest listings first
 }) {
   return (
     <article className="td-card">
@@ -89,7 +91,7 @@ export default function PickCard({
         ) : (
         <a
           className="td-ebay-btn"
-          href={ebaySearchUrl(pick.ebayQuery)}
+          href={ebaySearchUrl(pick.ebayQuery, ebaySort)}
           target="_blank"
           rel="sponsored nofollow noopener"
         >

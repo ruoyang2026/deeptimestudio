@@ -47,6 +47,7 @@ const SAMPLE: Record<string, { listed: number; label?: string; low?: number; med
   "phacops-sp": { listed: 310, low: 3, median: 40, high: 685 },
   "ditomopyge-scitula": { listed: 19, low: 13, median: 37, high: 40 },
   "illaenus-sp": { listed: 12, low: 16, median: 100, high: 950 },
+  "walliserops-trifurcatus": { listed: 7, low: 500, median: 790, high: 1600 },
   "dactylioceras-athleticum": { listed: 18, low: 9, median: 40, high: 769 },
   "promicroceras-planicosta": { listed: 39, low: 13, median: 30, high: 306 },
   "perisphinctes-sp": { listed: 140, low: 6, median: 25, high: 400 },
@@ -188,6 +189,17 @@ const HILDOCERAS = entryPick({
   low: null, high: null, typical: null,
   ebayQuery: "Hildoceras bifrons fossil",
 });
+const WALLISEROPS = entryPick({
+  slug: "walliserops-trifurcatus",
+  name: "Walliserops trifurcatus",
+  cover: "trilobites/walliserops-trifurcatus/03.webp",
+  beauty: "Most dramatic",
+  hook: "The trident-headed Moroccan phacopid — a showpiece that rarely lists.",
+  origin: "Morocco",
+  age: "Devonian · ~400 million years ago",
+  low: null, high: null, typical: null,
+  ebayQuery: "Walliserops trifurcatus fossil",
+});
 const HOPLOSCAPHITES = entryPick({
   slug: "hoploscaphites-nodosus",
   name: "Hoploscaphites nodosus",
@@ -199,6 +211,15 @@ const HOPLOSCAPHITES = entryPick({
   ebayQuery: "Hoploscaphites nodosus fossil",
 });
 
+
+// Rare but buyable (homepage Rare shelf): sampled listed <= 15 and > 0,
+// checked 2026-12-25. Zero-listing watchlist species stay on Rarity Radar.
+export const RARE_IN_STOCK: Pick[] = [
+  WALLISEROPS,
+  fromNode("asaphus-expansus", "Big Russian asaphid with serious desk presence — only a handful listed."),
+  fromNode("olenellus-gilberti", "Broad crescent shield from the Cambrian explosion — scarce on eBay."),
+  HOPLOSCAPHITES,
+];
 
 // Round-2 additions (2026-12-25): genus-level cards, archive same-genus covers
 // where available; Crotalocephalus has no archive page -> Wikimedia Commons

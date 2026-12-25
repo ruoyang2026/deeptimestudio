@@ -6,9 +6,12 @@
 
 export const EPN_CAMPID = "5339291962";
 
-/** eBay Partner Network search link for a species/query. */
-export function ebaySearchUrl(query: string): string {
-  return `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(query)}&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=${EPN_CAMPID}&toolid=10001&mkevt=1`;
+/** eBay Partner Network search link for a species/query.
+ *  sort "price-asc" adds _sop=15 (Price + Shipping: lowest first) so
+ *  discount cards land the user straight on the cheapest listings. */
+export function ebaySearchUrl(query: string, sort?: "price-asc"): string {
+  const sop = sort === "price-asc" ? "&_sop=15" : "";
+  return `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(query)}${sop}&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=${EPN_CAMPID}&toolid=10001&mkevt=1`;
 }
 
 /** One sampled price observation (asking or sold, always labelled). */
