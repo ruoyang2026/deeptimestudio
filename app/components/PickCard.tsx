@@ -88,7 +88,7 @@ export default function PickCard({
           target="_blank"
           rel="sponsored nofollow noopener"
         >
-          See live listings on eBay →
+          See on eBay →
         </a>
         )}
       </div>

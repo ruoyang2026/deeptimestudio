@@ -67,7 +67,7 @@ export default function ToolsDemoHome() {
             target="_blank"
             rel="sponsored nofollow noopener"
           >
-            See live listings on eBay →
+            See on eBay →
           </a>
         </div>
       </section>

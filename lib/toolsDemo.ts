@@ -227,7 +227,9 @@ const DROTOPS = entryPick({
 });
 const CLEONICERAS = entryPick({
   slug: "cleoniceras-sp", name: "Cleoniceras sp.",
-  cover: "ammonites/cleoniceras-xizangensis/01.webp", beauty: "Best colour",
+  // Iridescent-nacre Madagascar specimen (archive cleoniceras-besairiei,
+  // Wikimedia Commons PD, photo Antonov); self-host copy pending binary bundle.
+  cover: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Cleoniceras_besairiei_Collignon_Alb_inf_Madagascar.JPG", beauty: "Best colour",
   hook: "The most-listed ammonite on eBay — polished Madagascar spirals everywhere.",
   origin: "Madagascar", age: "Cretaceous · ~110 million years ago",
   low: null, high: null, typical: null, ebayQuery: "Cleoniceras fossil",
