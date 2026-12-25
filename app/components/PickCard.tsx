@@ -9,11 +9,21 @@ export function OriginAge({ pick }: { pick: Pick }) {
 }
 
 export function PriceBand({ pick }: { pick: Pick }) {
-  if (pick.low === null || pick.high === null || pick.typical === null) {
+  if (pick.typical === null) {
     return (
       <div className="td-price">
         <div className="td-price__row">
           <span className="td-price__typical">Check live prices</span>
+        </div>
+      </div>
+    );
+  }
+  if (pick.low === null || pick.high === null) {
+    // Median sampled, band not sampled yet: show typical only, never invent a range.
+    return (
+      <div className="td-price">
+        <div className="td-price__row">
+          <span className="td-price__typical">Typical {pick.typical}</span>
         </div>
       </div>
     );
@@ -49,7 +59,7 @@ export default function PickCard({
     <article className="td-card">
       <div className="td-card__img">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/${pick.cover}`} alt={`${pick.name} fossil specimen`} loading="lazy" />
+        <img src={pick.cover.startsWith("http") ? pick.cover : `/${pick.cover}`} alt={`${pick.name} fossil specimen`} loading="lazy" />
         {rank !== undefined ? (
           <span className="td-card__rank">#{rank}</span>
         ) : null}

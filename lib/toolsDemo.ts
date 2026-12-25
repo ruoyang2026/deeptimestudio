@@ -35,7 +35,7 @@ export type Pick = {
 };
 
 // Initial eBay sample 2026-12-25: listed count + low/median/high asking USD.
-const SAMPLE: Record<string, { listed: number; label?: string; low: number; median: number; high: number }> = {
+const SAMPLE: Record<string, { listed: number; label?: string; low?: number; median: number; high?: number }> = {
   "elrathia-kingii": { listed: 152, low: 6, median: 30, high: 240 },
   "eldredgeops-rana": { listed: 31, low: 8, median: 25, high: 1000 },
   "dicranurus-monstrosus": { listed: 20, low: 206, median: 1300, high: 3450 },
@@ -64,6 +64,22 @@ const SAMPLE: Record<string, { listed: number; label?: string; low: number; medi
   "cosmopolitodus-hastalis": { listed: 287, low: 8, median: 28, high: 1200 },
   "hemipristis-serra": { listed: 297, low: 4, median: 18, high: 640 },
   "galeocerdo-cuvier": { listed: 112, low: 7, median: 18, high: 204 },
+  // Round 2 sample 2026-12-25 (median only; low/high not sampled -> null band)
+  "crotalocephalus-sp": { listed: 191, median: 80 },
+  "hollardops-mesocristata": { listed: 134, median: 75 },
+  "drotops-megalomanicus": { listed: 96, median: 270 },
+  "itagnostus-interstrictus": { listed: 54, median: 13 },
+  "cleoniceras-sp": { listed: 541, median: 25 },
+  "douvilleiceras-sp": { listed: 224, median: 30 },
+  "tragophylloceras-sp": { listed: 83, median: 65 },
+  "desmoceras-sp": { listed: 57, median: 25 },
+  "kosmoceras-sp": { listed: 51, median: 20 },
+  "mantelliceras-sp": { listed: 42, median: 35 },
+  "squalicorax-kaupi": { listed: 348, median: 15 },
+  "carcharias-taurus": { listed: 291, median: 20 },
+  "ptychodus-mortoni": { listed: 90, median: 15 },
+  "otodus-angustidens": { listed: 80, median: 40 },
+  "otodus-auriculatus": { listed: 45, median: 48 },
 };
 
 function applySample(pick: Pick): Pick {
@@ -73,8 +89,8 @@ function applySample(pick: Pick): Pick {
     ...pick,
     listed: sm.listed,
     listedLabel: sm.label,
-    low: sm.low,
-    high: sm.high,
+    low: sm.low ?? pick.low,
+    high: sm.high ?? pick.high,
     typical: `~$${sm.median.toLocaleString()}`,
   };
 }
@@ -183,6 +199,75 @@ const HOPLOSCAPHITES = entryPick({
   ebayQuery: "Hoploscaphites nodosus fossil",
 });
 
+
+// Round-2 additions (2026-12-25): genus-level cards, archive same-genus covers
+// where available; Crotalocephalus has no archive page -> Wikimedia Commons
+// cover (pending self-hosted supplement). Origin/age only where archive-backed.
+const CROTALOCEPHALUS = entryPick({
+  slug: "crotalocephalus-sp", name: "Crotalocephalus sp.",
+  cover: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Crotalocepalus.jpg",
+  beauty: "Most complete",
+  hook: "Spiny-tailed Moroccan cheirurid — the complete-specimen workhorse.",
+  origin: "Morocco", age: "Devonian · ~400 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Crotalocephalus fossil",
+});
+const HOLLARDOPS = entryPick({
+  slug: "hollardops-mesocristata", name: "Hollardops mesocristata",
+  cover: "trilobites/hollardops-mesocristata/01.webp", beauty: "Finest detail",
+  hook: "Crested Moroccan phacopid with sculptural detail.",
+  origin: "Morocco", age: "Devonian · ~400 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Hollardops fossil",
+});
+const DROTOPS = entryPick({
+  slug: "drotops-megalomanicus", name: "Drotops megalomanicus",
+  cover: "trilobites/drotops-megalomanicus/01.webp", beauty: "Biggest",
+  hook: "A giant warty Moroccan trilobite — pure display presence.",
+  origin: "Morocco", age: "Devonian · ~390 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Drotops fossil",
+});
+const CLEONICERAS = entryPick({
+  slug: "cleoniceras-sp", name: "Cleoniceras sp.",
+  cover: "ammonites/cleoniceras-xizangensis/01.webp", beauty: "Best colour",
+  hook: "The most-listed ammonite on eBay — polished Madagascar spirals everywhere.",
+  origin: "Madagascar", age: "Cretaceous · ~110 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Cleoniceras fossil",
+});
+const DOUVILLEICERAS = entryPick({
+  slug: "douvilleiceras-sp", name: "Douvilleiceras sp.",
+  cover: "ammonites/douvilleiceras-nieermeiensis/01.webp", beauty: "Most complete",
+  hook: "Chunky tuberculate Cretaceous ammonite, complete and affordable.",
+  origin: null, age: "Cretaceous · ~110 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Douvilleiceras fossil",
+});
+const TRAGOPHYLLOCERAS = entryPick({
+  slug: "tragophylloceras-sp", name: "Tragophylloceras sp.",
+  cover: "ammonites/tragophylloceras-sp/01.webp", beauty: "Finest detail",
+  hook: "Smooth Green Ammonite Beds phylloceratid, elegant and understated.",
+  origin: "United Kingdom", age: "Jurassic · ~193 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Tragophylloceras fossil",
+});
+const DESMOCERAS = entryPick({
+  slug: "desmoceras-sp", name: "Desmoceras sp.",
+  cover: "ammonites/desmoceras-sp/01.webp", beauty: "Best colour",
+  hook: "Smooth polished Cretaceous spiral, often sold as split pairs.",
+  origin: null, age: "Cretaceous · ~100 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Desmoceras fossil",
+});
+const KOSMOCERAS = entryPick({
+  slug: "kosmoceras-sp", name: "Kosmoceras sp.",
+  cover: "ammonites/kosmoceras-sp/01.webp", beauty: "Finest detail",
+  hook: "Ornate Callovian ammonite, frequently in golden pyrite.",
+  origin: null, age: "Jurassic · ~165 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Kosmoceras fossil",
+});
+const MANTELLICERAS = entryPick({
+  slug: "mantelliceras-sp", name: "Mantelliceras sp.",
+  cover: "ammonites/mantelliceras-sp/01.webp", beauty: "Most complete",
+  hook: "Knobbly Cenomanian ammonite from the Moroccan market.",
+  origin: null, age: "Cretaceous · ~95 million years ago",
+  low: null, high: null, typical: null, ebayQuery: "Mantelliceras fossil",
+});
+
 // Shark teeth: sampled species get real bands via SAMPLE; unsampled stay null.
 function shark(
   slug: string,
@@ -221,7 +306,9 @@ const STRIATOLAMIA = shark("striatolamia-macrota", "Striatolamia macrota", "Eleg
 const HEMIPRISTIS = shark("hemipristis-serra", "Hemipristis serra", "Snaggletooth — serrations like a steak knife.", "Miocene · ~15 million years ago", "Finest detail");
 const CRETALAMNA = shark("cretalamna-appendiculata", "Cretalamna appendiculata", "Cretaceous workhorse shark, crisp cusplets.", "Cretaceous · ~90 million years ago", "Finest detail");
 const GALEOCERDO = shark("galeocerdo-cuvier", "Galeocerdo cuvier", "Tiger shark tooth — bold serrations, instantly recognisable.", "Miocene · ~15 million years ago", "Finest detail");
-const SQUALICORAX = shark("squalicorax-kaupi", "Squalicorax kaupi", "Crow shark of the Western Interior Sea.", "Cretaceous · ~85 million years ago", "Finest detail");
+const SQUALICORAX = shark("squalicorax-kaupi", "Squalicorax kaupi", "Crow shark of the Western Interior Sea — serrated and everywhere.", "Cretaceous · ~85 million years ago", "Finest detail");
+const SANDTIGER = shark("carcharias-taurus", "Carcharias taurus", "Sand tiger — long awl-like teeth, the affordable classic.", "Eocene–Miocene · ~40 million years ago", "Most complete");
+const PTYCHODUS = shark("ptychodus-mortoni", "Ptychodus mortoni", "A shell-crushing shark's pavement tooth — unlike any blade.", "Cretaceous · ~90 million years ago", "Most dramatic");
 
 export type Dimension = {
   id: string;
@@ -274,13 +361,17 @@ export const CATEGORIES: Category[] = [
         blurb: POPULAR_BLURB,
         picks: [
           PHACOPS,
+          CROTALOCEPHALUS,
           fromNode("elrathia-kingii", "The classic first trilobite — complete, Cambrian, almost never faked."),
+          HOLLARDOPS,
+          DROTOPS,
           fromNode("gerastos-granulosus", "Moroccan Devonian colour and enrolment drama for pizza money."),
           fromNode("arctinurus-boltoni", "Spiny lichid showpiece — complete pieces are auction material."),
           fromNode("eldredgeops-rana", "Compound eyes you can count — the trilobite that sold a generation."),
           fromNode("flexicalymene-retrorsa", "Ohio's enrolled trilobite — a fossil that rolled into a ball to survive."),
           fromNode("dicranurus-monstrosus", "Horns like a nightmare — the most theatrical trilobite ever sold."),
           DITOMOPYGE,
+          fromNode("itagnostus-interstrictus", "Tiny and perfect, whole every time."),
         ],
       },
       {
@@ -288,14 +379,7 @@ export const CATEGORIES: Category[] = [
         label: "Hottest",
         window: "tracking started 2026-12-25",
         blurb: HOTTEST_BLURB,
-        picks: [
-          PHACOPS,
-          fromNode("elrathia-kingii", "The classic first trilobite — complete, Cambrian, almost never faked."),
-          fromNode("gerastos-granulosus", "Moroccan Devonian colour and enrolment drama for pizza money."),
-          fromNode("arctinurus-boltoni", "Spiny lichid showpiece — complete pieces are auction material."),
-          fromNode("eldredgeops-rana", "Compound eyes you can count — the trilobite that sold a generation."),
-          fromNode("flexicalymene-retrorsa", "Ohio's enrolled trilobite — a fossil that rolled into a ball to survive."),
-        ],
+        picks: [PHACOPS, CROTALOCEPHALUS, fromNode("elrathia-kingii", "The classic first trilobite — complete, Cambrian, almost never faked."), HOLLARDOPS, DROTOPS, fromNode("gerastos-granulosus", "Moroccan Devonian colour and enrolment drama for pizza money.")],
       },
       ...beautyDims(
         [
@@ -304,6 +388,7 @@ export const CATEGORIES: Category[] = [
           fromNode("arctinurus-boltoni", "Spiny lichid showpiece — complete pieces are auction material.", "Biggest"),
           fromNode("olenellus-gilberti", "Broad crescent shield, big Cambrian silhouette.", "Biggest"),
           fromNode("flexicalymene-retrorsa", "Chunky enrolled ball with real heft.", "Biggest"),
+          DROTOPS,
         ],
         [
           fromNode("dicranurus-monstrosus", "Horns like a nightmare — the most theatrical trilobite ever sold.", "Most dramatic"),
@@ -311,6 +396,7 @@ export const CATEGORIES: Category[] = [
           fromNode("flexicalymene-retrorsa", "A fossil that rolled into a ball to survive.", "Most dramatic"),
           fromNode("gerastos-granulosus", "Enrolled Moroccan drama for pizza money.", "Most dramatic"),
           fromNode("arctinurus-boltoni", "Spines in every direction — a lichid chandelier.", "Most dramatic"),
+          DROTOPS,
         ],
         [
           fromNode("elrathia-kingii", "Complete, Cambrian, almost never faked.", "Most complete"),
@@ -318,6 +404,8 @@ export const CATEGORIES: Category[] = [
           fromNode("itagnostus-interstrictus", "Tiny and perfect, whole every time.", "Most complete"),
           fromNode("flexicalymene-retrorsa", "Complete enrolled specimens are the norm, not the exception.", "Most complete"),
           PHACOPS,
+          CROTALOCEPHALUS,
+          HOLLARDOPS,
         ],
         [
           fromNode("gerastos-granulosus", "Moroccan Devonian colour against pale matrix.", "Best colour"),
@@ -330,6 +418,8 @@ export const CATEGORIES: Category[] = [
           fromNode("itagnostus-interstrictus", "Minimalist sculpture, flawless surface.", "Finest detail"),
           fromNode("olenellus-gilberti", "Fine crescent ribs and sweeping genal spines.", "Finest detail"),
           fromNode("gerastos-granulosus", "Granulated shell texture up close.", "Finest detail"),
+          HOLLARDOPS,
+          CROTALOCEPHALUS,
         ],
       ),
     ],
@@ -346,9 +436,15 @@ export const CATEGORIES: Category[] = [
         window: "past 1–2 years",
         blurb: POPULAR_BLURB,
         picks: [
+          CLEONICERAS,
+          DOUVILLEICERAS,
           fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre."),
+          TRAGOPHYLLOCERAS,
           ASTEROCERAS,
+          DESMOCERAS,
+          KOSMOCERAS,
           CRIOCERATITES,
+          MANTELLICERAS,
           fromNode("promicroceras-planicosta", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
           fromNode("mammites-nodosoides", "Knobbly Moroccan giant, maximum display size per dollar."),
           fromNode("baculites-compressus", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
@@ -361,14 +457,7 @@ export const CATEGORIES: Category[] = [
         label: "Hottest",
         window: "tracking started 2026-12-25",
         blurb: HOTTEST_BLURB,
-        picks: [
-          fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre."),
-          ASTEROCERAS,
-          CRIOCERATITES,
-          fromNode("promicroceras-planicosta", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
-          fromNode("mammites-nodosoides", "Knobbly Moroccan giant, maximum display size per dollar."),
-          fromNode("baculites-compressus", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
-        ],
+        picks: [CLEONICERAS, DOUVILLEICERAS, fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre."), TRAGOPHYLLOCERAS, ASTEROCERAS, DESMOCERAS],
       },
       ...beautyDims(
         [
@@ -376,30 +465,40 @@ export const CATEGORIES: Category[] = [
           fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre.", "Biggest"),
           fromNode("dactylioceras-athleticum", "Solid Whitby whorls with real presence.", "Biggest"),
           fromNode("discoscaphites-conradi", "Chunky finale ammonite from the last seas.", "Biggest"),
+          DOUVILLEICERAS,
+          MANTELLICERAS,
         ],
         [
           fromNode("eubostrychoceras-sp", "An ammonite that grew into a corkscrew tower. Nothing else looks like it.", "Most dramatic"),
           fromNode("baculites-compressus", "A straight shell that breaks every ammonite rule.", "Most dramatic"),
           fromNode("discoscaphites-conradi", "Hooked body chamber from the final ammonite seas.", "Most dramatic"),
           fromNode("mammites-nodosoides", "Knobs and bulk — a Moroccan boulder with a spiral.", "Most dramatic"),
+          CRIOCERATITES,
         ],
         [
           fromNode("dactylioceras-athleticum", "Ribbed, complete, the ammonite shape everyone pictures.", "Most complete"),
           fromNode("promicroceras-planicosta", "Complete golden whorls, jewellery-grade.", "Most complete"),
           fromNode("lytoceras-fimbriatum", "Elegant complete whorls, connoisseur silhouette.", "Most complete"),
           fromNode("discoscaphites-conradi", "Complete with body chamber — the finale form.", "Most complete"),
+          CLEONICERAS,
+          DOUVILLEICERAS,
+          MANTELLICERAS,
         ],
         [
           fromNode("promicroceras-planicosta", "Golden pyrite shine from Lyme Regis.", "Best colour"),
           fromNode("baculites-compressus", "Iridescent mother-of-pearl flash.", "Best colour"),
           fromNode("quenstedtoceras-lamberti", "Shell that shifts colour in the light.", "Best colour"),
           fromNode("lytoceras-fimbriatum", "Warm fringed whorls, subtle and rich.", "Best colour"),
+          CLEONICERAS,
+          DESMOCERAS,
         ],
         [
           fromNode("lytoceras-fimbriatum", "Fringed, elegant whorls under magnification.", "Finest detail"),
           fromNode("promicroceras-planicosta", "Crisp ribs in solid pyrite.", "Finest detail"),
           fromNode("dactylioceras-athleticum", "Ribbing you can read like a fingerprint.", "Finest detail"),
           fromNode("quenstedtoceras-lamberti", "Fine ornament under iridescent shell.", "Finest detail"),
+          TRAGOPHYLLOCERAS,
+          KOSMOCERAS,
         ],
       ),
     ],
@@ -415,21 +514,21 @@ export const CATEGORIES: Category[] = [
         label: "Most Popular",
         window: "past 1–2 years",
         blurb: POPULAR_BLURB,
-        picks: [MEGALODON, OBLIQUUS, HEMIPRISTIS, HASTALIS, GALEOCERDO, CHUBUTENSIS, CRETOXYRHINA],
+        picks: [MEGALODON, OBLIQUUS, SQUALICORAX, HEMIPRISTIS, SANDTIGER, HASTALIS, GALEOCERDO, PTYCHODUS, ANGUSTIDENS, CHUBUTENSIS, CRETOXYRHINA, AURICULATUS],
       },
       {
         id: "hottest",
         label: "Hottest",
         window: "tracking started 2026-12-25",
         blurb: HOTTEST_BLURB,
-        picks: [MEGALODON, OBLIQUUS, HEMIPRISTIS, HASTALIS, GALEOCERDO, CHUBUTENSIS],
+        picks: [MEGALODON, OBLIQUUS, SQUALICORAX, HEMIPRISTIS, SANDTIGER, HASTALIS],
       },
       ...beautyDims(
         [MEGALODON, CHUBUTENSIS, ANGUSTIDENS, AURICULATUS],
-        [MEGALODON, CRETOXYRHINA, SCAPANO, HEMIPRISTIS],
-        [OBLIQUUS, ANGUSTIDENS, HASTALIS, STRIATOLAMIA],
+        [MEGALODON, CRETOXYRHINA, SCAPANO, HEMIPRISTIS, PTYCHODUS],
+        [OBLIQUUS, ANGUSTIDENS, HASTALIS, STRIATOLAMIA, SANDTIGER],
         [MEGALODON, AURICULATUS, OBLIQUUS, HASTALIS],
-        [HEMIPRISTIS, CRETALAMNA, SQUALICORAX, STRIATOLAMIA],
+        [HEMIPRISTIS, CRETALAMNA, SQUALICORAX, STRIATOLAMIA, PTYCHODUS, SANDTIGER],
       ),
     ],
   },
