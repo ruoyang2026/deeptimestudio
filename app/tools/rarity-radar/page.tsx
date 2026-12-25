@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ebaySearchUrl } from "../../../lib/toolsDemo";
+import { ebaySearchUrl, RARE_IN_STOCK } from "../../../lib/toolsDemo";
+import PickCard from "../../components/PickCard";
 import { SITE_URL, SITE_NAME } from "../../../lib/site";
 
 export const metadata: Metadata = {
@@ -57,14 +58,45 @@ export default function RarityRadarPage() {
         <p className="td-hero__kicker">Rarity Radar</p>
         <h1>Rare fossils for sale — when they finally appear</h1>
         <p className="td-hero__sub">
-          Static rarity grades are worthless; timing is everything. These
-          species had <strong>zero live eBay listings</strong> when sampled
+          Static rarity grades are worthless; timing is everything. Below:
+          scarce species with live listings right now, then the watchlist
+          that had <strong>zero live eBay listings</strong> when sampled
           on 2026-12-25. We re-check weekly — the moment one appears, it
           shows up here with a timestamp.
         </p>
       </section>
 
-      <section className="td-grid" aria-label="Rare fossil watchlist">
+      {/* Same scarce-but-buyable set as the homepage Rare shelf. */}
+      <section className="td-dim-row" aria-label="Rare fossils with live listings">
+        <div className="td-dim-row__head">
+          <h2>💎 Rare &amp; Listed Now</h2>
+        </div>
+        <p className="td-dim-blurb">
+          Scarce species that actually have live listings right now —
+          counts checked 2026-12-25, re-checked weekly.
+        </p>
+        <div className="td-grid td-grid--row">
+          {RARE_IN_STOCK.map((pick) => (
+            <PickCard
+              key={pick.slug}
+              pick={pick}
+              dealLabel={`Only ${pick.listed} listed · checked 2026-12-25`}
+            />
+          ))}
+        </div>
+      </section>
+
+      <section className="td-dim-row" aria-label="Rare fossil watchlist">
+        <div className="td-dim-row__head">
+          <h2>👀 Watching — not listed right now</h2>
+        </div>
+        <p className="td-dim-blurb">
+          Zero genuine listings at last check. When one appears, that is
+          the alert.
+        </p>
+      </section>
+
+      <section className="td-grid" aria-label="Rare fossil watchlist cards">
         {WATCHLIST.map((w) => (
           <article key={w.name} className="td-card">
             <div className="td-card__img">
