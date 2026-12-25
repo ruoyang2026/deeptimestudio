@@ -1,6 +1,6 @@
 // Affiliate + eBay data layer interface (redesign 2026-12-25).
 // DEMO PHASE: only the link builder is live. Listing/price-trend/rarity/
-// seller data require a dedicated eBay research phase (API sampling
+// listing data require a dedicated eBay research phase (API sampling
 // pipeline) — types below reserve the shape so UI components built now
 // do not change when real data lands. Do not fabricate values for these.
 
@@ -41,12 +41,3 @@ export type RarityAlert = {
   ebayUrl: string;
 };
 
-/** Seller reputation reference shown beside recommendations (no judgement
- *  of authenticity — facts only, decision stays with the buyer). */
-export type SellerReputation = {
-  sellerName: string;
-  feedbackPercent: number | null;
-  feedbackCount: number | null;
-  complaintsNote: string | null;
-  checkedAt: string;
-};

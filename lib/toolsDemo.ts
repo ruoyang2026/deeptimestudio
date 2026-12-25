@@ -24,10 +24,11 @@ export type Pick = {
   cover: string;
   beauty?: BeautyLabel;
   hook: string;
+  origin: string | null; // market locality; null = pending, never invented
+  age: string | null; // e.g. "390 million years ago"
   low: number | null;
   high: number | null;
   typical: string | null;
-  priceNote: string;
   ebayQuery: string;
 };
 
@@ -42,10 +43,11 @@ function fromNode(slug: string, hook: string, beauty?: BeautyLabel): Pick {
     cover: n.cover,
     beauty,
     hook,
+    origin: n.locality.split("(")[0].trim(),
+    age: `${n.ma} million years ago`,
     low: n.price.low,
     high: n.price.high,
     typical: n.price.typical,
-    priceNote: `${n.price.source}; sampled ${n.price.sampled}`,
     ebayQuery: `${n.name.replace(/ sp\.$/, "")} fossil`,
   };
 }
@@ -60,10 +62,11 @@ const DITOMOPYGE = entryPick({
   cover: "trilobites/ditomopyge-scitula/01.webp",
   beauty: "Most complete",
   hook: "One of the last trilobites on Earth — Carboniferous, complete, pocket money.",
+  origin: "Kansas / Texas, USA",
+  age: "~310 million years ago",
   low: 15,
   high: 75,
   typical: "from $15",
-  priceNote: "asking prices, complete specimens $15–75 (collect alternate note, 2026-12-16)",
   ebayQuery: "Ditomopyge scitula fossil",
 });
 
@@ -73,42 +76,51 @@ const ILLAENUS = entryPick({
   cover: "trilobites/illaenus-sp/01.webp",
   beauty: "Biggest",
   hook: "Smooth, chunky Ordovician trilobite — the biggest look per dollar.",
+  origin: "St Petersburg, Russia",
+  age: "Ordovician · ~465 million years ago",
   low: 19,
   high: 99,
   typical: "from $19",
-  priceNote: "asking prices, Russian Illaenus $19–99 (collect alternate note, 2026-12-16)",
   ebayQuery: "Illaenus fossil",
 });
 
 // Shark teeth: archive species, no sampled price bands yet.
-function shark(slug: string, name: string, hook: string, beauty?: BeautyLabel): Pick {
+function shark(
+  slug: string,
+  name: string,
+  hook: string,
+  age: string,
+  beauty?: BeautyLabel,
+  origin: string | null = null,
+): Pick {
   return {
     slug,
     name,
     cover: `images/shark-teeth/${slug}/01.webp`,
     beauty,
     hook,
+    origin,
+    age,
     low: null,
     high: null,
     typical: null,
-    priceNote: "Price sampling pending — check live listings for current asking prices.",
     ebayQuery: `${name.replace(/^Otodus /, "Otodus ")} tooth fossil`,
   };
 }
 
-const MEGALODON = shark("otodus-megalodon", "Otodus megalodon", "The most famous fossil tooth on Earth — a hand-sized serrated blade.", "Biggest");
-const OBLIQUUS = shark("otodus-obliquus", "Otodus obliquus", "Where the megalodon lineage starts — Moroccan Eocene classic.", "Most complete");
-const ANGUSTIDENS = shark("otodus-angustidens", "Otodus angustidens", "Oligocene giant with side cusplets — the collector's Otodus.", "Biggest");
-const AURICULATUS = shark("otodus-auriculatus", "Otodus auriculatus", "Eocene serrated showpiece, often in warm Moroccan tones.", "Best colour");
-const CHUBUTENSIS = shark("otodus-chubutensis", "Otodus chubutensis", "One step from megalodon — near-giant teeth, friendlier prices.", "Biggest");
-const HASTALIS = shark("cosmopolitodus-hastalis", "Cosmopolitodus hastalis", "The extinct mako — clean, sharp, endlessly collectable.", "Most complete");
-const HELICOPRION = shark("helicoprion-bessonowi", "Helicoprion bessonowi", "A buzzsaw whorl of teeth — the strangest shark that ever lived.", "Most dramatic");
-const CRETOXYRHINA = shark("cretoxyrhina-mantelli", "Cretoxyrhina mantelli", "The ginsu shark that hunted mosasaurs in the Kansas sea.", "Most dramatic");
-const SCAPANO = shark("scapanorhynchus-texanus", "Scapanorhynchus texanus", "Goblin-shark ancestor with needle teeth — pure silhouette.", "Most dramatic");
-const STRIATOLAMIA = shark("striatolamia-macrota", "Striatolamia macrota", "Elegant sand-shark tooth, the affordable classic.", "Finest detail");
-const HEMIPRISTIS = shark("hemipristis-serra", "Hemipristis serra", "Snaggletooth — serrations like a steak knife.", "Finest detail");
-const CRETALAMNA = shark("cretalamna-appendiculata", "Cretalamna appendiculata", "Cretaceous workhorse shark, crisp cusplets.", "Finest detail");
-const SQUALICORAX = shark("squalicorax-kaupi", "Squalicorax kaupi", "Crow shark of the Western Interior Sea.", "Finest detail");
+const MEGALODON = shark("otodus-megalodon", "Otodus megalodon", "The most famous fossil tooth on Earth — a hand-sized serrated blade.", "Miocene · ~15 million years ago", "Biggest");
+const OBLIQUUS = shark("otodus-obliquus", "Otodus obliquus", "Where the megalodon lineage starts — Moroccan Eocene classic.", "Eocene · ~50 million years ago", "Most complete", "Morocco");
+const ANGUSTIDENS = shark("otodus-angustidens", "Otodus angustidens", "Oligocene giant with side cusplets — the collector's Otodus.", "Oligocene · ~30 million years ago", "Biggest");
+const AURICULATUS = shark("otodus-auriculatus", "Otodus auriculatus", "Eocene serrated showpiece, often in warm Moroccan tones.", "Eocene · ~45 million years ago", "Best colour");
+const CHUBUTENSIS = shark("otodus-chubutensis", "Otodus chubutensis", "One step from megalodon — near-giant teeth, friendlier prices.", "Miocene · ~20 million years ago", "Biggest");
+const HASTALIS = shark("cosmopolitodus-hastalis", "Cosmopolitodus hastalis", "The extinct mako — clean, sharp, endlessly collectable.", "Miocene · ~15 million years ago", "Most complete");
+const HELICOPRION = shark("helicoprion-bessonowi", "Helicoprion bessonowi", "A buzzsaw whorl of teeth — the strangest shark that ever lived.", "Permian · ~280 million years ago", "Most dramatic");
+const CRETOXYRHINA = shark("cretoxyrhina-mantelli", "Cretoxyrhina mantelli", "The ginsu shark that hunted mosasaurs in the Kansas sea.", "Cretaceous · ~90 million years ago", "Most dramatic");
+const SCAPANO = shark("scapanorhynchus-texanus", "Scapanorhynchus texanus", "Goblin-shark ancestor with needle teeth — pure silhouette.", "Cretaceous · ~90 million years ago", "Most dramatic");
+const STRIATOLAMIA = shark("striatolamia-macrota", "Striatolamia macrota", "Elegant sand-shark tooth, the affordable classic.", "Eocene · ~50 million years ago", "Finest detail");
+const HEMIPRISTIS = shark("hemipristis-serra", "Hemipristis serra", "Snaggletooth — serrations like a steak knife.", "Miocene · ~15 million years ago", "Finest detail");
+const CRETALAMNA = shark("cretalamna-appendiculata", "Cretalamna appendiculata", "Cretaceous workhorse shark, crisp cusplets.", "Cretaceous · ~90 million years ago", "Finest detail");
+const SQUALICORAX = shark("squalicorax-kaupi", "Squalicorax kaupi", "Crow shark of the Western Interior Sea.", "Cretaceous · ~85 million years ago", "Finest detail");
 
 export type Dimension = {
   id: string;
@@ -121,6 +133,8 @@ export type Dimension = {
 export type Category = {
   id: string;
   label: string;
+  hero: string; // most eye-catching archive specimen, category entry card
+  tagline: string;
   dimensions: Dimension[];
 };
 
@@ -149,6 +163,8 @@ export const CATEGORIES: Category[] = [
   {
     id: "trilobites",
     label: "Trilobites",
+    hero: "trilobites/dicranurus-monstrosus/06.webp",
+    tagline: "Horned, spiny, 500 million years old",
     dimensions: [
       {
         id: "popular",
@@ -220,6 +236,8 @@ export const CATEGORIES: Category[] = [
   {
     id: "ammonites",
     label: "Ammonites",
+    hero: "ammonites/promicroceras-planicosta/01.webp",
+    tagline: "Golden spirals from ancient seas",
     dimensions: [
       {
         id: "popular",
@@ -285,6 +303,8 @@ export const CATEGORIES: Category[] = [
   {
     id: "shark-teeth",
     label: "Shark Teeth",
+    hero: "images/shark-teeth/otodus-megalodon/01.webp",
+    tagline: "Megalodon blades, hand-sized",
     dimensions: [
       {
         id: "popular",

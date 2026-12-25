@@ -1,15 +1,20 @@
-// DEMO ONLY: pick card with rank, beauty label, price band bar,
-// seller-reputation placeholder line and eBay affiliate button.
+// DEMO ONLY: pick card — name, origin · age, price band, rank, eBay button.
+// No audit metadata, no seller check: list recommendations only.
 import { ebaySearchUrl, type Pick } from "../../lib/toolsDemo";
+
+export function OriginAge({ pick }: { pick: Pick }) {
+  const parts = [pick.origin, pick.age].filter(Boolean);
+  if (parts.length === 0) return null;
+  return <p className="td-card__origin">{parts.join(" · ")}</p>;
+}
 
 export function PriceBand({ pick }: { pick: Pick }) {
   if (pick.low === null || pick.high === null || pick.typical === null) {
     return (
       <div className="td-price">
         <div className="td-price__row">
-          <span className="td-price__typical">Price sampling pending</span>
+          <span className="td-price__typical">Check live prices</span>
         </div>
-        <p className="td-price__note">{pick.priceNote}</p>
       </div>
     );
   }
@@ -29,7 +34,6 @@ export function PriceBand({ pick }: { pick: Pick }) {
       <div className="td-price__bar" aria-hidden="true">
         <span style={{ left: `${left}%`, width: `${width}%` }} />
       </div>
-      <p className="td-price__note">{pick.priceNote}</p>
     </div>
   );
 }
@@ -57,12 +61,9 @@ export default function PickCard({
         <h3 className="td-card__name">
           <em>{pick.name}</em>
         </h3>
+        <OriginAge pick={pick} />
         <p className="td-card__hook">{pick.hook}</p>
         <PriceBand pick={pick} />
-        <p className="td-card__seller">
-          Seller check: reputation &amp; complaints shown here (demo
-          placeholder — no live seller data yet)
-        </p>
         <a
           className="td-ebay-btn"
           href={ebaySearchUrl(pick.ebayQuery)}

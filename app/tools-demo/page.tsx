@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { TOP_PICK, ebaySearchUrl } from "../../lib/toolsDemo";
-import { PriceBand } from "../components/PickCard";
+import { OriginAge, PriceBand } from "../components/PickCard";
 
 // DEMO ONLY: proposed homepage entry (2026-12-25 redesign).
 export default function ToolsDemoHome() {
@@ -61,10 +61,6 @@ export default function ToolsDemoHome() {
           </h2>
           <p className="td-star__hook">{TOP_PICK.hook}</p>
           <PriceBand pick={TOP_PICK} />
-          <p className="td-card__seller">
-            Seller check: reputation &amp; complaints shown here (demo
-            placeholder — no live seller data yet)
-          </p>
           <a
             className="td-ebay-btn"
             href={ebaySearchUrl(TOP_PICK.ebayQuery)}
