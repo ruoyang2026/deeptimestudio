@@ -1,4 +1,4 @@
-// DEMO ONLY: pick card — name, origin · age, price band, rank, eBay button.
+// Pick card — name, origin · age, listed volume, price band, rank, eBay button.
 // No audit metadata, no seller check: list recommendations only.
 import { ebaySearchUrl, type Pick } from "../../lib/toolsDemo";
 
@@ -63,7 +63,15 @@ export default function PickCard({
         </h3>
         <OriginAge pick={pick} />
         <p className="td-card__hook">{pick.hook}</p>
+        {pick.listed !== null && pick.listed > 0 ? (
+          <p className="td-card__listed">
+            {(pick.listedLabel ?? pick.listed.toLocaleString())} listed on eBay now
+          </p>
+        ) : null}
         <PriceBand pick={pick} />
+        {pick.listed === 0 ? (
+          <p className="td-card__listed">No listings right now</p>
+        ) : (
         <a
           className="td-ebay-btn"
           href={ebaySearchUrl(pick.ebayQuery)}
@@ -72,6 +80,7 @@ export default function PickCard({
         >
           See live listings on eBay →
         </a>
+        )}
       </div>
     </article>
   );

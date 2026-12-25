@@ -1,11 +1,11 @@
-// DEMO ONLY (2026-12-25 user-needs redesign): Best Picker data.
+// Best Picker data (2026-12-25 user-needs redesign).
 // Structure: category (Trilobites / Ammonites / Shark Teeth) × dimension.
-// Most Popular (past 1–2 years) and Hottest (past month) lead, per user
-// direction — follow the crowd is the safest pick. NO real heat data yet:
-// popular/hottest orderings are demo placeholders from collect rankings +
-// market presence notes, labelled demo in the UI. No sales numbers invented.
-// Prices: collect sampled asking bands (2026-12-15/16) where they exist;
-// shark teeth have no sampled bands yet -> price pending, never invented.
+// Most Popular ranked by real eBay listed volume, initial manual sample
+// 2026-12-25 (33 species; see ebay-initial-sample-2026-12-25.md).
+// Price bands = sampled low–high, typical = sampled median (asking, USD).
+// Hottest has no time series yet: tracking started 2026-12-25, ordering
+// mirrors listed volume until trend data exists. Species with no listings
+// (Kootenia, Helicoprion) are removed from recommendation rows.
 import { COLLECT_NODES, type CollectNode } from "./collectTrilobites";
 import { AMMONITE_NODES } from "./collectAmmonites";
 
@@ -30,14 +30,61 @@ export type Pick = {
   high: number | null;
   typical: string | null;
   ebayQuery: string;
+  listed: number | null; // eBay listings at sample date; null = unsampled
+  listedLabel?: string; // e.g. "8,300+" when count is a floor
 };
+
+// Initial eBay sample 2026-12-25: listed count + low/median/high asking USD.
+const SAMPLE: Record<string, { listed: number; label?: string; low: number; median: number; high: number }> = {
+  "elrathia-kingii": { listed: 152, low: 6, median: 30, high: 240 },
+  "eldredgeops-rana": { listed: 31, low: 8, median: 25, high: 1000 },
+  "dicranurus-monstrosus": { listed: 20, low: 206, median: 1300, high: 3450 },
+  "asaphus-expansus": { listed: 10, low: 32, median: 350, high: 650 },
+  "flexicalymene-retrorsa": { listed: 22, low: 8, median: 35, high: 150 },
+  "gerastos-granulosus": { listed: 38, low: 15, median: 40, high: 663 },
+  "olenellus-gilberti": { listed: 11, low: 35, median: 70, high: 1200 },
+  "arctinurus-boltoni": { listed: 35, low: 32, median: 175, high: 535 },
+  "phacops-sp": { listed: 310, low: 3, median: 40, high: 685 },
+  "ditomopyge-scitula": { listed: 19, low: 13, median: 37, high: 40 },
+  "illaenus-sp": { listed: 12, low: 16, median: 100, high: 950 },
+  "dactylioceras-athleticum": { listed: 18, low: 9, median: 40, high: 769 },
+  "promicroceras-planicosta": { listed: 39, low: 13, median: 30, high: 306 },
+  "perisphinctes-sp": { listed: 140, low: 6, median: 25, high: 400 },
+  "quenstedtoceras-lamberti": { listed: 15, low: 1, median: 34, high: 235 },
+  "baculites-compressus": { listed: 29, low: 5, median: 30, high: 180 },
+  "mammites-nodosoides": { listed: 32, low: 19, median: 45, high: 595 },
+  "hildoceras-bifrons": { listed: 28, low: 9, median: 31, high: 750 },
+  "asteroceras-sp": { listed: 64, low: 23, median: 170, high: 1520 },
+  "crioceratites-sp": { listed: 50, low: 60, median: 100, high: 2844 },
+  "hoploscaphites-nodosus": { listed: 11, low: 25, median: 155, high: 457 },
+  "otodus-megalodon": { listed: 8300, label: "8,300+", low: 8, median: 55, high: 749 },
+  "otodus-obliquus": { listed: 813, low: 7, median: 25, high: 295 },
+  "otodus-chubutensis": { listed: 63, low: 20, median: 50, high: 3363 },
+  "cretoxyrhina-mantelli": { listed: 59, low: 10, median: 25, high: 270 },
+  "cosmopolitodus-hastalis": { listed: 287, low: 8, median: 28, high: 1200 },
+  "hemipristis-serra": { listed: 297, low: 4, median: 18, high: 640 },
+  "galeocerdo-cuvier": { listed: 112, low: 7, median: 18, high: 204 },
+};
+
+function applySample(pick: Pick): Pick {
+  const sm = SAMPLE[pick.slug];
+  if (!sm) return { ...pick, listed: pick.listed ?? null };
+  return {
+    ...pick,
+    listed: sm.listed,
+    listedLabel: sm.label,
+    low: sm.low,
+    high: sm.high,
+    typical: `~$${sm.median.toLocaleString()}`,
+  };
+}
 
 const ALL: CollectNode[] = [...COLLECT_NODES, ...AMMONITE_NODES];
 
 function fromNode(slug: string, hook: string, beauty?: BeautyLabel): Pick {
   const n = ALL.find((x) => x.slug === slug);
   if (!n) throw new Error(`toolsDemo: unknown collect node ${slug}`);
-  return {
+  return applySample({
     slug: n.slug,
     name: n.name,
     cover: n.cover,
@@ -49,11 +96,12 @@ function fromNode(slug: string, hook: string, beauty?: BeautyLabel): Pick {
     high: n.price.high,
     typical: n.price.typical,
     ebayQuery: `${n.name.replace(/ sp\.$/, "")} fossil`,
-  };
+    listed: null,
+  });
 }
 
-function entryPick(p: Pick): Pick {
-  return p;
+function entryPick(p: Omit<Pick, "listed">): Pick {
+  return applySample({ ...p, listed: null });
 }
 
 const DITOMOPYGE = entryPick({
@@ -84,7 +132,58 @@ const ILLAENUS = entryPick({
   ebayQuery: "Illaenus fossil",
 });
 
-// Shark teeth: archive species, no sampled price bands yet.
+const PHACOPS = entryPick({
+  slug: "phacops-sp",
+  name: "Phacops sp.",
+  cover: "trilobites/phacops-sp/01.webp",
+  hook: "The most-listed trilobite on eBay — big compound eyes, endless choice.",
+  origin: "Morocco",
+  age: "Devonian · ~390 million years ago",
+  low: null, high: null, typical: null,
+  ebayQuery: "Phacops fossil",
+});
+const ASTEROCERAS = entryPick({
+  slug: "asteroceras-sp",
+  name: "Asteroceras sp.",
+  cover: "ammonites/asteroceras-sp/01.webp",
+  hook: "Bold-ribbed Jurassic spiral — the connoisseur's big ammonite.",
+  origin: "United Kingdom",
+  age: "Jurassic · ~195 million years ago",
+  low: null, high: null, typical: null,
+  ebayQuery: "Asteroceras fossil",
+});
+const CRIOCERATITES = entryPick({
+  slug: "crioceratites-sp",
+  name: "Crioceratites sp.",
+  cover: "ammonites/crioceratites-sp/01.webp",
+  hook: "Loosely coiled heteromorph — an ammonite that broke the spiral rules.",
+  origin: "France",
+  age: "Cretaceous · ~130 million years ago",
+  low: null, high: null, typical: null,
+  ebayQuery: "Crioceratites fossil",
+});
+const HILDOCERAS = entryPick({
+  slug: "hildoceras-bifrons",
+  name: "Hildoceras bifrons",
+  cover: "ammonites/hildoceras-bifrons/01.webp",
+  hook: "Whitby's keeled classic, named for St Hilda's snakes.",
+  origin: "Whitby, United Kingdom",
+  age: "Jurassic · ~183 million years ago",
+  low: null, high: null, typical: null,
+  ebayQuery: "Hildoceras bifrons fossil",
+});
+const HOPLOSCAPHITES = entryPick({
+  slug: "hoploscaphites-nodosus",
+  name: "Hoploscaphites nodosus",
+  cover: "ammonites/hoploscaphites-nodosus/01.webp",
+  hook: "Knobbly hooked ammonite from the last dinosaur seas.",
+  origin: "South Dakota, USA",
+  age: "Cretaceous · ~70 million years ago",
+  low: null, high: null, typical: null,
+  ebayQuery: "Hoploscaphites nodosus fossil",
+});
+
+// Shark teeth: sampled species get real bands via SAMPLE; unsampled stay null.
 function shark(
   slug: string,
   name: string,
@@ -93,7 +192,7 @@ function shark(
   beauty?: BeautyLabel,
   origin: string | null = null,
 ): Pick {
-  return {
+  return applySample({
     slug,
     name,
     cover: `images/shark-teeth/${slug}/01.webp`,
@@ -105,7 +204,8 @@ function shark(
     high: null,
     typical: null,
     ebayQuery: `${name.replace(/^Otodus /, "Otodus ")} tooth fossil`,
-  };
+    listed: null,
+  });
 }
 
 const MEGALODON = shark("otodus-megalodon", "Otodus megalodon", "The most famous fossil tooth on Earth — a hand-sized serrated blade.", "Miocene · ~15 million years ago", "Biggest");
@@ -114,12 +214,13 @@ const ANGUSTIDENS = shark("otodus-angustidens", "Otodus angustidens", "Oligocene
 const AURICULATUS = shark("otodus-auriculatus", "Otodus auriculatus", "Eocene serrated showpiece, often in warm Moroccan tones.", "Eocene · ~45 million years ago", "Best colour");
 const CHUBUTENSIS = shark("otodus-chubutensis", "Otodus chubutensis", "One step from megalodon — near-giant teeth, friendlier prices.", "Miocene · ~20 million years ago", "Biggest");
 const HASTALIS = shark("cosmopolitodus-hastalis", "Cosmopolitodus hastalis", "The extinct mako — clean, sharp, endlessly collectable.", "Miocene · ~15 million years ago", "Most complete");
-const HELICOPRION = shark("helicoprion-bessonowi", "Helicoprion bessonowi", "A buzzsaw whorl of teeth — the strangest shark that ever lived.", "Permian · ~280 million years ago", "Most dramatic");
+// Helicoprion removed 2026-12-25: zero eBay listings in initial sample (Rarity Radar material).
 const CRETOXYRHINA = shark("cretoxyrhina-mantelli", "Cretoxyrhina mantelli", "The ginsu shark that hunted mosasaurs in the Kansas sea.", "Cretaceous · ~90 million years ago", "Most dramatic");
 const SCAPANO = shark("scapanorhynchus-texanus", "Scapanorhynchus texanus", "Goblin-shark ancestor with needle teeth — pure silhouette.", "Cretaceous · ~90 million years ago", "Most dramatic");
 const STRIATOLAMIA = shark("striatolamia-macrota", "Striatolamia macrota", "Elegant sand-shark tooth, the affordable classic.", "Eocene · ~50 million years ago", "Finest detail");
 const HEMIPRISTIS = shark("hemipristis-serra", "Hemipristis serra", "Snaggletooth — serrations like a steak knife.", "Miocene · ~15 million years ago", "Finest detail");
 const CRETALAMNA = shark("cretalamna-appendiculata", "Cretalamna appendiculata", "Cretaceous workhorse shark, crisp cusplets.", "Cretaceous · ~90 million years ago", "Finest detail");
+const GALEOCERDO = shark("galeocerdo-cuvier", "Galeocerdo cuvier", "Tiger shark tooth — bold serrations, instantly recognisable.", "Miocene · ~15 million years ago", "Finest detail");
 const SQUALICORAX = shark("squalicorax-kaupi", "Squalicorax kaupi", "Crow shark of the Western Interior Sea.", "Cretaceous · ~85 million years ago", "Finest detail");
 
 export type Dimension = {
@@ -139,9 +240,9 @@ export type Category = {
 };
 
 const POPULAR_BLURB =
-  "What collectors have actually been buying — following the crowd is the safest pick.";
+  "Ranked by live eBay listing volume — following the crowd is the safest pick. Sampled 2026-12-25.";
 const HOTTEST_BLURB =
-  "Surging right now. Catch the wave before prices follow.";
+  "Tracking started 2026-12-25 — until trend data builds, this mirrors listing volume.";
 
 function beautyDims(
   biggest: Pick[],
@@ -172,28 +273,28 @@ export const CATEGORIES: Category[] = [
         window: "past 1–2 years",
         blurb: POPULAR_BLURB,
         picks: [
+          PHACOPS,
           fromNode("elrathia-kingii", "The classic first trilobite — complete, Cambrian, almost never faked."),
-          fromNode("eldredgeops-rana", "Compound eyes you can count — the trilobite that sold a generation."),
           fromNode("gerastos-granulosus", "Moroccan Devonian colour and enrolment drama for pizza money."),
+          fromNode("arctinurus-boltoni", "Spiny lichid showpiece — complete pieces are auction material."),
+          fromNode("eldredgeops-rana", "Compound eyes you can count — the trilobite that sold a generation."),
           fromNode("flexicalymene-retrorsa", "Ohio's enrolled trilobite — a fossil that rolled into a ball to survive."),
-          fromNode("olenellus-gilberti", "Sweeping crescent head shield from the Cambrian explosion itself."),
-          fromNode("asaphus-expansus", "Big Russian asaphid with serious desk presence."),
-          fromNode("itagnostus-interstrictus", "Tiny, perfect, blind — a 500-million-year-old minimalist sculpture."),
           fromNode("dicranurus-monstrosus", "Horns like a nightmare — the most theatrical trilobite ever sold."),
+          DITOMOPYGE,
         ],
       },
       {
         id: "hottest",
         label: "Hottest",
-        window: "past month",
+        window: "tracking started 2026-12-25",
         blurb: HOTTEST_BLURB,
         picks: [
-          fromNode("gerastos-granulosus", "Moroccan material is moving fast — enrolled pieces go first."),
-          fromNode("eldredgeops-rana", "Eye lenses are trending again; complete Hamilton pieces sell on sight."),
-          fromNode("flexicalymene-retrorsa", "Enrolled Ohio trilobites are having a moment."),
-          fromNode("elrathia-kingii", "The evergreen beginner pick, surging with gift season."),
-          fromNode("asaphus-expansus", "Russian asaphids — big look, still under $100."),
-          fromNode("dicranurus-monstrosus", "Showpiece horns; good ones rarely sit listed long."),
+          PHACOPS,
+          fromNode("elrathia-kingii", "The classic first trilobite — complete, Cambrian, almost never faked."),
+          fromNode("gerastos-granulosus", "Moroccan Devonian colour and enrolment drama for pizza money."),
+          fromNode("arctinurus-boltoni", "Spiny lichid showpiece — complete pieces are auction material."),
+          fromNode("eldredgeops-rana", "Compound eyes you can count — the trilobite that sold a generation."),
+          fromNode("flexicalymene-retrorsa", "Ohio's enrolled trilobite — a fossil that rolled into a ball to survive."),
         ],
       },
       ...beautyDims(
@@ -216,7 +317,7 @@ export const CATEGORIES: Category[] = [
           DITOMOPYGE,
           fromNode("itagnostus-interstrictus", "Tiny and perfect, whole every time.", "Most complete"),
           fromNode("flexicalymene-retrorsa", "Complete enrolled specimens are the norm, not the exception.", "Most complete"),
-          fromNode("kootenia-sp", "Complete spiny Cambrian icon from Utah's Spence Shale.", "Most complete"),
+          PHACOPS,
         ],
         [
           fromNode("gerastos-granulosus", "Moroccan Devonian colour against pale matrix.", "Best colour"),
@@ -245,25 +346,28 @@ export const CATEGORIES: Category[] = [
         window: "past 1–2 years",
         blurb: POPULAR_BLURB,
         picks: [
-          fromNode("dactylioceras-athleticum", "The Whitby classic — the ammonite shape everyone pictures."),
-          fromNode("promicroceras-planicosta", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
           fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre."),
-          fromNode("baculites-compressus", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
+          ASTEROCERAS,
+          CRIOCERATITES,
+          fromNode("promicroceras-planicosta", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
           fromNode("mammites-nodosoides", "Knobbly Moroccan giant, maximum display size per dollar."),
-          fromNode("quenstedtoceras-lamberti", "Russian iridescence — shell that shifts colour in the light."),
+          fromNode("baculites-compressus", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
+          HILDOCERAS,
+          fromNode("dactylioceras-athleticum", "The Whitby classic — the ammonite shape everyone pictures."),
         ],
       },
       {
         id: "hottest",
         label: "Hottest",
-        window: "past month",
+        window: "tracking started 2026-12-25",
         blurb: HOTTEST_BLURB,
         picks: [
-          fromNode("promicroceras-planicosta", "Pyrite gold is the gift-season look."),
-          fromNode("baculites-compressus", "Rainbow nacre photographs itself — social-media fuel."),
-          fromNode("dactylioceras-athleticum", "Whitby classics never sit still."),
-          fromNode("quenstedtoceras-lamberti", "Iridescent Russian material, surging interest."),
-          fromNode("eubostrychoceras-sp", "Corkscrew ammonites are the weird-is-beautiful wave."),
+          fromNode("perisphinctes-sp", "The cheapest large ammonite you can buy, by the centimetre."),
+          ASTEROCERAS,
+          CRIOCERATITES,
+          fromNode("promicroceras-planicosta", "Golden pyrite ammonite from Lyme Regis, jewellery-grade shine."),
+          fromNode("mammites-nodosoides", "Knobbly Moroccan giant, maximum display size per dollar."),
+          fromNode("baculites-compressus", "Iridescent mother-of-pearl on a straight-shelled ammonite."),
         ],
       },
       ...beautyDims(
@@ -311,18 +415,18 @@ export const CATEGORIES: Category[] = [
         label: "Most Popular",
         window: "past 1–2 years",
         blurb: POPULAR_BLURB,
-        picks: [MEGALODON, OBLIQUUS, ANGUSTIDENS, CHUBUTENSIS, AURICULATUS, HASTALIS],
+        picks: [MEGALODON, OBLIQUUS, HEMIPRISTIS, HASTALIS, GALEOCERDO, CHUBUTENSIS, CRETOXYRHINA],
       },
       {
         id: "hottest",
         label: "Hottest",
-        window: "past month",
+        window: "tracking started 2026-12-25",
         blurb: HOTTEST_BLURB,
-        picks: [MEGALODON, HELICOPRION, CRETOXYRHINA, CHUBUTENSIS, HASTALIS],
+        picks: [MEGALODON, OBLIQUUS, HEMIPRISTIS, HASTALIS, GALEOCERDO, CHUBUTENSIS],
       },
       ...beautyDims(
         [MEGALODON, CHUBUTENSIS, ANGUSTIDENS, AURICULATUS],
-        [HELICOPRION, MEGALODON, CRETOXYRHINA, SCAPANO],
+        [MEGALODON, CRETOXYRHINA, SCAPANO, HEMIPRISTIS],
         [OBLIQUUS, ANGUSTIDENS, HASTALIS, STRIATOLAMIA],
         [MEGALODON, AURICULATUS, OBLIQUUS, HASTALIS],
         [HEMIPRISTIS, CRETALAMNA, SQUALICORAX, STRIATOLAMIA],

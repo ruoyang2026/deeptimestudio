@@ -22,7 +22,7 @@ export default function ToolsDemoHome() {
           <h2>Best Picker</h2>
           <p>
             The best trilobites, ammonites and shark teeth to buy, ranked:
-            Most Popular (past 1–2 years), Hottest (past month), biggest,
+            Most Popular by live listing volume, Hottest, biggest,
             most dramatic — with honest price bands and live listings.
           </p>
         </Link>

@@ -2,8 +2,8 @@
 
 // DEMO ONLY: Best Picker — category image cards, then every dimension
 // open by default as a Top-4 row with a More drill-down page.
-// Most Popular (past 1–2 years) and Hottest (past month) lead.
-// Rankings are demo placeholders pending the eBay data research phase.
+// Most Popular ranked by real eBay listed volume (sampled 2026-12-25);
+// Hottest tracking started 2026-12-25, mirrors volume until trend data.
 import { useState } from "react";
 import Link from "next/link";
 import { CATEGORIES, PRICE_BANDS, inBand } from "../../../lib/toolsDemo";
@@ -108,9 +108,9 @@ export default function PickerPage() {
       })}
 
       <p className="td-footer">
-        Demo data note: Most Popular = past 1–2 years, Hottest = past month —
-        rankings are demo placeholders pending the live eBay data layer.
-        Shark teeth prices are not sampled yet and are never invented here.
+        Listing counts and price bands sampled from eBay on 2026-12-25
+        (asking prices, USD). Hottest tracking started 2026-12-25 — until
+        trend data builds, it mirrors listing volume.
       </p>
     </>
   );

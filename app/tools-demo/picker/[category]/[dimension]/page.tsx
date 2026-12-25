@@ -45,8 +45,8 @@ export default function DimensionPage({
         ))}
       </section>
       <p className="td-footer">
-        Demo data note: rankings are demo placeholders pending the live eBay
-        data layer.
+        Listing counts and price bands sampled from eBay on 2026-12-25
+        (asking prices, USD).
       </p>
     </>
   );
