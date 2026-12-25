@@ -3065,6 +3065,11 @@ a.tri-pagination__btn:hover {
   color: var(--accent-info);
 }
 
+.upd-badge--feature {
+  background: rgba(251, 191, 36, 0.16);
+  color: #fbbf24;
+}
+
 
 /* Sidebar "Latest additions" module */
 .latest-mod {

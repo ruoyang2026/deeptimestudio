@@ -19,6 +19,7 @@ const KIND_LABEL: Record<UpdateEntry["kind"], string> = {
   images_added: "New photos",
   ammonites_added: "New ammonites",
   brachiopods_added: "New brachiopods",
+  feature: "New feature",
 };
 
 function SpeciesList({ slugs }: { slugs: string[] }) {
@@ -109,6 +110,15 @@ export default function UpdatesPage() {
                   <p className="upd-entry__detail">
                     {entry.detail || `${entry.count} item${entry.count === 1 ? "" : "s"} updated`}
                   </p>
+                  {entry.links && entry.links.length ? (
+                    <ul className="upd-entry__list">
+                      {entry.links.map((l) => (
+                        <li key={l.href}>
+                          <Link href={l.href}>{l.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
                   {entry.slugs && entry.slugs.length ? (
                     entry.kind === "ammonites_added" ? (
                       <AmmoniteList slugs={entry.slugs} />

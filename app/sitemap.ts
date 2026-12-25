@@ -11,6 +11,7 @@ import { GUIDES } from "../lib/guides";
 import { sharkTeeth } from "../lib/sharkTeeth";
 import { COLLECT_NODES } from "../lib/collectTrilobites";
 import { AMMONITE_NODES } from "../lib/collectAmmonites";
+import { CATEGORIES } from "../lib/toolsDemo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
@@ -90,6 +91,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
+    // Shopping Tools (2026-12-25): hub + Best Picker + 21 category×dimension
+    // drill-downs (3 categories × 7 dimensions, from CATEGORIES so new
+    // dimensions enter the sitemap automatically) + Price Checker + Rarity Radar.
+    {
+      url: `${SITE_URL}/tools`,
+      changeFrequency: "weekly",
+      priority: 0.95,
+      lastModified: "2026-12-25",
+    },
+    {
+      url: `${SITE_URL}/tools/best-picker`,
+      changeFrequency: "weekly",
+      priority: 0.95,
+      lastModified: "2026-12-25",
+    },
+    ...CATEGORIES.flatMap((c) =>
+      c.dimensions.map((d) => ({
+        url: `${SITE_URL}/tools/best-picker/${c.id}/${d.id}`,
+        changeFrequency: "weekly" as const,
+        priority: 0.85,
+        lastModified: "2026-12-25",
+      }))
+    ),
+    {
+      url: `${SITE_URL}/tools/price-checker`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+      lastModified: "2026-12-25",
+    },
+    {
+      url: `${SITE_URL}/tools/rarity-radar`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+      lastModified: "2026-12-25",
+    },
     {
       url: `${SITE_URL}/image-licensing`,
       changeFrequency: "yearly",

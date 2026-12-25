@@ -4,7 +4,8 @@ export type UpdateKind =
   | "species_added"
   | "images_added"
   | "ammonites_added"
-  | "brachiopods_added";
+  | "brachiopods_added"
+  | "feature";
 
 export type UpdateEntry = {
   id: string;
@@ -13,6 +14,7 @@ export type UpdateEntry = {
   count: number;
   slugs?: string[];
   detail?: string;
+  links?: { label: string; href: string }[];
 };
 
 type UpdatesDb = {

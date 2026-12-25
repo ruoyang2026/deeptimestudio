@@ -1,6 +1,31 @@
 {
-  "last_generated": "2026-12-16T02:18:26.786Z",
+  "last_generated": "2026-12-25T08:39:24.505Z",
   "entries": [
+    {
+      "id": "2026-12-25-0012",
+      "date": "2026-12-25",
+      "kind": "feature",
+      "count": 3,
+      "detail": "Shopping Tools are live. Best Picker ranks trilobites, ammonites and shark teeth by popularity, looks and budget, with sampled typical prices and live listings; Price Checker shows what you should pay before you buy; Rarity Radar tracks scarce species and fresh listings. The homepage is now a shopping shelf — Hottest, Discount, Most Popular and Rare picks up front — and every species page now carries price and fossils-for-sale information in its title.",
+      "links": [
+        {
+          "label": "Shopping Tools",
+          "href": "/tools"
+        },
+        {
+          "label": "Best Picker",
+          "href": "/tools/best-picker"
+        },
+        {
+          "label": "Price Checker",
+          "href": "/tools/price-checker"
+        },
+        {
+          "label": "Rarity Radar",
+          "href": "/tools/rarity-radar"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0011",
       "date": "2026-12-16",
