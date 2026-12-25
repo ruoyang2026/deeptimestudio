@@ -2,8 +2,8 @@
 
 // Homepage shelf (2026-12-25): the homepage is a shop shelf, not an
 // intro page — goal: most buy clicks happen right here. Order per user:
-// Hottest first, Most Popular second, then Discount (sampled low far
-// under typical, eBay link sorted cheapest-first) and Rare (only
+// Hottest first, Discount second (sampled low far under typical,
+// eBay link sorted cheapest-first), then Most Popular and Rare (only
 // species with listings > 0; zero-listing watchlist lives on Rarity
 // Radar). Hottest mirrors volume until the weekly snapshot series is
 // long enough (tracking started 2026-12-25, labelled honestly).
@@ -18,19 +18,24 @@ function typicalValue(pick: Pick): number | null {
   return Number.isFinite(v) && v > 0 ? v : null;
 }
 
-// Discount — Must See: sampled low price far under typical
-// (ratio-sorted). Only species with a sampled low + typical qualify —
-// never invented. Card links open eBay sorted price low→high (_sop=15)
-// so the user lands straight on the cheap listings.
-const DISCOUNT: { pick: Pick; ratio: number }[] = (() => {
+// Discount — Must See: per category, only the 1–2 best discounts
+// (sampled low / typical ratio, smallest first) from that category's
+// Most Popular pool — max 6 cards total, never one category hogging
+// the row. Only species with a sampled low + typical qualify and the
+// ratio must be <= 0.35 — never invented, a category with fewer
+// qualifiers simply shows fewer. Card links open eBay sorted price
+// low→high (_sop=15) so the user lands straight on the cheap listings.
+const DISCOUNT_GROUPS: {
+  categoryId: string;
+  categoryLabel: string;
+  deals: { pick: Pick; ratio: number }[];
+}[] = CATEGORIES.map((cat) => {
+  const popular = cat.dimensions.find((d) => d.id === "popular");
   const seen = new Map<string, Pick>();
-  for (const cat of CATEGORIES) {
-    const popular = cat.dimensions.find((d) => d.id === "popular");
-    for (const pick of popular?.picks ?? []) {
-      if (!seen.has(pick.slug)) seen.set(pick.slug, pick);
-    }
+  for (const pick of popular?.picks ?? []) {
+    if (!seen.has(pick.slug)) seen.set(pick.slug, pick);
   }
-  return [...seen.values()]
+  const deals = [...seen.values()]
     .flatMap((pick) => {
       const typical = typicalValue(pick);
       if (pick.low === null || typical === null) return [];
@@ -38,8 +43,9 @@ const DISCOUNT: { pick: Pick; ratio: number }[] = (() => {
       return ratio <= 0.35 ? [{ pick, ratio }] : [];
     })
     .sort((a, b) => a.ratio - b.ratio)
-    .slice(0, 4);
-})();
+    .slice(0, 2);
+  return { categoryId: cat.id, categoryLabel: cat.label, deals };
+}).filter((g) => g.deals.length > 0);
 
 export default function HomeShelf() {
   const [catId, setCatId] = useState(CATEGORIES[0].id);
@@ -95,7 +101,40 @@ export default function HomeShelf() {
         </div>
       </section>
 
-      {/* Second row: Most Popular Top 4 */}
+      {/* Second row: Discount — Must See, cheapest listings first */}
+      <section className="td-dim-row" aria-label="Discount fossils, must see">
+        <div className="td-dim-row__head">
+          <h2>💸 Discount — Must See</h2>
+          <Link className="td-more-btn" href="/tools/price-checker">
+            Price Checker →
+          </Link>
+        </div>
+        <p className="td-dim-blurb">
+          The best entry-price deals in each category — sampled far under
+          the typical price. Buttons open eBay sorted cheapest first —
+          grab the low end before it goes. Asking prices, sampled
+          2026-12-25.
+        </p>
+        <div className="td-discount-groups">
+          {DISCOUNT_GROUPS.map((group) => (
+            <div key={group.categoryId} className="td-discount-group">
+              <h3 className="td-discount-group__label">
+                {group.categoryLabel}
+              </h3>
+              {group.deals.map(({ pick }) => (
+                <PickCard
+                  key={pick.slug}
+                  pick={pick}
+                  dealLabel={`${group.categoryLabel} · from $${pick.low} vs typical ${pick.typical}`}
+                  ebaySort="price-asc"
+                />
+              ))}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Third row: Most Popular Top 4 */}
       <section className="td-dim-row" aria-label={`${category.label} most popular`}>
         <div className="td-dim-row__head">
           <h2>🔥 Most Popular <span className="td-dim__window">past 1–2 years</span></h2>
@@ -110,31 +149,6 @@ export default function HomeShelf() {
         <div className="td-grid td-grid--row">
           {(popular?.picks ?? []).slice(0, 4).map((pick, i) => (
             <PickCard key={pick.slug} pick={pick} rank={i + 1} />
-          ))}
-        </div>
-      </section>
-
-      {/* Bargain zone: discount, cheapest listings first */}
-      <section className="td-dim-row" aria-label="Discount fossils, must see">
-        <div className="td-dim-row__head">
-          <h2>💸 Discount — Must See</h2>
-          <Link className="td-more-btn" href="/tools/price-checker">
-            Price Checker →
-          </Link>
-        </div>
-        <p className="td-dim-blurb">
-          Entry listings sampled far under the typical price. Buttons open
-          eBay sorted cheapest first — grab the low end before it goes.
-          Asking prices, sampled 2026-12-25.
-        </p>
-        <div className="td-grid td-grid--row">
-          {DISCOUNT.map(({ pick }) => (
-            <PickCard
-              key={pick.slug}
-              pick={pick}
-              dealLabel={`from $${pick.low} vs typical ${pick.typical}`}
-              ebaySort="price-asc"
-            />
           ))}
         </div>
       </section>
