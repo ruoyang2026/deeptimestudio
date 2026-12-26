@@ -9,6 +9,7 @@ import {
   SITE_URL,
   SITE_NAME,
 } from "../../lib/dinosaurs";
+import { sampledPrice } from "../../lib/toolsDemo";
 
 type Props = { q?: string; group?: string; page?: string };
 
@@ -51,19 +52,24 @@ export default function DinosaursArchive({ q = "", group = "", page = "" }: Prop
   const startIndex = (currentPage - 1) * PAGE_SIZE;
   const pageItems = filtered.slice(startIndex, startIndex + PAGE_SIZE);
 
-  const cards: CardData[] = pageItems.map((t) => ({
+  const cards: CardData[] = pageItems.map((t) => {
+    // Same listing-count source as the detail page: weekly API snapshot
+    // when sampled, else the category-filtered count from the source json.
+    const listed = sampledPrice(t.slug, t.name)?.listed ?? t.listed;
+    return {
     id: t.id,
     slug: t.slug,
     order: t.group,
     scientificName: t.name,
     age: t.age,
-    distribution: t.listed > 0 ? `${t.listed.toLocaleString()} teeth listed on eBay` : t.distribution,
+    distribution: listed > 0 ? `${listed.toLocaleString()} teeth listed on eBay` : t.distribution,
     cover: t.cover,
     alt: dinoImageAlt(t),
     coverWidth: 800,
     coverHeight: 600,
     drillable: true,
-  }));
+    };
+  });
 
   const collectionSchema = {
     "@context": "https://schema.org",

@@ -14,18 +14,27 @@ import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components
 import { imageObject } from "../../../lib/imageSchema";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription } from "../../../lib/speciesSeo";
+import { sampledPrice } from "../../../lib/toolsDemo";
 
 export const dynamicParams = false;
 
+/** Listed count shown on this page: the API snapshot count when the taxon
+ *  was sampled (same source SpeciesEbayCta uses), otherwise the category-
+ *  filtered count from the source data. One number per page. */
+function listedCount(t: DinoTaxon): number {
+  return sampledPrice(t.slug, t.name)?.listed ?? t.listed;
+}
+
 function describe(t: DinoTaxon): string {
+  const listed = listedCount(t);
   return speciesDescription({
     name: t.name,
     groupLabel: t.group.toLowerCase(),
     period: t.age.split("·")[0]?.trim(),
     distribution: t.distribution,
-    extra: t.listed > 0 ? `${t.listed.toLocaleString()} teeth listed on eBay` : "",
+    extra: listed > 0 ? `${listed.toLocaleString()} teeth listed on eBay` : "",
     photoCount: t.images.length,
-    tail: t.listed > 0 ? `See ${t.name} teeth for sale on eBay.` : "",
+    tail: listed > 0 ? `See ${t.name} teeth for sale on eBay.` : "",
   });
 }
 
@@ -65,6 +74,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
   if (!t) notFound();
   const { prev, next } = getDinoPrevNext(t.slug);
   const description = describe(t);
+  const listed = listedCount(t);
   const pageUrl = `${SITE_URL}/dinosaurs/${t.slug}`;
 
   const related = [
@@ -114,7 +124,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
     { label: "Main distribution", value: t.distribution, full: true },
     {
       label: "Teeth on eBay",
-      value: t.listed > 0 ? `${t.listed.toLocaleString()} tooth listings (checked 2026-12-26)` : "No tooth listings found (checked 2026-12-26)",
+      value: listed > 0 ? `${listed.toLocaleString()} tooth listings (checked 2026-12-26)` : "No tooth listings found (checked 2026-12-26)",
       full: true,
     },
     { label: "About", value: t.intro, full: true },
@@ -145,14 +155,14 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
             </div>
             <div className="tri-detail__chips">
               <span className="tri-chip">{t.age}</span>
-              {t.listed > 0 ? <span className="tri-chip">{t.listed.toLocaleString()} teeth on eBay</span> : null}
+              {listed > 0 ? <span className="tri-chip">{listed.toLocaleString()} teeth on eBay</span> : null}
             </div>
           </div>
         </header>
 
         <SpeciesAnswer name={t.name} group="dinosaur" age={t.age} distribution={t.distribution} photoCount={t.images.length} />
 
-        <SpeciesEbayCta slug={t.slug} name={t.name} group="dinosaur" listed={t.listed} />
+        <SpeciesEbayCta slug={t.slug} name={t.name} group="dinosaur" listed={listed} />
 
         <section className="tri-gallery">
           {t.images.map((img, i) => (
