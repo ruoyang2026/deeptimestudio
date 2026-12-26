@@ -34,55 +34,82 @@ export type Pick = {
   listedLabel?: string; // e.g. "8,300+" when count is a floor
 };
 
-// Initial eBay sample 2026-12-25: listed count + low/median/high asking USD.
+// eBay Browse API snapshot 2026-12-26 (66 species, weekly workflow;
+// data/ebay-snapshots.json). listed = snapshot total for the exact-name
+// query ("<name> fossil" / "<name> tooth fossil", no category filter) —
+// a different scope from the dinosaur tooth survey counts (fossils
+// category only; e.g. Spinosaurus 4,299 here vs 2,100 there). Cards use
+// snapshot numbers uniformly. typical = median asking USD, low = cheapest
+// fixed-price listing (ceil to $), hand-checked 2026-12-26: lows omitted
+// where the cheapest listing was parts/fragments, a wrong species, a
+// generic-title item or a mixed lot.
 const SAMPLE: Record<string, { listed: number; label?: string; low?: number; median: number; high?: number }> = {
-  "elrathia-kingii": { listed: 152, low: 6, median: 30, high: 240 },
-  "eldredgeops-rana": { listed: 31, low: 8, median: 25, high: 1000 },
-  "dicranurus-monstrosus": { listed: 20, low: 206, median: 1300, high: 3450 },
+  "afrovenator": { listed: 79, low: 52, median: 130, high: 689 },
+  "arctinurus-boltoni": { listed: 35, low: 32, median: 200, high: 535 },
   "asaphus-expansus": { listed: 10, low: 32, median: 350, high: 650 },
-  "flexicalymene-retrorsa": { listed: 22, low: 8, median: 35, high: 150 },
-  "gerastos-granulosus": { listed: 38, low: 15, median: 40, high: 663 },
-  "olenellus-gilberti": { listed: 11, low: 35, median: 70, high: 1200 },
-  "arctinurus-boltoni": { listed: 35, low: 32, median: 175, high: 535 },
-  "phacops-sp": { listed: 310, low: 10, median: 40, high: 685 },
-  "ditomopyge-scitula": { listed: 19, low: 13, median: 37, high: 40 },
-  "illaenus-sp": { listed: 12, low: 16, median: 100, high: 950 },
+  "asteroceras-sp": { listed: 63, low: 24, median: 167, high: 1524 },
+  "baculites-compressus": { listed: 34, low: 5, median: 20, high: 175 },
+  "carcharias-taurus": { listed: 51, low: 12, median: 28, high: 49 },
+  "carcharodontosaurus": { listed: 526, low: 70, median: 220, high: 1050 },
+  "cleoniceras-sp": { listed: 540, low: 10, median: 36, high: 391 },
+  "cosmopolitodus-hastalis": { listed: 69, low: 10, median: 48, high: 225 },
+  "cretalamna-appendiculata": { listed: 65, low: 6, median: 17, high: 79 },
+  "cretoxyrhina-mantelli": { listed: 50, low: 10, median: 25, high: 270 },
+  "crioceratites-sp": { listed: 50, low: 60, median: 107, high: 2844 },
+  "crotalocephalus-sp": { listed: 153, low: 24, median: 62, high: 700 },
+  "dactylioceras-athleticum": { listed: 21, low: 10, median: 40, high: 771 },
+  "desmoceras-sp": { listed: 57, low: 6, median: 23, high: 212 },
+  "dicranurus-monstrosus": { listed: 22, low: 207, median: 1299, high: 3450 },
+  "discoscaphites-conradi": { listed: 6, median: 77, high: 614 },
+  "ditomopyge-scitula": { listed: 19, low: 13, median: 39, high: 40 },
+  "douvilleiceras-sp": { listed: 220, low: 11, median: 75, high: 440 },
+  "drotops-megalomanicus": { listed: 87, median: 303, high: 4200 },
+  "edmontosaurus": { listed: 100, low: 10, median: 40, high: 300 },
+  "eldredgeops-rana": { listed: 30, low: 8, median: 50, high: 1000 },
+  "elrathia-kingii": { listed: 142, low: 6, median: 26, high: 240 },
+  "enchodus": { listed: 381, low: 2, median: 12, high: 175 },
+  "eubostrychoceras-sp": { listed: 56, low: 31, median: 77, high: 920 },
+  "flexicalymene-retrorsa": { listed: 24, low: 8, median: 20, high: 150 },
+  "galeocerdo-cuvier": { listed: 112, low: 7, median: 27, high: 205 },
+  "gerastos-granulosus": { listed: 30, low: 15, median: 50, high: 665 },
+  "globidens": { listed: 231, low: 5, median: 5, high: 406 },
+  "hadrosaur": { listed: 118, low: 10, median: 35, high: 500 },
+  "hemipristis-serra": { listed: 250, low: 5, median: 22, high: 640 },
+  "hildoceras-bifrons": { listed: 29, low: 9, median: 31, high: 750 },
+  "hollardops-mesocristata": { listed: 126, low: 8, median: 75, high: 860 },
+  "hoploscaphites-nodosus": { listed: 11, median: 280, high: 458 },
+  "illaenus-sp": { listed: 16, low: 16, median: 86, high: 900 },
+  "itagnostus-interstrictus": { listed: 54, low: 5, median: 13, high: 93 },
+  "kosmoceras-sp": { listed: 52, low: 10, median: 22, high: 200 },
+  "lytoceras-fimbriatum": { listed: 31, low: 29, median: 50, high: 182 },
+  "majungasaurus": { listed: 110, low: 35, median: 63, high: 300 },
+  "mammites-nodosoides": { listed: 32, low: 19, median: 40, high: 350 },
+  "mantelliceras-sp": { listed: 48, low: 10, median: 42, high: 292 },
+  "mosasaur": { listed: 771, low: 3, median: 16, high: 250 },
+  "mosasaurus": { listed: 754, low: 3, median: 35, high: 700 },
+  "olenellus-gilberti": { listed: 14, low: 35, median: 119, high: 1200 },
+  "otodus-angustidens": { listed: 80, low: 7, median: 45, high: 417 },
+  "otodus-auriculatus": { listed: 53, median: 38, high: 200 },
+  "otodus-chubutensis": { listed: 64, median: 50, high: 3371 },
+  "otodus-megalodon": { listed: 480, median: 35, high: 3900 },
+  "otodus-obliquus": { listed: 585, low: 5, median: 24, high: 249 },
+  "perisphinctes-sp": { listed: 137, low: 6, median: 30, high: 400 },
+  "phacops-sp": { listed: 270, median: 60, high: 400 },
+  "pliosaurus": { listed: 421, low: 9, median: 10, high: 3000 },
+  "prognathodon": { listed: 129, low: 16, median: 59, high: 1200 },
+  "promicroceras-planicosta": { listed: 41, low: 13, median: 20, high: 307 },
+  "ptychodus-mortoni": { listed: 3, median: 50, high: 75 },
+  "quenstedtoceras-lamberti": { listed: 18, low: 9, median: 33, high: 235 },
+  "sauropod": { listed: 170, low: 20, median: 90, high: 1999 },
+  "scapanorhynchus-texanus": { listed: 141, low: 5, median: 15, high: 100 },
+  "spinosaurus": { listed: 4299, median: 71, high: 385 },
+  "squalicorax-kaupi": { listed: 93, low: 4, median: 10, high: 30 },
+  "striatolamia-macrota": { listed: 49, low: 4, median: 13, high: 83 },
+  "suchomimus": { listed: 117, low: 30, median: 90, high: 1500 },
+  "tragophylloceras-sp": { listed: 84, low: 18, median: 104, high: 384 },
+  "triceratops": { listed: 273, low: 8, median: 37, high: 750 },
+  "tyrannosaurus": { listed: 257, median: 404, high: 12000 },
   "walliserops-trifurcatus": { listed: 7, low: 500, median: 790, high: 1600 },
-  "dactylioceras-athleticum": { listed: 18, low: 9, median: 40, high: 769 },
-  "promicroceras-planicosta": { listed: 39, low: 13, median: 30, high: 306 },
-  "perisphinctes-sp": { listed: 140, low: 6, median: 25, high: 400 },
-  "quenstedtoceras-lamberti": { listed: 15, low: 1, median: 34, high: 235 },
-  "baculites-compressus": { listed: 29, low: 5, median: 30, high: 180 },
-  "mammites-nodosoides": { listed: 32, low: 19, median: 45, high: 595 },
-  "hildoceras-bifrons": { listed: 28, low: 9, median: 31, high: 750 },
-  "asteroceras-sp": { listed: 64, low: 23, median: 170, high: 1520 },
-  "crioceratites-sp": { listed: 50, low: 60, median: 100, high: 2844 },
-  "hoploscaphites-nodosus": { listed: 11, low: 25, median: 155, high: 457 },
-  "otodus-megalodon": { listed: 8300, label: "8,300+", low: 8, median: 55, high: 749 },
-  "otodus-obliquus": { listed: 813, low: 7, median: 25, high: 295 },
-  "otodus-chubutensis": { listed: 63, low: 20, median: 50, high: 3363 },
-  "cretoxyrhina-mantelli": { listed: 59, low: 10, median: 25, high: 270 },
-  "cosmopolitodus-hastalis": { listed: 287, low: 8, median: 28, high: 1200 },
-  "hemipristis-serra": { listed: 297, low: 4, median: 18, high: 640 },
-  "galeocerdo-cuvier": { listed: 112, low: 7, median: 18, high: 204 },
-  // Round 2 sample 2026-12-25. Lows verified 2026-12-25 via eBay price-asc
-  // (excl. auction starts/stamps/replicas/parts): Phacops 10, Cleoniceras 12,
-  // Douvilleiceras 11, Crotalocephalus 24, Hollardops 8, Squalicorax 4.
-  "crotalocephalus-sp": { listed: 191, low: 24, median: 80 },
-  "hollardops-mesocristata": { listed: 134, low: 8, median: 75 },
-  "drotops-megalomanicus": { listed: 96, median: 270 },
-  "itagnostus-interstrictus": { listed: 54, median: 13 },
-  "cleoniceras-sp": { listed: 541, low: 12, median: 25 },
-  "douvilleiceras-sp": { listed: 224, low: 11, median: 30 },
-  "tragophylloceras-sp": { listed: 83, median: 65 },
-  "desmoceras-sp": { listed: 57, median: 25 },
-  "kosmoceras-sp": { listed: 51, median: 20 },
-  "mantelliceras-sp": { listed: 42, median: 35 },
-  "squalicorax-kaupi": { listed: 348, low: 4, median: 15 },
-  "carcharias-taurus": { listed: 291, median: 20 },
-  "ptychodus-mortoni": { listed: 90, median: 15 },
-  "otodus-angustidens": { listed: 80, median: 40 },
-  "otodus-auriculatus": { listed: 45, median: 48 },
 };
 
 function applySample(pick: Pick): Pick {
@@ -92,13 +119,15 @@ function applySample(pick: Pick): Pick {
     ...pick,
     listed: sm.listed,
     listedLabel: sm.label,
-    low: sm.low ?? pick.low,
-    high: sm.high ?? pick.high,
+    // Sampled species: snapshot is authoritative — an omitted low means
+    // the cheapest listing failed the hand check, never fall back.
+    low: sm.low ?? null,
+    high: sm.high ?? null,
     typical: `~$${sm.median.toLocaleString()}`,
   };
 }
 
-/** Sampled price for a species page (2026-12-25 sample): typical (median
+/** Sampled price for a species page (2026-12-26 API snapshot): typical (median
  *  asking) + verified entry price + listed count. Null when unsampled —
  *  species pages then show no price rather than an invented one. */
 export function sampledPrice(
@@ -391,16 +420,15 @@ function beautyDims(
   ];
 }
 
-// Dinosaur teeth (2026-12-26): listing counts from the user's eBay tooth
-// survey 2026-12-26 (exact-name "tooth fossil" search, fossils category).
-// No price sampling yet — typical stays null ("Check live prices") rather
-// than inventing prices; weekly snapshot will fill them in.
+// Dinosaur teeth (2026-12-26): picks from the user's eBay tooth survey;
+// listed/typical/low from the 2026-12-26 Browse API snapshot via SAMPLE
+// (exact-name query, no category filter — see SAMPLE note on scope).
 function dino(slug: string, name: string, hook: string, origin: string | null, age: string, listed: number, beauty?: BeautyLabel): Pick {
-  return {
+  return applySample({
     slug, name, cover: `images/dinosaurs/${slug}/cover.webp`, beauty, hook, origin, age,
     low: null, high: null, typical: null,
     ebayQuery: `${name} tooth fossil`, listed,
-  };
+  });
 }
 const SPINOSAURUS = dino("spinosaurus", "Spinosaurus", "The most-listed dinosaur tooth on eBay — conical river-monster teeth from Morocco.", "Morocco", "Cretaceous · ~100 million years ago", 2100, "Most dramatic");
 const MOSASAUR = dino("mosasaur", "Mosasaur", "The sea lizard that ruled the Cretaceous oceans — teeth everywhere, prices friendly.", "Morocco", "Cretaceous · ~70 million years ago", 675, "Biggest");
@@ -419,7 +447,7 @@ const AFROVENATOR = dino("afrovenator", "Afrovenator", "Saharan allosaur relativ
 const HADROSAUR = dino("hadrosaur", "Hadrosaur", "Duck-billed dinosaur teeth — hundreds packed in dental batteries.", "Montana, USA", "Cretaceous · ~75 million years ago", 64, "Most complete");
 const EDMONTOSAURUS = dino("edmontosaurus", "Edmontosaurus", "The classic hadrosaur — Hell Creek chewing teeth.", "Montana, USA", "Cretaceous · ~68 million years ago", 57, "Best colour");
 
-const DINO_POPULAR = [SPINOSAURUS, MOSASAUR, PLIOSAURUS, CARCHARODONTOSAURUS, ENCHODUS, GLOBIDENS, TRICERATOPS, MOSASAURUS, SAUROPOD, TYRANNOSAURUS, PROGNATHODON, SUCHOMIMUS, MAJUNGASAURUS, AFROVENATOR, HADROSAUR, EDMONTOSAURUS];
+const DINO_POPULAR = [SPINOSAURUS, MOSASAUR, MOSASAURUS, CARCHARODONTOSAURUS, PLIOSAURUS, ENCHODUS, TRICERATOPS, TYRANNOSAURUS, GLOBIDENS, SAUROPOD, PROGNATHODON, HADROSAUR, SUCHOMIMUS, MAJUNGASAURUS, EDMONTOSAURUS, AFROVENATOR];
 
 export const CATEGORIES: Category[] = [
   {
