@@ -1,0 +1,1039 @@
+{
+  "snapshots": [
+    {
+      "date": "2026-12-26",
+      "sampledAt": "2026-12-26T01:06:15.423Z",
+      "source": "eBay Browse API item_summary/search, EBAY_US, limit=50, asking USD, pollution titles excluded",
+      "species": {
+        "arctinurus-boltoni": {
+          "query": "Arctinurus boltoni fossil",
+          "total": 35,
+          "returned": 35,
+          "kept": 35,
+          "excluded": 0,
+          "low": 9.99,
+          "median": 185,
+          "high": 535,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "TRILOBITE FOSSIL DISPLAY NAME PLATE - EXHIBIT ARTIFACT LABEL-MUSEUM QUALITY",
+            "price": 9.99,
+            "itemId": "v1|186006718293|694024822125",
+            "url": "https://www.ebay.com/itm/186006718293?_skw=Arctinurus+boltoni+fossil&hash=item2b4edd4755:g:yngAAOSwCJlkwRup",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "asaphus-expansus": {
+          "query": "Asaphus expansus fossil",
+          "total": 10,
+          "returned": 10,
+          "kept": 10,
+          "excluded": 0,
+          "low": 32,
+          "median": 349.97,
+          "high": 650,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Ordovician Asaphus (Asaphus) expansus Large Trilobite on Matrix Öland W47-10",
+            "price": 32,
+            "itemId": "v1|206734706149|0",
+            "url": "https://www.ebay.com/itm/206734706149?_skw=Asaphus+expansus+fossil&hash=item30225945e5:g:GmUAAeSwlYhqbJO1",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "asteroceras-sp": {
+          "query": "Asteroceras fossil",
+          "total": 63,
+          "returned": 50,
+          "kept": 48,
+          "excluded": 2,
+          "low": 2.4,
+          "median": 162,
+          "high": 1524.45,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Fossils",
+            "price": 2.4,
+            "itemId": "v1|287018490939|0",
+            "url": "https://www.ebay.com/itm/287018490939?_skw=Asteroceras+fossil&hash=item42d3a29c3b:g:TUEAAeSwKxdpRARA",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "baculites-compressus": {
+          "query": "Baculites compressus fossil",
+          "total": 34,
+          "returned": 34,
+          "kept": 33,
+          "excluded": 1,
+          "low": 4.99,
+          "median": 30,
+          "high": 189.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Baculites, Deer Heart Clam & Gastropod Fossil Ozan TX",
+            "price": 4.99,
+            "itemId": "v1|227363570809|0",
+            "url": "https://www.ebay.com/itm/227363570809?_skw=Baculites+compressus+fossil&hash=item34efecc479:g:SkoAAeSwVPFqGZvL",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "carcharias-taurus": {
+          "query": "Carcharias taurus tooth fossil",
+          "total": 51,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 11.99,
+          "median": 28.49,
+          "high": 49.49,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "All Natural Sand Tiger Carcharias Taurus Fossil Shark Tooth South Carolina",
+            "price": 11.99,
+            "itemId": "v1|287803724966|0",
+            "url": "https://www.ebay.com/itm/287803724966?_skw=Carcharias+taurus+tooth+fossil&hash=item43027054a6:g:YF4AAeSw5shrHW0A",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "cleoniceras-sp": {
+          "query": "Cleoniceras fossil",
+          "total": 540,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 9.95,
+          "median": 38,
+          "high": 391,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "AMMONITE FOSSIL FRONT POLISHED CLEONICERAS CLEON 35-40mm Each Fossil",
+            "price": 9.95,
+            "itemId": "v1|235982099710|0",
+            "url": "https://www.ebay.com/itm/235982099710?_skw=Cleoniceras+fossil&hash=item36f1a114fe:g:4CoAAeSwp6xnwT6s&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLWm8Wf3hfr2wP9WOtVRNqYK1zjh2JKPvlVbH7FxT8BsHEVxBNeFkcOnAKRf0n5m%2FgCSYWQWZdP6yh%2BD%2FY5704eUWnIwbMh0EU05eWEkHmzNm%2FwdsxgG1w5cNzd8LcMy1sPOtGolELmq4lw50VKmBrWXpGyPzb5Z2QyS6mzVEzJs4apx8ySCqJcait2yUfsDrHTp4JhLA0TNUOAi6I%2FqYV24jElQsoQrMB2%2FpfnyuxnfeXLsXkEbUtduE3dnMEty7U3lFh4IhNz0EvQ0Q%2BY3ez3ENIMYquXWb7yp9KgjXOsvw%3D%3D",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "cosmopolitodus-hastalis": {
+          "query": "Cosmopolitodus hastalis tooth fossil",
+          "total": 69,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 3.99,
+          "median": 29.99,
+          "high": 225,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Hastalis 0.89\" Fossil White Shark Tooth - South Carolina",
+            "price": 3.99,
+            "itemId": "v1|397683234577|0",
+            "url": "https://www.ebay.com/itm/397683234577?_skw=Cosmopolitodus+hastalis+tooth+fossil&hash=item5c97c49711:g:HHMAAeSwoONpqoXr",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "cretalamna-appendiculata": {
+          "query": "Cretalamna appendiculata tooth fossil",
+          "total": 65,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 6,
+          "median": 18,
+          "high": 399.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Cretaceous lamniform shark tooth -Cretalamna appendiculata, Tambov region Russia",
+            "price": 6,
+            "itemId": "v1|266723033655|0",
+            "url": "https://www.ebay.com/itm/266723033655?_skw=Cretalamna+appendiculata+tooth+fossil&hash=item3e19ee8237:g:Y3UAAOSwonpl9ZBJ",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "cretoxyrhina-mantelli": {
+          "query": "Cretoxyrhina mantelli tooth fossil",
+          "total": 50,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 9.99,
+          "median": 25,
+          "high": 270,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Cretoxyrhina mantelli Fossil Sharks Tooth Mississippi Eutaw Formation",
+            "price": 9.99,
+            "itemId": "v1|177054016099|0",
+            "url": "https://www.ebay.com/itm/177054016099?_skw=Cretoxyrhina+mantelli+tooth+fossil&hash=item29393de263:g:hEUAAOSwlVtlEhq4",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "crioceratites-sp": {
+          "query": "Crioceratites fossil",
+          "total": 50,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 2,
+          "median": 44.5,
+          "high": 3400,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Crinoid Fossil Stone",
+            "price": 2,
+            "itemId": "v1|286367496689|0",
+            "url": "https://www.ebay.com/itm/286367496689?_skw=Crioceratites+fossil&hash=item42acd539f1:g:9IIAAOSw2p9nu9CQ",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "crotalocephalus-sp": {
+          "query": "Crotalocephalus fossil",
+          "total": 153,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 23.99,
+          "median": 63.69,
+          "high": 700,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Colorful Crotalocephalus trilobite fossil Devonian Top quality ",
+            "price": 23.99,
+            "itemId": "v1|278375946520|0",
+            "url": "https://www.ebay.com/itm/278375946520?_skw=Crotalocephalus+fossil&hash=item40d07fd918:g:9MgAAeSwweRqmzIz",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "dactylioceras-athleticum": {
+          "query": "Dactylioceras athleticum fossil",
+          "total": 21,
+          "returned": 21,
+          "kept": 21,
+          "excluded": 0,
+          "low": 9.43,
+          "median": 39.99,
+          "high": 1275,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Ammonite Fossil: Dactylioceras athleticum split nodule",
+            "price": 9.43,
+            "itemId": "v1|168931131573|0",
+            "url": "https://www.ebay.com/itm/168931131573?_skw=Dactylioceras+athleticum+fossil&hash=item27551480b5:g:m-sAAOSwPMBoG3aT",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "desmoceras-sp": {
+          "query": "Desmoceras fossil",
+          "total": 57,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 5.12,
+          "median": 24.11,
+          "high": 695.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Cretaceous ammonite fossil Desmoceras latidorsatum  Madagascar #11",
+            "price": 5.12,
+            "itemId": "v1|257905237180|0",
+            "url": "https://www.ebay.com/itm/257905237180?_skw=Desmoceras+fossil&hash=item3c0c599cbc:g:WhwAAeSw8ZRrJme9",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "dicranurus-monstrosus": {
+          "query": "Dicranurus monstrosus fossil",
+          "total": 22,
+          "returned": 22,
+          "kept": 22,
+          "excluded": 0,
+          "low": 49.99,
+          "median": 1294.5,
+          "high": 3450,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Museum grade cephalopod fossil: Bolivia devonian Orthoceras fossil",
+            "price": 49.99,
+            "itemId": "v1|407056743887|0",
+            "url": "https://www.ebay.com/itm/407056743887?_skw=Dicranurus+monstrosus+fossil&hash=item5ec678fdcf:g:fmsAAeSwIxRqTYGA&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJyxUH4fHoyz34SIza3MNVm%2BJktIOR7oI825513x93REGsPigNpaMq%2BhvqiWajg9DEU80qF6%2BrwU9dL2keEnK0OL4VsnFeDJRx6xPEhBhsAI1gZMGTXaq4hjvZVmyHL43GKWGmPNRRdMU4lpFOYoZaUN19YMe0dPcv63nOqjnGDsSaaszTerEFM5mj6BEhw88isBrm1gxPXFd9hI67zKppfpEbW2T3h9wTwacWcthkUm6HsEto6hTuD7YizqhZhUOuRjz2WQV0whHZvJ18zfz7AsV6z3C0789wIq3344R920r9MZcfRWRK4MoOGw42iWsk%3D",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "discoscaphites-conradi": {
+          "query": "Discoscaphites conradi fossil",
+          "total": 6,
+          "returned": 6,
+          "kept": 6,
+          "excluded": 0,
+          "low": 75,
+          "median": 215,
+          "high": 613.87,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Ammonite – Discoscaphites gulosus | FOS 200B",
+            "price": 75,
+            "itemId": "v1|227389466121|0",
+            "url": "https://www.ebay.com/itm/227389466121?_skw=Discoscaphites+conradi+fossil&hash=item34f177e609:g:fEMAAOSwFmRi3e97",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "ditomopyge-scitula": {
+          "query": "Ditomopyge scitula fossil",
+          "total": 19,
+          "returned": 19,
+          "kept": 19,
+          "excluded": 0,
+          "low": 12.79,
+          "median": 25.58,
+          "high": 39.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Pennsylvanian trilobite fossil Ditomopyge scitula Graford Formation Texas #3",
+            "price": 12.79,
+            "itemId": "v1|255454135152|0",
+            "url": "https://www.ebay.com/itm/255454135152?_skw=Ditomopyge+scitula+fossil&hash=item3b7a40c370:g:KEYAAOSwkgBiPZJG",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "douvilleiceras-sp": {
+          "query": "Douvilleiceras fossil",
+          "total": 220,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 10.99,
+          "median": 72.43,
+          "high": 439.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Ammonite Douvilleiceras Rare Cretaceous Madagascar 1.5 inch E25",
+            "price": 10.99,
+            "itemId": "v1|223476029723|0",
+            "url": "https://www.ebay.com/itm/223476029723?_skw=Douvilleiceras+fossil&hash=item340835991b:g:Ja4AAOSwsptb5hZ1",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "drotops-megalomanicus": {
+          "query": "Drotops fossil",
+          "total": 87,
+          "returned": 50,
+          "kept": 48,
+          "excluded": 2,
+          "low": 9.99,
+          "median": 301.28,
+          "high": 4200,
+          "auctions": 2,
+          "lowestListing": {
+            "title": "TRILOBITE FOSSIL DISPLAY NAME PLATE - EXHIBIT ARTIFACT LABEL-MUSEUM QUALITY",
+            "price": 9.99,
+            "itemId": "v1|186006718293|694024822127",
+            "url": "https://www.ebay.com/itm/186006718293?_skw=Drotops+fossil&hash=item2b4edd4755:g:yngAAOSwCJlkwRup",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "eldredgeops-rana": {
+          "query": "Eldredgeops rana fossil",
+          "total": 30,
+          "returned": 30,
+          "kept": 30,
+          "excluded": 0,
+          "low": 7.99,
+          "median": 23.99,
+          "high": 1000,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Ohio Fossil Trilobite Eldredgeops rana Devonian Age Bug",
+            "price": 7.99,
+            "itemId": "v1|175605844087|0",
+            "url": "https://www.ebay.com/itm/175605844087?_skw=Eldredgeops+rana+fossil&hash=item28e2ec8877:g:MHcAAOSwPbJj5G-A",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "elrathia-kingii": {
+          "query": "Elrathia kingii fossil",
+          "total": 142,
+          "returned": 50,
+          "kept": 48,
+          "excluded": 2,
+          "low": 6,
+          "median": 29,
+          "high": 240,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Elrathia kingii Trilobite Fossil - Wheeler Shale Fm. - Millard Co., UT",
+            "price": 6,
+            "itemId": "v1|235799895026|0",
+            "url": "https://www.ebay.com/itm/235799895026?_skw=Elrathia+kingii+fossil&hash=item36e6c4dbf2:g:eRIAAOSwcf5njpca",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "eubostrychoceras-sp": {
+          "query": "Eubostrychoceras fossil",
+          "total": 56,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 6.75,
+          "median": 76.73,
+          "high": 15000,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Honeycomb Fossil Very Detailed Shown Wet And Dry 6.25 Oz  - Z183",
+            "price": 6.75,
+            "itemId": "v1|176964252392|0",
+            "url": "https://www.ebay.com/itm/176964252392?_skw=Eubostrychoceras+fossil&hash=item2933e432e8:g:sFQAAeSwwcNn6BxX&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKVo4YZ%2BaJqgrEDfR7atPXtec4lYbUjLu5vxuoRrsNiTehxD41tdvRdVQ528A%2BjuJdAMo9tm38dWO9jYTmg7ywFvzk5lG%2Bo6bzHnXUrQOTb4%2Bg%2Bc2qDlJ7DGqB7dzEPzbsze%2BTobGcp1TOrIC0vQWFExCB%2FSuEMNraoA1--CQCM1%2BUkmmlLFJ3Khe7SYrOaG%2F00arDf%2BMAKvplq5lYRuhtmYZZbz3zdiheHGvc2BxkJpn%2BioJVymTolYbrK8V8UtVysMudfiz1OTiNMEaho2OoltcaAL64MxPDSHci5T77Er9zkvDMIcLAnTm7OPHcyWek%3D",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "flexicalymene-retrorsa": {
+          "query": "Flexicalymene retrorsa fossil",
+          "total": 24,
+          "returned": 24,
+          "kept": 24,
+          "excluded": 0,
+          "low": 8,
+          "median": 49.62,
+          "high": 711,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Flexicalymene 3.6\" Trilobite Fossil - Morocco - 430+ Million Years Old",
+            "price": 8,
+            "itemId": "v1|235897224710|0",
+            "url": "https://www.ebay.com/itm/235897224710?_skw=Flexicalymene+retrorsa+fossil&hash=item36ec91fe06:g:GscAAOSwbE1n8B1C",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "galeocerdo-cuvier": {
+          "query": "Galeocerdo cuvier tooth fossil",
+          "total": 112,
+          "returned": 50,
+          "kept": 49,
+          "excluded": 1,
+          "low": 6.99,
+          "median": 29.24,
+          "high": 212.5,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Galeocerdo cuvier 0.73\" Fossil Tiger Shark Tooth - Carolinas",
+            "price": 6.99,
+            "itemId": "v1|397294676641|0",
+            "url": "https://www.ebay.com/itm/397294676641?_skw=Galeocerdo+cuvier+tooth+fossil&hash=item5c809baaa1:g:aY0AAeSwEgFpG5wq",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "gerastos-granulosus": {
+          "query": "Gerastos granulosus fossil",
+          "total": 30,
+          "returned": 30,
+          "kept": 30,
+          "excluded": 0,
+          "low": 9.99,
+          "median": 55,
+          "high": 11000,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "TRILOBITE FOSSIL DISPLAY NAME PLATE - EXHIBIT ARTIFACT LABEL-MUSEUM QUALITY",
+            "price": 9.99,
+            "itemId": "v1|186006718293|694024822106",
+            "url": "https://www.ebay.com/itm/186006718293?_skw=Gerastos+granulosus+fossil&hash=item2b4edd4755:g:yngAAOSwCJlkwRup",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "hemipristis-serra": {
+          "query": "Hemipristis serra tooth fossil",
+          "total": 250,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 4.19,
+          "median": 21.87,
+          "high": 639.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Hemipristis serra Fossil Snaggle Shark Tooth Virginia, Hemi",
+            "price": 4.19,
+            "itemId": "v1|267548891245|0",
+            "url": "https://www.ebay.com/itm/267548891245?_skw=Hemipristis+serra+tooth+fossil&hash=item3e4b28186d:g:tgMAAeSwWHlpFm67",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "hildoceras-bifrons": {
+          "query": "Hildoceras bifrons fossil",
+          "total": 29,
+          "returned": 29,
+          "kept": 29,
+          "excluded": 0,
+          "low": 8.89,
+          "median": 30.69,
+          "high": 750,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "HILDOCERAS bifrons Ammonite Yorkshire Coast, Whitby , UK SPLIT NODULE",
+            "price": 8.89,
+            "itemId": "v1|257037888472|0",
+            "url": "https://www.ebay.com/itm/257037888472?_skw=Hildoceras+bifrons+fossil&hash=item3bd8a6ebd8:g:QPkAAeSwTg5oSwwY",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "hollardops-mesocristata": {
+          "query": "Hollardops fossil",
+          "total": 126,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 7.99,
+          "median": 75,
+          "high": 860,
+          "auctions": 2,
+          "lowestListing": {
+            "title": "TRILOBITE HOLLARDOPS Fossil Sea Life Mineral Specimen Devonian MOROCCO",
+            "price": 7.99,
+            "itemId": "v1|366653623212|0",
+            "url": "https://www.ebay.com/itm/366653623212?_skw=Hollardops+fossil&hash=item555e424bac:g:WKYAAeSwWOBqnkpQ",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "hoploscaphites-nodosus": {
+          "query": "Hoploscaphites nodosus fossil",
+          "total": 11,
+          "returned": 11,
+          "kept": 11,
+          "excluded": 0,
+          "low": 25,
+          "median": 155,
+          "high": 590,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Nice Complete Fossil Captorhinus Ulna Permian Age From Lawton Ok.",
+            "price": 25,
+            "itemId": "v1|306807240723|0",
+            "url": "https://www.ebay.com/itm/306807240723?_skw=Hoploscaphites+nodosus+fossil&hash=item476f22f813:g:kToAAeSwzNppqzAl",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "illaenus-sp": {
+          "query": "Illaenus fossil",
+          "total": 16,
+          "returned": 16,
+          "kept": 16,
+          "excluded": 0,
+          "low": 15,
+          "median": 53.79,
+          "high": 950,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "1 High Grade Flexicalymene Trilobite Fossil Morocco 400 million years old",
+            "price": 15,
+            "itemId": "v1|395555977193|0",
+            "url": "https://www.ebay.com/itm/395555977193?_skw=Illaenus+fossil&hash=item5c18f937e9:g:am0AAeSwOtdpg8JZ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKLrrNFI2dw4Mym0tUlGvFaqcHB3vcNTVFgHPJm4%2B1N2%2BkOrHiU3A%2FuITPDDlsIZneD1KTQmvNMIPM6jUp3PKevbzW9gRrb46voLGr6Pc2ZF7z%2B6Isi2z6cFf2CqjWAmCviN1ITuvWXPfRhFKDelK4SdCEg5uM5ZdnexKxyZGse6w9IgB7NCz9J4z1hhnCG%2BHYHY7aZ%2BREpZ23PdluWvXAwXR0svxbEOXtTpzKgE9tavt80MKI4DZcbDduUC6P0Rd9Q99NoiyKtWNu1LD9hFgRxqxg4r5BmcerOOjRTv64wMA%3D%3D",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "itagnostus-interstrictus": {
+          "query": "Itagnostus interstrictus fossil",
+          "total": 54,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 5,
+          "median": 19.18,
+          "high": 2500,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Cambrian Itagnostus (peronopsis) interstrictus trilobite fossil on matrix Utah",
+            "price": 5,
+            "itemId": "v1|168142997714|0",
+            "url": "https://www.ebay.com/itm/168142997714?_skw=Itagnostus+interstrictus+fossil&hash=item27261a88d2:g:U8gAAOSwih1krtXq",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "kosmoceras-sp": {
+          "query": "Kosmoceras fossil",
+          "total": 52,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 9.99,
+          "median": 30.69,
+          "high": 295,
+          "auctions": 1,
+          "lowestListing": {
+            "title": "Kosmoceras Ammonite Fossil Shells From The Jurassic Of England UK",
+            "price": 9.99,
+            "itemId": "v1|176505680329|0",
+            "url": "https://www.ebay.com/itm/176505680329?_skw=Kosmoceras+fossil&hash=item29188ef1c9:g:QVQAAOSw5gVmrq8p",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "lytoceras-fimbriatum": {
+          "query": "Lytoceras fimbriatum fossil",
+          "total": 31,
+          "returned": 31,
+          "kept": 31,
+          "excluded": 0,
+          "low": 28.12,
+          "median": 56,
+          "high": 3000,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "LARGE LYTOCERAS AMMONITE WHITBY YORKSHIRE UK DINOSAUR FOSSIL",
+            "price": 28.12,
+            "itemId": "v1|256689076236|0",
+            "url": "https://www.ebay.com/itm/256689076236?_skw=Lytoceras+fimbriatum+fossil&hash=item3bc3dc780c:g:ocIAAOSwh1JnG4sv&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKcX0l%2BT1sQy%2FtLTA2kmgjVHmdDoqd0p6%2BGtYxY542NE7M9QqOzimwJ%2F%2Blgym78P9DTGuXosYXgZO5dV1RFsaZgCrkozGCkkzQOW7VRpWc%2F2SxwHVwgzSyBaFXityDdBU7agKmQ2qG7%2BCa%2BD5G81BS0zepVDWEduo8cVPOgojn0YoAtF1b2dhsQZGn02yV8x4OXYXp94kTLYljunGlal33L0CTqtcaP3T18pILB%2BeF6xP3jCNKzcbOdfqvLjDnUUHRodjp3EM64gmJJHY7Pk%2BidcOCfznNZFsViPS465gama%2B3dhZbfKXx9MRHFDgKmjXs%3D",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "mammites-nodosoides": {
+          "query": "Mammites nodosoides fossil",
+          "total": 32,
+          "returned": 32,
+          "kept": 32,
+          "excluded": 0,
+          "low": 19,
+          "median": 43.85,
+          "high": 595,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Cut & Polished Mammites Nodosoides Ammonite Fossil Rare Natural Ammonite ",
+            "price": 19,
+            "itemId": "v1|147343008167|0",
+            "url": "https://www.ebay.com/itm/147343008167?_skw=Mammites+nodosoides+fossil&hash=item224e53e1a7:g:WtUAAeSwr0NqGsGa",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "mantelliceras-sp": {
+          "query": "Mantelliceras fossil",
+          "total": 48,
+          "returned": 48,
+          "kept": 47,
+          "excluded": 1,
+          "low": 9.99,
+          "median": 39.96,
+          "high": 1999.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Ammonite Fossil Mantelliceras brazoensis Texas Cretaceous Age Del Rio Formation",
+            "price": 9.99,
+            "itemId": "v1|177703759418|0",
+            "url": "https://www.ebay.com/itm/177703759418?_skw=Mantelliceras+fossil&hash=item295ff82e3a:g:DEcAAeSwIPJpSvbU",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "olenellus-gilberti": {
+          "query": "Olenellus gilberti fossil",
+          "total": 14,
+          "returned": 14,
+          "kept": 14,
+          "excluded": 0,
+          "low": 35,
+          "median": 77.5,
+          "high": 1200,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Nice Outlined Lower Cambrian Trilobite, “Olenellus gilberti” Pioche Fm, Nevada",
+            "price": 35,
+            "itemId": "v1|186652976404|0",
+            "url": "https://www.ebay.com/itm/186652976404?_skw=Olenellus+gilberti+fossil&hash=item2b75626514:g:IsMAAOSwIsBmy3rV",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "otodus-angustidens": {
+          "query": "Otodus angustidens tooth fossil",
+          "total": 80,
+          "returned": 50,
+          "kept": 49,
+          "excluded": 1,
+          "low": 6.99,
+          "median": 74.99,
+          "high": 1020,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Angustidens 1.14\" Fossil Shark Tooth - South Carolina - Otodus angustidens",
+            "price": 6.99,
+            "itemId": "v1|397683234567|0",
+            "url": "https://www.ebay.com/itm/397683234567?_skw=Otodus+angustidens+tooth+fossil&hash=item5c97c49707:g:~KkAAeSwNKxpqoYf",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "otodus-auriculatus": {
+          "query": "Otodus auriculatus tooth fossil",
+          "total": 53,
+          "returned": 50,
+          "kept": 49,
+          "excluded": 1,
+          "low": 3,
+          "median": 53.95,
+          "high": 290.4,
+          "auctions": 1,
+          "lowestListing": {
+            "title": "1 Fossil Otodus shark tooth",
+            "price": 3,
+            "itemId": "v1|155803529479|0",
+            "url": "https://www.ebay.com/itm/155803529479?_skw=Otodus+auriculatus+tooth+fossil&hash=item24469d3107:g:Y9oAAOSwGY9lGDk6",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "otodus-chubutensis": {
+          "query": "Otodus chubutensis tooth fossil",
+          "total": 64,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 3,
+          "median": 99.99,
+          "high": 3371.45,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "1 Fossil Otodus shark tooth",
+            "price": 3,
+            "itemId": "v1|155803529479|0",
+            "url": "https://www.ebay.com/itm/155803529479?_skw=Otodus+chubutensis+tooth+fossil&hash=item24469d3107:g:Y9oAAOSwGY9lGDk6",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "otodus-megalodon": {
+          "query": "Otodus megalodon tooth fossil",
+          "total": 480,
+          "returned": 50,
+          "kept": 49,
+          "excluded": 1,
+          "low": 7,
+          "median": 54.99,
+          "high": 3900,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Off white / Tan Otodus obliquus  Great Shark Tooth Fossil Megalodon Ancestor!",
+            "price": 7,
+            "itemId": "v1|366808230055|0",
+            "url": "https://www.ebay.com/itm/366808230055?_skw=Otodus+megalodon+tooth+fossil&hash=item55677968a7:g:9AEAAeSwkXBqBKqc",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "otodus-obliquus": {
+          "query": "Otodus obliquus tooth fossil",
+          "total": 585,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 5,
+          "median": 21.99,
+          "high": 249,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "2 Fossil Otodus Obliquus Shark Tooth NEW NIB",
+            "price": 5,
+            "itemId": "v1|227265410869|0",
+            "url": "https://www.ebay.com/itm/227265410869?_skw=Otodus+obliquus+tooth+fossil&hash=item34ea12f735:g:7vsAAeSwMvVpvVmD",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "perisphinctes-sp": {
+          "query": "Perisphinctes fossil",
+          "total": 137,
+          "returned": 50,
+          "kept": 49,
+          "excluded": 1,
+          "low": 5.99,
+          "median": 26.99,
+          "high": 399.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "France Fossil Ammonite Perisphinctes sp. Jurassic  Age French",
+            "price": 5.99,
+            "itemId": "v1|175695456074|0",
+            "url": "https://www.ebay.com/itm/175695456074?_skw=Perisphinctes+fossil&hash=item28e843e74a:g:1RoAAOSwtydiPSXt",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "phacops-sp": {
+          "query": "Phacops fossil",
+          "total": 270,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 2.95,
+          "median": 62.79,
+          "high": 400,
+          "auctions": 1,
+          "lowestListing": {
+            "title": "Phacops Parts Pygidia Tail Etc Belgium Ardennes Rare  Trilobite  Fossil  ✅",
+            "price": 2.95,
+            "itemId": "v1|407438683327|0",
+            "url": "https://www.ebay.com/itm/407438683327?_skw=Phacops+fossil&hash=item5edd3cecbf:g:SlgAAeSwlvNrB4D0",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "promicroceras-planicosta": {
+          "query": "Promicroceras planicosta fossil",
+          "total": 41,
+          "returned": 41,
+          "kept": 40,
+          "excluded": 1,
+          "low": 8.99,
+          "median": 49.5,
+          "high": 5599,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "DETAILED & COLORFUL Scallop Bivalves Chesapecten Jeffersonius Fossils | Pliocene",
+            "price": 8.99,
+            "itemId": "v1|306051898172|605415661881",
+            "url": "https://www.ebay.com/itm/306051898172?_skw=Promicroceras+planicosta+fossil&hash=item47421d5b3c:g:ijcAAOSwqvJnrpx2",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "ptychodus-mortoni": {
+          "query": "Ptychodus mortoni tooth fossil",
+          "total": 3,
+          "returned": 3,
+          "kept": 3,
+          "excluded": 0,
+          "low": 24.79,
+          "median": 64.99,
+          "high": 75,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Texas Fossil Sharks Tooth Ptychodus whipplei Cretaceous Age Crusher Shark",
+            "price": 24.79,
+            "itemId": "v1|358765111648|0",
+            "url": "https://www.ebay.com/itm/358765111648?_skw=Ptychodus+mortoni+tooth+fossil&hash=item5388112960:g:OMgAAeSwAk9obfRS&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiIy05JjJAfgTMC16sq8Chef0ZcCD8dczsxRBoQ2oqHVz4zt69cAKFvSiKvnrDNjuP3wepFAENWd8%2FINmzkP1FK91u%2FiVNk0NtJzK6YhtVDuLlIVRPJwaQC2gRJpE8aKfVfIdOQOXiydCemoHgrgUD6sZePwTWV1Ru%2BpGeTAUx%2F9W0EW9FzIDqTVIVzvRhn6Z51QPF%2BopJ%2F7sZVLIE3tq0jwkicM4M7ZNbs1s7PL27reG2bqKh32COW%2Fgav4kFeq3K9Kf8ex4g2uI8wB%2FmI1o2C8VYruH05G47FGWE0b7L%2FCRT15sC8ML%2BgX99Xsijl%2BOmk%3D",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "quenstedtoceras-lamberti": {
+          "query": "Quenstedtoceras lamberti fossil",
+          "total": 18,
+          "returned": 18,
+          "kept": 18,
+          "excluded": 0,
+          "low": 8.82,
+          "median": 37.9,
+          "high": 500,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Quenstedtoceras lamberti Fossil Ammonite Oxfordian Jurassic Tidmoor Point",
+            "price": 8.82,
+            "itemId": "v1|177777197981|0",
+            "url": "https://www.ebay.com/itm/177777197981?_skw=Quenstedtoceras+lamberti+fossil&hash=item296458c39d:g:IzIAAeSwreRq5ERK",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "scapanorhynchus-texanus": {
+          "query": "Scapanorhynchus texanus tooth fossil",
+          "total": 141,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 4.99,
+          "median": 14.99,
+          "high": 99.99,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Scapanorhynchus 0.67\" Goblin Shark Tooth Fossil S.texanus Eutaw Fm. Mississippi",
+            "price": 4.99,
+            "itemId": "v1|398156530160|0",
+            "url": "https://www.ebay.com/itm/398156530160?_skw=Scapanorhynchus+texanus+tooth+fossil&hash=item5cb3fa81f0:g:tF8AAeSw5ehqT0oo",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "squalicorax-kaupi": {
+          "query": "Squalicorax kaupi tooth fossil",
+          "total": 93,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 3.99,
+          "median": 9.99,
+          "high": 449.5,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "S. kaupi 0.61\" Crow Shark Tooth Fossil - Eutaw Fm. - Mississippi - Squalicorax",
+            "price": 3.99,
+            "itemId": "v1|397710741045|0",
+            "url": "https://www.ebay.com/itm/397710741045?_skw=Squalicorax+kaupi+tooth+fossil&hash=item5c99684e35:g:nmsAAeSw0y9ptHyK",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "striatolamia-macrota": {
+          "query": "Striatolamia macrota tooth fossil",
+          "total": 49,
+          "returned": 49,
+          "kept": 49,
+          "excluded": 0,
+          "low": 4,
+          "median": 14,
+          "high": 232.49,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Authentic Striatolamia Shark Tooth – Ancient Fossil, in good condition",
+            "price": 4,
+            "itemId": "v1|135327454896|0",
+            "url": "https://www.ebay.com/itm/135327454896?_skw=Striatolamia+macrota+tooth+fossil&hash=item1f822516b0:g:lxsAAOSw805nH7fC",
+            "buyingOptions": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ]
+          }
+        },
+        "tragophylloceras-sp": {
+          "query": "Tragophylloceras fossil",
+          "total": 84,
+          "returned": 50,
+          "kept": 50,
+          "excluded": 0,
+          "low": 10,
+          "median": 69.06,
+          "high": 500,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Pteronisculus cicatrosus Fish Fossil (Fossils)",
+            "price": 10,
+            "itemId": "v1|336605625015|0",
+            "url": "https://www.ebay.com/itm/336605625015?_skw=Tragophylloceras+fossil&hash=item4e5f423ab7:g:EgAAAeSw4GNqF0s8",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        },
+        "walliserops-trifurcatus": {
+          "query": "Walliserops trifurcatus fossil",
+          "total": 7,
+          "returned": 7,
+          "kept": 7,
+          "excluded": 0,
+          "low": 499.99,
+          "median": 790,
+          "high": 1600,
+          "auctions": 0,
+          "lowestListing": {
+            "title": "Walliserops Trifurcatus Trilobite Fossil Morocco 17072",
+            "price": 499.99,
+            "itemId": "v1|186293686833|0",
+            "url": "https://www.ebay.com/itm/186293686833?_skw=Walliserops+trifurcatus+fossil&hash=item2b5ff81231:g:DIQAAOSwA4Jlxu4C",
+            "buyingOptions": [
+              "FIXED_PRICE"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
