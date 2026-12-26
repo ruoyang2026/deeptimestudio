@@ -18,7 +18,7 @@ export type CardData = {
   drillable: boolean;
 };
 
-export default function TrilobiteGrid({ species, detailBase = "/species" }: { species: CardData[]; detailBase?: string }) {
+export default function TrilobiteGrid({ species, detailBase = "/species", variant }: { species: CardData[]; detailBase?: string; variant?: "dinosaur" }) {
   const [lockedSlug, setLockedSlug] = useState<string | null>(null);
   const locked = lockedSlug ? species.find((s) => s.slug === lockedSlug) : null;
 
@@ -33,7 +33,7 @@ export default function TrilobiteGrid({ species, detailBase = "/species" }: { sp
 
   return (
     <>
-      <div className="trilobite-card-grid">
+      <div className={`trilobite-card-grid${variant === "dinosaur" ? " dinosaur-card-grid" : ""}`}>
         {species.map((t) =>
           t.drillable ? (
             <Link key={t.id} href={`${detailBase}/${t.slug}`} className="trilobite-card">

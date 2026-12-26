@@ -129,7 +129,7 @@ export default function DinosaursArchive({ q = "", group = "", page = "" }: Prop
         </nav>
       </div>
 
-      <TrilobiteGrid species={cards} detailBase="/dinosaurs" />
+      <TrilobiteGrid species={cards} detailBase="/dinosaurs" variant="dinosaur" />
 
       {filtered.length > 0 ? (
         <div className="tri-pagination">

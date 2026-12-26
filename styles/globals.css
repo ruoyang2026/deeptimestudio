@@ -2231,6 +2231,20 @@ a {
   object-fit: cover;
 }
 
+/* dinosaur archive: covers are 800x600 (4:3) head compositions — show the
+   whole head + tooth inset, never center-crop in the portrait card area */
+.dinosaur-card-grid .trilobite-card {
+  height: auto;
+}
+.dinosaur-card-grid .trilobite-card .card-img {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  background: #171a1e;
+}
+.dinosaur-card-grid .card-img img {
+  object-fit: cover;
+}
+
 /* text area: fixed 91px, overflow hidden */
 .trilobite-card .card-text {
   height: 91px;
