@@ -33,7 +33,7 @@ function describe(t: DinoTaxon): string {
     period: t.age.split("·")[0]?.trim(),
     distribution: t.distribution,
     extra: listed > 0 ? `${listed.toLocaleString()} teeth listed on eBay` : "",
-    photoCount: t.images.length,
+    photoCount: t.images.filter((i) => i.kind !== "cover").length,
     tail: listed > 0 ? `See ${t.name} teeth for sale on eBay.` : "",
   });
 }
@@ -91,7 +91,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
     url: pageUrl,
     name: `${t.name} — ${t.group}`,
     description,
-    image: t.images.map((img, i) =>
+    image: t.images.filter((i) => i.kind !== "cover").map((img, i) =>
       imageObject({
         contentUrl: img.src.startsWith("http") ? img.src : `${SITE_URL}${img.src}`,
         name: dinoImageAlt(t),
@@ -160,23 +160,43 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
           </div>
         </header>
 
-        <SpeciesAnswer name={t.name} group="dinosaur" age={t.age} distribution={t.distribution} photoCount={t.images.length} />
+        <SpeciesAnswer name={t.name} group="dinosaur" age={t.age} distribution={t.distribution} photoCount={t.images.filter((i) => i.kind !== "cover").length} />
 
         <SpeciesEbayCta slug={t.slug} name={t.name} group="dinosaur" listed={listed} />
 
-        <section className="tri-gallery">
-          {t.images.map((img, i) => (
-            <figure key={`photo-${i}`} className="tri-gallery__item">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img.src} alt={dinoImageAlt(t)} loading={i === 0 ? "eager" : "lazy"} referrerPolicy="no-referrer" />
-              <figcaption>
-                {img.kind === "tooth" ? "Fossil tooth" : img.kind === "restoration" ? "Restoration" : "Cover"} · {img.attribution} · {img.license} · {img.source}
-                {img.note ? ` · ${img.note}` : ""} ·{" "}
-                <a href={img.page_url} target="_blank" rel="noopener noreferrer">Source</a>
-              </figcaption>
-            </figure>
-          ))}
-        </section>
+        {(() => {
+          const restoration = t.images.find((i) => i.kind === "restoration");
+          const teeth = t.images.filter((i) => i.kind === "tooth");
+          const caption = (img: (typeof t.images)[number], label: string) => (
+            <figcaption>
+              {label} · {img.attribution} · {img.license} · {img.source}
+              {img.note ? ` · ${img.note}` : ""} ·{" "}
+              <a href={img.page_url} target="_blank" rel="noopener noreferrer">Source</a>
+            </figcaption>
+          );
+          return (
+            <>
+              {restoration ? (
+                <figure className="dino-hero">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={restoration.src} alt={dinoImageAlt(t)} loading="eager" referrerPolicy="no-referrer" />
+                  {caption(restoration, "Restoration")}
+                </figure>
+              ) : null}
+              {teeth.length > 0 ? (
+                <section className="tri-gallery dino-teeth">
+                  {teeth.map((img, i) => (
+                    <figure key={`tooth-${i}`} className="tri-gallery__item">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={img.src} alt={`${t.name} fossil tooth`} loading="lazy" referrerPolicy="no-referrer" />
+                      {caption(img, "Fossil tooth")}
+                    </figure>
+                  ))}
+                </section>
+              ) : null}
+            </>
+          );
+        })()}
 
         <section className="tri-fields">
           {rows.map((row) => (

@@ -4037,3 +4037,29 @@ a.tri-pagination__btn:hover {
 .species-ebay__title { margin: 0; font-weight: 700; font-size: 1.05rem; color: var(--text-primary); }
 .species-ebay__price { margin: 4px 0 0; color: var(--text-secondary); font-size: 0.95rem; }
 .species-ebay__btn { margin-top: 0; }
+
+/* Dinosaur detail: full-width restoration hero, normal tooth cards.
+   The composite card cover is not repeated on the detail page. */
+.dino-hero {
+  margin: 24px 0 0;
+  background: #171a1e;
+  border: 1px solid var(--border-default);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.dino-hero img {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  background: #171a1e;
+}
+.dino-hero figcaption {
+  padding: 10px 14px;
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+  line-height: 1.5;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.dino-teeth { margin-top: 18px; }
