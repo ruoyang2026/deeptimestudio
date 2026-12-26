@@ -4062,4 +4062,20 @@ a.tri-pagination__btn:hover {
   border-top: 1px solid var(--border);
   overflow-wrap: anywhere;
 }
-.dino-teeth { margin-top: 18px; }
+/* Tooth photos: normal cards side by side, never full-width.
+   Overrides .tri-gallery auto-fit 1fr, which stretched a single
+   tooth photo across the whole row. */
+.dino-teeth {
+  margin-top: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 420px));
+  justify-content: start;
+}
+.dino-teeth .tri-gallery__item {
+  max-width: 420px;
+}
+.dino-teeth .tri-gallery__item img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #171a1e;
+}
