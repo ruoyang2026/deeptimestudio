@@ -14,23 +14,26 @@ export default function SpeciesEbayCta({
   slug,
   name,
   group,
+  listed,
 }: {
   slug: string;
   name: string;
-  group: "trilobite" | "ammonite" | "brachiopod" | "shark";
+  group: "trilobite" | "ammonite" | "brachiopod" | "shark" | "dinosaur";
+  listed?: number; // dinosaur tooth listings sampled 2026-12-26; 0 = no button
 }) {
   const genus = slug.split("-")[0]?.toLowerCase() || "";
   if (ZERO_LISTED_GENERA.includes(genus)) return null;
+  if (listed !== undefined && listed <= 0) return null;
 
   const query =
-    group === "shark" ? `${name} tooth fossil` : `${name.replace(/ sp\.$/, "")} fossil`;
+    group === "shark" || group === "dinosaur" ? `${name} tooth fossil` : `${name.replace(/ sp\.$/, "")} fossil`;
   const sampled = sampledPrice(slug, name);
 
   return (
     <section className="species-ebay" aria-label={`${name} fossils for sale`}>
       <div className="species-ebay__text">
         <p className="species-ebay__title">
-          {group === "shark" ? `${name} teeth for sale` : `${name} fossils for sale`}
+          {group === "shark" || group === "dinosaur" ? `${name} teeth for sale` : `${name} fossils for sale`}
         </p>
         {sampled ? (
           <p className="species-ebay__price">
@@ -41,7 +44,7 @@ export default function SpeciesEbayCta({
               : ""}
           </p>
         ) : (
-          <p className="species-ebay__price">Check live listings and current prices on eBay.</p>
+          <p className="species-ebay__price">{listed ? `${listed.toLocaleString()} tooth listings on eBay · checked 2026-12-26` : "Check live listings and current prices on eBay."}</p>
         )}
       </div>
       <a

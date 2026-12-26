@@ -9,6 +9,7 @@ import {
 import { SITE_URL } from "../lib/site";
 import { GUIDES } from "../lib/guides";
 import { sharkTeeth } from "../lib/sharkTeeth";
+import { dinosaurs } from "../lib/dinosaurs";
 import { COLLECT_NODES } from "../lib/collectTrilobites";
 import { AMMONITE_NODES } from "../lib/collectAmmonites";
 import { CATEGORIES } from "../lib/toolsDemo";
@@ -44,6 +45,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/archive/shark-teeth`,
       changeFrequency: "weekly",
       priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/archive/dinosaurs`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+      lastModified: "2026-12-26",
     },
     {
       url: `${SITE_URL}/updates`,
@@ -173,6 +180,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/shark-teeth/${t.slug}`,
       changeFrequency: "monthly",
       priority: 0.7,
+    });
+  }
+
+  for (const t of dinosaurs) {
+    entries.push({
+      url: `${SITE_URL}/dinosaurs/${t.slug}`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+      lastModified: "2026-12-26",
     });
   }
 

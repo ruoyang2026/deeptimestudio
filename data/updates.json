@@ -1,6 +1,31 @@
 {
-  "last_generated": "2026-12-25T08:39:24.505Z",
+  "last_generated": "2026-12-26T01:23:40.599Z",
   "entries": [
+    {
+      "id": "2026-12-26-0013",
+      "date": "2026-12-26",
+      "kind": "feature",
+      "count": 132,
+      "detail": "Dinosaurs are here. The archive grows to 3,524 taxa with 132 dinosaurs and Mesozoic marine reptiles — Tyrannosaurus, Spinosaurus, Triceratops, mosasaurs, pliosaurs and more — each with a life restoration, fossil tooth photos where available, geological age and live eBay tooth listing counts. Best Picker gains a fourth category, Dinosaur Teeth, ranked by listing volume, and the homepage shelf gets a Dinosaurs tab.",
+      "links": [
+        {
+          "label": "Dinosaurs archive",
+          "href": "/archive/dinosaurs"
+        },
+        {
+          "label": "Best Picker: Dinosaur Teeth",
+          "href": "/tools/best-picker/dinosaur-teeth/popular"
+        },
+        {
+          "label": "Spinosaurus",
+          "href": "/dinosaurs/spinosaurus"
+        },
+        {
+          "label": "Tyrannosaurus",
+          "href": "/dinosaurs/tyrannosaurus"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0012",
       "date": "2026-12-25",

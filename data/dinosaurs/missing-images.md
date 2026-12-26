@@ -1,0 +1,111 @@
+# Dinosaurs 缺图清单 (2026-12-26)
+
+- Gorgosaurus: 牙齿图缺失
+- Daspletosaurus: 牙齿图缺失
+- Nanotyrannus: 牙齿图缺失
+- Yutyrannus: 牙齿图缺失
+- Dilong: 牙齿图缺失
+- Guanlong: 牙齿图缺失
+- Acrocanthosaurus: 牙齿图缺失
+- Giganotosaurus: 牙齿图缺失
+- Mapusaurus: 牙齿图缺失
+- Baryonyx: 牙齿图缺失
+- Carnotaurus: 牙齿图缺失
+- Majungasaurus: 牙齿图缺失
+- Skorpiovenator: 牙齿图缺失
+- Yangchuanosaurus: 牙齿图缺失
+- Sinraptor: 牙齿图缺失
+- Dilophosaurus: 牙齿图缺失
+- Herrerasaurus: 牙齿图缺失
+- Deltadromeus: 牙齿图缺失
+- Afrovenator: 牙齿图缺失
+- Neovenator: 牙齿图缺失
+- Monolophosaurus: 牙齿图缺失
+- Cryolophosaurus: 牙齿图缺失
+- Utahraptor: 牙齿图缺失
+- Microraptor: 牙齿图缺失
+- Dakotaraptor: 牙齿图缺失
+- Austroraptor: 牙齿图缺失
+- Byronosaurus: 牙齿图缺失
+- Compsognathus: 牙齿图缺失
+- Sinosauropteryx: 牙齿图缺失
+- Anchiornis: 牙齿图缺失
+- Archaeopteryx: 牙齿图缺失
+- Oviraptor: 牙齿图缺失
+- Citipati: 牙齿图缺失
+- Gigantoraptor: 牙齿图缺失
+- Therizinosaurus: 牙齿图缺失
+- Beipiaosaurus: 牙齿图缺失
+- Deinocheirus: 牙齿图缺失
+- Gallimimus: 牙齿图缺失
+- Struthiomimus: 牙齿图缺失
+- Mononykus: 牙齿图缺失
+- Lythronax: 牙齿图缺失
+- Eoraptor: 牙齿图缺失
+- Allosauridae: 牙齿图缺失
+- Oviraptoridae: 牙齿图缺失
+- Therizinosauridae: 牙齿图缺失
+- Ornithomimidae: 牙齿图缺失
+- Compsognathidae: 牙齿图缺失
+- Ceratosauria: 牙齿图缺失
+- Brachiosaurus: 牙齿图缺失
+- Argentinosaurus: 牙齿图缺失
+- Patagotitan: 牙齿图缺失
+- Mamenchisaurus: 牙齿图缺失
+- Lufengosaurus: 牙齿图缺失
+- Massospondylus: 牙齿图缺失
+- Dicraeosaurus: 牙齿图缺失
+- Barosaurus: 牙齿图缺失
+- Supersaurus: 牙齿图缺失
+- Amargasaurus: 牙齿图缺失
+- Saltasaurus: 牙齿图缺失
+- Rapetosaurus: 牙齿图缺失
+- Euhelopus: 牙齿图缺失
+- Titanosaur: 牙齿图缺失
+- Protoceratops: 牙齿图缺失
+- Psittacosaurus: 牙齿图缺失
+- Pachycephalosaurus: 牙齿图缺失
+- Ankylosaurus: 牙齿图缺失
+- Euoplocephalus: 牙齿图缺失
+- Stegosaurus: 牙齿图缺失
+- Kentrosaurus: 牙齿图缺失
+- Huayangosaurus: 牙齿图缺失
+- Tuojiangosaurus: 牙齿图缺失
+- Shantungosaurus: 牙齿图缺失
+- Parasaurolophus: 牙齿图缺失
+- Corythosaurus: 牙齿图缺失
+- Camptosaurus: 牙齿图缺失
+- Dryosaurus: 牙齿图缺失
+- Hypsilophodon: 牙齿图缺失
+- Heterodontosaurus: 牙齿图缺失
+- Tylosaurus: 牙齿图缺失
+- Platecarpus: 牙齿图缺失
+- Plesiosaurus: 牙齿图缺失
+- Elasmosaurus: 牙齿图缺失
+- Kronosaurus: 牙齿图缺失
+- Ichthyosaurus: 牙齿图缺失
+- Ophthalmosaurus: 牙齿图缺失
+- Mixosaurus: 牙齿图缺失
+- Nothosaurus: 牙齿图缺失
+- Placodus: 牙齿图缺失
+- Xiphactinus: 牙齿图缺失
+- Enchodus: 牙齿图缺失
+
+## 复原图替代关系
+
+- Tyrannosauridae: 底图为 Tyrannosaurus (representative genus)
+- Allosauridae: 底图为 Allosaurus (representative genus)
+- Carcharodontosauridae: 底图为 Carcharodontosaurus (representative genus)
+- Spinosauridae: 底图为 Spinosaurus (representative genus)
+- Abelisauridae: 底图为 Carnotaurus (representative genus)
+- Dromaeosauridae: 底图为 Velociraptor (representative genus)
+- Troodontidae: 底图为 Troodon (representative genus)
+- Oviraptoridae: 底图为 Oviraptor (representative genus)
+- Therizinosauridae: 底图为 Therizinosaurus (representative genus)
+- Ornithomimidae: 底图为 Gallimimus (representative genus)
+- Compsognathidae: 底图为 Compsognathus (representative genus)
+- Ceratosauria: 底图为 Ceratosaurus (representative genus)
+- Titanosaur: 底图为 Argentinosaurus (representative titanosaur)
+- Sauropod: 底图为 Brachiosaurus (representative sauropod)
+- Hadrosaur: 底图为 Maiasaura (representative hadrosaur)
+- Mosasaur: 底图为 Mosasaurus (representative mosasaur)

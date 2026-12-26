@@ -1,0 +1,5178 @@
+{
+ "total_taxa": 132,
+ "total_photos": 306,
+ "species": [
+  {
+   "id": "dino-tyrannosaurus",
+   "slug": "tyrannosaurus",
+   "name": "Tyrannosaurus",
+   "name_zh": "霸王龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~68–66 Ma",
+   "distribution": "United States, Canada",
+   "diet": "Carnivore",
+   "length": "~12 m",
+   "intro": "A massive North American tyrannosaurid with a huge skull and thick, banana-shaped, serrated teeth built for crushing bone.",
+   "listed": 118,
+   "cover": "/images/dinosaurs/tyrannosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/tyrannosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Nobu Tamura",
+     "title": "Tyrannosaurus rex Reconstruction by Nobu Tamura.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/tyrannosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Nobu Tamura",
+     "title": "Tyrannosaurus rex Reconstruction by Nobu Tamura.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/tyrannosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_Tyrannosaurus_Rex_tooth_found_by_Barb_Beasley_during_a_2012_Passport_in_Time_excavation_in_the_Late_Cretaceous_Hell_Creek_Formation_on_the_Custer_National_Forest_in_South_Dakota_on_June_22,_2012.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "USDAgov",
+     "title": "A Tyrannosaurus Rex tooth found by Barb Beasley during a 2012 Passport in Time excavation in the Late Cretaceous Hell Creek Formation on the Custer National Forest in South Dakota on June 22, 2012.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-tarbosaurus",
+   "slug": "tarbosaurus",
+   "name": "Tarbosaurus",
+   "name_zh": "特暴龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~72–66 Ma",
+   "distribution": "Mongolia, China",
+   "diet": "Carnivore",
+   "length": "~10 m",
+   "intro": "Asia's close relative of Tyrannosaurus, known mainly from Mongolia's Nemegt Formation, with similarly robust serrated teeth.",
+   "listed": 4,
+   "cover": "/images/dinosaurs/tarbosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/tarbosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Tarbosaurus Restoration.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/tarbosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Tarbosaurus Restoration.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/tarbosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_teeth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Nachosan",
+     "title": "Tarbosaurus teeth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-albertosaurus",
+   "slug": "albertosaurus",
+   "name": "Albertosaurus",
+   "name_zh": "艾伯塔龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~71–68 Ma",
+   "distribution": "Canada, United States",
+   "diet": "Carnivore",
+   "length": "~9 m",
+   "intro": "A slimmer, earlier tyrannosaurid from western North America with blade-like serrated teeth.",
+   "listed": 3,
+   "cover": "/images/dinosaurs/albertosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/albertosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Albertosaurus sarcophagus.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/albertosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Albertosaurus sarcophagus.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/albertosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Albertosaurus_tooth_Royal_Tyrrell.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Etemenanki3",
+     "title": "Albertosaurus tooth Royal Tyrrell.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-gorgosaurus",
+   "slug": "gorgosaurus",
+   "name": "Gorgosaurus",
+   "name_zh": "蛇发女怪龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~76–75 Ma",
+   "distribution": "Canada, United States",
+   "diet": "Carnivore",
+   "length": "~8–9 m",
+   "intro": "A Campanian tyrannosaurid from Alberta and Montana, lightly built compared with Tyrannosaurus but armed with serrated, laterally compressed teeth.",
+   "listed": 4,
+   "cover": "/images/dinosaurs/gorgosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/gorgosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gorgosaurus_flipped.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Levi bernardo",
+     "title": "Gorgosaurus flipped.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/gorgosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gorgosaurus_flipped.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Levi bernardo",
+     "title": "Gorgosaurus flipped.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-daspletosaurus",
+   "slug": "daspletosaurus",
+   "name": "Daspletosaurus",
+   "name_zh": "惧龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~77–74 Ma",
+   "distribution": "Canada, United States",
+   "diet": "Carnivore",
+   "length": "~9 m",
+   "intro": "A heavily built tyrannosaurid that preceded Tyrannosaurus in western North America, with thick serrated teeth.",
+   "listed": 8,
+   "cover": "/images/dinosaurs/daspletosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/daspletosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Bohdan 993",
+     "title": "Daspletosaurus reconstruction.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/daspletosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Bohdan 993",
+     "title": "Daspletosaurus reconstruction.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-nanotyrannus",
+   "slug": "nanotyrannus",
+   "name": "Nanotyrannus",
+   "name_zh": "矮暴龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~68–66 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~5 m",
+   "intro": "A small tyrannosaur from the Hell Creek Formation whose validity is debated, as it may represent a juvenile Tyrannosaurus; its teeth are narrower than adult T. rex teeth.",
+   "listed": 22,
+   "cover": "/images/dinosaurs/nanotyrannus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/nanotyrannus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nanotyrannus_lancensis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Nanotyrannus lancensis.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/nanotyrannus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nanotyrannus_lancensis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Nanotyrannus lancensis.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-yutyrannus",
+   "slug": "yutyrannus",
+   "name": "Yutyrannus",
+   "name_zh": "羽王龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~125 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~9 m",
+   "intro": "A large feathered tyrannosauroid from Liaoning, China, preserving filamentous feathers over much of the body.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/yutyrannus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/yutyrannus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yutyrannus_huali_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Alopesc",
+     "title": "Yutyrannus huali reconstruction.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/yutyrannus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yutyrannus_huali_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Alopesc",
+     "title": "Yutyrannus huali reconstruction.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-dilong",
+   "slug": "dilong",
+   "name": "Dilong",
+   "name_zh": "帝龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~126 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~1.6 m",
+   "intro": "A small early tyrannosauroid from Liaoning with preserved protofeathers and small serrated teeth.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/dilong/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/dilong/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dilong_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "PaleoEquii",
+     "title": "Dilong reconstruction.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/dilong/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dilong_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "PaleoEquii",
+     "title": "Dilong reconstruction.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-guanlong",
+   "slug": "guanlong",
+   "name": "Guanlong",
+   "name_zh": "冠龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~160 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~3 m",
+   "intro": "An early tyrannosauroid from Xinjiang distinguished by a tall, thin crest on its snout.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/guanlong/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/guanlong/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Guanlong_wucaii_by_durbed.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Durbed",
+     "title": "Guanlong wucaii by durbed.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/guanlong/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Guanlong_wucaii_by_durbed.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Durbed",
+     "title": "Guanlong wucaii by durbed.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-allosaurus",
+   "slug": "allosaurus",
+   "name": "Allosaurus",
+   "name_zh": "异特龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~155–145 Ma",
+   "distribution": "United States, Portugal",
+   "diet": "Carnivore",
+   "length": "~9 m",
+   "intro": "The dominant large predator of the Morrison Formation, with recurved, blade-like serrated teeth for slicing flesh.",
+   "listed": 22,
+   "cover": "/images/dinosaurs/allosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/allosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allosaurus_Life_Restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Fred Wierum",
+     "title": "Allosaurus Life Restoration.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/allosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allosaurus_Life_Restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Fred Wierum",
+     "title": "Allosaurus Life Restoration.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/allosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allosaurus_Teeth_(8555196543).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.0",
+     "attribution": "Eden, Janine and Jim from New York City",
+     "title": "Allosaurus Teeth (8555196543).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-acrocanthosaurus",
+   "slug": "acrocanthosaurus",
+   "name": "Acrocanthosaurus",
+   "name_zh": "高棘龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~113–110 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~11 m",
+   "intro": "A giant carcharodontosaurid from North America with tall neural spines forming a ridge along its back and blade-like teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/acrocanthosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/acrocanthosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_atokensis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Petr Menshikov ( ;",
+     "title": "Acrocanthosaurus atokensis.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/acrocanthosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_atokensis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Petr Menshikov ( ;",
+     "title": "Acrocanthosaurus atokensis.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-carcharodontosaurus",
+   "slug": "carcharodontosaurus",
+   "name": "Carcharodontosaurus",
+   "name_zh": "鲨齿龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~100–94 Ma",
+   "distribution": "Morocco, Egypt, Algeria",
+   "diet": "Carnivore",
+   "length": "~12 m",
+   "intro": "A huge North African predator named for its shark-like, serrated blade teeth, among the largest theropods known.",
+   "listed": 416,
+   "cover": "/images/dinosaurs/carcharodontosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/carcharodontosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Carcharodontosaurus TD.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/carcharodontosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Carcharodontosaurus TD.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/carcharodontosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_tooth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Brocken Inaglory",
+     "title": "Carcharodontosaurus tooth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-giganotosaurus",
+   "slug": "giganotosaurus",
+   "name": "Giganotosaurus",
+   "name_zh": "南方巨兽龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~99–97 Ma",
+   "distribution": "Argentina",
+   "diet": "Carnivore",
+   "length": "~12 m",
+   "intro": "One of the largest land predators ever found, from Patagonia, with thin blade-like serrated teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/giganotosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/giganotosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Giganotosaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/giganotosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Giganotosaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-mapusaurus",
+   "slug": "mapusaurus",
+   "name": "Mapusaurus",
+   "name_zh": "马普龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~97–93 Ma",
+   "distribution": "Argentina",
+   "diet": "Carnivore",
+   "length": "~11 m",
+   "intro": "A close relative of Giganotosaurus from Patagonia, known from a bonebed with several individuals.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/mapusaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/mapusaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mapusaurus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Mario Lanzas",
+     "title": "Mapusaurus reconstruction.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/mapusaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mapusaurus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Mario Lanzas",
+     "title": "Mapusaurus reconstruction.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-spinosaurus",
+   "slug": "spinosaurus",
+   "name": "Spinosaurus",
+   "name_zh": "棘龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~99–93 Ma",
+   "distribution": "Morocco, Egypt",
+   "diet": "Piscivore",
+   "length": "~14 m",
+   "intro": "A giant semi-aquatic spinosaurid from North Africa with a tall sail, long crocodile-like jaws and conical, unserrated teeth suited to catching fish.",
+   "listed": 2100,
+   "cover": "/images/dinosaurs/spinosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/spinosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Spinosaurus_aegyptiacus_life_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Spinosaurus aegyptiacus life reconstruction.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/spinosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Spinosaurus_aegyptiacus_life_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Spinosaurus aegyptiacus life reconstruction.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/spinosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tooth_of_Spinosaurus_aegyptiacus_(Tegana_formation,_Morocco).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Utahraptor",
+     "title": "Tooth of Spinosaurus aegyptiacus (Tegana formation, Morocco).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-suchomimus",
+   "slug": "suchomimus",
+   "name": "Suchomimus",
+   "name_zh": "似鳄龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~112 Ma",
+   "distribution": "Niger",
+   "diet": "Piscivore",
+   "length": "~10 m",
+   "intro": "A spinosaurid from Niger with long narrow jaws and many conical teeth, likely feeding largely on fish.",
+   "listed": 103,
+   "cover": "/images/dinosaurs/suchomimus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/suchomimus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Suchomimus_tenerensis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Jaime A. Headden ( User:Qilong",
+     "title": "Suchomimus tenerensis.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/suchomimus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Suchomimus_tenerensis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Jaime A. Headden ( User:Qilong",
+     "title": "Suchomimus tenerensis.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/suchomimus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Suchomimus_tenerensis_claw_and_teeth.JPG",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Ghedoghedo",
+     "title": "Suchomimus tenerensis claw and teeth.JPG",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-baryonyx",
+   "slug": "baryonyx",
+   "name": "Baryonyx",
+   "name_zh": "重爪龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~130–125 Ma",
+   "distribution": "England, Spain",
+   "diet": "Piscivore",
+   "length": "~8 m",
+   "intro": "A spinosaurid first found in England, named for its huge thumb claw, with conical teeth and fish remains found in its stomach region.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/baryonyx/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/baryonyx/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Baryonyx_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Андрей Белов",
+     "title": "Baryonyx life restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/baryonyx/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Baryonyx_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Андрей Белов",
+     "title": "Baryonyx life restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-irritator",
+   "slug": "irritator",
+   "name": "Irritator",
+   "name_zh": "激龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~110 Ma",
+   "distribution": "Brazil",
+   "diet": "Piscivore",
+   "length": "~8 m",
+   "intro": "A Brazilian spinosaurid known mainly from a long, narrow skull with conical teeth.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/irritator/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/irritator/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Irritator_Life_Reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Fred Wierum",
+     "title": "Irritator Life Reconstruction.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/irritator/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Irritator_Life_Reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Fred Wierum",
+     "title": "Irritator Life Reconstruction.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/irritator/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Holotype_of_Irritator_challengeri_teeth.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Sales MAF, Schultz CL (2017",
+     "title": "Holotype of Irritator challengeri teeth.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-megalosaurus",
+   "slug": "megalosaurus",
+   "name": "Megalosaurus",
+   "name_zh": "斑龙",
+   "group": "Theropod",
+   "age": "Middle Jurassic · ~166 Ma",
+   "distribution": "England",
+   "diet": "Carnivore",
+   "length": "~7–9 m",
+   "intro": "The first dinosaur ever formally named, from Jurassic rocks in England, with blade-like serrated teeth.",
+   "listed": 3,
+   "cover": "/images/dinosaurs/megalosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/megalosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Megalosaurus_bucklundii_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Federico benzan",
+     "title": "Megalosaurus bucklundii restoration.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/megalosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Megalosaurus_bucklundii_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Federico benzan",
+     "title": "Megalosaurus bucklundii restoration.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/megalosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Megalosaurus_bucklandi_tooth_2.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Ghedoghedo",
+     "title": "Megalosaurus bucklandi tooth 2.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-ceratosaurus",
+   "slug": "ceratosaurus",
+   "name": "Ceratosaurus",
+   "name_zh": "角鼻龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~153–148 Ma",
+   "distribution": "United States, Portugal",
+   "diet": "Carnivore",
+   "length": "~7 m",
+   "intro": "A Morrison Formation predator recognized by the horn on its nose and long blade-like teeth.",
+   "listed": 5,
+   "cover": "/images/dinosaurs/ceratosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/ceratosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Ceratosaurus life restoration.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/ceratosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Ceratosaurus life restoration.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/ceratosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dinosaur_Ceratosaurus_tooth%2BOct2012_(8498883592).jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "USDAgov",
+     "title": "Dinosaur Ceratosaurus tooth+Oct2012 (8498883592).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-carnotaurus",
+   "slug": "carnotaurus",
+   "name": "Carnotaurus",
+   "name_zh": "食肉牛龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~72–69 Ma",
+   "distribution": "Argentina",
+   "diet": "Carnivore",
+   "length": "~8 m",
+   "intro": "A horned abelisaurid from Patagonia with very short arms, a deep skull and small blade-like teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/carnotaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/carnotaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carnotaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Carnotaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/carnotaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carnotaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Carnotaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-majungasaurus",
+   "slug": "majungasaurus",
+   "name": "Majungasaurus",
+   "name_zh": "玛君龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~70–66 Ma",
+   "distribution": "Madagascar",
+   "diet": "Carnivore",
+   "length": "~6–7 m",
+   "intro": "An abelisaurid from Madagascar with a short, deep skull, a small forehead knob and serrated teeth; bite marks suggest cannibalism.",
+   "listed": 101,
+   "cover": "/images/dinosaurs/majungasaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/majungasaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Majungasaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Majungasaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/majungasaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Majungasaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Majungasaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-skorpiovenator",
+   "slug": "skorpiovenator",
+   "name": "Skorpiovenator",
+   "name_zh": "蝎猎龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~95 Ma",
+   "distribution": "Argentina",
+   "diet": "Carnivore",
+   "length": "~6 m",
+   "intro": "An abelisaurid from Patagonia known from a fairly complete skeleton, with a short deep skull.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/skorpiovenator/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/skorpiovenator/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Skorpiovenator_bustingorryi.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Coloured by Paleocolour . Lineart was drawn by D-Juan of Deviant Art. Coloured and uploaded with permission.",
+     "title": "Skorpiovenator bustingorryi.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/skorpiovenator/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Skorpiovenator_bustingorryi.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Coloured by Paleocolour . Lineart was drawn by D-Juan of Deviant Art. Coloured and uploaded with permission.",
+     "title": "Skorpiovenator bustingorryi.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-yangchuanosaurus",
+   "slug": "yangchuanosaurus",
+   "name": "Yangchuanosaurus",
+   "name_zh": "永川龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~168–163 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~9 m",
+   "intro": "A large metriacanthosaurid predator from Sichuan, China, with blade-like serrated teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/yangchuanosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/yangchuanosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yangchuanosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Yangchuanosaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/yangchuanosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Yangchuanosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Yangchuanosaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-sinraptor",
+   "slug": "sinraptor",
+   "name": "Sinraptor",
+   "name_zh": "中华盗龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~160 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~7.5 m",
+   "intro": "A metriacanthosaurid from Xinjiang, China, related to Yangchuanosaurus.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/sinraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/sinraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sinraptor_NT.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Nobu Tamura",
+     "title": "Sinraptor NT.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/sinraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sinraptor_NT.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Nobu Tamura",
+     "title": "Sinraptor NT.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-dilophosaurus",
+   "slug": "dilophosaurus",
+   "name": "Dilophosaurus",
+   "name_zh": "双脊龙",
+   "group": "Theropod",
+   "age": "Early Jurassic · ~193 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~7 m",
+   "intro": "An early large theropod from Arizona with two thin crests on its skull and slender teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/dilophosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/dilophosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Dilophosaurus_wetherilli.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Dilophosaurus wetherilli.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/dilophosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Dilophosaurus_wetherilli.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Dilophosaurus wetherilli.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-coelophysis",
+   "slug": "coelophysis",
+   "name": "Coelophysis",
+   "name_zh": "腔骨龙",
+   "group": "Theropod",
+   "age": "Late Triassic · ~215–208 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~3 m",
+   "intro": "A slender early theropod from New Mexico, known from dense bonebeds, with small serrated teeth.",
+   "listed": 4,
+   "cover": "/images/dinosaurs/coelophysis/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/coelophysis/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Coelophysis_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Coelophysis TD.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/coelophysis/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Coelophysis_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Coelophysis TD.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/coelophysis/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Snout_and_front_teeth_of_Coelophysis_and_Syntarsus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Paul Sereno",
+     "title": "Snout and front teeth of Coelophysis and Syntarsus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-herrerasaurus",
+   "slug": "herrerasaurus",
+   "name": "Herrerasaurus",
+   "name_zh": "埃雷拉龙",
+   "group": "Theropod",
+   "age": "Late Triassic · ~231–229 Ma",
+   "distribution": "Argentina",
+   "diet": "Carnivore",
+   "length": "~5 m",
+   "intro": "One of the earliest dinosaurs, from Argentina's Ischigualasto Formation, with serrated blade-like teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/herrerasaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/herrerasaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Herrerasaurus reconstruction.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/herrerasaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Herrerasaurus reconstruction.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-deltadromeus",
+   "slug": "deltadromeus",
+   "name": "Deltadromeus",
+   "name_zh": "三角洲奔龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~95 Ma",
+   "distribution": "Morocco, Egypt",
+   "diet": "Carnivore",
+   "length": "~8 m",
+   "intro": "A long-legged theropod from North Africa's Kem Kem beds, built for speed; its exact relationships remain debated.",
+   "listed": 8,
+   "cover": "/images/dinosaurs/deltadromeus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/deltadromeus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deltadromeus_agilis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "Ornitholestes",
+     "title": "Deltadromeus agilis.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/deltadromeus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deltadromeus_agilis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "Ornitholestes",
+     "title": "Deltadromeus agilis.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-afrovenator",
+   "slug": "afrovenator",
+   "name": "Afrovenator",
+   "name_zh": "非洲猎龙",
+   "group": "Theropod",
+   "age": "Middle Jurassic · ~167–161 Ma",
+   "distribution": "Niger",
+   "diet": "Carnivore",
+   "length": "~8 m",
+   "intro": "A megalosaurid predator from Niger, one of the best-known Jurassic theropods from Africa.",
+   "listed": 73,
+   "cover": "/images/dinosaurs/afrovenator/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/afrovenator/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Afrovenator_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "PaleoEquii",
+     "title": "Afrovenator reconstruction.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/afrovenator/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Afrovenator_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "PaleoEquii",
+     "title": "Afrovenator reconstruction.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-neovenator",
+   "slug": "neovenator",
+   "name": "Neovenator",
+   "name_zh": "新猎龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~130–125 Ma",
+   "distribution": "England",
+   "diet": "Carnivore",
+   "length": "~7.5 m",
+   "intro": "A carcharodontosaurian from the Isle of Wight, England, with blade-like serrated teeth.",
+   "listed": 1,
+   "cover": "/images/dinosaurs/neovenator/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/neovenator/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neovenator.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Neovenator.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/neovenator/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Neovenator.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Neovenator.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-monolophosaurus",
+   "slug": "monolophosaurus",
+   "name": "Monolophosaurus",
+   "name_zh": "单脊龙",
+   "group": "Theropod",
+   "age": "Middle Jurassic · ~166 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~5.5 m",
+   "intro": "A theropod from Xinjiang with a single crest running along the top of its skull.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/monolophosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/monolophosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monolophosaurus_jiangi_jmallon.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 2.5",
+     "attribution": "Jordan Mallon",
+     "title": "Monolophosaurus jiangi jmallon.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/monolophosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Monolophosaurus_jiangi_jmallon.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 2.5",
+     "attribution": "Jordan Mallon",
+     "title": "Monolophosaurus jiangi jmallon.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-cryolophosaurus",
+   "slug": "cryolophosaurus",
+   "name": "Cryolophosaurus",
+   "name_zh": "冰脊龙",
+   "group": "Theropod",
+   "age": "Early Jurassic · ~194 Ma",
+   "distribution": "Antarctica",
+   "diet": "Carnivore",
+   "length": "~6–7 m",
+   "intro": "An early theropod from Antarctica with a distinctive crest across its forehead.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/cryolophosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/cryolophosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Cryolophosaurus restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/cryolophosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Cryolophosaurus restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-velociraptor",
+   "slug": "velociraptor",
+   "name": "Velociraptor",
+   "name_zh": "伶盗龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~75–71 Ma",
+   "distribution": "Mongolia, China",
+   "diet": "Carnivore",
+   "length": "~2 m",
+   "intro": "A small feathered dromaeosaur from Mongolia with a sickle-shaped toe claw and small serrated teeth.",
+   "listed": 8,
+   "cover": "/images/dinosaurs/velociraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/velociraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Velociraptor Restoration.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/velociraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Velociraptor Restoration.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/velociraptor/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_ZPAL_MgD-I_97a_tooth.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Rinchen Barsbold & Halszka Osmólska",
+     "title": "Velociraptor ZPAL MgD-I 97a tooth.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-deinonychus",
+   "slug": "deinonychus",
+   "name": "Deinonychus",
+   "name_zh": "恐爪龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~115–108 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~3.4 m",
+   "intro": "A North American dromaeosaur whose anatomy helped spark the dinosaur renaissance; it had a large sickle claw and serrated teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/deinonychus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/deinonychus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deinonychus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Deinonychus Restoration.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/deinonychus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deinonychus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Deinonychus Restoration.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/deinonychus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deinonychus_tooth_-_Carbon_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 2.0",
+     "attribution": "Tim Evanson",
+     "title": "Deinonychus tooth - Carbon County Montana - Museum of the Rockies - 2013-07-08.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-utahraptor",
+   "slug": "utahraptor",
+   "name": "Utahraptor",
+   "name_zh": "犹他盗龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~135–130 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~5–6 m",
+   "intro": "The largest known dromaeosaur, from Utah, with a huge sickle claw and robust serrated teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/utahraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/utahraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration_(flipped).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Utahraptor Restoration (flipped).png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/utahraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration_(flipped).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Utahraptor Restoration (flipped).png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-microraptor",
+   "slug": "microraptor",
+   "name": "Microraptor",
+   "name_zh": "小盗龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~125–120 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~0.8 m",
+   "intro": "A tiny four-winged feathered dromaeosaur from Liaoning that likely glided between trees.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/microraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/microraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Microraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Microraptor Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/microraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Microraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Microraptor Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-dakotaraptor",
+   "slug": "dakotaraptor",
+   "name": "Dakotaraptor",
+   "name_zh": "达科他盗龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~66 Ma",
+   "distribution": "United States",
+   "diet": "Carnivore",
+   "length": "~5.5 m",
+   "intro": "A large dromaeosaur reported from the Hell Creek Formation, though some of its referred material has been questioned.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/dakotaraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/dakotaraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dakotaraptor_sketch.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Mariomassone",
+     "title": "Dakotaraptor sketch.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/dakotaraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dakotaraptor_sketch.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Mariomassone",
+     "title": "Dakotaraptor sketch.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-austroraptor",
+   "slug": "austroraptor",
+   "name": "Austroraptor",
+   "name_zh": "南方盗龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~70 Ma",
+   "distribution": "Argentina",
+   "diet": "Carnivore",
+   "length": "~5–6 m",
+   "intro": "A large unenlagiine dromaeosaur from Patagonia with a long low snout and small conical teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/austroraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/austroraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Austroraptor_Restoration_(flipped).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Austroraptor Restoration (flipped).png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/austroraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Austroraptor_Restoration_(flipped).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Austroraptor Restoration (flipped).png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-troodon",
+   "slug": "troodon",
+   "name": "Troodon",
+   "name_zh": "伤齿龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~77–76 Ma",
+   "distribution": "Canada, United States",
+   "diet": "Omnivore",
+   "length": "~2.4 m",
+   "intro": "A small theropod known mainly from distinctive leaf-shaped serrated teeth, with large eyes and a relatively large brain.",
+   "listed": 10,
+   "cover": "/images/dinosaurs/troodon/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/troodon/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Troodon_formosus_(feathers).JPG",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Conty",
+     "title": "Troodon formosus (feathers).JPG",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/troodon/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Troodon_formosus_(feathers).JPG",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Conty",
+     "title": "Troodon formosus (feathers).JPG",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/troodon/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Troodon_formosus_holotype_tooth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "Loris S. Russell",
+     "title": "Troodon formosus holotype tooth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-byronosaurus",
+   "slug": "byronosaurus",
+   "name": "Byronosaurus",
+   "name_zh": "拜伦龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~75 Ma",
+   "distribution": "Mongolia",
+   "diet": "Carnivore",
+   "length": "~1.5–2 m",
+   "intro": "A small troodontid from Mongolia with numerous small, needle-like teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/byronosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/byronosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Byronosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "FunkMonk",
+     "title": "Byronosaurus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/byronosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Byronosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "FunkMonk",
+     "title": "Byronosaurus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-compsognathus",
+   "slug": "compsognathus",
+   "name": "Compsognathus",
+   "name_zh": "美颌龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~150 Ma",
+   "distribution": "Germany, France",
+   "diet": "Carnivore",
+   "length": "~1 m",
+   "intro": "A tiny theropod from the Solnhofen limestone of Germany, among the smallest non-avian dinosaurs known.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/compsognathus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/compsognathus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Compsognathus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/compsognathus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Compsognathus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-sinosauropteryx",
+   "slug": "sinosauropteryx",
+   "name": "Sinosauropteryx",
+   "name_zh": "中华龙鸟",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~125 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~1 m",
+   "intro": "The first non-avian dinosaur found with preserved feathers, from Liaoning, China, with a banded tail.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/sinosauropteryx/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/sinosauropteryx/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_NT.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Nobu Tamura",
+     "title": "Sinosauropteryx NT.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/sinosauropteryx/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_NT.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Nobu Tamura",
+     "title": "Sinosauropteryx NT.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-anchiornis",
+   "slug": "anchiornis",
+   "name": "Anchiornis",
+   "name_zh": "近鸟龙",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~160 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~0.4 m",
+   "intro": "A tiny feathered paravian from Liaoning with feathered hind limbs and preserved colour patterning.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/anchiornis/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/anchiornis/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Anchiornis_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Anchiornis TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/anchiornis/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Anchiornis_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Anchiornis TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-archaeopteryx",
+   "slug": "archaeopteryx",
+   "name": "Archaeopteryx",
+   "name_zh": "始祖鸟",
+   "group": "Theropod",
+   "age": "Late Jurassic · ~150 Ma",
+   "distribution": "Germany",
+   "diet": "Carnivore",
+   "length": "~0.5 m",
+   "intro": "Archaeopteryx was a small feathered theropod from Late Jurassic lagoonal deposits in Germany. Unlike modern birds it kept jaws lined with small, pointed teeth and clawed fingers on its wings.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/archaeopteryx/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/archaeopteryx/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_by_durbed.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Durbed",
+     "title": "Archaeopteryx lithographica by durbed.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/archaeopteryx/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_by_durbed.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Durbed",
+     "title": "Archaeopteryx lithographica by durbed.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-oviraptor",
+   "slug": "oviraptor",
+   "name": "Oviraptor",
+   "name_zh": "窃蛋龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~75–71 Ma",
+   "distribution": "Mongolia",
+   "diet": "Omnivore",
+   "length": "~1.6 m",
+   "intro": "Oviraptor was a beaked, crested oviraptorid from Late Cretaceous Mongolia. Adults had a toothless beak, so isolated teeth sold under this name need careful checking.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/oviraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/oviraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Oviraptor Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/oviraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Oviraptor Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-citipati",
+   "slug": "citipati",
+   "name": "Citipati",
+   "name_zh": "葬火龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~75–71 Ma",
+   "distribution": "Mongolia",
+   "diet": "Omnivore",
+   "length": "~2.9 m",
+   "intro": "Citipati was a large oviraptorid from the Late Cretaceous of Mongolia, known from specimens preserved brooding over nests. It had a toothless beak rather than true teeth.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/citipati/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/citipati/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Citipati_osmolskae_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Citipati osmolskae Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/citipati/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Citipati_osmolskae_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Citipati osmolskae Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-gigantoraptor",
+   "slug": "gigantoraptor",
+   "name": "Gigantoraptor",
+   "name_zh": "巨盗龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~96 Ma",
+   "distribution": "China",
+   "diet": "Omnivore",
+   "length": "~8 m",
+   "intro": "Gigantoraptor was a giant oviraptorosaur from the Late Cretaceous of Inner Mongolia, China, far larger than its relatives. It had a toothless beak and long, clawed arms.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/gigantoraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/gigantoraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gigantoraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Gigantoraptor Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/gigantoraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gigantoraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Gigantoraptor Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-therizinosaurus",
+   "slug": "therizinosaurus",
+   "name": "Therizinosaurus",
+   "name_zh": "镰刀龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~70 Ma",
+   "distribution": "Mongolia",
+   "diet": "Herbivore",
+   "length": "~10 m",
+   "intro": "Therizinosaurus was a huge plant-eating theropod from Late Cretaceous Mongolia, famous for metre-long hand claws. Its small leaf-shaped teeth were suited to cropping vegetation.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/therizinosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/therizinosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Therizinosaurus life restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/therizinosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Therizinosaurus life restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-beipiaosaurus",
+   "slug": "beipiaosaurus",
+   "name": "Beipiaosaurus",
+   "name_zh": "北票龙",
+   "group": "Theropod",
+   "age": "Early Cretaceous · ~125 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~2.2 m",
+   "intro": "Beipiaosaurus was a feathered therizinosaur from the Early Cretaceous Jehol deposits of Liaoning, China. It combined a beak at the front of the jaw with small teeth further back.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/beipiaosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/beipiaosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Beipiaosaurus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Beipiaosaurus Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/beipiaosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Beipiaosaurus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Beipiaosaurus Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-deinocheirus",
+   "slug": "deinocheirus",
+   "name": "Deinocheirus",
+   "name_zh": "恐手龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~70 Ma",
+   "distribution": "Mongolia",
+   "diet": "Omnivore",
+   "length": "~11 m",
+   "intro": "Deinocheirus was a giant ornithomimosaur from Late Cretaceous Mongolia with a duck-like, toothless beak and enormous arms. Fish remains found with it suggest a broad omnivorous diet.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/deinocheirus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/deinocheirus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Deinocheirus Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/deinocheirus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Deinocheirus Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-gallimimus",
+   "slug": "gallimimus",
+   "name": "Gallimimus",
+   "name_zh": "似鸡龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~70 Ma",
+   "distribution": "Mongolia",
+   "diet": "Omnivore",
+   "length": "~6 m",
+   "intro": "Gallimimus was a long-legged, ostrich-like ornithomimid from Late Cretaceous Mongolia. It had a toothless beak, so genuine Gallimimus teeth do not exist.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/gallimimus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/gallimimus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Gallimimus Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/gallimimus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Gallimimus Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-struthiomimus",
+   "slug": "struthiomimus",
+   "name": "Struthiomimus",
+   "name_zh": "似鸵龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~77–66 Ma",
+   "distribution": "Canada, United States",
+   "diet": "Omnivore",
+   "length": "~4.3 m",
+   "intro": "Struthiomimus was an ostrich-like ornithomimid from Late Cretaceous North America. Its toothless beak and long legs suit an omnivorous, fast-running lifestyle.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/struthiomimus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/struthiomimus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Struthiomimus_altus.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Struthiomimus altus.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/struthiomimus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Struthiomimus_altus.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Struthiomimus altus.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-mononykus",
+   "slug": "mononykus",
+   "name": "Mononykus",
+   "name_zh": "单爪龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~75–70 Ma",
+   "distribution": "Mongolia",
+   "diet": "Carnivore",
+   "length": "~1 m",
+   "intro": "Mononykus was a small alvarezsaur from Late Cretaceous Mongolia with a single large claw on each hand. Its tiny teeth suggest it fed on small prey such as insects.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/mononykus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/mononykus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mononykus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Mononykus Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/mononykus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mononykus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Mononykus Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-zhuchengtyrannus",
+   "slug": "zhuchengtyrannus",
+   "name": "Zhuchengtyrannus",
+   "name_zh": "诸城暴龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~73–66 Ma",
+   "distribution": "China",
+   "diet": "Carnivore",
+   "length": "~10 m",
+   "intro": "Zhuchengtyrannus was a large tyrannosaurid from the Late Cretaceous of Shandong, China. Like other tyrannosaurids it had thick, bone-crushing teeth.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/zhuchengtyrannus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/zhuchengtyrannus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Zhuchengtyrannus_magnus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "The Afenogaster",
+     "title": "Zhuchengtyrannus magnus reconstruction.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/zhuchengtyrannus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Zhuchengtyrannus_magnus_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "The Afenogaster",
+     "title": "Zhuchengtyrannus magnus reconstruction.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/zhuchengtyrannus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:%22Tyrannosaurus_Zhuchengensis%22_teeth_at_the_Geological_Museum_of_China.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "BleachedRice",
+     "title": "\"Tyrannosaurus Zhuchengensis\" teeth at the Geological Museum of China.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-lythronax",
+   "slug": "lythronax",
+   "name": "Lythronax",
+   "name_zh": "血王龙",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~81 Ma",
+   "distribution": "United States (Utah)",
+   "diet": "Carnivore",
+   "length": "~8 m",
+   "intro": "Lythronax was an early large tyrannosaurid from the Late Cretaceous of Utah, USA. It already shows the deep skull and robust teeth of later tyrant dinosaurs.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/lythronax/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/lythronax/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lythronax_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Lythronax restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/lythronax/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lythronax_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Lythronax restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-eoraptor",
+   "slug": "eoraptor",
+   "name": "Eoraptor",
+   "name_zh": "始盗龙",
+   "group": "Theropod",
+   "age": "Late Triassic · ~231–228 Ma",
+   "distribution": "Argentina",
+   "diet": "Omnivore",
+   "length": "~1.7 m",
+   "intro": "Eoraptor was a small early dinosaur from the Late Triassic of Argentina, close to the base of the dinosaur family tree. Its varied teeth hint at an omnivorous diet.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/eoraptor/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/eoraptor/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Eoraptor_resto._01.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Conty",
+     "title": "Eoraptor resto. 01.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/eoraptor/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Eoraptor_resto._01.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Conty",
+     "title": "Eoraptor resto. 01.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-tyrannosauridae",
+   "slug": "tyrannosauridae",
+   "name": "Tyrannosauridae",
+   "name_zh": "暴龙科",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~90–66 Ma",
+   "distribution": "North America, Asia",
+   "diet": "Carnivore",
+   "length": "~6–12 m",
+   "intro": "Tyrannosaurids were large Late Cretaceous predators of North America and Asia, represented here by Tyrannosaurus. Their thick, serrated teeth were built to puncture and crush bone.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/tyrannosauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/tyrannosauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Tyrannosaurus_rex_specimen_TMP_1981.006.0001_(%22Black_Beauty%22).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Tyrannosaurus rex specimen TMP 1981.006.0001 (\"Black Beauty\").png — Tyrannosaurus (representative genus)",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/tyrannosauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Tyrannosaurus_rex_specimen_TMP_1981.006.0001_(%22Black_Beauty%22).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Tyrannosaurus rex specimen TMP 1981.006.0001 (\"Black Beauty\").png — Tyrannosaurus (representative genus)",
+     "note": "Restoration of Tyrannosaurus (representative genus)"
+    },
+    {
+     "src": "/images/dinosaurs/tyrannosauridae/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:T_rex_tooth_-_Garfield_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 2.0",
+     "attribution": "Tim Evanson",
+     "title": "T rex tooth - Garfield County Montana - Museum of the Rockies - 2013-07-08.jpg — Tyrannosaurus (representative genus)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-allosauridae",
+   "slug": "allosauridae",
+   "name": "Allosauridae",
+   "name_zh": "异特龙科",
+   "group": "Theropod",
+   "age": "Late Jurassic–Early Cretaceous · ~155–125 Ma",
+   "distribution": "North America, Europe, Africa",
+   "diet": "Carnivore",
+   "length": "~8–12 m",
+   "intro": "Allosaurids were large Jurassic to Early Cretaceous predators, represented here by Allosaurus. Their blade-like serrated teeth sliced flesh rather than crushing bone.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/allosauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/allosauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allosaurus_anax_illustration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "MakairodonX",
+     "title": "Allosaurus anax illustration.jpg — Allosaurus (representative genus)",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/allosauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Allosaurus_anax_illustration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "MakairodonX",
+     "title": "Allosaurus anax illustration.jpg — Allosaurus (representative genus)",
+     "note": "Restoration of Allosaurus (representative genus)"
+    }
+   ]
+  },
+  {
+   "id": "dino-carcharodontosauridae",
+   "slug": "carcharodontosauridae",
+   "name": "Carcharodontosauridae",
+   "name_zh": "鲨齿龙科",
+   "group": "Theropod",
+   "age": "Cretaceous · ~125–90 Ma",
+   "distribution": "Africa, South America, Europe, Asia",
+   "diet": "Carnivore",
+   "length": "~8–13 m",
+   "intro": "Carcharodontosaurids were giant Cretaceous predators, represented here by Carcharodontosaurus. Their thin, serrated, shark-like teeth were adapted for slicing large prey.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/carcharodontosauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/carcharodontosauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_(cropped).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Carcharodontosaurus (cropped).png — Carcharodontosaurus (representative genus)",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/carcharodontosauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_(cropped).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Carcharodontosaurus (cropped).png — Carcharodontosaurus (representative genus)",
+     "note": "Restoration of Carcharodontosaurus (representative genus)"
+    },
+    {
+     "src": "/images/dinosaurs/carcharodontosauridae/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_tooth_in_Vienna.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.0",
+     "attribution": "Gyik Toma (Tommy) from Arad, Romania",
+     "title": "Carcharodontosaurus tooth in Vienna.jpg — Carcharodontosaurus (representative genus)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-spinosauridae",
+   "slug": "spinosauridae",
+   "name": "Spinosauridae",
+   "name_zh": "棘龙科",
+   "group": "Theropod",
+   "age": "Early–Late Cretaceous · ~130–95 Ma",
+   "distribution": "Africa, Europe, South America, Asia",
+   "diet": "Piscivore",
+   "length": "~7–15 m",
+   "intro": "Spinosaurids were crocodile-snouted theropods, represented here by Spinosaurus, that hunted fish and other prey near water. Their conical, weakly serrated teeth gripped slippery prey.",
+   "listed": 3,
+   "cover": "/images/dinosaurs/spinosauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/spinosauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Spinosaurus_aegyptiacus_life_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Spinosaurus aegyptiacus life reconstruction.png — Spinosaurus (representative genus)",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/spinosauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Spinosaurus_aegyptiacus_life_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Spinosaurus aegyptiacus life reconstruction.png — Spinosaurus (representative genus)",
+     "note": "Restoration of Spinosaurus (representative genus)"
+    },
+    {
+     "src": "/images/dinosaurs/spinosauridae/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Suchosaurus_cultridens_holotype_tooth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "The Trustees of the Natural History Museum, London",
+     "title": "Suchosaurus cultridens holotype tooth.jpg — Suchosaurus (spinosaurid)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-abelisauridae",
+   "slug": "abelisauridae",
+   "name": "Abelisauridae",
+   "name_zh": "阿贝力龙科",
+   "group": "Theropod",
+   "age": "Cretaceous · ~125–66 Ma",
+   "distribution": "South America, Africa, India, Europe",
+   "diet": "Carnivore",
+   "length": "~5–11 m",
+   "intro": "Abelisaurids were Cretaceous predators of the southern continents, represented here by Carnotaurus. They had short deep skulls, tiny arms and relatively small serrated teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/abelisauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/abelisauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carnotaurus_Reconstruction_(2022).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Carnotaurus Reconstruction (2022).png — Carnotaurus (representative genus)",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/abelisauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Carnotaurus_Reconstruction_(2022).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Carnotaurus Reconstruction (2022).png — Carnotaurus (representative genus)",
+     "note": "Restoration of Carnotaurus (representative genus)"
+    },
+    {
+     "src": "/images/dinosaurs/abelisauridae/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fossil_dinosaur_tooth_(possibly_from_Abelisaurus).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Utahraptor",
+     "title": "Fossil dinosaur tooth (possibly from Abelisaurus).jpg — Abelisaurus (abelisaurid)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-dromaeosauridae",
+   "slug": "dromaeosauridae",
+   "name": "Dromaeosauridae",
+   "name_zh": "驰龙科",
+   "group": "Theropod",
+   "age": "Cretaceous · ~145–66 Ma",
+   "distribution": "North America, Asia, Europe, South America",
+   "diet": "Carnivore",
+   "length": "~1–7 m",
+   "intro": "Dromaeosaurids were feathered predatory theropods, represented here by Velociraptor, with a raised sickle claw on each foot. Their small, recurved, serrated teeth gripped prey.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/dromaeosauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/dromaeosauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Velociraptor Restoration.png — Velociraptor (representative genus)",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/dromaeosauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Velociraptor Restoration.png — Velociraptor (representative genus)",
+     "note": "Restoration of Velociraptor (representative genus)"
+    },
+    {
+     "src": "/images/dinosaurs/dromaeosauridae/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Acheroraptor_temertyorum.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC0",
+     "attribution": "Max Rouger",
+     "title": "Acheroraptor temertyorum.jpg — Acheroraptor (dromaeosaurid) tooth",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-troodontidae",
+   "slug": "troodontidae",
+   "name": "Troodontidae",
+   "name_zh": "伤齿龙科",
+   "group": "Theropod",
+   "age": "Cretaceous · ~145–66 Ma",
+   "distribution": "North America, Asia",
+   "diet": "Carnivore",
+   "length": "~1–3.5 m",
+   "intro": "Troodontids were small, large-brained feathered theropods, represented here by Troodon. Their teeth have unusually large serrations for their size.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/troodontidae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/troodontidae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Troodon_or_Stenonychosaurus_(update).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Conty",
+     "title": "Troodon or Stenonychosaurus (update).png — Troodon (representative genus)",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/troodontidae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Troodon_or_Stenonychosaurus_(update).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Conty",
+     "title": "Troodon or Stenonychosaurus (update).png — Troodon (representative genus)",
+     "note": "Restoration of Troodon (representative genus)"
+    },
+    {
+     "src": "/images/dinosaurs/troodontidae/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Troodontid_teeth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Jaime A. Headden ( User:Qilong )",
+     "title": "Troodontid teeth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-oviraptoridae",
+   "slug": "oviraptoridae",
+   "name": "Oviraptoridae",
+   "name_zh": "窃蛋龙科",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~90–66 Ma",
+   "distribution": "Mongolia, China",
+   "diet": "Omnivore",
+   "length": "~1.5–8 m",
+   "intro": "Oviraptorids were beaked, crested theropods of Late Cretaceous Asia, represented here by Citipati. Adults were toothless, so teeth attributed to this family should be treated with caution.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/oviraptoridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/oviraptoridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Oviraptor Restoration.png — Oviraptor (representative genus)",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/oviraptoridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Oviraptor Restoration.png — Oviraptor (representative genus)",
+     "note": "Restoration of Oviraptor (representative genus)"
+    }
+   ]
+  },
+  {
+   "id": "dino-therizinosauridae",
+   "slug": "therizinosauridae",
+   "name": "Therizinosauridae",
+   "name_zh": "镰刀龙科",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~95–66 Ma",
+   "distribution": "Mongolia, China, North America",
+   "diet": "Herbivore",
+   "length": "~3–10 m",
+   "intro": "Therizinosaurids were plant-eating theropods with long necks, big bellies and large hand claws, represented here by Therizinosaurus. Their small leaf-shaped teeth cropped vegetation.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/therizinosauridae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/therizinosauridae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Therizinosaurus Restoration.png — Therizinosaurus (representative genus)",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/therizinosauridae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Therizinosaurus Restoration.png — Therizinosaurus (representative genus)",
+     "note": "Restoration of Therizinosaurus (representative genus)"
+    }
+   ]
+  },
+  {
+   "id": "dino-ornithomimidae",
+   "slug": "ornithomimidae",
+   "name": "Ornithomimidae",
+   "name_zh": "似鸟龙科",
+   "group": "Theropod",
+   "age": "Late Cretaceous · ~95–66 Ma",
+   "distribution": "North America, Asia",
+   "diet": "Omnivore",
+   "length": "~3–6 m",
+   "intro": "Ornithomimids were ostrich-like, long-legged theropods, represented here by Gallimimus. Most had toothless beaks and likely ate a mix of plants and small animals.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/ornithomimidae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/ornithomimidae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gallimimus_Steveoc86.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.5",
+     "attribution": "Steveoc 86",
+     "title": "Gallimimus Steveoc86.jpg — Gallimimus (representative genus)",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/ornithomimidae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gallimimus_Steveoc86.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.5",
+     "attribution": "Steveoc 86",
+     "title": "Gallimimus Steveoc86.jpg — Gallimimus (representative genus)",
+     "note": "Restoration of Gallimimus (representative genus)"
+    }
+   ]
+  },
+  {
+   "id": "dino-compsognathidae",
+   "slug": "compsognathidae",
+   "name": "Compsognathidae",
+   "name_zh": "美颌龙科",
+   "group": "Theropod",
+   "age": "Late Jurassic–Early Cretaceous · ~155–120 Ma",
+   "distribution": "Europe, China, South America",
+   "diet": "Carnivore",
+   "length": "~0.7–2.5 m",
+   "intro": "Compsognathids were small predatory theropods, represented here by Compsognathus, some preserving feather impressions. Their tiny pointed teeth suited small vertebrate and insect prey.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/compsognathidae/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/compsognathidae/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Compsognathus TD.png — Compsognathus (representative genus)",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/compsognathidae/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Compsognathus TD.png — Compsognathus (representative genus)",
+     "note": "Restoration of Compsognathus (representative genus)"
+    }
+   ]
+  },
+  {
+   "id": "dino-ceratosauria",
+   "slug": "ceratosauria",
+   "name": "Ceratosauria",
+   "name_zh": "角鼻龙类",
+   "group": "Theropod",
+   "age": "Jurassic–Cretaceous · ~200–66 Ma",
+   "distribution": "North America, Africa, South America, Europe",
+   "diet": "Carnivore",
+   "length": "~3–12 m",
+   "intro": "Ceratosauria is a diverse theropod lineage represented here by Ceratosaurus, ranging from horned Jurassic hunters to Cretaceous abelisaurids. Their teeth are generally blade-like and serrated.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/ceratosauria/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/ceratosauria/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Ceratosaurus_nasicornis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Ceratosaurus nasicornis.png — Ceratosaurus (representative genus)",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/ceratosauria/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Ceratosaurus_nasicornis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Ceratosaurus nasicornis.png — Ceratosaurus (representative genus)",
+     "note": "Restoration of Ceratosaurus (representative genus)"
+    }
+   ]
+  },
+  {
+   "id": "dino-diplodocus",
+   "slug": "diplodocus",
+   "name": "Diplodocus",
+   "name_zh": "梁龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~154–152 Ma",
+   "distribution": "United States",
+   "diet": "Herbivore",
+   "length": "~24–26 m",
+   "intro": "Diplodocus was a very long-necked sauropod from the Late Jurassic Morrison Formation of the USA. Its pencil-like teeth were clustered at the front of the jaws for stripping foliage.",
+   "listed": 4,
+   "cover": "/images/dinosaurs/diplodocus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/diplodocus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Diplodocus carnegii.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/diplodocus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Diplodocus carnegii.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/diplodocus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Diplodocus_longus_(sauropod_dinosaur_teeth)_(Morrison_Formation,_Upper_Jurassic;_Dinosaur_National_Monument,_Utah,_USA)_(48695689217).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.0",
+     "attribution": "James St. John",
+     "title": "Diplodocus longus (sauropod dinosaur teeth) (Morrison Formation, Upper Jurassic; Dinosaur National Monument, Utah, USA) (48695689217).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-apatosaurus",
+   "slug": "apatosaurus",
+   "name": "Apatosaurus",
+   "name_zh": "迷惑龙/雷龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~152–151 Ma",
+   "distribution": "United States",
+   "diet": "Herbivore",
+   "length": "~21–23 m",
+   "intro": "Apatosaurus, long also called Brontosaurus, was a massive Late Jurassic sauropod from the USA. Its peg-like teeth raked in plant material without chewing.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/apatosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/apatosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Apatosaurus louisae.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/apatosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Apatosaurus louisae.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/apatosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Apatosaur_teeth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Stuart Plotkin",
+     "title": "Apatosaur teeth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-brachiosaurus",
+   "slug": "brachiosaurus",
+   "name": "Brachiosaurus",
+   "name_zh": "腕龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~154–150 Ma",
+   "distribution": "United States",
+   "diet": "Herbivore",
+   "length": "~18–22 m",
+   "intro": "Brachiosaurus was a high-browsing Late Jurassic sauropod from the USA with longer forelimbs than hindlimbs. Its spoon-shaped teeth cropped vegetation high in trees.",
+   "listed": 3,
+   "cover": "/images/dinosaurs/brachiosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/brachiosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_altithorax_side_profile.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Charles Nye",
+     "title": "Brachiosaurus altithorax side profile.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/brachiosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_altithorax_side_profile.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Charles Nye",
+     "title": "Brachiosaurus altithorax side profile.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-giraffatitan",
+   "slug": "giraffatitan",
+   "name": "Giraffatitan",
+   "name_zh": "长颈巨龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~150 Ma",
+   "distribution": "Tanzania",
+   "diet": "Herbivore",
+   "length": "~22–25 m",
+   "intro": "Giraffatitan was a giraffe-like brachiosaurid from the Late Jurassic Tendaguru beds of Tanzania. Its chisel-like teeth were suited to cropping tough foliage.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/giraffatitan/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/giraffatitan/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Giraffatitan_brancai.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Giraffatitan brancai.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/giraffatitan/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Giraffatitan_brancai.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Giraffatitan brancai.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/giraffatitan/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Giraffatitan_teeth_MfN_Berlin_2018.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Etemenanki3",
+     "title": "Giraffatitan teeth MfN Berlin 2018.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-camarasaurus",
+   "slug": "camarasaurus",
+   "name": "Camarasaurus",
+   "name_zh": "圆顶龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~155–145 Ma",
+   "distribution": "United States",
+   "diet": "Herbivore",
+   "length": "~15–23 m",
+   "intro": "Camarasaurus was a common Late Jurassic sauropod from the Morrison Formation of the USA. Its large spoon-shaped teeth are among the most frequently found sauropod teeth.",
+   "listed": 11,
+   "cover": "/images/dinosaurs/camarasaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/camarasaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Camarasaurus_supremus_life_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Camarasaurus supremus life reconstruction.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/camarasaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Camarasaurus_supremus_life_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Camarasaurus supremus life reconstruction.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/camarasaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Camarasaurus_lentus_(sauropod_dinosaur_tooth)_(Morrison_Formation,_Upper_Jurassic;_Dinosaur_National_Monument,_Utah,_USA)_(48695442816).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.0",
+     "attribution": "James St. John",
+     "title": "Camarasaurus lentus (sauropod dinosaur tooth) (Morrison Formation, Upper Jurassic; Dinosaur National Monument, Utah, USA) (48695442816).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-argentinosaurus",
+   "slug": "argentinosaurus",
+   "name": "Argentinosaurus",
+   "name_zh": "阿根廷龙",
+   "group": "Sauropod",
+   "age": "Late Cretaceous · ~96–92 Ma",
+   "distribution": "Argentina",
+   "diet": "Herbivore",
+   "length": "~30–35 m",
+   "intro": "Argentinosaurus was one of the largest land animals known, a titanosaur from the Late Cretaceous of Argentina. Like other titanosaurs it had small peg-like teeth and swallowed vegetation largely unchewed.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/argentinosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/argentinosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Argentinosaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/argentinosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Argentinosaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-patagotitan",
+   "slug": "patagotitan",
+   "name": "Patagotitan",
+   "name_zh": "巴塔哥巨龙",
+   "group": "Sauropod",
+   "age": "Late Cretaceous · ~101 Ma",
+   "distribution": "Argentina",
+   "diet": "Herbivore",
+   "length": "~31 m",
+   "intro": "Patagotitan was a giant titanosaur from the Late Cretaceous of Patagonia, Argentina. Its small teeth and long neck let it harvest huge amounts of vegetation.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/patagotitan/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/patagotitan/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Patagotitan_restoration_2019.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Mariol Lanzas",
+     "title": "Patagotitan restoration 2019.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/patagotitan/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Patagotitan_restoration_2019.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Mariol Lanzas",
+     "title": "Patagotitan restoration 2019.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-mamenchisaurus",
+   "slug": "mamenchisaurus",
+   "name": "Mamenchisaurus",
+   "name_zh": "马门溪龙",
+   "group": "Sauropod",
+   "age": "Middle–Late Jurassic · ~160–145 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~15–26 m",
+   "intro": "Mamenchisaurus was a Chinese Jurassic sauropod with one of the longest necks of any dinosaur. Its spoon-shaped teeth cropped plants at the front of a small head.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/mamenchisaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/mamenchisaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_sanjiangensis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Mamenchisaurus sanjiangensis.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/mamenchisaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_sanjiangensis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Mamenchisaurus sanjiangensis.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-shunosaurus",
+   "slug": "shunosaurus",
+   "name": "Shunosaurus",
+   "name_zh": "蜀龙",
+   "group": "Sauropod",
+   "age": "Middle Jurassic · ~170–160 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~9–10 m",
+   "intro": "Shunosaurus was a relatively small Middle Jurassic sauropod from Sichuan, China, with a tail club. Its teeth show wear from cropping and some oral processing of plants.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/shunosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/shunosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Shunosaurus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "User:Smokeybjb (Edits by User:Paleocolour )",
+     "title": "Shunosaurus life restoration.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/shunosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Shunosaurus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "User:Smokeybjb (Edits by User:Paleocolour )",
+     "title": "Shunosaurus life restoration.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/shunosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Shunosaurus_tooth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 2.0",
+     "attribution": "★Kumiko★ from Tokyo, Japan",
+     "title": "Shunosaurus tooth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-lufengosaurus",
+   "slug": "lufengosaurus",
+   "name": "Lufengosaurus",
+   "name_zh": "禄丰龙",
+   "group": "Prosauropod",
+   "age": "Early Jurassic · ~200–195 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~6 m",
+   "intro": "Lufengosaurus was an early sauropodomorph from the Early Jurassic of Yunnan, China. Its leaf-shaped teeth indicate a mainly plant-eating diet, possibly with occasional small animals.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/lufengosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/lufengosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lufengosaurus_sketch1.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Debivort at en.wikipedia",
+     "title": "Lufengosaurus sketch1.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/lufengosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lufengosaurus_sketch1.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Debivort at en.wikipedia",
+     "title": "Lufengosaurus sketch1.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-plateosaurus",
+   "slug": "plateosaurus",
+   "name": "Plateosaurus",
+   "name_zh": "板龙",
+   "group": "Prosauropod",
+   "age": "Late Triassic · ~214–204 Ma",
+   "distribution": "Germany, France, Switzerland, Greenland",
+   "diet": "Herbivore",
+   "length": "~6–10 m",
+   "intro": "Plateosaurus was a common Late Triassic sauropodomorph from Europe, able to walk on two or four legs. Its leaf-shaped, serrated teeth cropped vegetation.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/plateosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/plateosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:PlateosaurusIllustration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "D2Hills",
+     "title": "PlateosaurusIllustration.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/plateosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:PlateosaurusIllustration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "D2Hills",
+     "title": "PlateosaurusIllustration.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/plateosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plateosaurus_teeth_3478.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ghedoghedo",
+     "title": "Plateosaurus teeth 3478.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-massospondylus",
+   "slug": "massospondylus",
+   "name": "Massospondylus",
+   "name_zh": "大椎龙",
+   "group": "Prosauropod",
+   "age": "Early Jurassic · ~200–183 Ma",
+   "distribution": "South Africa, Lesotho, Zimbabwe",
+   "diet": "Herbivore",
+   "length": "~4–6 m",
+   "intro": "Massospondylus was an Early Jurassic sauropodomorph from southern Africa, known from eggs and embryos. Its small leaf-shaped teeth suited a herbivorous diet.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/massospondylus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/massospondylus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Massospondylus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Massospondylus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/massospondylus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Massospondylus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Massospondylus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-nigersaurus",
+   "slug": "nigersaurus",
+   "name": "Nigersaurus",
+   "name_zh": "尼日尔龙",
+   "group": "Sauropod",
+   "age": "Early Cretaceous · ~115–105 Ma",
+   "distribution": "Niger",
+   "diet": "Herbivore",
+   "length": "~9 m",
+   "intro": "Nigersaurus was a small Early Cretaceous sauropod from Niger with a wide, vacuum-like muzzle. Hundreds of slender teeth formed a cropping battery for low-growing plants.",
+   "listed": 5,
+   "cover": "/images/dinosaurs/nigersaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/nigersaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nigersaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Nigersaurus TD.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/nigersaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nigersaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Nigersaurus TD.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/nigersaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nigersaurus_teeth.JPG",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Ghedoghedo",
+     "title": "Nigersaurus teeth.JPG",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-rebbachisaurus",
+   "slug": "rebbachisaurus",
+   "name": "Rebbachisaurus",
+   "name_zh": "雷巴齐斯龙",
+   "group": "Sauropod",
+   "age": "Early–Late Cretaceous · ~110–95 Ma",
+   "distribution": "Morocco",
+   "diet": "Herbivore",
+   "length": "~14–20 m",
+   "intro": "Rebbachisaurus was a Cretaceous sauropod from Morocco whose isolated teeth are commonly sold from the Kem Kem beds. Its slender, pencil-like teeth stripped foliage.",
+   "listed": 68,
+   "cover": "/images/dinosaurs/rebbachisaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/rebbachisaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rebbachisaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Rebbachisaurus TD.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/rebbachisaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rebbachisaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Rebbachisaurus TD.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/rebbachisaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fossil_dinosaur_tooth_(possibly_from_Rebbachisaurus).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Utahraptor",
+     "title": "Fossil dinosaur tooth (possibly from Rebbachisaurus).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-dicraeosaurus",
+   "slug": "dicraeosaurus",
+   "name": "Dicraeosaurus",
+   "name_zh": "叉龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~155–150 Ma",
+   "distribution": "Tanzania",
+   "diet": "Herbivore",
+   "length": "~12–15 m",
+   "intro": "Dicraeosaurus was a Late Jurassic sauropod from Tanzania with tall, forked neck spines and a relatively short neck. Its peg-like teeth suggest low browsing.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/dicraeosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/dicraeosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dicraeosaurus_hansemanni22.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "The original uploader was ДиБгд at Russian Wikipedia .",
+     "title": "Dicraeosaurus hansemanni22.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/dicraeosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dicraeosaurus_hansemanni22.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "The original uploader was ДиБгд at Russian Wikipedia .",
+     "title": "Dicraeosaurus hansemanni22.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-barosaurus",
+   "slug": "barosaurus",
+   "name": "Barosaurus",
+   "name_zh": "重龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~156–145 Ma",
+   "distribution": "United States, Tanzania",
+   "diet": "Herbivore",
+   "length": "~24–27 m",
+   "intro": "Barosaurus was a long-necked diplodocid from the Late Jurassic of North America and possibly Tanzania. Its pencil-like teeth were confined to the front of the jaws.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/barosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/barosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Barosaurus_DC.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Barosaurus DC.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/barosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Barosaurus_DC.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Danny Cicchetti",
+     "title": "Barosaurus DC.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-supersaurus",
+   "slug": "supersaurus",
+   "name": "Supersaurus",
+   "name_zh": "超龙",
+   "group": "Sauropod",
+   "age": "Late Jurassic · ~153–145 Ma",
+   "distribution": "United States",
+   "diet": "Herbivore",
+   "length": "~35–42 m",
+   "intro": "Supersaurus was among the longest dinosaurs known, a Late Jurassic diplodocid from the USA. Its small peg teeth stripped foliage that was processed in its huge gut.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/supersaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/supersaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Supersaurus_dinosaur.png",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "LadyofHats",
+     "title": "Supersaurus dinosaur.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/supersaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Supersaurus_dinosaur.png",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "LadyofHats",
+     "title": "Supersaurus dinosaur.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-amargasaurus",
+   "slug": "amargasaurus",
+   "name": "Amargasaurus",
+   "name_zh": "阿马加龙",
+   "group": "Sauropod",
+   "age": "Early Cretaceous · ~129–122 Ma",
+   "distribution": "Argentina",
+   "diet": "Herbivore",
+   "length": "~9–10 m",
+   "intro": "Amargasaurus was a small Early Cretaceous sauropod from Argentina with two rows of tall neck spines. Its slender teeth suggest it cropped low vegetation.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/amargasaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/amargasaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Amargasaurus Reconstruction Fred Wierum.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/amargasaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Amargasaurus Reconstruction Fred Wierum.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-saltasaurus",
+   "slug": "saltasaurus",
+   "name": "Saltasaurus",
+   "name_zh": "盐龙",
+   "group": "Sauropod",
+   "age": "Late Cretaceous · ~70–66 Ma",
+   "distribution": "Argentina",
+   "diet": "Herbivore",
+   "length": "~8–12 m",
+   "intro": "Saltasaurus was a Late Cretaceous titanosaur from Argentina with bony armour embedded in its skin. Its small peg-like teeth harvested plants without chewing.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/saltasaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/saltasaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Saltasaurus_dinosaur.png",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "LadyofHats Altered by Steveoc 86 and FunkMonk",
+     "title": "Saltasaurus dinosaur.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/saltasaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Saltasaurus_dinosaur.png",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "LadyofHats Altered by Steveoc 86 and FunkMonk",
+     "title": "Saltasaurus dinosaur.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-rapetosaurus",
+   "slug": "rapetosaurus",
+   "name": "Rapetosaurus",
+   "name_zh": "拉佩托龙",
+   "group": "Sauropod",
+   "age": "Late Cretaceous · ~70–66 Ma",
+   "distribution": "Madagascar",
+   "diet": "Herbivore",
+   "length": "~15 m",
+   "intro": "Rapetosaurus was a titanosaur sauropod from Late Cretaceous Madagascar, about 15 metres long. Like other titanosaurs it cropped plants with small, pencil-like teeth set at the front of the jaws.",
+   "listed": 8,
+   "cover": "/images/dinosaurs/rapetosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/rapetosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rapetosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Rapetosaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/rapetosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rapetosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Rapetosaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-euhelopus",
+   "slug": "euhelopus",
+   "name": "Euhelopus",
+   "name_zh": "盘足龙",
+   "group": "Sauropod",
+   "age": "Early Cretaceous · ~129–113 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~11–15 m",
+   "intro": "Euhelopus was an Early Cretaceous sauropod from Shandong, China, with a long neck and spatula-shaped teeth for stripping foliage. It is one of the best-known sauropods from Cretaceous China.",
+   "listed": 1,
+   "cover": "/images/dinosaurs/euhelopus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/euhelopus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:EuhelopusDB2.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "DiBgd at English Wikipedia",
+     "title": "EuhelopusDB2.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/euhelopus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:EuhelopusDB2.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "DiBgd at English Wikipedia",
+     "title": "EuhelopusDB2.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-titanosaur",
+   "slug": "titanosaur",
+   "name": "Titanosaur",
+   "name_zh": "泰坦巨龙类",
+   "group": "Sauropod",
+   "age": "Cretaceous · ~125–66 Ma",
+   "distribution": "Worldwide, especially South America",
+   "diet": "Herbivore",
+   "length": "~10–30 m",
+   "intro": "Titanosaurs were the dominant sauropods of the Cretaceous and included some of the largest land animals ever known. Their small, peg-like teeth were used only to crop vegetation, which was processed in the gut.",
+   "listed": 11,
+   "cover": "/images/dinosaurs/titanosaur/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/titanosaur/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "title": "Argentinosaurus BW.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/titanosaur/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Nobu Tamura ( http://spinops.blogspot.com )",
+     "title": "Argentinosaurus BW.jpg",
+     "note": "Restoration of Argentinosaurus (representative titanosaur)"
+    }
+   ]
+  },
+  {
+   "id": "dino-sauropod",
+   "slug": "sauropod",
+   "name": "Sauropod",
+   "name_zh": "蜥脚类(泛称)",
+   "group": "Sauropod",
+   "age": "Late Triassic–Late Cretaceous · ~210–66 Ma",
+   "distribution": "Worldwide",
+   "diet": "Herbivore",
+   "length": "~10–30 m",
+   "intro": "Sauropods were long-necked, four-legged herbivores that included the largest land animals of all time. Their heads were small relative to their bodies, with simple peg- or spoon-shaped teeth for cropping plants.",
+   "listed": 140,
+   "cover": "/images/dinosaurs/sauropod/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/sauropod/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "Dmitry Bogdanov",
+     "title": "Brachiosaurus DB.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/sauropod/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "Dmitry Bogdanov",
+     "title": "Brachiosaurus DB.jpg",
+     "note": "Restoration of Brachiosaurus (representative sauropod)"
+    },
+    {
+     "src": "/images/dinosaurs/sauropod/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Camarasaurus_lentus_(sauropod_dinosaur_tooth)_(Morrison_Formation,_Upper_Jurassic;_Dinosaur_National_Monument,_Utah,_USA)_(48695442816).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.0",
+     "attribution": "James St. John",
+     "title": "Camarasaurus lentus (sauropod dinosaur tooth) (Morrison Formation, Upper Jurassic; Dinosaur National Monument, Utah, USA) (48695442816).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-triceratops",
+   "slug": "triceratops",
+   "name": "Triceratops",
+   "name_zh": "三角龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~68–66 Ma",
+   "distribution": "Western North America",
+   "diet": "Herbivore",
+   "length": "~8–9 m",
+   "intro": "Triceratops was a large horned dinosaur from the last two million years of the Cretaceous in western North America. Its jaws held batteries of hundreds of small, leaf-shaped cheek teeth that sliced tough vegetation.",
+   "listed": 200,
+   "cover": "/images/dinosaurs/triceratops/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/triceratops/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Triceratops_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Triceratops TD.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/triceratops/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Triceratops_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Triceratops TD.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/triceratops/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teeth-triceratops-horridus-1.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Chaoborus",
+     "title": "Teeth-triceratops-horridus-1.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-protoceratops",
+   "slug": "protoceratops",
+   "name": "Protoceratops",
+   "name_zh": "原角龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~75–71 Ma",
+   "distribution": "Mongolia and China",
+   "diet": "Herbivore",
+   "length": "~1.8 m",
+   "intro": "Protoceratops was a sheep-sized early horned dinosaur from the Late Cretaceous deserts of Mongolia and China. It cropped plants with a parrot-like beak and sheared them with rows of small cheek teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/protoceratops/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/protoceratops/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Protoceratops andrewsi Restoration.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/protoceratops/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "PaleoNeolitic",
+     "title": "Protoceratops andrewsi Restoration.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-psittacosaurus",
+   "slug": "psittacosaurus",
+   "name": "Psittacosaurus",
+   "name_zh": "鹦鹉龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Early Cretaceous · ~126–101 Ma",
+   "distribution": "Asia (China, Mongolia, Russia)",
+   "diet": "Herbivore",
+   "length": "~2 m",
+   "intro": "Psittacosaurus was a small, bipedal early ceratopsian from Early Cretaceous Asia, named for its parrot-like beak. Its cheek teeth were self-sharpening and suited to slicing plant material.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/psittacosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/psittacosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_Psittacosaurus_neimongoliensis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Anonymous Dinonerd",
+     "title": "Life restoration of Psittacosaurus neimongoliensis.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/psittacosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_Psittacosaurus_neimongoliensis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Anonymous Dinonerd",
+     "title": "Life restoration of Psittacosaurus neimongoliensis.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-pachycephalosaurus",
+   "slug": "pachycephalosaurus",
+   "name": "Pachycephalosaurus",
+   "name_zh": "肿头龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~70–66 Ma",
+   "distribution": "Western North America",
+   "diet": "Herbivore",
+   "length": "~4.5 m",
+   "intro": "Pachycephalosaurus was a dome-headed dinosaur from Late Cretaceous western North America, famous for its thick skull roof. Its small, leaf-shaped teeth indicate a diet of plants, possibly supplemented by other foods.",
+   "listed": 4,
+   "cover": "/images/dinosaurs/pachycephalosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/pachycephalosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_Pachycephalosaurus_wyomingensis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Anonymous Dinonerd",
+     "title": "Life restoration of Pachycephalosaurus wyomingensis.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/pachycephalosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_Pachycephalosaurus_wyomingensis.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Anonymous Dinonerd",
+     "title": "Life restoration of Pachycephalosaurus wyomingensis.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-ankylosaurus",
+   "slug": "ankylosaurus",
+   "name": "Ankylosaurus",
+   "name_zh": "甲龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~68–66 Ma",
+   "distribution": "Western North America",
+   "diet": "Herbivore",
+   "length": "~6–8 m",
+   "intro": "Ankylosaurus was a heavily armoured, club-tailed herbivore from the end of the Cretaceous in western North America. Despite its bulk, its teeth were tiny and leaf-shaped, cropping low-growing plants.",
+   "listed": 9,
+   "cover": "/images/dinosaurs/ankylosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/ankylosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_magniventris_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com )",
+     "title": "Ankylosaurus magniventris reconstruction.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/ankylosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_magniventris_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com )",
+     "title": "Ankylosaurus magniventris reconstruction.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-euoplocephalus",
+   "slug": "euoplocephalus",
+   "name": "Euoplocephalus",
+   "name_zh": "包头龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~76–75 Ma",
+   "distribution": "Canada",
+   "diet": "Herbivore",
+   "length": "~5.5–6 m",
+   "intro": "Euoplocephalus was an armoured ankylosaur from Late Cretaceous Alberta, Canada, protected by bony plates and a tail club. Its small cheek teeth processed soft, low-growing vegetation.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/euoplocephalus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/euoplocephalus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Euoplocephalus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/euoplocephalus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Euoplocephalus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-stegosaurus",
+   "slug": "stegosaurus",
+   "name": "Stegosaurus",
+   "name_zh": "剑龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Jurassic · ~155–145 Ma",
+   "distribution": "Western North America and Portugal",
+   "diet": "Herbivore",
+   "length": "~9 m",
+   "intro": "Stegosaurus was a plated, spike-tailed herbivore from the Late Jurassic of western North America. Its beak cropped plants and its small, triangular cheek teeth did little chewing.",
+   "listed": 3,
+   "cover": "/images/dinosaurs/stegosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/stegosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Stegosaurus stenops Life Reconstruction.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/stegosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fred Wierum",
+     "title": "Stegosaurus stenops Life Reconstruction.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-kentrosaurus",
+   "slug": "kentrosaurus",
+   "name": "Kentrosaurus",
+   "name_zh": "肯氏龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Jurassic · ~152 Ma",
+   "distribution": "Tanzania",
+   "diet": "Herbivore",
+   "length": "~4.5 m",
+   "intro": "Kentrosaurus was a smaller relative of Stegosaurus from Late Jurassic Tanzania, with plates along its back and spikes on its tail. It fed on low vegetation with a beak and small leaf-shaped teeth.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/kentrosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/kentrosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Kentrosaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/kentrosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Kentrosaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-huayangosaurus",
+   "slug": "huayangosaurus",
+   "name": "Huayangosaurus",
+   "name_zh": "华阳龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Middle Jurassic · ~165 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~4.5 m",
+   "intro": "Huayangosaurus was an early stegosaur from Middle Jurassic Sichuan, China, retaining small teeth at the front of the upper jaw unlike later stegosaurs. It was a low-browsing herbivore about 4.5 metres long.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/huayangosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/huayangosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Huayangosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Huayangosaurus TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/huayangosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Huayangosaurus_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Huayangosaurus TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-tuojiangosaurus",
+   "slug": "tuojiangosaurus",
+   "name": "Tuojiangosaurus",
+   "name_zh": "沱江龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Jurassic · ~160 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~6.5 m",
+   "intro": "Tuojiangosaurus was a stegosaur from Late Jurassic Sichuan, China, with paired back plates and a spiked tail. Its small cheek teeth cropped and sliced low-growing plants.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/tuojiangosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/tuojiangosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tuojiangosaurus_multispinus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Paleocolour",
+     "title": "Tuojiangosaurus multispinus life restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/tuojiangosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tuojiangosaurus_multispinus_life_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Paleocolour",
+     "title": "Tuojiangosaurus multispinus life restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-hadrosaur",
+   "slug": "hadrosaur",
+   "name": "Hadrosaur",
+   "name_zh": "鸭嘴龙科",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~86–66 Ma",
+   "distribution": "North America, Asia, Europe and South America",
+   "diet": "Herbivore",
+   "length": "~7–12 m",
+   "intro": "Hadrosaurs, the duck-billed dinosaurs, were abundant Late Cretaceous herbivores with broad beaks. Their jaws contained dental batteries of hundreds of tightly packed teeth that ground plant matter efficiently.",
+   "listed": 64,
+   "cover": "/images/dinosaurs/hadrosaur/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/hadrosaur/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Maiasaura_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Maiasaura TD.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/hadrosaur/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Maiasaura_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TotalDino",
+     "title": "Maiasaura TD.png",
+     "note": "Restoration of Maiasaura (representative hadrosaur)"
+    },
+    {
+     "src": "/images/dinosaurs/hadrosaur/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:AMNH_1811_Hadrosaur_Teeth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Skye McDavid",
+     "title": "AMNH 1811 Hadrosaur Teeth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-edmontosaurus",
+   "slug": "edmontosaurus",
+   "name": "Edmontosaurus",
+   "name_zh": "埃德蒙顿龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~73–66 Ma",
+   "distribution": "Western North America",
+   "diet": "Herbivore",
+   "length": "~11–12 m",
+   "intro": "Edmontosaurus was a large duck-billed dinosaur from Late Cretaceous western North America. Its dental batteries held hundreds of teeth that were continually replaced as they wore down grinding plants.",
+   "listed": 57,
+   "cover": "/images/dinosaurs/edmontosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/edmontosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Edmontosaurus regalis.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/edmontosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Edmontosaurus regalis.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/edmontosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Edmontosaurus_regalis_CMN_2289_teeth.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Hai Xing, Jordan C. Mallon & Margaret L. Currie",
+     "title": "Edmontosaurus regalis CMN 2289 teeth.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-shantungosaurus",
+   "slug": "shantungosaurus",
+   "name": "Shantungosaurus",
+   "name_zh": "山东龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~77–73 Ma",
+   "distribution": "China",
+   "diet": "Herbivore",
+   "length": "~15 m",
+   "intro": "Shantungosaurus, from Late Cretaceous Shandong, China, was one of the largest duck-billed dinosaurs, around 15 metres long. Its jaws carried batteries of hundreds of small grinding teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/shantungosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/shantungosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Shantungosaurus_life.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "IJReid",
+     "title": "Shantungosaurus life.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/shantungosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Shantungosaurus_life.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "IJReid",
+     "title": "Shantungosaurus life.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-parasaurolophus",
+   "slug": "parasaurolophus",
+   "name": "Parasaurolophus",
+   "name_zh": "副栉龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~77–73 Ma",
+   "distribution": "Western North America",
+   "diet": "Herbivore",
+   "length": "~9.5 m",
+   "intro": "Parasaurolophus was a duck-billed dinosaur from Late Cretaceous western North America, recognised by its long, hollow head crest. Like other hadrosaurs it ground plants with batteries of hundreds of cheek teeth.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/parasaurolophus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/parasaurolophus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Parasaurolophus_walkeri.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Parasaurolophus walkeri.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/parasaurolophus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Parasaurolophus_walkeri.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Parasaurolophus walkeri.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-corythosaurus",
+   "slug": "corythosaurus",
+   "name": "Corythosaurus",
+   "name_zh": "冠龙(鸭嘴)",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Cretaceous · ~77–76 Ma",
+   "distribution": "Canada",
+   "diet": "Herbivore",
+   "length": "~9 m",
+   "intro": "Corythosaurus was a crested duck-billed dinosaur from Late Cretaceous Alberta, Canada. Its helmet-like crest contained air passages, and its dental batteries ground tough vegetation.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/corythosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/corythosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Corythosaurus_casuarius.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Corythosaurus casuarius.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/corythosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Corythosaurus_casuarius.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Connor Ashbridge",
+     "title": "Life reconstruction of Corythosaurus casuarius.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-iguanodon",
+   "slug": "iguanodon",
+   "name": "Iguanodon",
+   "name_zh": "禽龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Early Cretaceous · ~126–122 Ma",
+   "distribution": "Europe",
+   "diet": "Herbivore",
+   "length": "~9–11 m",
+   "intro": "Iguanodon was a large Early Cretaceous herbivore from Europe, among the first dinosaurs ever described scientifically. Its ridged cheek teeth, named for their resemblance to iguana teeth, sliced plant material.",
+   "listed": 13,
+   "cover": "/images/dinosaurs/iguanodon/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/iguanodon/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Iguanodon_paleoart_2025.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Sauroarchive",
+     "title": "Iguanodon paleoart 2025.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/iguanodon/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Iguanodon_paleoart_2025.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Sauroarchive",
+     "title": "Iguanodon paleoart 2025.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/iguanodon/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Original_Iguanodon_teeth_and_thumb_spike.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC0",
+     "attribution": "Gary Todd",
+     "title": "Original Iguanodon teeth and thumb spike.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-camptosaurus",
+   "slug": "camptosaurus",
+   "name": "Camptosaurus",
+   "name_zh": "弯龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Jurassic · ~156–146 Ma",
+   "distribution": "Western North America and Europe",
+   "diet": "Herbivore",
+   "length": "~6 m",
+   "intro": "Camptosaurus was a medium-sized plant-eating dinosaur from the Late Jurassic, mainly known from western North America. Its cheek teeth formed a simple grinding surface for processing foliage.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/camptosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/camptosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Camptosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "FunkMonk",
+     "title": "Camptosaurus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/camptosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Camptosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "FunkMonk",
+     "title": "Camptosaurus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-dryosaurus",
+   "slug": "dryosaurus",
+   "name": "Dryosaurus",
+   "name_zh": "橡树龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Late Jurassic · ~152–145 Ma",
+   "distribution": "Western North America",
+   "diet": "Herbivore",
+   "length": "~3 m",
+   "intro": "Dryosaurus was a small, fast-running herbivore from the Late Jurassic of western North America. Its small, leaf-shaped cheek teeth cropped and sliced low-growing plants.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/dryosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/dryosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dryosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Leví Bernardo Martínez",
+     "title": "Dryosaurus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/dryosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dryosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Leví Bernardo Martínez",
+     "title": "Dryosaurus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-hypsilophodon",
+   "slug": "hypsilophodon",
+   "name": "Hypsilophodon",
+   "name_zh": "棱齿龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Early Cretaceous · ~129–125 Ma",
+   "distribution": "England",
+   "diet": "Herbivore",
+   "length": "~2 m",
+   "intro": "Hypsilophodon was a small bipedal herbivore from Early Cretaceous England, about two metres long. Unusually, it retained small pointed teeth at the front of the upper jaw in front of its beak.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/hypsilophodon/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/hypsilophodon/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hypsilophodon_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Hypsilophodon TD.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/hypsilophodon/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Hypsilophodon_TD.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "TotalDino",
+     "title": "Hypsilophodon TD.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-heterodontosaurus",
+   "slug": "heterodontosaurus",
+   "name": "Heterodontosaurus",
+   "name_zh": "异齿龙",
+   "group": "Herbivorous dinosaur",
+   "age": "Early Jurassic · ~200–190 Ma",
+   "distribution": "South Africa",
+   "diet": "Herbivore",
+   "length": "~1.2 m",
+   "intro": "Heterodontosaurus was a small Early Jurassic dinosaur from South Africa with three kinds of teeth, including prominent fang-like canines. It is thought to have fed mainly on plants despite its fangs.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/heterodontosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/heterodontosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "FunkMonk",
+     "title": "Heterodontosaurus restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/heterodontosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "attribution": "FunkMonk",
+     "title": "Heterodontosaurus restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-mosasaurus",
+   "slug": "mosasaurus",
+   "name": "Mosasaurus",
+   "name_zh": "沧龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~82–66 Ma",
+   "distribution": "Europe, North America, Africa and elsewhere",
+   "diet": "Carnivore",
+   "length": "~12 m",
+   "intro": "Mosasaurus was a giant marine lizard of the Late Cretaceous seas, reaching about 12 metres. Its large, conical, faceted teeth were suited to seizing fish, turtles and other marine prey.",
+   "listed": 191,
+   "cover": "/images/dinosaurs/mosasaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/mosasaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmanni_life.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Jonagold2000",
+     "title": "Mosasaurus hoffmanni life.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/mosasaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmanni_life.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Jonagold2000",
+     "title": "Mosasaurus hoffmanni life.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/mosasaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mosasaurus_tooth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Csőröscsuka",
+     "title": "Mosasaurus tooth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-mosasaur",
+   "slug": "mosasaur",
+   "name": "Mosasaur",
+   "name_zh": "沧龙科",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~98–66 Ma",
+   "distribution": "Worldwide",
+   "diet": "Carnivore",
+   "length": "~3–17 m",
+   "intro": "Mosasaurs were marine lizards that dominated Late Cretaceous oceans worldwide, ranging from a few metres to over 15 metres long. Most had conical, recurved teeth for gripping prey, and their teeth are among the most common marine reptile fossils sold.",
+   "listed": 675,
+   "cover": "/images/dinosaurs/mosasaur/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/mosasaur/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mosasaurus_missouriensis_paleoart.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Mosasaurus missouriensis paleoart.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/mosasaur/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mosasaurus_missouriensis_paleoart.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Mosasaurus missouriensis paleoart.jpg",
+     "note": "Restoration of Mosasaurus (representative mosasaur)"
+    },
+    {
+     "src": "/images/dinosaurs/mosasaur/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mosasaur_teeth_from_Morocco.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ae3455",
+     "title": "Mosasaur teeth from Morocco.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-tylosaurus",
+   "slug": "tylosaurus",
+   "name": "Tylosaurus",
+   "name_zh": "海王龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~90–78 Ma",
+   "distribution": "North America",
+   "diet": "Carnivore",
+   "length": "~12–14 m",
+   "intro": "Tylosaurus was a huge mosasaur from the Late Cretaceous interior sea of North America. Its conical teeth and elongated snout were used to ram and seize fish, sharks and other marine reptiles.",
+   "listed": 10,
+   "cover": "/images/dinosaurs/tylosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/tylosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tylosaurus_rex_life_restoration_(by_Telescopteryx).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Telescopteryx",
+     "title": "Tylosaurus rex life restoration (by Telescopteryx).png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/tylosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tylosaurus_rex_life_restoration_(by_Telescopteryx).png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Telescopteryx",
+     "title": "Tylosaurus rex life restoration (by Telescopteryx).png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-platecarpus",
+   "slug": "platecarpus",
+   "name": "Platecarpus",
+   "name_zh": "扁掌龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~87–80 Ma",
+   "distribution": "North America",
+   "diet": "Piscivore",
+   "length": "~4–6 m",
+   "intro": "Platecarpus was a medium-sized mosasaur from the Late Cretaceous sea covering central North America. Its slender, recurved teeth were suited to catching fish and squid-like prey.",
+   "listed": 10,
+   "cover": "/images/dinosaurs/platecarpus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/platecarpus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Platecarpus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Platecarpus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/platecarpus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Platecarpus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Platecarpus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-clidastes",
+   "slug": "clidastes",
+   "name": "Clidastes",
+   "name_zh": "硬椎龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~87–72 Ma",
+   "distribution": "North America",
+   "diet": "Piscivore",
+   "length": "~4 m",
+   "intro": "Clidastes was a relatively small, early mosasaur from Late Cretaceous North America, about four metres long. Its sharp, recurved teeth were adapted for snatching fish.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/clidastes/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/clidastes/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clidastes_paleoart.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Clidastes paleoart.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/clidastes/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clidastes_paleoart.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Clidastes paleoart.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/clidastes/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Clidastes_propython_teeth.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ichthyovenator",
+     "title": "Clidastes propython teeth.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-globidens",
+   "slug": "globidens",
+   "name": "Globidens",
+   "name_zh": "球齿龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~84–66 Ma",
+   "distribution": "North America, Africa and the Middle East",
+   "diet": "Carnivore",
+   "length": "~6 m",
+   "intro": "Globidens was a mosasaur specialised for crushing hard-shelled prey such as clams and ammonites. Its teeth were blunt, rounded and mushroom-shaped, unlike the pointed teeth of most mosasaurs.",
+   "listed": 219,
+   "cover": "/images/dinosaurs/globidens/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/globidens/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Globidens_paleoart.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Globidens paleoart.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/globidens/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Globidens_paleoart.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Globidens paleoart.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/globidens/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Globidens_mosasaur_teeth_fossils,_Khouribga,_Morocco.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Adam Kelliher / Rubble Rock and Gem",
+     "title": "Globidens mosasaur teeth fossils, Khouribga, Morocco.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-prognathodon",
+   "slug": "prognathodon",
+   "name": "Prognathodon",
+   "name_zh": "预言龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~83–66 Ma",
+   "distribution": "Worldwide (North America, Europe, Middle East, New Zealand)",
+   "diet": "Carnivore",
+   "length": "~10 m",
+   "intro": "Prognathodon was a large, robust mosasaur of Late Cretaceous seas worldwide. Its stout, conical teeth could crush as well as grip prey, including turtles and other marine reptiles.",
+   "listed": 105,
+   "cover": "/images/dinosaurs/prognathodon/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/prognathodon/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Prognathodon.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Prognathodon.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/prognathodon/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Prognathodon.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Prognathodon.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/prognathodon/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Prognathodon_solvayi_teeth_front.JPG",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ghedoghedo",
+     "title": "Prognathodon solvayi teeth front.JPG",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-plesiosaurus",
+   "slug": "plesiosaurus",
+   "name": "Plesiosaurus",
+   "name_zh": "蛇颈龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Early Jurassic · ~201–183 Ma",
+   "distribution": "England and Germany",
+   "diet": "Piscivore",
+   "length": "~3.5 m",
+   "intro": "Plesiosaurus was an Early Jurassic marine reptile from England with a long neck, small head and four flippers. Its slender, pointed teeth were ideal for trapping fish.",
+   "listed": 5,
+   "cover": "/images/dinosaurs/plesiosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/plesiosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_3DB.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Creator:Dmitry Bogdanov",
+     "title": "Plesiosaurus 3DB.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/plesiosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_3DB.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "Creator:Dmitry Bogdanov",
+     "title": "Plesiosaurus 3DB.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-elasmosaurus",
+   "slug": "elasmosaurus",
+   "name": "Elasmosaurus",
+   "name_zh": "薄板龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Cretaceous · ~81 Ma",
+   "distribution": "United States (Kansas)",
+   "diet": "Piscivore",
+   "length": "~10 m",
+   "intro": "Elasmosaurus was a long-necked plesiosaur from the Late Cretaceous sea of Kansas, about ten metres long, more than half of it neck. Its small head held pointed teeth for catching fish and squid.",
+   "listed": 6,
+   "cover": "/images/dinosaurs/elasmosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/elasmosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elasmosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Elasmosaurus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/elasmosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Elasmosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Elasmosaurus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-pliosaurus",
+   "slug": "pliosaurus",
+   "name": "Pliosaurus",
+   "name_zh": "上龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Late Jurassic · ~161–143 Ma",
+   "distribution": "Europe and South America",
+   "diet": "Carnivore",
+   "length": "~10–12 m",
+   "intro": "Pliosaurus was a giant short-necked plesiosaur of Late Jurassic seas, with a huge skull and massive conical teeth. It was an apex predator capable of taking large marine reptiles.",
+   "listed": 421,
+   "cover": "/images/dinosaurs/pliosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/pliosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pliosaurus_restoration_2019.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Mario Lanzas",
+     "title": "Pliosaurus restoration 2019.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/pliosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Pliosaurus_restoration_2019.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Mario Lanzas",
+     "title": "Pliosaurus restoration 2019.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/pliosaurus/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teeth_of_Pliosaurus_kevani.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 2.5",
+     "attribution": "Roger B. J. Benson, Mark Evans, Adam S. Smith, Judyth Sassoon, Scott Moore-Faye, Hilary F. Ketchum, Richard Forrest",
+     "title": "Teeth of Pliosaurus kevani.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-liopleurodon",
+   "slug": "liopleurodon",
+   "name": "Liopleurodon",
+   "name_zh": "滑齿龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Middle Jurassic · ~166–160 Ma",
+   "distribution": "England and France",
+   "diet": "Carnivore",
+   "length": "~6–7 m",
+   "intro": "Liopleurodon was a large pliosaur from Middle Jurassic seas of England and France, around six to seven metres long. Its huge jaws bore robust conical teeth for seizing large prey.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/liopleurodon/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/liopleurodon/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Liopleurodon.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "D2Hills",
+     "title": "Liopleurodon.png",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/liopleurodon/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Liopleurodon.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "D2Hills",
+     "title": "Liopleurodon.png",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/liopleurodon/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Liopleurodon_ferox_teeth.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ghedoghedo",
+     "title": "Liopleurodon ferox teeth.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-kronosaurus",
+   "slug": "kronosaurus",
+   "name": "Kronosaurus",
+   "name_zh": "克柔龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Early Cretaceous · ~125–99 Ma",
+   "distribution": "Australia",
+   "diet": "Carnivore",
+   "length": "~9–10 m",
+   "intro": "Kronosaurus was a giant pliosaur from Early Cretaceous Australia, around nine to ten metres long. Its massive conical teeth, among the largest of any marine reptile, could crush large prey.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/kronosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/kronosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kronosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "ДиБгд at Russian Wikipedia",
+     "title": "Kronosaurus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/kronosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kronosaurus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "Public domain",
+     "attribution": "ДиБгд at Russian Wikipedia",
+     "title": "Kronosaurus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-ichthyosaurus",
+   "slug": "ichthyosaurus",
+   "name": "Ichthyosaurus",
+   "name_zh": "鱼龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Early Jurassic · ~196–189 Ma",
+   "distribution": "England, Belgium and Germany",
+   "diet": "Piscivore",
+   "length": "~2 m",
+   "intro": "Ichthyosaurus was a dolphin-shaped marine reptile from Early Jurassic Europe, about two metres long. Its jaws held many small, pointed teeth for catching fish and squid.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/ichthyosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/ichthyosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "PaleoEquii",
+     "title": "Ichthyosaurus.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/ichthyosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "PaleoEquii",
+     "title": "Ichthyosaurus.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-ophthalmosaurus",
+   "slug": "ophthalmosaurus",
+   "name": "Ophthalmosaurus",
+   "name_zh": "眼龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Middle–Late Jurassic · ~165–160 Ma",
+   "distribution": "England and Argentina",
+   "diet": "Piscivore",
+   "length": "~4 m",
+   "intro": "Ophthalmosaurus was a Jurassic ichthyosaur with exceptionally large eyes, suggesting it hunted in dim or deep water. Its teeth were small and reduced, suited to soft prey such as squid.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/ophthalmosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/ophthalmosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ophthalmosaurus_icenicus_updated_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fishboy86164577",
+     "title": "Ophthalmosaurus icenicus updated reconstruction.png",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/ophthalmosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ophthalmosaurus_icenicus_updated_reconstruction.png",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Fishboy86164577",
+     "title": "Ophthalmosaurus icenicus updated reconstruction.png",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-mixosaurus",
+   "slug": "mixosaurus",
+   "name": "Mixosaurus",
+   "name_zh": "混鱼龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Middle Triassic · ~247–242 Ma",
+   "distribution": "China, Italy, Switzerland and Norway",
+   "diet": "Piscivore",
+   "length": "~1 m",
+   "intro": "Mixosaurus was a small, early ichthyosaur from Middle Triassic seas, only about a metre long. Its pointed front teeth and blunter rear teeth suggest it took fish and hard-shelled invertebrates.",
+   "listed": 2,
+   "cover": "/images/dinosaurs/mixosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/mixosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mixosaurus_Life_Restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "SpinoDragon145",
+     "title": "Mixosaurus Life Restoration.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/mixosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mixosaurus_Life_Restoration.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "SpinoDragon145",
+     "title": "Mixosaurus Life Restoration.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-nothosaurus",
+   "slug": "nothosaurus",
+   "name": "Nothosaurus",
+   "name_zh": "幻龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Middle Triassic · ~240–230 Ma",
+   "distribution": "Europe, North Africa and China",
+   "diet": "Piscivore",
+   "length": "~3–4 m",
+   "intro": "Nothosaurus was a seal-like marine reptile of Middle Triassic seas around Europe, North Africa and China. Its long jaws bore interlocking, pointed teeth forming a trap for fish.",
+   "listed": 3,
+   "cover": "/images/dinosaurs/nothosaurus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/nothosaurus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nothosaurus_underwater_habitat_life_restoration_by_Sebastian_Brandt_(Reco-Brandt).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TB0815",
+     "title": "Nothosaurus underwater habitat life restoration by Sebastian Brandt (Reco-Brandt).jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/nothosaurus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nothosaurus_underwater_habitat_life_restoration_by_Sebastian_Brandt_(Reco-Brandt).jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "TB0815",
+     "title": "Nothosaurus underwater habitat life restoration by Sebastian Brandt (Reco-Brandt).jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-placodus",
+   "slug": "placodus",
+   "name": "Placodus",
+   "name_zh": "盾齿龙",
+   "group": "Mesozoic marine reptile",
+   "age": "Middle Triassic · ~246–237 Ma",
+   "distribution": "Germany, France, Poland and the Netherlands",
+   "diet": "Carnivore",
+   "length": "~2 m",
+   "intro": "Placodus was a stocky Middle Triassic marine reptile from Europe that fed on shellfish. Its broad, flat pavement-like teeth crushed mollusc shells, while protruding front teeth pried them from rocks.",
+   "listed": 0,
+   "cover": "/images/dinosaurs/placodus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/placodus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Placodus_gigas_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ghedo",
+     "title": "Placodus gigas reconstruction.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/placodus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Placodus_gigas_reconstruction.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Ghedo",
+     "title": "Placodus gigas reconstruction.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-xiphactinus",
+   "slug": "xiphactinus",
+   "name": "Xiphactinus",
+   "name_zh": "剑射鱼",
+   "group": "Mesozoic marine fish",
+   "age": "Late Cretaceous · ~89–66 Ma",
+   "distribution": "North America, Europe and Australia",
+   "diet": "Piscivore",
+   "length": "~5–6 m",
+   "intro": "Xiphactinus was a giant predatory bony fish of Late Cretaceous seas, reaching five to six metres. Its huge jaws and fang-like teeth allowed it to swallow large fish whole.",
+   "listed": 1,
+   "cover": "/images/dinosaurs/xiphactinus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/xiphactinus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Xiphactinus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Xiphactinus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/xiphactinus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Xiphactinus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Xiphactinus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-enchodus",
+   "slug": "enchodus",
+   "name": "Enchodus",
+   "name_zh": "恩霍德鱼",
+   "group": "Mesozoic marine fish",
+   "age": "Late Cretaceous–Eocene · ~100–37 Ma",
+   "distribution": "Worldwide",
+   "diet": "Piscivore",
+   "length": "~1.5 m",
+   "intro": "Enchodus was a widespread predatory fish of Cretaceous and early Cenozoic seas, nicknamed the sabre-toothed herring. Its most striking feature was a pair of long, fang-like teeth at the front of the lower jaw.",
+   "listed": 332,
+   "cover": "/images/dinosaurs/enchodus/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/enchodus/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Enchodus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Enchodus.jpg",
+     "note": "Composite cover: restoration"
+    },
+    {
+     "src": "/images/dinosaurs/enchodus/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Enchodus.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "attribution": "Corbin Rainbolt",
+     "title": "Enchodus.jpg",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "dino-lepidotes",
+   "slug": "lepidotes",
+   "name": "Lepidotes",
+   "name_zh": "鳞齿鱼",
+   "group": "Mesozoic marine fish",
+   "age": "Late Jurassic–Early Cretaceous · ~155–120 Ma",
+   "distribution": "Europe, Africa and South America",
+   "diet": "Omnivore",
+   "length": "~1 m",
+   "intro": "Lepidotes was a heavily scaled bony fish of Jurassic and Cretaceous waters. Its peg-like teeth and crushing tooth plates suited a varied diet including hard-shelled invertebrates.",
+   "listed": 1,
+   "cover": "/images/dinosaurs/lepidotes/cover.webp",
+   "images": [
+    {
+     "src": "/images/dinosaurs/lepidotes/cover.webp",
+     "kind": "cover",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lepidotes_EF.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "El fosilmaníaco",
+     "title": "Lepidotes EF.jpg",
+     "note": "Composite cover: restoration + fossil tooth inset"
+    },
+    {
+     "src": "/images/dinosaurs/lepidotes/restoration.webp",
+     "kind": "restoration",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Lepidotes_EF.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "attribution": "El fosilmaníaco",
+     "title": "Lepidotes EF.jpg",
+     "note": ""
+    },
+    {
+     "src": "/images/dinosaurs/lepidotes/tooth.webp",
+     "kind": "tooth",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Teeth_of_Lepidotes_maximus_FOS332.2.jpg",
+     "source": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Wagner, 1863",
+     "title": "Teeth of Lepidotes maximus FOS332.2.jpg",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

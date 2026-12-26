@@ -17,11 +17,12 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const isPriceChecker = pathname.startsWith("/tools/price-checker");
   const isRarityRadar = pathname.startsWith("/tools/rarity-radar");
   const isIdentify = pathname === "/identify";
-  const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods") || pathname.startsWith("/shark-teeth");
+  const isArchive = pathname.startsWith("/archive") || pathname.startsWith("/species") || pathname.startsWith("/ammonites") || pathname.startsWith("/brachiopods") || pathname.startsWith("/shark-teeth") || pathname.startsWith("/dinosaurs");
   const isTrilobites = pathname.startsWith("/archive/trilobites") || pathname.startsWith("/species");
   const isAmmonites = pathname.startsWith("/archive/ammonites") || pathname.startsWith("/ammonites");
   const isBrachiopods = pathname.startsWith("/archive/brachiopods") || pathname.startsWith("/brachiopods");
   const isSharkTeeth = pathname.startsWith("/archive/shark-teeth") || pathname.startsWith("/shark-teeth");
+  const isDinosaurs = pathname.startsWith("/archive/dinosaurs") || pathname.startsWith("/dinosaurs");
   const isUpdates = pathname === "/updates";
   const isShop = pathname === "/shop";
   const isGuides = pathname.startsWith("/guides") || pathname.startsWith("/collect") || isIdentify;
@@ -95,6 +96,12 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
                   >
                     4. Shark Teeth
                   </Link>
+                  <Link
+                    href="/archive/dinosaurs"
+                    className={`menu-item menu-item--sub${isDinosaurs ? " is-active" : ""}`}
+                  >
+                    5. Dinosaurs
+                  </Link>
                 </div>
               ) : null}
             </div>
@@ -158,7 +165,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <p className="site-desc__badge">Deep Time Studio · Paleo Visual Archive</p>
             <h2 className="site-desc__title">The Largest Visual Fossil Database</h2>
             <p className="site-desc__sub">
-              3,392 taxa — ammonites, trilobites, brachiopods and fossil shark teeth with real specimen photos, ages and find locations — free to browse, and identify your own find.
+              3,524 taxa — ammonites, trilobites, brachiopods, fossil shark teeth and dinosaurs with real specimen photos, ages and find locations — free to browse, and identify your own find.
             </p>
             <p className="site-legal">
               <Link href="/privacy" className={pathname === "/privacy" ? " is-active" : ""}>

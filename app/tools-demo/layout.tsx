@@ -7,7 +7,7 @@ import ToolsDemoShell from "../components/ToolsDemoShell";
 export const metadata: Metadata = {
   title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio (Demo)",
   description:
-    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — across 3,392 taxa with photos.",
+    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — across 3,524 taxa with photos.",
   robots: { index: false, follow: false },
 };
 

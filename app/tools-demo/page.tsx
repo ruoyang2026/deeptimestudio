@@ -11,7 +11,7 @@ export default function ToolsDemoHome() {
         <h1>Best Tools for Shopping Fossils</h1>
         <p className="td-hero__sub">
           Pick the right fossil, pay the right price, buy it where it&apos;s
-          listed now. Three tools built on a 3,392-species photo database —
+          listed now. Three tools built on a 3,524-species photo database —
           we don&apos;t sell fossils, we help you buy them well.
         </p>
       </section>
@@ -21,7 +21,7 @@ export default function ToolsDemoHome() {
           <span className="td-tool__icon" aria-hidden="true">🎯</span>
           <h2>Best Picker</h2>
           <p>
-            The best trilobites, ammonites and shark teeth to buy, ranked:
+            The best trilobites, ammonites, shark teeth and dinosaur teeth to buy, ranked:
             Most Popular by live listing volume, Hottest, biggest,
             most dramatic — with honest price bands and live listings.
           </p>

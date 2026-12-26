@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-type Group = "trilobite" | "ammonite" | "brachiopod" | "shark";
+type Group = "trilobite" | "ammonite" | "brachiopod" | "shark" | "dinosaur";
 
 function clean(value: string | undefined): string {
   const v = (value || "").trim();
@@ -38,11 +38,17 @@ export function SpeciesAnswer({
             ? `${name} is a shark tooth taxon recorded from the ${ageText}`
             : `${name} is a fossil shark tooth taxon`,
         ]
-      : [
-          ageText
-            ? `${name} is ${article} ${group} from the ${ageText}`
-            : `${name} is ${article} ${group} fossil`,
-        ];
+      : group === "dinosaur"
+        ? [
+            ageText
+              ? `${name} is a Mesozoic reptile from the ${ageText}`
+              : `${name} is a Mesozoic reptile`,
+          ]
+        : [
+            ageText
+              ? `${name} is ${article} ${group} from the ${ageText}`
+              : `${name} is ${article} ${group} fossil`,
+          ];
   if (distText && distText.length <= 90) parts.push(`recorded from ${distText}`);
   const lead = `${parts.join(", ")}.`;
   const photos =
@@ -72,6 +78,11 @@ const GROUP_GUIDES: Record<Group, { href: string; label: string }[]> = {
     { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake fossils: how to spot a forgery" },
     { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
     { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil?" },
+  ],
+  dinosaur: [
+    { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
+    { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil?" },
+    { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake fossils: how to spot a forgery" },
   ],
   brachiopod: [
     { href: "/guides/brachiopod-vs-clam", label: "Brachiopod vs clam: how to tell them apart" },

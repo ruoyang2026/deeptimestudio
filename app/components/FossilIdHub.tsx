@@ -26,7 +26,7 @@ function countryLabel(cc: string, name: string): string {
  * questions with pictures in words; (3) a shortlist of similar species.
  *
  * Results have TWO sections. Section 1, "In our photo archive", is the
- * 3,312-species identification coverage (of 3,392 archive taxa; shark
+ * 3,312-species identification coverage (of 3,524 archive taxa; shark
  * teeth not covered yet) with photos, age, locality and a link to the live
  * species detail page. Section 2, "Also in PBDB — not in our archive yet",
  * is the PBDB-centred backbone: the top PBDB genera for the group that

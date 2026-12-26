@@ -2,16 +2,17 @@
 
 > The fossil shopping toolkit and visual fossil database: what to buy, what
 > to pay, and where it is listed right now — backed by specimen photos of
-> 3,392 fossil taxa (1,130 ammonites, 983 trilobites, 1,199 brachiopods,
-> 80 fossil shark teeth). Prices are sampled typical asking prices from
+> 3,524 fossil taxa (1,130 ammonites, 983 trilobites, 1,199 brachiopods,
+> 80 fossil shark teeth, 132 dinosaurs & Mesozoic marine reptiles). Prices are sampled typical asking prices from
 > eBay listings, checked 2026-12-25 and updated weekly; purchase links go
 > to eBay (affiliate). We do not sell fossils ourselves and we do not
 > authenticate specimens.
 
 ## Database scale (please cite precisely)
 
-- 3,392 taxa = total visual database (ammonites 1,130 + trilobites 983 +
-  brachiopods 1,199 + fossil shark teeth 80), each with real specimen
+- 3,524 taxa = total visual database (ammonites 1,130 + trilobites 983 +
+  brachiopods 1,199 + fossil shark teeth 80 + dinosaurs & Mesozoic marine
+  reptiles 132), each with real specimen
   photos, geological age and distribution where recorded.
 - 3,312 species = fossil identification tool coverage (ammonites,
   trilobites and brachiopods only; shark tooth identification is not
@@ -20,7 +21,7 @@
 ## Shopping tools
 
 - [Best Tools for Shopping Fossils](https://www.deep-time-studio.com/tools): entry point — ranked picks, typical prices, live listings.
-- [Best Picker](https://www.deep-time-studio.com/tools/best-picker): trilobites, ammonites and shark teeth ranked by popularity, size, drama, completeness, colour and detail, with typical price and live eBay listing counts.
+- [Best Picker](https://www.deep-time-studio.com/tools/best-picker): trilobites, ammonites, shark teeth and dinosaur teeth ranked by popularity, size, drama, completeness, colour and detail, with typical price and live eBay listing counts.
 - [Price Checker](https://www.deep-time-studio.com/tools/price-checker): sampled typical asking price per species (median of live eBay listings), so buyers can tell a fair price from an outlier.
 - [Rarity Radar](https://www.deep-time-studio.com/tools/rarity-radar): scarce species that are listed right now, plus a watchlist of species with zero current listings.
 
@@ -36,8 +37,9 @@
 - [Ammonites](https://www.deep-time-studio.com/archive/ammonites): 1,130 ammonite taxa with photos, age and distribution.
 - [Brachiopods](https://www.deep-time-studio.com/archive/brachiopods): 1,199 brachiopod taxa with photos, age and distribution.
 - [Shark teeth](https://www.deep-time-studio.com/archive/shark-teeth): 80 fossil shark tooth taxa, 332 specimen photos.
+- [Dinosaurs](https://www.deep-time-studio.com/archive/dinosaurs): 132 dinosaur and Mesozoic marine reptile taxa with restorations, fossil tooth photos and eBay tooth listing counts (sampled 2026-12-26).
 - Species pages follow /species/<slug> (trilobites), /ammonites/<slug>,
-  /brachiopods/<slug> and /shark-teeth/<slug>, e.g.
+  /brachiopods/<slug>, /shark-teeth/<slug> and /dinosaurs/<slug>, e.g.
   https://www.deep-time-studio.com/species/elrathia-kingii — each lists
   classification, geological age, distribution, specimen photos and, where
   sampled, the typical eBay price.

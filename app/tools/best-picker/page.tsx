@@ -5,7 +5,7 @@ import { SITE_URL, SITE_NAME } from "../../../lib/site";
 export const metadata: Metadata = {
   title: `Best Picker — The Best Fossils to Buy, Ranked | ${SITE_NAME}`,
   description:
-    "The best trilobites, ammonites and shark teeth to buy, ranked by live eBay listing volume — Most Popular, Hottest, biggest, most dramatic, most complete, best colour, finest detail — with sampled typical prices and one-click live listings.",
+    "The best trilobites, ammonites, shark teeth and dinosaur teeth to buy, ranked by live eBay listing volume — Most Popular, Hottest, biggest, most dramatic, most complete, best colour, finest detail — with sampled typical prices and one-click live listings.",
   alternates: { canonical: "/tools/best-picker" },
   openGraph: {
     type: "website",

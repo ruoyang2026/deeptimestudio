@@ -238,7 +238,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
 
         <p className="guide__source">
           Species counts and specimen photos: Deep Time Studio visual fossil
-          database (3,392 taxa). Occurrence and age data in the
+          database (3,524 taxa). Occurrence and age data in the
           identification guide draw on the Paleobiology Database (PBDB),
           CC BY 4.0.
         </p>

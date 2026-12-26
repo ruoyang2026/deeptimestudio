@@ -35,7 +35,7 @@ export const GUIDES: Guide[] = [
           "Repeated structure: segments, ribs, chambers or growth lines that repeat at regular intervals point to a living organism. Ammonite chambers and trilobite body segments are classic examples.",
           "Texture: fossil shell often keeps fine growth lines or a pearly layer; fossil bone shows a spongy internal structure. Concretions and ironstone nodules are smooth or layered like an onion instead.",
           "Geology: fossils occur in sedimentary rock — limestone, shale, sandstone. A 'fossil' in granite or basalt is almost certainly not one, because those rocks formed from molten material.",
-          "Comparison: search for known specimens from the same rock type and region. Our archive holds 3,392 taxa with real specimen photos, so you can compare shape, symmetry and surface detail directly.",
+          "Comparison: search for known specimens from the same rock type and region. Our archive holds 3,524 taxa with real specimen photos, so you can compare shape, symmetry and surface detail directly.",
         ],
       },
       {
@@ -238,7 +238,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Narrowing it down",
         paragraphs: [
-          "Species-level identification is where precision comes from. Many ammonite species lived for only a few million years, so a confident species match effectively dates the rock. Our species pages list the geological age and distribution recorded for each of the 3,392 archived taxa, and the free identification guide narrows a find to a few likely matches to compare.",
+          "Species-level identification is where precision comes from. Many ammonite species lived for only a few million years, so a confident species match effectively dates the rock. Our species pages list the geological age and distribution recorded for each of the 3,524 archived taxa, and the free identification guide narrows a find to a few likely matches to compare.",
           "Be wary of exact ages quoted without a formation or species behind them. 'About 400 million years old' for a Devonian trilobite is honest; a precise figure for an unidentified loose fossil is not.",
         ],
       },

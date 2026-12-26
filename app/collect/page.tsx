@@ -7,7 +7,7 @@ import SiteShell from "../components/SiteShell";
 export const metadata: Metadata = {
   title: `Collector's Guide: What Fossil to Buy First | ${SITE_NAME}`,
   description:
-    "A neutral collector's guide built on our 3,392-taxon photo archive: collection paths that assemble a whole fossil class order by order, with star ratings, sampled price bands and fake-checks. Start with the trilobite and ammonite paths.",
+    "A neutral collector's guide built on our 3,524-taxon photo archive: collection paths that assemble a whole fossil class order by order, with star ratings, sampled price bands and fake-checks. Start with the trilobite and ammonite paths.",
   alternates: { canonical: "/collect" },
   openGraph: {
     type: "website",

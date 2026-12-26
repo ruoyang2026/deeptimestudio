@@ -391,6 +391,36 @@ function beautyDims(
   ];
 }
 
+// Dinosaur teeth (2026-12-26): listing counts from the user's eBay tooth
+// survey 2026-12-26 (exact-name "tooth fossil" search, fossils category).
+// No price sampling yet — typical stays null ("Check live prices") rather
+// than inventing prices; weekly snapshot will fill them in.
+function dino(slug: string, name: string, hook: string, origin: string | null, age: string, listed: number, beauty?: BeautyLabel): Pick {
+  return {
+    slug, name, cover: `images/dinosaurs/${slug}/cover.webp`, beauty, hook, origin, age,
+    low: null, high: null, typical: null,
+    ebayQuery: `${name} tooth fossil`, listed,
+  };
+}
+const SPINOSAURUS = dino("spinosaurus", "Spinosaurus", "The most-listed dinosaur tooth on eBay — conical river-monster teeth from Morocco.", "Morocco", "Cretaceous · ~100 million years ago", 2100, "Most dramatic");
+const MOSASAUR = dino("mosasaur", "Mosasaur", "The sea lizard that ruled the Cretaceous oceans — teeth everywhere, prices friendly.", "Morocco", "Cretaceous · ~70 million years ago", 675, "Biggest");
+const PLIOSAURUS = dino("pliosaurus", "Pliosaurus", "Short-necked pliosaur teeth — chunky, conical, unmistakable.", null, "Jurassic · ~155 million years ago", 421, "Biggest");
+const CARCHARODONTOSAURUS = dino("carcharodontosaurus", "Carcharodontosaurus", "Shark-toothed giant of the Sahara — serrated blades bigger than T. rex teeth.", "Morocco", "Cretaceous · ~100 million years ago", 416, "Most dramatic");
+const ENCHODUS = dino("enchodus", "Enchodus", "The sabre-toothed herring — needle fangs from the Western Interior Sea.", "USA / Morocco", "Cretaceous · ~85 million years ago", 332, "Finest detail");
+const GLOBIDENS = dino("globidens", "Globidens", "A mosasaur with mushroom teeth for crushing shellfish — nothing else looks like it.", "Morocco", "Cretaceous · ~70 million years ago", 219, "Most dramatic");
+const TRICERATOPS = dino("triceratops", "Triceratops", "Leaf-shaped chewing teeth from the most famous horned dinosaur.", "Montana, USA", "Cretaceous · ~68 million years ago", 200, "Most complete");
+const MOSASAURUS = dino("mosasaurus", "Mosasaurus", "The original mosasaur — recurved teeth from the Maastrichtian seas.", "Morocco", "Cretaceous · ~68 million years ago", 191, "Most complete");
+const SAUROPOD = dino("sauropod", "Sauropod", "Pencil teeth from the largest land animals ever — gentle giants, tiny teeth.", null, "Jurassic–Cretaceous", 140, "Biggest");
+const TYRANNOSAURUS = dino("tyrannosaurus", "Tyrannosaurus", "Banana-sized bone-crushing teeth — the trophy every collector wants.", "Montana, USA", "Cretaceous · ~68 million years ago", 118, "Most dramatic");
+const PROGNATHODON = dino("prognathodon", "Prognathodon", "Robust mosasaur teeth built for hard prey — Moroccan classic.", "Morocco", "Cretaceous · ~70 million years ago", 105, "Most complete");
+const SUCHOMIMUS = dino("suchomimus", "Suchomimus", "Crocodile-snouted fish eater — slender conical teeth from Niger.", "Niger", "Cretaceous · ~112 million years ago", 103, "Finest detail");
+const MAJUNGASAURUS = dino("majungasaurus", "Majungasaurus", "Madagascar's cannibal abelisaur — curved serrated teeth.", "Madagascar", "Cretaceous · ~70 million years ago", 101, "Best colour");
+const AFROVENATOR = dino("afrovenator", "Afrovenator", "Saharan allosaur relative — blade teeth from Niger's Tiouraren Formation.", "Niger", "Jurassic · ~165 million years ago", 73, "Finest detail");
+const HADROSAUR = dino("hadrosaur", "Hadrosaur", "Duck-billed dinosaur teeth — hundreds packed in dental batteries.", "Montana, USA", "Cretaceous · ~75 million years ago", 64, "Most complete");
+const EDMONTOSAURUS = dino("edmontosaurus", "Edmontosaurus", "The classic hadrosaur — Hell Creek chewing teeth.", "Montana, USA", "Cretaceous · ~68 million years ago", 57, "Best colour");
+
+const DINO_POPULAR = [SPINOSAURUS, MOSASAUR, PLIOSAURUS, CARCHARODONTOSAURUS, ENCHODUS, GLOBIDENS, TRICERATOPS, MOSASAURUS, SAUROPOD, TYRANNOSAURUS, PROGNATHODON, SUCHOMIMUS, MAJUNGASAURUS, AFROVENATOR, HADROSAUR, EDMONTOSAURUS];
+
 export const CATEGORIES: Category[] = [
   {
     id: "trilobites",
@@ -576,7 +606,37 @@ export const CATEGORIES: Category[] = [
       ),
     ],
   },
+  {
+    id: "dinosaur-teeth",
+    label: "Dinosaur Teeth",
+    hero: "images/dinosaurs/spinosaurus/cover.webp",
+    tagline: "T. rex, Spinosaurus & mosasaur teeth",
+    dimensions: [
+      {
+        id: "popular",
+        label: "Most Popular",
+        window: "past 1–2 years",
+        blurb: "Ranked by live eBay tooth listing volume — exact-name search sampled 2026-12-26. Prices not sampled yet; check live listings.",
+        picks: DINO_POPULAR,
+      },
+      {
+        id: "hottest",
+        label: "Hottest",
+        window: "tracking started 2026-12-26",
+        blurb: "Tracking started 2026-12-26 — until trend data builds, this mirrors listing volume.",
+        picks: DINO_POPULAR.slice(0, 6),
+      },
+      ...beautyDims(
+        [MOSASAUR, PLIOSAURUS, SAUROPOD, TYRANNOSAURUS],
+        [SPINOSAURUS, CARCHARODONTOSAURUS, GLOBIDENS, TYRANNOSAURUS],
+        [TRICERATOPS, MOSASAURUS, PROGNATHODON, HADROSAUR],
+        [MAJUNGASAURUS, EDMONTOSAURUS, GLOBIDENS, TRICERATOPS],
+        [ENCHODUS, SUCHOMIMUS, AFROVENATOR, HADROSAUR],
+      ),
+    ],
+  },
 ];
+
 
 // Price-band filter (second layer, alongside dimensions).
 export type PriceBandDef = { id: string; label: string; min: number; max: number };
@@ -659,6 +719,22 @@ const PICK_DETAIL_HREF: Record<string, string> = {
   "striatolamia-macrota": "/shark-teeth/striatolamia-macrota",
   "tragophylloceras-sp": "/ammonites/tragophylloceras-sp",
   "walliserops-trifurcatus": "/species/walliserops-trifurcatus",
+  "spinosaurus": "/dinosaurs/spinosaurus",
+  "mosasaur": "/dinosaurs/mosasaur",
+  "pliosaurus": "/dinosaurs/pliosaurus",
+  "carcharodontosaurus": "/dinosaurs/carcharodontosaurus",
+  "enchodus": "/dinosaurs/enchodus",
+  "globidens": "/dinosaurs/globidens",
+  "triceratops": "/dinosaurs/triceratops",
+  "mosasaurus": "/dinosaurs/mosasaurus",
+  "sauropod": "/dinosaurs/sauropod",
+  "tyrannosaurus": "/dinosaurs/tyrannosaurus",
+  "prognathodon": "/dinosaurs/prognathodon",
+  "suchomimus": "/dinosaurs/suchomimus",
+  "majungasaurus": "/dinosaurs/majungasaurus",
+  "afrovenator": "/dinosaurs/afrovenator",
+  "hadrosaur": "/dinosaurs/hadrosaur",
+  "edmontosaurus": "/dinosaurs/edmontosaurus",
 };
 
 export function pickDetailHref(slug: string): string | null {
