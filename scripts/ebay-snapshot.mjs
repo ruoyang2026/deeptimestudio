@@ -29,6 +29,11 @@ const POLLUTION = [
   "digital", "download", "svg", "embroidery", "patch", "pin badge",
   "necklace", "earring", "bracelet", "ring ", "costume", "mask",
   "parts only", "for parts", "fragment lot", "rough lot",
+  // 2026-12-26 first-run pollution: name plates / labels / display gear
+  // were the cheapest "specimens" for several species.
+  "name plate", "nameplate", "label", "plaque", "sign", "decal", "magnet",
+  "display stand", "display case", "stand only", "base only", "ornament",
+  "figurine", "statue", "sculpture", "jewelry", "jewellery", "pendant",
 ];
 
 function readLib(name) {
@@ -51,6 +56,13 @@ function loadPool() {
   }
 
   for (const m of demo.matchAll(/shark\("([a-z0-9-]+)",\s*"([^"]+)"/g)) {
+    pool.set(m[1], `${m[2]} tooth fossil`);
+  }
+
+  // Dinosaur-teeth picks: dino("slug", "Name", ...) -> "Name tooth fossil"
+  // (mirrors the dino() helper in lib/toolsDemo.ts; without this the 16
+  // dinosaur picks added 2026-12-26 never enter the sampling pool).
+  for (const m of demo.matchAll(/\bdino\("([a-z0-9-]+)",\s*"([^"]+)"/g)) {
     pool.set(m[1], `${m[2]} tooth fossil`);
   }
 
@@ -128,8 +140,15 @@ async function sampleSpecies(token, { slug, query }) {
 
   const kept = [];
   let excluded = 0;
+  // The listing title must actually name the taxon (first query token).
+  // Kills generic titles like "Fossils" that polluted the 2026-12-26 low.
+  const taxonToken = query.split(" ")[0].toLowerCase();
   for (const item of items) {
     const title = (item.title ?? "").toLowerCase();
+    if (!title.includes(taxonToken)) {
+      excluded++;
+      continue;
+    }
     if (POLLUTION.some((kw) => title.includes(kw))) {
       excluded++;
       continue;
@@ -144,6 +163,11 @@ async function sampleSpecies(token, { slug, query }) {
   kept.sort((a, b) => a.price - b.price);
   const prices = kept.map((k) => k.price);
   const lowest = kept[0];
+  // "from" prices on cards must be a genuine Buy-It-Now, never an auction
+  // starting bid, so track the cheapest fixed-price listing separately.
+  const lowestFixed = kept.find(
+    (k) => (k.item.buyingOptions ?? []).includes("FIXED_PRICE"),
+  );
 
   return {
     query,
@@ -152,6 +176,7 @@ async function sampleSpecies(token, { slug, query }) {
     kept: kept.length,
     excluded,
     low: round2(prices[0] ?? null),
+    lowFixed: round2(lowestFixed?.price ?? null),
     median: round2(median(prices)),
     high: round2(prices[prices.length - 1] ?? null),
     auctions: kept.filter((k) => (k.item.buyingOptions ?? []).includes("AUCTION")).length,
@@ -162,6 +187,15 @@ async function sampleSpecies(token, { slug, query }) {
           itemId: lowest.item.itemId ?? null,
           url: lowest.item.itemWebUrl ?? null,
           buyingOptions: lowest.item.buyingOptions ?? [],
+        }
+      : null,
+    lowestFixedListing: lowestFixed
+      ? {
+          title: lowestFixed.item.title ?? null,
+          price: round2(lowestFixed.price),
+          itemId: lowestFixed.item.itemId ?? null,
+          url: lowestFixed.item.itemWebUrl ?? null,
+          buyingOptions: lowestFixed.item.buyingOptions ?? [],
         }
       : null,
   };
