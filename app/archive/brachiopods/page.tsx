@@ -1,3 +1,4 @@
+import Link from "next/link";
 import SiteShell from "../../components/SiteShell";
 import BrachiopodsArchive from "../../components/BrachiopodsArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
@@ -8,19 +9,19 @@ const TOTAL = brachiopods.length;
 
 export const metadata = {
   alternates: { canonical: "/archive/brachiopods" },
-  title: `Brachiopods of the World | ${TOTAL} Species Database & Paleo Visual Archive`,
+  title: `Brachiopod Fossils — ${TOTAL} Species with Photos, Ages & Prices | Deep Time Studio`,
   description:
-    `Explore ${TOTAL} brachiopod species from the Cambrian to the Triassic. Fossil photographs, classification, geological ages and distribution data for research, paleo art, and design inspiration.`,
+    `Browse ${TOTAL} brachiopod fossil species with specimen photos, geological ages and distributions — identify your find, compare species, and check brachiopod fossils for sale.`,
   openGraph: {
     type: "website",
-    title: `Brachiopods of the World | ${TOTAL} Species Database & Paleo Visual Archive`,
+    title: `Brachiopod Fossils — ${TOTAL} Species with Photos, Ages & Prices`,
     description:
-      `Explore ${TOTAL} brachiopod species with fossil photographs, geological ages and scientific classification.`,
+      `Browse ${TOTAL} brachiopod fossil species with specimen photos, ages and distributions, and check live listings.`,
     images: [{ url: "/trilobite-shop-cover.webp", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Brachiopods of the World | Deep Time Studio",
+    title: `Brachiopod Fossils — ${TOTAL} Species with Photos | Deep Time Studio`,
     description:
       `Explore ${TOTAL} brachiopod species with fossil photographs, geological ages and scientific classification.`,
     images: ["/trilobite-shop-cover.webp"],
@@ -39,6 +40,25 @@ type PageProps = {
 export default function BrachiopodArchivePage({ searchParams }: PageProps) {
   return (
     <SiteShell>
+      <section className="archive-guides" aria-label="About brachiopod fossils">
+        <h1 className="archive-guides__title">Brachiopod Fossils</h1>
+        <p className="archive-guides__copy">
+          Brachiopods were the dominant shellfish of Paleozoic seas, and their
+          two-valved shells are among the commonest fossils people find. This
+          archive documents {TOTAL} species with specimen photographs,
+          geological ages and distributions. Not sure yours is a brachiopod?{" "}
+          <Link href="/guides/brachiopod-vs-clam">
+            Brachiopod vs clam: the 90° symmetry test
+          </Link>{" "}
+          separates them from clam shells, and{" "}
+          <Link href="/guides/ammonite-trilobite-brachiopod">
+            ammonite vs trilobite vs brachiopod
+          </Link>{" "}
+          covers the three groups side by side. Looking at brachiopod fossils
+          for sale? Each species page links to live listings so you can
+          compare the specimen in hand with reference photos before you buy.
+        </p>
+      </section>
       <BrachiopodsArchive
         q={searchParams?.q}
         order={searchParams?.order}

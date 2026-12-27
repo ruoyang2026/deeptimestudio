@@ -8,6 +8,10 @@ export type Guide = {
   slug: string;
   title: string;
   description: string;
+  /** Search-result title/description overrides (SEO攻坚 2026-12-28):
+   *  query term first + honest hook; H1 keeps `title`. */
+  metaTitle?: string;
+  metaDescription?: string;
   answer: string;
   sections: { heading: string; paragraphs: string[]; list?: string[] }[];
   table?: { caption: string; headers: string[]; rows: string[][] };
@@ -89,6 +93,9 @@ export const GUIDES: Guide[] = [
     title: "Brachiopod vs Clam: How to Tell Them Apart",
     description:
       "Brachiopods and clams both have two shells, but their symmetry is rotated 90 degrees. The hinge, symmetry plane and shell shape separate them at a glance.",
+    metaTitle: "Brachiopod vs Clam: The 90° Symmetry Test (Photos + Table)",
+    metaDescription:
+      "Brachiopod or clam? One symmetry check separates them: a brachiopod's single shell mirrors across its own midline, a clam's is lopsided. Photo guide + comparison table.",
     answer:
       "Look at the symmetry: a clam's two shells are mirror images of each other (left and right), while a brachiopod's two shells are top and bottom and usually different from each other — each single shell is itself symmetric across its own midline. If one loose shell is symmetric left-to-right, it is a brachiopod; if it is lopsided, it is a clam.",
     sections: [
@@ -153,6 +160,9 @@ export const GUIDES: Guide[] = [
     title: "Ammonite vs Nautilus (and vs Snail): Key Differences",
     description:
       "Ammonites, nautiluses and snails all coil, but chamber walls, suture patterns and coil geometry separate them. How to tell an ammonite fossil from a nautilus or snail shell.",
+    metaTitle: "Ammonite vs Nautilus: 5 Differences to Tell Them Apart (Photos)",
+    metaDescription:
+      "Ammonite vs nautilus vs snail: frilly suture lines, chamber walls and coil shape separate them at a glance. Side-by-side comparison table with specimen photos.",
     answer:
       "An ammonite shell is divided into chambers by walls that meet the outer shell in complex, frilly suture lines, and the coil usually lies in one flat plane with the whorls visible from the side. A nautilus has simple, smoothly curved chamber walls and a rounder, more inflated shell. A snail shell is not chambered at all and coils into a spire like a soft-serve cone.",
     sections: [
@@ -406,6 +416,9 @@ export const GUIDES: Guide[] = [
     title: "Are Trilobites Rare? Abundance, Species and Collecting",
     description:
       "Trilobites as a group are abundant fossils, but rarity varies enormously by species and completeness. Why some trilobites are cheap and others are museum pieces.",
+    metaTitle: "Are Trilobites Rare? Cheap Species vs Museum Pieces, Explained",
+    metaDescription:
+      "Are trilobites rare? Some species are collected by the thousands and stay affordable complete; others are genuinely scarce. How rarity, completeness and price actually work.",
     answer:
       "Trilobites overall are not rare — they thrived for about 270 million years and some species are collected by the thousands — but complete specimens of most of the 20,000-plus described species are uncommon, and a minority of species are genuinely scarce. Rarity depends on the species, completeness and locality, not on being a trilobite.",
     sections: [
@@ -462,13 +475,16 @@ export const GUIDES: Guide[] = [
         a: "Usually, yes. Molts are far more common than complete bodies and often lack parts. A complete articulated specimen of the same species is the scarcer find.",
       },
     ],
-    related: ["real-vs-fake-trilobite", "how-much-is-my-fossil-worth", "how-old-is-my-fossil"],
+    related: ["real-vs-fake-trilobite", "how-much-is-my-fossil-worth", "ammonite-trilobite-brachiopod"],
   },
   {
     slug: "ammonite-trilobite-brachiopod",
     title: "Ammonite, Trilobite or Brachiopod? A Visual Guide",
     description:
       "The three fossil groups people find most, side by side: coiled chambered ammonites, segmented trilobites and two-valved brachiopods, with specimen photos.",
+    metaTitle: "Ammonite vs Trilobite vs Brachiopod: ID Your Fossil by Shape",
+    metaDescription:
+      "Coiled shell, segmented body, or two-valved shell? Tell an ammonite, trilobite and brachiopod apart in seconds — comparison table, time ranges and specimen photos.",
     answer:
       "A coiled, chambered shell is an ammonite; a segmented, three-lobed body with a head shield is a trilobite; a two-valved shell that is symmetric across its own midline is a brachiopod. These three groups account for a large share of fossils people pick up, and each has a one-glance signature.",
     sections: [

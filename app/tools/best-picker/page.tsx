@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import BestPicker from "../../components/BestPicker";
+import SeoGuideStrip from "../../components/SeoGuideStrip";
 import { SITE_URL, SITE_NAME } from "../../../lib/site";
 
 export const metadata: Metadata = {
@@ -19,5 +20,10 @@ export const metadata: Metadata = {
 };
 
 export default function BestPickerPage() {
-  return <BestPicker />;
+  return (
+    <>
+      <BestPicker />
+      <SeoGuideStrip />
+    </>
+  );
 }

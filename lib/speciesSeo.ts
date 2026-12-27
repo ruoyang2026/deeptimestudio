@@ -86,3 +86,18 @@ export function shoppingTail(slug: string, name: string, shark = false): string 
     ? `See ${name} teeth for sale on eBay.`
     : `See ${name} fossils for sale on eBay.`;
 }
+
+/** Hand-written title/description overrides for pages already earning
+ *  search impressions (SEO攻坚 2026-12-28). Query term first, honest
+ *  hook, facts only from the taxon's own record. */
+export const SPECIES_SEO_OVERRIDES: Record<
+  string,
+  { title: string; description: string }
+> = {
+  "baculites-grandis": {
+    title:
+      "Baculites grandis — Straight Ammonite Fossil, Photos & Price | Deep Time Studio",
+    description:
+      "Baculites grandis is a straight-shelled Late Cretaceous ammonite from the Pierre Shale of South Dakota and Colorado — an index fossil of the early Maastrichtian. Photos, ID notes and live listings.",
+  },
+};

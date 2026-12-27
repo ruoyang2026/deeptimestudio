@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SiteShell from "./components/SiteShell";
 import ArchiveBanner from "./components/ArchiveBanner";
+import SeoGuideStrip from "./components/SeoGuideStrip";
 import HomeShelf from "./components/HomeShelf";
 import { SITE_URL } from "../lib/site";
 
@@ -99,6 +100,7 @@ export default function HomePage() {
       <SiteShell>
         <HomeShelf />
         <ArchiveBanner />
+        <SeoGuideStrip />
       </SiteShell>
     </>
   );

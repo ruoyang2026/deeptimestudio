@@ -30,21 +30,21 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const g = getGuide(params.slug);
   if (!g) return {};
   return {
-    title: `${g.title} | ${SITE_NAME}`,
-    description: g.description,
+    title: `${g.metaTitle ?? g.title} | ${SITE_NAME}`,
+    description: g.metaDescription ?? g.description,
     alternates: { canonical: `/guides/${g.slug}` },
     openGraph: {
       type: "article",
-      title: g.title,
-      description: g.description,
+      title: g.metaTitle ?? g.title,
+      description: g.metaDescription ?? g.description,
       url: `${SITE_URL}/guides/${g.slug}`,
       siteName: SITE_NAME,
       locale: "en_US",
     },
     twitter: {
       card: "summary_large_image",
-      title: g.title,
-      description: g.description,
+      title: g.metaTitle ?? g.title,
+      description: g.metaDescription ?? g.description,
     },
   };
 }

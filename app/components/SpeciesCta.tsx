@@ -66,12 +66,12 @@ export function SpeciesAnswer({
 const GROUP_GUIDES: Record<Group, { href: string; label: string }[]> = {
   trilobite: [
     { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake trilobite: spotting casts and restorations" },
-    { href: "/guides/are-trilobites-rare", label: "Are trilobites rare?" },
-    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
+    { href: "/guides/are-trilobites-rare", label: "Are trilobites rare? Cheap species vs museum pieces" },
+    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite vs trilobite vs brachiopod: ID by shape" },
   ],
   ammonite: [
-    { href: "/guides/ammonite-vs-nautilus", label: "Ammonite vs nautilus (and vs snail): key differences" },
-    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
+    { href: "/guides/ammonite-vs-nautilus", label: "Ammonite vs nautilus: 5 differences to tell them apart" },
+    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite vs trilobite vs brachiopod: ID by shape" },
     { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
   ],
   shark: [
@@ -85,8 +85,8 @@ const GROUP_GUIDES: Record<Group, { href: string; label: string }[]> = {
     { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake fossils: how to spot a forgery" },
   ],
   brachiopod: [
-    { href: "/guides/brachiopod-vs-clam", label: "Brachiopod vs clam: how to tell them apart" },
-    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite, trilobite or brachiopod? A visual guide" },
+    { href: "/guides/brachiopod-vs-clam", label: "Brachiopod vs clam: the 90° symmetry test" },
+    { href: "/guides/ammonite-trilobite-brachiopod", label: "Ammonite vs trilobite vs brachiopod: ID by shape" },
     { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil?" },
   ],
 };

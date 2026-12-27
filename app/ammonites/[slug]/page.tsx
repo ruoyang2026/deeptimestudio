@@ -18,7 +18,7 @@ import {
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 import { imageObject } from "../../../lib/imageSchema";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
-import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
+import { speciesDescription, shoppingTail, SPECIES_SEO_OVERRIDES } from "../../../lib/speciesSeo";
 
 export const dynamicParams = false;
 
@@ -41,18 +41,19 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const t = getBySlug(params.slug);
   if (!t) return {};
-  const description = describeAmmonite(t);
+  const override = SPECIES_SEO_OVERRIDES[t.slug];
+  const description = override?.description ?? describeAmmonite(t);
   const cover = getCover(t);
   const ogImage = cover
     ? { url: absImg(cover), alt: t.scientific_name }
     : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: SITE_NAME };
   return {
-    title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
+    title: override?.title ?? `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
     description,
     alternates: { canonical: `/ammonites/${t.slug}` },
     openGraph: {
       type: "article",
-      title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
+      title: override?.title ?? `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
       description,
       url: `${SITE_URL}/ammonites/${t.slug}`,
       siteName: SITE_NAME,
