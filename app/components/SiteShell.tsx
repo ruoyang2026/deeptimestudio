@@ -168,6 +168,18 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
               3,524 taxa — ammonites, trilobites, brachiopods, fossil shark teeth and dinosaurs with real specimen photos, ages and find locations — free to browse, and identify your own find.
             </p>
             <p className="site-legal">
+              <Link href="/about" className={pathname === "/about" ? " is-active" : ""}>
+                About
+              </Link>
+              {" · "}
+              <Link href="/contact" className={pathname === "/contact" ? " is-active" : ""}>
+                Contact
+              </Link>
+              {" · "}
+              <Link href="/terms" className={pathname === "/terms" ? " is-active" : ""}>
+                Terms
+              </Link>
+              {" · "}
               <Link href="/privacy" className={pathname === "/privacy" ? " is-active" : ""}>
                 Privacy Policy
               </Link>
