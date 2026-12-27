@@ -34,6 +34,9 @@ const POLLUTION = [
   "name plate", "nameplate", "label", "plaque", "sign", "decal", "magnet",
   "display stand", "display case", "stand only", "base only", "ornament",
   "figurine", "statue", "sculpture", "jewelry", "jewellery", "pendant",
+  // phase 2 (2026-12-27): casts/molds, fragments, bulk lots
+  "cast", "mold", "mould", "fragment", "partial tooth", "wholesale",
+  "bulk lot", "lot of", "mixed lot", "grab bag", "rough", "unprepped lot",
 ];
 
 function readLib(name) {
@@ -84,6 +87,14 @@ function loadPool() {
     }
     pool.set(slug, `${name.replace(/ sp\.$/, "")} fossil`);
   }
+
+  // Phase 2: rare watchlist always sampled so 0 -> listed is detected
+  // (Rarity Radar), even though they are not recommendation picks.
+  for (const [slug, query] of [
+    ["kootenia", "Kootenia fossil"],
+    ["helicoprion", "Helicoprion fossil"],
+    ["terataspis", "Terataspis fossil"],
+  ]) pool.set(slug, query);
 
   return [...pool.entries()]
     .map(([slug, query]) => ({ slug, query }))
@@ -187,6 +198,7 @@ async function sampleSpecies(token, { slug, query }) {
           itemId: lowest.item.itemId ?? null,
           url: lowest.item.itemWebUrl ?? null,
           buyingOptions: lowest.item.buyingOptions ?? [],
+          itemEndDate: lowest.item.itemEndDate ?? null,
         }
       : null,
     lowestFixedListing: lowestFixed
@@ -196,6 +208,7 @@ async function sampleSpecies(token, { slug, query }) {
           itemId: lowestFixed.item.itemId ?? null,
           url: lowestFixed.item.itemWebUrl ?? null,
           buyingOptions: lowestFixed.item.buyingOptions ?? [],
+          itemEndDate: lowestFixed.item.itemEndDate ?? null,
         }
       : null,
   };

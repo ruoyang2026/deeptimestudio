@@ -38,11 +38,13 @@ export default function PickCard({
   rank,
   dealLabel,
   ebaySort,
+  listing,
 }: {
   pick: Pick;
   rank?: number;
   dealLabel?: string; // e.g. "from $6 vs typical ~$30" (Discount shelf)
   ebaySort?: "price-asc"; // discount cards: cheapest listings first
+  listing?: { title: string; price: number; url: string } | null; // specific sampled listing (Discount)
 }) {
   const detailHref = pickDetailHref(pick.slug);
   const coverImg = (
@@ -93,19 +95,20 @@ export default function PickCard({
           </p>
         ) : null}
         {dealLabel ? <p className="td-card__deal">{dealLabel}</p> : null}
+        {listing ? <p className="td-card__listing">{listing.title}</p> : null}
         <PriceBand pick={pick} />
         {pick.listed === 0 ? (
           <p className="td-card__listed">No listings right now</p>
         ) : (
         <a
           className="td-ebay-btn"
-          href={ebaySearchUrl(pick.ebayQuery, ebaySort)}
+          href={listing ? listing.url : ebaySearchUrl(pick.ebayQuery, ebaySort)}
           target="_blank"
           rel="sponsored nofollow noopener"
           data-umami-event="pick_to_ebay"
           data-umami-event-species={pick.slug}
         >
-          See on eBay →
+          {listing ? `Buy this one — $${listing.price} →` : "See on eBay →"}
         </a>
         )}
       </div>

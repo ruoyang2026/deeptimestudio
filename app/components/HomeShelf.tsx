@@ -14,7 +14,7 @@
 // row to that category only — short rows stay short, never padded.
 import { useState } from "react";
 import Link from "next/link";
-import { CATEGORIES, RARE_IN_STOCK, type Pick } from "../../lib/toolsDemo";
+import { CATEGORIES, RARE_IN_STOCK, discountListing, type Pick } from "../../lib/toolsDemo";
 import PickCard from "./PickCard";
 
 function typicalValue(pick: Pick): number | null {
@@ -189,6 +189,7 @@ export default function HomeShelf() {
               pick={pick}
               dealLabel={`${group.categoryLabel} · from $${pick.low} vs typical ${pick.typical}`}
               ebaySort="price-asc"
+              listing={discountListing(pick.slug)}
             />
           ))}
         </div>

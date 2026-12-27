@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CATEGORIES, ebaySearchUrl, type Pick } from "../../../lib/toolsDemo";
+import { CATEGORIES, ebaySearchUrl, priceTrend, SNAPSHOT_DATE, type Pick } from "../../../lib/toolsDemo";
 import { SITE_URL, SITE_NAME } from "../../../lib/site";
 
 export const metadata: Metadata = {
@@ -45,10 +45,11 @@ export default function PriceCheckerPage() {
         <p className="td-hero__kicker">Price Checker</p>
         <h1>Fossil price checker: am I overpaying?</h1>
         <p className="td-hero__sub">
-          Typical asking prices sampled from eBay on 2026-12-25 for the
-          fossils people actually buy. Weekly price tracking started the
-          same day — buy-now-or-wait trend verdicts land once the time
-          series is long enough to mean something. No invented trends.
+          Typical asking prices sampled from eBay{SNAPSHOT_DATE ? ` on ${SNAPSHOT_DATE}` : ""} for the
+          fossils people actually buy, refreshed weekly by API sampling.
+          Week-over-week trend arrows appear once two weekly snapshots
+          exist — until then every species is honestly labelled tracking.
+          No invented trends.
         </p>
       </section>
 
@@ -72,8 +73,9 @@ export default function PriceCheckerPage() {
               </p>
               {p.listed ? (
                 <p className="td-card__listed">
-                  {p.listedLabel ?? p.listed.toLocaleString()} listed on eBay
-                  at sample date
+                  {p.listed.toLocaleString()} listed on eBay
+                  {SNAPSHOT_DATE ? ` · sampled ${SNAPSHOT_DATE}` : ""}
+                  {(() => { const t = priceTrend(p.slug); return t ? ` · typical ${t.arrow} ${Math.abs(t.pct)}% vs last week` : " · trend tracking"; })()}
                 </p>
               ) : null}
               <a

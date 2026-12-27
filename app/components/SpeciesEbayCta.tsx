@@ -58,6 +58,16 @@ export default function SpeciesEbayCta({
       >
         See {name} fossils for sale on eBay →
       </a>
+      <div className="species-ebay__checklist">
+        <p className="species-ebay__checklist-title">Before you buy, check the listing for:</p>
+        <ul>
+          <li>Photos of the back and matrix side, not just the display face</li>
+          <li>Restoration disclosed — filled cracks, rebuilt spines or teeth, paint</li>
+          <li>Locality and formation named, so the piece can be cross-checked</li>
+          <li>Size with a scale in frame, and shipping cost to your country</li>
+        </ul>
+        <p className="species-ebay__checklist-note">A seller who cannot provide these is a reason to wait for the next listing.</p>
+      </div>
     </section>
   );
 }
