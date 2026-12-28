@@ -20,6 +20,37 @@ import {
   imgSrc as brachiopodImg,
 } from "../../../lib/brachiopods";
 
+const GUIDE_LINKS: Record<string, { href: string; label: string }[]> = {
+  "spinosaurus-tooth-price": [
+    { href: "/dinosaurs/spinosaurus", label: "Spinosaurus — photos, price & teeth for sale" },
+    { href: "/dinosaurs/tyrannosaurus", label: "Tyrannosaurus — photos, price & teeth for sale" },
+    { href: "/tools/price-checker", label: "Fossil Price Checker" },
+  ],
+  "dinosaur-tooth-price-guide": [
+    { href: "/archive/dinosaurs", label: "All 132 dinosaur & marine reptile taxa" },
+    { href: "/tools/best-picker", label: "Best Picker — dinosaur teeth picks" },
+    { href: "/tools/price-checker", label: "Fossil Price Checker" },
+  ],
+  "megalodon-tooth-worth-by-size": [
+    { href: "/shark-teeth/otodus-megalodon", label: "Otodus megalodon — photos & teeth for sale" },
+    { href: "/tools/price-checker", label: "Fossil Price Checker" },
+  ],
+  "megalodon-vs-great-white-vs-angustidens": [
+    { href: "/shark-teeth/otodus-megalodon", label: "Otodus megalodon species page" },
+    { href: "/shark-teeth/otodus-angustidens", label: "Otodus angustidens species page" },
+    { href: "/tools/best-picker", label: "Best Picker — shark teeth picks" },
+  ],
+  "types-of-trilobites": [
+    { href: "/archive/trilobites", label: "Trilobite archive — 983 species" },
+    { href: "/tools/best-picker", label: "Best Picker — trilobite picks" },
+  ],
+  "what-to-ask-ebay-fossil-seller": [
+    { href: "/tools/best-picker", label: "Best Picker — vetted fossil picks" },
+    { href: "/tools/price-checker", label: "Fossil Price Checker" },
+    { href: "/tools/rarity-radar", label: "Rarity Radar" },
+  ],
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -221,6 +252,19 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             </div>
           ))}
         </dl>
+
+                {GUIDE_LINKS[g.slug] ? (
+          <nav className="guide__related" aria-label="Species and tools">
+            <h2>Species pages &amp; shopping tools</h2>
+            <ul>
+              {GUIDE_LINKS[g.slug].map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href}>{l.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null}
 
         <nav className="guide__related" aria-label="Related guides">
           <h2>Related guides</h2>

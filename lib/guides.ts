@@ -1,3 +1,5 @@
+import { GUIDES_EXTRA } from "./guidesExtra";
+
 export type GuidePhoto = {
   group: "trilobite" | "ammonite" | "brachiopod";
   slug: string;
@@ -538,6 +540,9 @@ export const GUIDES: Guide[] = [
     related: ["brachiopod-vs-clam", "ammonite-vs-nautilus", "is-this-a-fossil-or-a-rock"],
   },
 ];
+
+// 2026-12-28 batch: price/identification guides (lib/guidesExtra.ts).
+GUIDES.push(...GUIDES_EXTRA);
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);

@@ -10,7 +10,9 @@ import {
   SITE_NAME,
   type DinoTaxon,
 } from "../../../lib/dinosaurs";
-import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
+import { SpeciesAnswer, SpeciesNextStep } from "../../components/SpeciesCta";
+import DinoSections, { dinoFaq } from "../../components/DinoSections";
+import { dinoEnrichment, formatRange } from "../../../lib/dinoFacts";
 import { imageObject } from "../../../lib/imageSchema";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription } from "../../../lib/speciesSeo";
@@ -77,12 +79,6 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
   const listed = listedCount(t);
   const pageUrl = `${SITE_URL}/dinosaurs/${t.slug}`;
 
-  const related = [
-    ...dinosaurs.filter((s) => s.slug !== t.slug && s.group === t.group),
-    ...dinosaurs.filter((s) => s.slug !== t.slug && s.group !== t.group),
-  ]
-    .slice(0, 6)
-    .map((s) => ({ slug: s.slug, name: s.name }));
 
   const schema = {
     "@context": "https://schema.org",
@@ -116,6 +112,19 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
     ],
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: dinoFaq(t, listed).map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
+  const enr = dinoEnrichment(t.slug);
+  const mass = formatRange(enr?.wikidata?.massKg, "kg");
+  const height = formatRange(enr?.wikidata?.heightM, "m", 1);
   const rows: { label: string; value: string; full?: boolean }[] = [
     { label: "Group", value: t.group },
     { label: "Age", value: t.age },
@@ -127,6 +136,11 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
       value: listed > 0 ? `${listed.toLocaleString()} tooth listings (checked 2026-12-26)` : "No tooth listings found (checked 2026-12-26)",
       full: true,
     },
+    ...(height ? [{ label: "Height (est.)", value: height }] : []),
+    ...(mass ? [{ label: "Mass (est.)", value: `${mass} — estimates vary` }] : []),
+    ...(enr?.pbdb?.attribution
+      ? [{ label: "Named by", value: enr.pbdb.attribution }]
+      : []),
     { label: "About", value: t.intro, full: true },
   ];
 
@@ -134,6 +148,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <main className="page-shell tri-detail">
         <nav className="tri-breadcrumb">
           <Link href="/archive/dinosaurs">All dinosaurs</Link>
@@ -214,7 +229,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
           listing counts sampled 2026-12-26.
         </p>
 
-        <RelatedSpecies items={related} basePath="/dinosaurs" heading="Related dinosaur taxa" />
+        <DinoSections t={t} listed={listed} />
 
         <SpeciesNextStep group="dinosaur" />
 

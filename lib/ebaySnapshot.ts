@@ -16,6 +16,12 @@ type Listing = {
   buyingOptions: string[];
   itemEndDate?: string | null;
 };
+export type SizeBand = {
+  label: string;
+  count: number;
+  median: number | null;
+  lowFixed: number | null;
+};
 type SpeciesSample = {
   query: string;
   total: number | null;
@@ -25,6 +31,7 @@ type SpeciesSample = {
   high: number | null;
   lowestListing: Listing | null;
   lowestFixedListing: Listing | null;
+  sizeBands?: { sized: number; bands: Record<string, SizeBand> };
 };
 type Snapshot = { date: string; species: Record<string, SpeciesSample> };
 
@@ -82,4 +89,19 @@ export function discountListing(
     url: `${l.url}${sep}mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=${EPN_CAMPID}&toolid=10001&mkevt=1`,
     endsAt: l.itemEndDate ?? null,
   };
+}
+
+/** Tooth price by size band from the latest snapshot (titles stating a
+ *  size only). Null until a snapshot with size bands exists — the page
+ *  shows nothing rather than estimated band prices. */
+export function sizeBands(
+  slug: string,
+): { sized: number; bands: SizeBand[] } | null {
+  const sb = LATEST_SNAPSHOT?.species[slug]?.sizeBands;
+  if (!sb || sb.sized === 0) return null;
+  const order = ["lt1", "1to2", "2to3", "3plus"];
+  const bands = order
+    .map((k) => sb.bands[k])
+    .filter((b): b is SizeBand => !!b && b.median !== null);
+  return bands.length ? { sized: sb.sized, bands } : null;
 }

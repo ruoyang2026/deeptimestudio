@@ -129,6 +129,73 @@ function median(sorted) {
 
 const round2 = (n) => (n == null ? null : Math.round(n * 100) / 100);
 
+// Tooth size from listing title, in inches (2026-12-28 size bands).
+// Accepts: 1.14" / 2.5 inch / 3in / 2 1/2" / 1/2 inch / 6.35 cm / 45 mm.
+// A bare number with no unit is never treated as a size. When several
+// sizes appear, the largest is used (sellers headline the main tooth).
+export function parseSizeInches(title) {
+  const t = ` ${title.toLowerCase()} `;
+  const found = [];
+  const num = String.raw`(\d+(?:\.\d+)?(?:\s+\d+\/\d+)?|\d+\/\d+)`;
+  const toVal = (s) =>
+    s.trim().split(/\s+/).reduce((acc, part) => {
+      if (part.includes("/")) {
+        const [a, b] = part.split("/").map(Number);
+        return acc + (b ? a / b : 0);
+      }
+      return acc + Number(part);
+    }, 0);
+  for (const m of t.matchAll(new RegExp(`${num}\\s*(?:"|″|in\\b|inch(?:es)?\\b)`, "g"))) {
+    found.push(toVal(m[1]));
+  }
+  for (const m of t.matchAll(new RegExp(`${num}\\s*cm\\b`, "g"))) {
+    found.push(toVal(m[1]) / 2.54);
+  }
+  for (const m of t.matchAll(new RegExp(`${num}\\s*mm\\b`, "g"))) {
+    found.push(toVal(m[1]) / 25.4);
+  }
+  const sane = found.filter((v) => v >= 0.1 && v <= 12);
+  return sane.length ? Math.max(...sane) : null;
+}
+
+export const SIZE_BANDS = [
+  { key: "lt1", label: 'Under 1"', max: 1 },
+  { key: "1to2", label: '1–2"', max: 2 },
+  { key: "2to3", label: '2–3"', max: 3 },
+  { key: "3plus", label: '3"+', max: Infinity },
+];
+
+// Per-band asking-price stats from kept listings whose title states a
+// size. Bands with no sized listings are omitted — never estimated.
+export function sizeBandStats(kept) {
+  const bands = {};
+  let sized = 0;
+  for (const k of kept) {
+    const size = parseSizeInches(k.item.title ?? "");
+    if (size === null) continue;
+    sized++;
+    const band = SIZE_BANDS.find((b) => size < b.max) ?? SIZE_BANDS[SIZE_BANDS.length - 1];
+    (bands[band.key] ??= []).push(k);
+  }
+  const out = {};
+  for (const band of SIZE_BANDS) {
+    const rows = bands[band.key];
+    if (!rows?.length) continue;
+    const prices = rows.map((r) => r.price).sort((a, b) => a - b);
+    const fixed = rows
+      .filter((r) => (r.item.buyingOptions ?? []).includes("FIXED_PRICE"))
+      .map((r) => r.price)
+      .sort((a, b) => a - b);
+    out[band.key] = {
+      label: band.label,
+      count: rows.length,
+      median: round2(median(prices)),
+      lowFixed: round2(fixed[0] ?? null),
+    };
+  }
+  return { sized, bands: out };
+}
+
 async function sampleSpecies(token, { slug, query }) {
   const url =
     "https://api.ebay.com/buy/browse/v1/item_summary/search?" +
@@ -191,6 +258,7 @@ async function sampleSpecies(token, { slug, query }) {
     median: round2(median(prices)),
     high: round2(prices[prices.length - 1] ?? null),
     auctions: kept.filter((k) => (k.item.buyingOptions ?? []).includes("AUCTION")).length,
+    sizeBands: sizeBandStats(kept),
     lowestListing: lowest
       ? {
           title: lowest.item.title ?? null,
@@ -260,7 +328,9 @@ async function main() {
   console.log(`wrote ${OUT}: ${store.snapshots.length} snapshot(s), latest ${snapshot.date}`);
 }
 
-main().catch((err) => {
-  console.error(`error: ${err.message}`);
-  process.exit(1);
-});
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  main().catch((err) => {
+    console.error(`error: ${err.message}`);
+    process.exit(1);
+  });
+}
