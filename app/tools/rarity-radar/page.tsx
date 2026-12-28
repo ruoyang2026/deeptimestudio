@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ebaySearchUrl, RARE_IN_STOCK } from "../../../lib/toolsDemo";
 import PickCard from "../../components/PickCard";
 import { SITE_URL, SITE_NAME } from "../../../lib/site";
+import JsonLd from "../../components/JsonLd";
+import { breadcrumbSchema, itemListSchema } from "../../../lib/schema";
 
 export const metadata: Metadata = {
   title: `Rare Fossils for Sale — Rarity Radar | ${SITE_NAME}`,
@@ -47,12 +49,14 @@ const WATCHLIST = [
 export default function RarityRadarPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Shopping tools", path: "/tools" }, { name: "Rarity Radar", path: "/tools/rarity-radar" }])} />
+      <JsonLd data={itemListSchema("Rare fossils tracked", "/tools/rarity-radar", [...RARE_IN_STOCK, ...WATCHLIST].map((w) => ({ name: w.name })))} />
       <section className="td-hero">
         <figure className="td-hero__img">
           {/* Helicoprion tooth whorl — archive specimen; the spiral that
               almost never lists is exactly what this page watches for. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/shark-teeth/helicoprion-bessonowi/01.webp" alt="Helicoprion spiral tooth whorl fossil" />
+          <img src="/images/shark-teeth/helicoprion-bessonowi/01.webp" alt="Helicoprion spiral tooth whorl fossil" loading="eager" fetchPriority="high" decoding="async" />
           <figcaption>Helicoprion tooth whorl · 0 listed at last check</figcaption>
         </figure>
         <p className="td-hero__kicker">Rarity Radar</p>

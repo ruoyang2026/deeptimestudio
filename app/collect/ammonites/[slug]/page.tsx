@@ -118,6 +118,9 @@ export default function AmmoniteNodePage({ params }: { params: { slug: string } 
           alt={`${n.name} ammonite fossil specimen`}
           width={n.coverSize[0]}
           height={n.coverSize[1]}
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
       </figure>
       <p className="guide__source">

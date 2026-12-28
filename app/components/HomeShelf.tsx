@@ -129,7 +129,7 @@ export default function HomeShelf() {
           <span className="td-cat-card__collage" aria-hidden="true">
             {CATEGORIES.map((c) => (
               // eslint-disable-next-line @next/next/no-img-element
-              <img key={c.id} src={`/${c.hero}`} alt="" />
+              <img key={c.id} src={`/${c.hero}`} alt="" loading="lazy" decoding="async" />
             ))}
           </span>
           <span className="td-cat-card__label">All</span>
@@ -145,7 +145,7 @@ export default function HomeShelf() {
             onClick={() => setCatId(c.id)}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/${c.hero}`} alt={`${c.label} fossil specimen`} />
+            <img src={`/${c.hero}`} alt={`${c.label} fossil specimen`} loading="lazy" decoding="async" />
             <span className="td-cat-card__label">{c.label}</span>
             <span className="td-cat-card__tagline">{c.tagline}</span>
           </button>

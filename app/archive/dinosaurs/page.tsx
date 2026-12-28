@@ -1,4 +1,6 @@
 import SiteShell from "../../components/SiteShell";
+import JsonLd from "../../components/JsonLd";
+import { breadcrumbSchema } from "../../../lib/schema";
 import DinosaursArchive from "../../components/DinosaursArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
 import SpeciesIndex from "../../components/SpeciesIndex";
@@ -25,6 +27,7 @@ type PageProps = { searchParams?: { q?: string; group?: string; page?: string } 
 export default function DinosaursArchivePage({ searchParams }: PageProps) {
   return (
     <SiteShell>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Dinosaurs archive", path: "/archive/dinosaurs" }])} />
       <DinosaursArchive q={searchParams?.q} group={searchParams?.group} page={searchParams?.page} />
       <SpeciesIndex title="Dinosaur taxa index" basePath="/dinosaurs" items={dinosaurs.map((t) => ({ slug: t.slug, name: t.name }))} />
       <ArchiveGuideLinks group="dinosaur" />

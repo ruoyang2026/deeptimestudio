@@ -119,6 +119,9 @@ export default function CollectCardPage({
           alt={`${n.name} trilobite fossil specimen`}
           width={n.coverSize[0]}
           height={n.coverSize[1]}
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
       </figure>
       <p className="guide__source">

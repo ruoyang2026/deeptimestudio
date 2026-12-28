@@ -1,4 +1,6 @@
 import SiteShell from "../../components/SiteShell";
+import JsonLd from "../../components/JsonLd";
+import { breadcrumbSchema } from "../../../lib/schema";
 import DiscoveryArchive from "../../components/DiscoveryArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
 import SpeciesIndex from "../../components/SpeciesIndex";
@@ -37,6 +39,7 @@ type PageProps = {
 export default function TrilobiteArchivePage({ searchParams }: PageProps) {
   return (
     <SiteShell>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Trilobites archive", path: "/archive/trilobites" }])} />
       <DiscoveryArchive
         q={searchParams?.q}
         order={searchParams?.order}

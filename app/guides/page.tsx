@@ -3,6 +3,8 @@ import SiteShell from "../components/SiteShell";
 import type { Metadata } from "next";
 import { GUIDES } from "../../lib/guides";
 import { SITE_URL, SITE_NAME } from "../../lib/site";
+import JsonLd from "../components/JsonLd";
+import { breadcrumbSchema, itemListSchema } from "../../lib/schema";
 
 export const metadata: Metadata = {
   title: `Fossil Identification Guides | ${SITE_NAME}`,
@@ -23,6 +25,8 @@ export const metadata: Metadata = {
 export default function GuidesIndexPage() {
   return (
     <SiteShell>
+    <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Guides", path: "/guides" }])} />
+    <JsonLd data={itemListSchema("Fossil identification guides", "/guides", GUIDES.map((g) => ({ name: g.title, path: `/guides/${g.slug}` })))} />
     <main className="page-shell guide">
       <nav className="tri-breadcrumb">
         <Link href="/">Home</Link>

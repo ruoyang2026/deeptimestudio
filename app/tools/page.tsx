@@ -3,6 +3,8 @@ import Link from "next/link";
 import { TOP_PICK, ebaySearchUrl } from "../../lib/toolsDemo";
 import { SITE_URL, SITE_NAME } from "../../lib/site";
 import { PriceBand } from "../components/PickCard";
+import JsonLd from "../components/JsonLd";
+import { breadcrumbSchema, itemListSchema } from "../../lib/schema";
 
 export const metadata: Metadata = {
   title: `Fossils for Sale — Best Tools for Shopping Fossils | ${SITE_NAME}`,
@@ -23,6 +25,8 @@ export const metadata: Metadata = {
 export default function ToolsHome() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Shopping tools", path: "/tools" }])} />
+      <JsonLd data={itemListSchema("Best tools for shopping fossils", "/tools", [{ name: "Best Picker", path: "/tools/best-picker" }, { name: "Price Checker", path: "/tools/price-checker" }, { name: "Rarity Radar", path: "/tools/rarity-radar" }])} />
       <section className="td-hero">
         <p className="td-hero__kicker">Fossils for sale, without the guesswork</p>
         <h1>Best Tools for Shopping Fossils</h1>
@@ -66,6 +70,8 @@ export default function ToolsHome() {
           <img
             src={TOP_PICK.cover.startsWith("http") ? TOP_PICK.cover : `/${TOP_PICK.cover}`}
             alt={`${TOP_PICK.name} fossil specimen`}
+            loading="lazy"
+            decoding="async"
           />
         </div>
         <div className="td-star__body">

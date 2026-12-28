@@ -319,6 +319,8 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
                 src={img.src}
                 alt={sharkImageAlt(t, { index: i, total: t.images.length })}
                 loading={i === 0 ? "eager" : "lazy"}
+              fetchPriority={i === 0 ? "high" : "low"}
+              decoding="async"
                 referrerPolicy="no-referrer"
               />
               <figcaption>

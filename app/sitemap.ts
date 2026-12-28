@@ -97,41 +97,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/guides/${g.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+      lastModified: "2026-12-28",
     })),
-    // Shopping Tools (2026-12-25): hub + Best Picker + 21 category×dimension
-    // drill-downs (3 categories × 7 dimensions, from CATEGORIES so new
+    // Shopping Tools: hub + Best Picker + category×dimension drill-downs
+    // (4 categories incl. dinosaur-teeth × 7 dimensions = 28, from CATEGORIES so new
     // dimensions enter the sitemap automatically) + Price Checker + Rarity Radar.
     {
       url: `${SITE_URL}/tools`,
       changeFrequency: "weekly",
       priority: 0.95,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-28",
     },
     {
       url: `${SITE_URL}/tools/best-picker`,
       changeFrequency: "weekly",
       priority: 0.95,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-28",
     },
     ...CATEGORIES.flatMap((c) =>
       c.dimensions.map((d) => ({
         url: `${SITE_URL}/tools/best-picker/${c.id}/${d.id}`,
         changeFrequency: "weekly" as const,
         priority: 0.85,
-        lastModified: "2026-12-25",
+        lastModified: "2026-12-28",
       }))
     ),
     {
       url: `${SITE_URL}/tools/price-checker`,
       changeFrequency: "weekly",
       priority: 0.9,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-28",
     },
     {
       url: `${SITE_URL}/tools/rarity-radar`,
       changeFrequency: "weekly",
       priority: 0.9,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-28",
     },
     {
       url: `${SITE_URL}/image-licensing`,
@@ -207,5 +208,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  return entries;
+  // Dedupe guard: a slug present in two source lists must not emit
+  // duplicate <loc> entries (GSC flags them as duplicate URLs).
+  const seen = new Set<string>();
+  return entries.filter((e) => {
+    if (seen.has(e.url)) return false;
+    seen.add(e.url);
+    return true;
+  });
 }

@@ -29,7 +29,7 @@ export default function BestPicker() {
 
       {/* Layer 1: category image cards */}
       <div className="td-cat-cards" role="tablist" aria-label="Category">
-        {CATEGORIES.map((c) => (
+        {CATEGORIES.map((c, ci) => (
           <button
             key={c.id}
             type="button"
@@ -39,7 +39,7 @@ export default function BestPicker() {
             onClick={() => setCatId(c.id)}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/${c.hero}`} alt={`${c.label} fossil specimen`} />
+            <img src={`/${c.hero}`} alt={`${c.label} fossil specimen`} loading={ci === 0 ? "eager" : "lazy"} fetchPriority={ci === 0 ? "high" : "low"} decoding="async" />
             <span className="td-cat-card__label">{c.label}</span>
             <span className="td-cat-card__tagline">{c.tagline}</span>
           </button>
@@ -108,7 +108,7 @@ export default function BestPicker() {
       })}
 
       <p className="td-footer">
-        Listing counts and price bands sampled from eBay on 2026-12-25
+        Listing counts and typical prices sampled from eBay on 2026-12-25
         (asking prices, USD). Hottest tracking started 2026-12-25 — until
         trend data builds, it mirrors listing volume.
       </p>

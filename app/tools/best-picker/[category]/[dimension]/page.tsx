@@ -5,6 +5,9 @@ import { CATEGORIES } from "../../../../../lib/toolsDemo";
 import PickCard from "../../../../components/PickCard";
 import type { Metadata } from "next";
 import { SITE_NAME } from "../../../../../lib/site";
+import JsonLd from "../../../../components/JsonLd";
+import { breadcrumbSchema, itemListSchema } from "../../../../../lib/schema";
+import { pickDetailHref } from "../../../../../lib/toolsDemo";
 
 export function generateMetadata({ params }: { params: { category: string; dimension: string } }): Metadata {
   const category = CATEGORIES.find((c) => c.id === params.category);
@@ -34,6 +37,8 @@ export default function DimensionPage({
 
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Shopping tools", path: "/tools" }, { name: "Best Picker", path: "/tools/best-picker" }, { name: `${dimension.label} ${category.label}`, path: `/tools/best-picker/${category.id}/${dimension.id}` }])} />
+      <JsonLd data={itemListSchema(`${dimension.label} ${category.label} to buy`, `/tools/best-picker/${category.id}/${dimension.id}`, dimension.picks.map((p) => ({ name: p.name, path: pickDetailHref(p.slug) ?? undefined })))} />
       <section className="td-hero">
         <p className="td-hero__kicker">
           <Link href="/tools/best-picker">← Best Picker</Link> · {category.label}

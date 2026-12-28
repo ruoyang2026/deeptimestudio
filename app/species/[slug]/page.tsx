@@ -226,6 +226,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
               src={imgSrc(img.file)}
               alt={speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length })}
               loading={i === 0 ? "eager" : "lazy"}
+              fetchPriority={i === 0 ? "high" : "low"}
+              decoding="async"
               width={img.width || undefined}
               height={img.height || undefined}
             />

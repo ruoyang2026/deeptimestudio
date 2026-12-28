@@ -1,4 +1,6 @@
 import Link from "next/link";
+import JsonLd from "../../components/JsonLd";
+import { breadcrumbSchema } from "../../../lib/schema";
 import SiteShell from "../../components/SiteShell";
 import BrachiopodsArchive from "../../components/BrachiopodsArchive";
 import { ArchiveGuideLinks } from "../../components/SpeciesCta";
@@ -40,6 +42,7 @@ type PageProps = {
 export default function BrachiopodArchivePage({ searchParams }: PageProps) {
   return (
     <SiteShell>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Brachiopods archive", path: "/archive/brachiopods" }])} />
       <section className="archive-guides" aria-label="About brachiopod fossils">
         <h1 className="archive-guides__title">Brachiopod Fossils</h1>
         <p className="archive-guides__copy">

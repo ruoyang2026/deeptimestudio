@@ -195,7 +195,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
               {restoration ? (
                 <figure className="dino-hero">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={restoration.src} alt={dinoImageAlt(t)} loading="eager" referrerPolicy="no-referrer" />
+                  <img src={restoration.src} alt={dinoImageAlt(t)} loading="eager" fetchPriority="high" decoding="async" referrerPolicy="no-referrer" />
                   {caption(restoration, "Restoration")}
                 </figure>
               ) : null}

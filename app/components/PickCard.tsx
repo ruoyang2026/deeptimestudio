@@ -49,7 +49,7 @@ export default function PickCard({
   const detailHref = pickDetailHref(pick.slug);
   const coverImg = (
     /* eslint-disable-next-line @next/next/no-img-element */
-    <img src={pick.cover.startsWith("http") ? pick.cover : `/${pick.cover}`} alt={`${pick.name} fossil specimen`} loading="lazy" />
+    <img src={pick.cover.startsWith("http") ? pick.cover : `/${pick.cover}`} alt={`${pick.name} fossil specimen`} loading="lazy" decoding="async" />
   );
   return (
     <article className="td-card">

@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CATEGORIES, ebaySearchUrl, priceTrend, SNAPSHOT_DATE, type Pick } from "../../../lib/toolsDemo";
 import { SITE_URL, SITE_NAME } from "../../../lib/site";
+import JsonLd from "../../components/JsonLd";
+import { breadcrumbSchema, itemListSchema } from "../../../lib/schema";
+import { pickDetailHref } from "../../../lib/toolsDemo";
 
 export const metadata: Metadata = {
   title: `Fossil Price Checker — What Should You Pay? | ${SITE_NAME}`,
@@ -34,12 +37,14 @@ export default function PriceCheckerPage() {
   const picks = sampledPicks();
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Shopping tools", path: "/tools" }, { name: "Price Checker", path: "/tools/price-checker" }])} />
+      <JsonLd data={itemListSchema("Fossil typical prices", "/tools/price-checker", picks.map((p) => ({ name: p.name, path: pickDetailHref(p.slug) ?? undefined })))} />
       <section className="td-hero">
         <figure className="td-hero__img">
           {/* Dicranurus monstrosus — archive specimen, typical ~$1,300:
               the showpiece end of the price spectrum this page anchors. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/trilobites/dicranurus-monstrosus/06.webp" alt="Dicranurus monstrosus trilobite fossil with long spines" />
+          <img src="/trilobites/dicranurus-monstrosus/06.webp" alt="Dicranurus monstrosus trilobite fossil with long spines" loading="eager" fetchPriority="high" decoding="async" />
           <figcaption>Dicranurus monstrosus · typical ~$1,300</figcaption>
         </figure>
         <p className="td-hero__kicker">Price Checker</p>
