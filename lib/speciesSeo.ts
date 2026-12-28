@@ -100,4 +100,26 @@ export const SPECIES_SEO_OVERRIDES: Record<
     description:
       "Baculites grandis is a straight-shelled Late Cretaceous ammonite from the Pierre Shale of South Dakota and Colorado — an index fossil of the early Maastrichtian. Photos, ID notes and live listings.",
   },
+  // Shark-tooth query cluster (GSC 2026-12-28: "extinct mako shark" 43
+  // impressions, "carcharodon chubutensis" 31, "otodus angustidens" 27,
+  // "angustiden shark" 25, "hastalis" top click query). Prices are the
+  // 2026-12-26 eBay snapshot medians, labelled as such on the pages.
+  "cosmopolitodus-hastalis": {
+    title:
+      "Extinct Mako Shark Tooth — Hastalis Photos, ID & Price | Deep Time Studio",
+    description:
+      "Cosmopolitodus hastalis, the extinct broad-tooth mako (also sold as Isurus hastalis): 10 specimen photos, how to tell its smooth blade from great white, and typical ~$48 across 69 eBay listings.",
+  },
+  "otodus-angustidens": {
+    title:
+      "Otodus Angustidens Shark Tooth — ID, Photos & Price | Deep Time Studio",
+    description:
+      "Otodus angustidens (Carcharocles angustidens) fossil shark tooth: 4 specimen photos, the side-cusplet ID test vs megalodon, age, and typical ~$45 across 80 eBay listings.",
+  },
+  "otodus-chubutensis": {
+    title:
+      "Carcharodon Chubutensis Tooth — Otodus Photos & Price | Deep Time Studio",
+    description:
+      "Otodus chubutensis, long sold as Carcharodon chubutensis: 4 specimen photos, ID vs megalodon and angustidens, age, and typical ~$50 across 64 eBay listings.",
+  },
 };

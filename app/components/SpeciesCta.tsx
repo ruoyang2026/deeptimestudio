@@ -75,7 +75,8 @@ const GROUP_GUIDES: Record<Group, { href: string; label: string }[]> = {
     { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
   ],
   shark: [
-    { href: "/guides/real-vs-fake-trilobite", label: "Real vs fake fossils: how to spot a forgery" },
+    { href: "/guides/megalodon-vs-great-white-vs-angustidens", label: "Megalodon vs great white vs angustidens teeth" },
+    { href: "/guides/megalodon-tooth-worth-by-size", label: "Megalodon tooth worth by size" },
     { href: "/guides/how-much-is-my-fossil-worth", label: "How much is my fossil worth?" },
     { href: "/guides/how-old-is-my-fossil", label: "How old is my fossil?" },
   ],

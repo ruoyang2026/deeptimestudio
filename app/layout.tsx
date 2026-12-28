@@ -44,7 +44,9 @@ const orgSchema = {
         "@type": "SearchAction",
         target: {
           "@type": "EntryPoint",
-          urlTemplate: `${SITE_URL}/?q={search_term_string}`,
+          // Archive search, not the homepage: /?q=… URLs were 43 of the
+          // 99 GSC duplicate-parameter URLs (2026-12-28 hygiene).
+          urlTemplate: `${SITE_URL}/archive/trilobites?q={search_term_string}`,
         },
         "query-input": "required name=search_term_string",
       },

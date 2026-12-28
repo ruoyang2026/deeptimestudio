@@ -94,6 +94,26 @@ const nextConfig = {
         destination: "/images/shark-teeth/:slug/:file",
         permanent: true,
       },
+      // Bare group roots and the old /compare section (2026-12-28 URL
+      // hygiene): these 404 today and collect stray links/typos.
+      ...[
+        ["/ammonites", "/archive/ammonites"],
+        ["/brachiopods", "/archive/brachiopods"],
+        ["/trilobites", "/archive/trilobites"],
+        ["/shark-teeth", "/archive/shark-teeth"],
+        ["/dinosaurs", "/archive/dinosaurs"],
+        ["/compare", "/guides"],
+        ["/compare/ammonite-vs-nautilus", "/guides/ammonite-vs-nautilus"],
+        ["/compare/brachiopod-vs-clam", "/guides/brachiopod-vs-clam"],
+        [
+          "/compare/ammonite-trilobite-brachiopod",
+          "/guides/ammonite-trilobite-brachiopod",
+        ],
+      ].map(([source, destination]) => ({
+        source,
+        destination,
+        permanent: true,
+      })),
       // Shopping tools promoted from demo (2026-12-25): old demo URLs
       // 308 to the production routes.
       {

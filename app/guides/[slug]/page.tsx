@@ -37,8 +37,16 @@ const GUIDE_LINKS: Record<string, { href: string; label: string }[]> = {
   ],
   "megalodon-vs-great-white-vs-angustidens": [
     { href: "/shark-teeth/otodus-megalodon", label: "Otodus megalodon species page" },
-    { href: "/shark-teeth/otodus-angustidens", label: "Otodus angustidens species page" },
+    { href: "/shark-teeth/otodus-angustidens", label: "Otodus angustidens tooth — ID, photos & price" },
+    { href: "/shark-teeth/otodus-chubutensis", label: "Carcharodon chubutensis tooth — photos & price" },
+    { href: "/shark-teeth/cosmopolitodus-hastalis", label: "Extinct mako shark tooth (hastalis) — ID & price" },
     { href: "/tools/best-picker", label: "Best Picker — shark teeth picks" },
+  ],
+  "ammonite-vs-nautilus": [
+    { href: "/archive/ammonites", label: "Ammonite archive — 1,130 species with photos" },
+    { href: "/identify", label: "Identify your fossil free" },
+    { href: "/ammonites/baculites-grandis", label: "Baculites grandis — the straight ammonite" },
+    { href: "/tools/best-picker", label: "Best Picker — ammonite picks & prices" },
   ],
   "types-of-trilobites": [
     { href: "/archive/trilobites", label: "Trilobite archive — 983 species" },
@@ -103,6 +111,88 @@ function resolvePhoto(p: GuidePhoto): { src: string; href: string; name: string 
   return cover
     ? { src: brachiopodImg(cover), href: `/brachiopods/${t.slug}`, name: t.scientific_name }
     : null;
+}
+
+/**
+ * Original schematic for the ammonite-vs-nautilus guide (308 GSC
+ * impressions, 1 click — the page needs a visual answer above the
+ * table). Drawn, not photographed: the archive holds no nautilus
+ * specimen, so a labelled diagram is the honest comparison.
+ */
+function AmmoniteNautilusDiagram() {
+  const panels = [
+    {
+      title: "Ammonite",
+      note: "Frilly, fern-like suture lines; flat coil, ribs common; extinct ~66 Ma",
+      art: (
+        <>
+          <circle cx="70" cy="70" r="52" fill="none" strokeWidth="3" />
+          <circle cx="70" cy="70" r="34" fill="none" strokeWidth="2" />
+          <circle cx="70" cy="70" r="17" fill="none" strokeWidth="2" />
+          <path d="M70 18 l6 10 l-9 4 l10 6 l-8 7 l9 5" fill="none" strokeWidth="2.5" />
+          <path d="M118 52 l-12 3 l6 8 l-12 2 l7 8" fill="none" strokeWidth="2.5" />
+          <path d="M104 108 l-10-7 l-3 10 l-9-6" fill="none" strokeWidth="2.5" />
+        </>
+      ),
+    },
+    {
+      title: "Nautilus",
+      note: "Simple, smoothly curved chamber walls; rounder inflated shell; alive today",
+      art: (
+        <>
+          <circle cx="70" cy="70" r="52" fill="none" strokeWidth="3" />
+          <circle cx="70" cy="70" r="34" fill="none" strokeWidth="2" />
+          <circle cx="70" cy="70" r="17" fill="none" strokeWidth="2" />
+          <path d="M70 18 Q84 36 70 53" fill="none" strokeWidth="2.5" />
+          <path d="M122 70 Q104 84 87 70" fill="none" strokeWidth="2.5" />
+          <path d="M70 122 Q56 104 70 87" fill="none" strokeWidth="2.5" />
+        </>
+      ),
+    },
+    {
+      title: "Snail",
+      note: "No chambers at all; single tube coiling into a raised, asymmetric spire",
+      art: (
+        <>
+          <ellipse cx="70" cy="98" rx="46" ry="30" fill="none" strokeWidth="3" />
+          <ellipse cx="76" cy="68" rx="34" ry="22" fill="none" strokeWidth="2.5" />
+          <ellipse cx="82" cy="46" rx="23" ry="15" fill="none" strokeWidth="2" />
+          <ellipse cx="87" cy="31" rx="13" ry="9" fill="none" strokeWidth="2" />
+        </>
+      ),
+    },
+  ];
+  return (
+    <section aria-label="Ammonite vs nautilus vs snail diagram">
+      <h2>Ammonite vs nautilus vs snail, side by side</h2>
+      <div className="guide__photos">
+        {panels.map((p) => (
+          <figure key={p.title} className="guide__photo">
+            <svg
+              viewBox="0 0 140 140"
+              role="img"
+              aria-label={`${p.title} shell diagram: ${p.note}`}
+              style={{ width: "100%", height: "auto", stroke: "var(--accent-secondary)" }}
+            >
+              {p.art}
+            </svg>
+            <figcaption>
+              <strong>{p.title}.</strong> {p.note}.
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p>
+        Schematic, not to scale. The decisive check is the suture line where
+        a chamber wall meets the outer shell: frilly and fern-like means
+        ammonite, a simple smooth curve means nautilus, and no chambers at
+        all means snail. Compare your specimen with the{" "}
+        <Link href="/archive/ammonites">1,130 ammonite species</Link> in the
+        archive, or run it through the{" "}
+        <Link href="/identify">free identification guide</Link>.
+      </p>
+    </section>
+  );
 }
 
 export default function GuidePage({ params }: { params: { slug: string } }) {
@@ -183,6 +273,8 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             ))}
           </section>
         ) : null}
+
+        {g.slug === "ammonite-vs-nautilus" ? <AmmoniteNautilusDiagram /> : null}
 
         {g.table ? (
           <>

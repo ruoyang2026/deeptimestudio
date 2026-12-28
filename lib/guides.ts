@@ -220,6 +220,14 @@ export const GUIDES: Guide[] = [
         q: "Why are ammonites useful to geologists?",
         a: "They evolved quickly and spread widely through Mesozoic seas, so particular species mark narrow slices of time. That makes them index fossils for dating Jurassic and Cretaceous rocks.",
       },
+      {
+        q: "What is the difference between an ammonite and a nautilus?",
+        a: "Both are chambered cephalopod shells coiled in a flat plane, but ammonite chamber walls meet the shell in complex frilly suture lines while nautilus sutures are simple smooth curves. Ammonites are extinct (ended about 66 million years ago); nautiluses still live in the Indo-Pacific.",
+      },
+      {
+        q: "Are nautiluses living ammonites?",
+        a: "No. Nautiluses are the surviving cousins, not descendants, of ammonites. They share the chambered-shell design from a common cephalopod ancestry, but their simple sutures, central siphuncle and smooth inflated shells separate them from any ammonite.",
+      },
     ],
     related: ["ammonite-trilobite-brachiopod", "how-old-is-my-fossil", "is-this-a-fossil-or-a-rock"],
   },

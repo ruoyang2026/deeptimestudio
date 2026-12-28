@@ -31,6 +31,21 @@ const LINKS = [
     href: "/ammonites/baculites-grandis",
     label: "Baculites grandis: the straight ammonite fossil",
   },
+  // Shark-tooth query cluster (GSC 2026-12-28): extinct mako / hastalis,
+  // angustidens and chubutensis already earn impressions; anchor text
+  // matches those queries so homepage + Best Picker weight flows there.
+  {
+    href: "/shark-teeth/cosmopolitodus-hastalis",
+    label: "Extinct mako shark tooth (hastalis): ID, photos & price",
+  },
+  {
+    href: "/shark-teeth/otodus-angustidens",
+    label: "Otodus angustidens tooth: side-cusplet ID & price",
+  },
+  {
+    href: "/shark-teeth/otodus-chubutensis",
+    label: "Carcharodon chubutensis tooth: photos & price",
+  },
 ];
 
 export default function SeoGuideStrip() {
