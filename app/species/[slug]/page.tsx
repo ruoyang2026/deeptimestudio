@@ -19,6 +19,10 @@ import { getTaxonomyEntry } from "../../../lib/trilobiteBridge";
 import { imageObject } from "../../../lib/imageSchema";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
+import SpeciesFaq from "../../components/SpeciesFaq";
+import { speciesFaq } from "../../../lib/speciesFaq";
+import { pickRelated } from "../../../lib/relatedSpecies";
+
 
 export const dynamicParams = false;
 
@@ -41,8 +45,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
   const cover = getCover(t);
   const ogImage = cover
-    ? { url: `${SITE_URL}/${cover}`, alt: t.scientific_name }
-    : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: SITE_NAME };
+    ? { url: `${SITE_URL}/${cover}`, alt: speciesImageAlt(t.scientific_name, t.age, t.distribution) }
+    : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: "Deep Time Studio — trilobite fossil photography" };
   return {
     title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
     description,
@@ -81,15 +85,26 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
     tail: shoppingTail(t.slug, t.scientific_name),
   });
 
-  const relatedPool = trilobites.filter(
-    (s) => s.slug !== t.slug && isDrillable(s.slug)
-  );
-  const related = [
-    ...relatedPool.filter((s) => t.genus && s.genus === t.genus),
-    ...relatedPool.filter((s) => !(t.genus && s.genus === t.genus) && s.order === t.order),
-  ]
-    .slice(0, 6)
-    .map((s) => ({ slug: s.slug, name: s.scientific_name }));
+  const relatedAll = trilobites
+    .filter((s) => isDrillable(s.slug))
+    .map((s) => ({ ...s, period: topPeriod(s.age) }));
+  const related = pickRelated(
+    relatedAll.find((s) => s.slug === t.slug)!,
+    relatedAll,
+  ).map((s) => ({ slug: s.slug, name: s.scientific_name }));
+
+  const faq = speciesFaq({
+    slug: t.slug,
+    name: t.scientific_name,
+    groupLabel: "trilobite",
+    itemNoun: "fossil",
+    age: t.age,
+    distribution: t.distribution,
+    classification: t.classification,
+    diagnosis: t.diagnosis,
+    characters: t.characters,
+    photoCount: t.images.length,
+  });
 
   const pageUrl = `${SITE_URL}/species/${t.slug}`;
   const schema = {
@@ -102,7 +117,7 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
     image: t.images.map((img, i) =>
       imageObject({
         contentUrl: `${SITE_URL}${imgSrc(img.file)}`,
-        name: speciesImageAlt(t.scientific_name, t.age, t.distribution),
+        name: speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length }),
         caption: img.caption ? `Photo ${i + 1} · ${img.caption}` : `Photo ${i + 1}`,
       })
     ),
@@ -209,7 +224,7 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imgSrc(img.file)}
-              alt={speciesImageAlt(t.scientific_name, t.age, t.distribution)}
+              alt={speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length })}
               loading={i === 0 ? "eager" : "lazy"}
               width={img.width || undefined}
               height={img.height || undefined}
@@ -232,6 +247,8 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
       </section>
 
       {taxonomy ? <EvolutionBridge entry={taxonomy} /> : null}
+
+      <SpeciesFaq name={t.scientific_name} faq={faq} />
 
       <RelatedSpecies items={related} basePath="/species" heading="Related trilobite species" />
 

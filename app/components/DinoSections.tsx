@@ -16,6 +16,61 @@ import {
 } from "../../lib/dinoFacts";
 import { sampledPrice } from "../../lib/toolsDemo";
 import { sizeBands, SNAPSHOT_DATE } from "../../lib/ebaySnapshot";
+import p2Db from "../../data/dinosaurs/p2.json";
+
+// P2 detail (2026-12-28) for the 30 most-listed taxa: pronunciation +
+// name meaning near the title, tooth-identification card, discovery
+// history. Taxa without a p2.json entry render none of it.
+export type DinoP2 = {
+  pronunciation: string;
+  meaning: string;
+  toothId: string;
+  discovery: string;
+};
+
+const p2Taxa = (p2Db as unknown as { taxa: Record<string, DinoP2> }).taxa;
+
+export function dinoP2(slug: string): DinoP2 | null {
+  return p2Taxa[slug] ?? null;
+}
+
+/** Pronunciation + name meaning, rendered under the page title. */
+export function DinoP2Header({ t }: { t: DinoTaxon }) {
+  const p2 = dinoP2(t.slug);
+  if (!p2) return null;
+  return (
+    <p className="tri-detail__taxonomy">
+      Pronounced {p2.pronunciation} · {p2.meaning}
+    </p>
+  );
+}
+
+function ToothIdCard({ t }: { t: DinoTaxon }) {
+  const p2 = dinoP2(t.slug);
+  if (!p2) return null;
+  return (
+    <section className="dino-facts" aria-label="Tooth identification">
+      <h2>How to recognize a {t.name} tooth</h2>
+      <section className="tri-fields">
+        <div className="tri-field tri-field--full">
+          <div className="tri-field__label">Tooth identification</div>
+          <div className="tri-field__value">{p2.toothId}</div>
+        </div>
+      </section>
+    </section>
+  );
+}
+
+function DiscoveryHistory({ t }: { t: DinoTaxon }) {
+  const p2 = dinoP2(t.slug);
+  if (!p2) return null;
+  return (
+    <section className="dino-facts" aria-label="Discovery history">
+      <h2>{t.name} discovery history</h2>
+      <p>{p2.discovery}</p>
+    </section>
+  );
+}
 
 const TREX_RANGE: [number, number] = [68, 66];
 
@@ -294,6 +349,8 @@ export default function DinoSections({ t, listed }: { t: DinoTaxon; listed: numb
       <Classification t={t} />
       <FormationsAndMap t={t} />
       <PriceBands t={t} />
+      <ToothIdCard t={t} />
+      <DiscoveryHistory t={t} />
       <section className="dino-facts" aria-label="Frequently asked questions">
         <h2>{t.name} questions, answered</h2>
         <dl className="guide__faq">

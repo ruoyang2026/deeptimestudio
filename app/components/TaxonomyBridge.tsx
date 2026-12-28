@@ -53,7 +53,7 @@ export function EvolutionBridge({ entry }: { entry: TaxonomyEntry }) {
                 <>
                   {card.cover ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={imgSrc(card.cover)} alt={card.name} loading="lazy" />
+                    <img src={imgSrc(card.cover)} alt={`${card.name} trilobite fossil specimen`} loading="lazy" />
                   ) : null}
                   <div className="evo-card__name">{card.name}</div>
                   <div className="evo-card__epoch">{card.epoch}</div>
@@ -66,7 +66,7 @@ export function EvolutionBridge({ entry }: { entry: TaxonomyEntry }) {
                 >
                   {card.cover ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={imgSrc(card.cover)} alt={card.name} loading="lazy" />
+                    <img src={imgSrc(card.cover)} alt={`${card.name} trilobite fossil specimen`} loading="lazy" />
                   ) : null}
                   <div className="evo-card__name">{card.name}</div>
                   <div className="evo-card__epoch">{card.epoch}</div>

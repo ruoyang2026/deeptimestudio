@@ -72,17 +72,24 @@ export function topPeriod(age: string): string {
 }
 
 export function firstRegion(distribution: string): string {
-  if (!distribution) return "";
+  if (!distribution || /^(not verified|locality not recorded)$/i.test(distribution.trim())) return "";
   const parts = distribution.split(/[;,]/).map((p) => p.trim()).filter(Boolean);
-  return parts[0] || "";
+  const first = parts[0] || "";
+  return first.length <= 60 ? first : "";
 }
 
-export function speciesImageAlt(name: string, age: string, distribution: string): string {
+export function speciesImageAlt(
+  name: string,
+  age: string,
+  distribution: string,
+  photo?: { index: number; total: number },
+): string {
   const period = topPeriod(age);
   const region = firstRegion(distribution);
   let alt = `${name}, a trilobite fossil`;
   if (period) alt = `${name}, a ${period} trilobite fossil`;
   if (region) alt += ` from ${region}`;
+  if (photo && photo.total > 1) alt += ` — specimen photo ${photo.index + 1} of ${photo.total}`;
   return `${alt}.`;
 }
 

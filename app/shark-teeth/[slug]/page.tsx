@@ -19,6 +19,9 @@ import {
   SPECIES_SEO_OVERRIDES,
 } from "../../../lib/speciesSeo";
 import { sampledPrice, SNAPSHOT_DATE } from "../../../lib/toolsDemo";
+import SpeciesFaq from "../../components/SpeciesFaq";
+import { speciesFaq } from "../../../lib/speciesFaq";
+import { pickRelated } from "../../../lib/relatedSpecies";
 
 /**
  * Shark-tooth query-cluster pages (GSC 2026-12-28): the three taxa
@@ -180,12 +183,10 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
   const description = describe(t);
   const pageUrl = `${SITE_URL}/shark-teeth/${t.slug}`;
 
-  const related = [
-    ...sharkTeeth.filter((s) => s.slug !== t.slug && s.genus === t.genus),
-    ...sharkTeeth.filter((s) => s.slug !== t.slug && s.genus !== t.genus && s.tier === t.tier),
-  ]
-    .slice(0, 6)
-    .map((s) => ({ slug: s.slug, name: s.scientific_name }));
+  const related = pickRelated(t, sharkTeeth).map((s) => ({
+    slug: s.slug,
+    name: s.scientific_name,
+  }));
 
   const schema = {
     "@context": "https://schema.org",
@@ -197,7 +198,7 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
     image: t.images.map((img, i) =>
       imageObject({
         contentUrl: img.src.startsWith("http") ? img.src : `${SITE_URL}${img.src}`,
-        name: sharkImageAlt(t),
+        name: sharkImageAlt(t, { index: i, total: t.images.length }),
         caption: `Photo ${i + 1} · ${img.attribution} · ${img.license}`,
         credit: img.attribution,
         license: img.license,
@@ -211,17 +212,27 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
 
   const cluster = CLUSTER[t.slug];
   const sampled = sampledPrice(t.slug, t.scientific_name);
-  const faqSchema = cluster
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: cluster.faq.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-      }
-    : null;
+  const faq = [
+    ...(cluster?.faq ?? []),
+    ...speciesFaq(
+      {
+        slug: t.slug,
+        name: t.scientific_name,
+        groupLabel: "fossil shark tooth",
+        itemNoun: "tooth",
+        age: t.age,
+        ageMa: t.age_ma,
+        distribution: t.distribution,
+        diagnosis: t.diagnosis,
+        photoCount: t.images.length,
+        commonName: t.common_name,
+        synonyms: t.synonyms,
+        extant: t.extant,
+        pbdbOccurrences: t.pbdb_occurrences,
+      },
+      cluster ? { omit: ["look", "worth"] } : undefined,
+    ),
+  ];
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -264,9 +275,6 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      {faqSchema ? (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      ) : null}
       <main className="page-shell tri-detail">
         <nav className="tri-breadcrumb">
           <Link href="/archive/shark-teeth">All shark teeth</Link>
@@ -309,7 +317,7 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={img.src}
-                alt={sharkImageAlt(t)}
+                alt={sharkImageAlt(t, { index: i, total: t.images.length })}
                 loading={i === 0 ? "eager" : "lazy"}
                 referrerPolicy="no-referrer"
               />
@@ -355,15 +363,6 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
                 the weekly series.
               </p>
             ) : null}
-            <h2>Frequently asked questions</h2>
-            <dl className="guide__faq">
-              {cluster.faq.map((f) => (
-                <div key={f.q}>
-                  <dt>{f.q}</dt>
-                  <dd>{f.a}</dd>
-                </div>
-              ))}
-            </dl>
             <nav className="related-links" aria-label="Compare related shark teeth">
               <h3 className="related-links__title">Compare the look-alikes</h3>
               <ul className="related-links__list">
@@ -383,6 +382,8 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
           BY-SA) and credited per image above; follow the source link for the
           full license text.
         </p>
+
+        <SpeciesFaq name={t.scientific_name} faq={faq} />
 
         <RelatedSpecies items={related} basePath="/shark-teeth" heading="Related shark tooth taxa" />
 

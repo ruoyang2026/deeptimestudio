@@ -19,6 +19,10 @@ import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components
 import { imageObject } from "../../../lib/imageSchema";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
+import SpeciesFaq from "../../components/SpeciesFaq";
+import { speciesFaq } from "../../../lib/speciesFaq";
+import { pickRelated } from "../../../lib/relatedSpecies";
+
 
 export const dynamicParams = false;
 
@@ -44,8 +48,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const description = describeBrachiopod(t);
   const cover = getCover(t);
   const ogImage = cover
-    ? { url: absImg(cover), alt: t.scientific_name }
-    : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: SITE_NAME };
+    ? { url: absImg(cover), alt: speciesImageAlt(t.scientific_name, t.age, t.distribution) }
+    : { url: `${SITE_URL}/trilobite-shop-cover.webp`, alt: "Deep Time Studio — trilobite fossil photography" };
   return {
     title: `${t.scientific_name} — Photos, Price & Fossils for Sale | Deep Time Studio`,
     description,
@@ -76,15 +80,25 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
   const ageText = t.age && !/^not verified$/i.test(t.age.trim()) ? t.age : "";
   const description = describeBrachiopod(t);
 
-  const relatedPool = brachiopods.filter(
-    (s) => s.slug !== t.slug && isDrillable(s.slug)
-  );
-  const related = [
-    ...relatedPool.filter((s) => t.genus && s.genus === t.genus),
-    ...relatedPool.filter((s) => !(t.genus && s.genus === t.genus) && s.order === t.order),
-  ]
-    .slice(0, 6)
-    .map((s) => ({ slug: s.slug, name: s.scientific_name }));
+  const relatedAll = brachiopods
+    .filter((s) => isDrillable(s.slug))
+    .map((s) => ({ ...s, period: topPeriod(s.age) }));
+  const related = pickRelated(
+    relatedAll.find((s) => s.slug === t.slug)!,
+    relatedAll,
+  ).map((s) => ({ slug: s.slug, name: s.scientific_name }));
+
+  const faq = speciesFaq({
+    slug: t.slug,
+    name: t.scientific_name,
+    groupLabel: "brachiopod",
+    itemNoun: "fossil",
+    age: ageText,
+    distribution: t.distribution,
+    classification: t.classification,
+    diagnosis: t.diagnosis,
+    photoCount: t.images.length,
+  });
 
   const pageUrl = `${SITE_URL}/brachiopods/${t.slug}`;
   const schema = {
@@ -97,7 +111,7 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
     image: t.images.map((img, i) =>
       imageObject({
         contentUrl: absImg(img.file),
-        name: speciesImageAlt(t.scientific_name, t.age, t.distribution),
+        name: speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length }),
         caption: img.caption ? `Photo ${i + 1} · ${img.caption}` : `Photo ${i + 1}`,
       })
     ),
@@ -204,7 +218,7 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imgSrc(img.file)}
-              alt={speciesImageAlt(t.scientific_name, t.age, t.distribution)}
+              alt={speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length })}
               loading={i === 0 ? "eager" : "lazy"}
               width={img.width || undefined}
               height={img.height || undefined}
@@ -225,6 +239,8 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
           </div>
         ))}
       </section>
+
+      <SpeciesFaq name={t.scientific_name} faq={faq} />
 
       <RelatedSpecies items={related} basePath="/brachiopods" heading="Related brachiopod species" />
 

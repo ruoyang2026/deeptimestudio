@@ -64,8 +64,14 @@ export function searchSharkTeeth(q: string): SharkTaxon[] {
   );
 }
 
-export function sharkImageAlt(t: SharkTaxon): string {
-  return `${t.scientific_name}${t.common_name ? ` (${t.common_name})` : ""} fossil shark tooth specimen photo.`;
+export function sharkImageAlt(
+  t: SharkTaxon,
+  photo?: { index: number; total: number },
+): string {
+  const base = `${t.scientific_name}${t.common_name ? ` (${t.common_name})` : ""} fossil shark tooth specimen`;
+  return photo && photo.total > 1
+    ? `${base} photo ${photo.index + 1} of ${photo.total}.`
+    : `${base} photo.`;
 }
 
 export { SITE_URL, SITE_NAME } from "./site";

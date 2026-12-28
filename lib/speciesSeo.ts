@@ -76,7 +76,7 @@ export function speciesDescription(input: SpeciesDescriptionInput): string {
   return `${cut.slice(0, space > 0 ? space : 162).trimEnd()}…`;
 }
 
-const ZERO_LISTED_GENERA = ["kootenia", "helicoprion", "terataspis"];
+export const ZERO_LISTED_GENERA = ["kootenia", "helicoprion", "terataspis"];
 
 /** Shopping tail for a species page; empty when the genus is known to have
  *  zero eBay listings (sampled 2026-12-25), matching the missing button. */

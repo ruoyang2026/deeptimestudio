@@ -8,16 +8,19 @@ import {
   getBySlug as getTrilobite,
   getCover as trilobiteCover,
   imgSrc as trilobiteImg,
+  speciesImageAlt as trilobiteAlt,
 } from "../../../lib/trilobites";
 import {
   getBySlug as getAmmonite,
   getCover as ammoniteCover,
   imgSrc as ammoniteImg,
+  speciesImageAlt as ammoniteAlt,
 } from "../../../lib/ammonites";
 import {
   getBySlug as getBrachiopod,
   getCover as brachiopodCover,
   imgSrc as brachiopodImg,
+  speciesImageAlt as brachiopodAlt,
 } from "../../../lib/brachiopods";
 
 const GUIDE_LINKS: Record<string, { href: string; label: string }[]> = {
@@ -51,6 +54,22 @@ const GUIDE_LINKS: Record<string, { href: string; label: string }[]> = {
   "types-of-trilobites": [
     { href: "/archive/trilobites", label: "Trilobite archive — 983 species" },
     { href: "/tools/best-picker", label: "Best Picker — trilobite picks" },
+  ],
+  "shark-tooth-identification-chart": [
+    { href: "/archive/shark-teeth", label: "Shark teeth archive — 80 taxa with photos" },
+    { href: "/shark-teeth/otodus-megalodon", label: "Otodus megalodon — photos & teeth for sale" },
+    { href: "/shark-teeth/otodus-angustidens", label: "Otodus angustidens tooth — ID, photos & price" },
+    { href: "/shark-teeth/otodus-obliquus", label: "Otodus obliquus — photos & price" },
+    { href: "/shark-teeth/cosmopolitodus-hastalis", label: "Extinct mako shark tooth (hastalis) — ID & price" },
+  ],
+  "types-of-ammonites": [
+    { href: "/archive/ammonites", label: "Ammonite archive — 1,130 species with photos" },
+    { href: "/ammonites/baculites-grandis", label: "Baculites grandis — the straight ammonite" },
+    { href: "/tools/best-picker", label: "Best Picker — ammonite picks & prices" },
+  ],
+  "best-first-fossil-under-25-50-100": [
+    { href: "/tools/best-picker", label: "Best Picker — fossil picks by budget" },
+    { href: "/tools/price-checker", label: "Fossil Price Checker" },
   ],
   "what-to-ask-ebay-fossil-seller": [
     { href: "/tools/best-picker", label: "Best Picker — vetted fossil picks" },
@@ -88,13 +107,13 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   };
 }
 
-function resolvePhoto(p: GuidePhoto): { src: string; href: string; name: string } | null {
+function resolvePhoto(p: GuidePhoto): { src: string; href: string; name: string; alt: string } | null {
   if (p.group === "trilobite") {
     const t = getTrilobite(p.slug);
     if (!t) return null;
     const cover = trilobiteCover(t) || t.images[0]?.file;
     return cover
-      ? { src: trilobiteImg(cover), href: `/species/${t.slug}`, name: t.scientific_name }
+      ? { src: trilobiteImg(cover), href: `/species/${t.slug}`, name: t.scientific_name, alt: trilobiteAlt(t.scientific_name, t.age, t.distribution) }
       : null;
   }
   if (p.group === "ammonite") {
@@ -102,14 +121,14 @@ function resolvePhoto(p: GuidePhoto): { src: string; href: string; name: string 
     if (!t) return null;
     const cover = ammoniteCover(t) || t.images[0]?.file;
     return cover
-      ? { src: ammoniteImg(cover), href: `/ammonites/${t.slug}`, name: t.scientific_name }
+      ? { src: ammoniteImg(cover), href: `/ammonites/${t.slug}`, name: t.scientific_name, alt: ammoniteAlt(t.scientific_name, t.age, t.distribution) }
       : null;
   }
   const t = getBrachiopod(p.slug);
   if (!t) return null;
   const cover = brachiopodCover(t) || t.images[0]?.file;
   return cover
-    ? { src: brachiopodImg(cover), href: `/brachiopods/${t.slug}`, name: t.scientific_name }
+    ? { src: brachiopodImg(cover), href: `/brachiopods/${t.slug}`, name: t.scientific_name, alt: brachiopodAlt(t.scientific_name, t.age, t.distribution) }
     : null;
 }
 
@@ -264,7 +283,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             {photos.map((p) => (
               <figure key={`${p.group}-${p.slug}`} className="guide__photo">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={p.resolved!.src} alt={p.resolved!.name} loading="lazy" />
+                <img src={p.resolved!.src} alt={p.resolved!.alt} loading="lazy" />
                 <figcaption>
                   {p.caption}{" "}
                   <Link href={p.resolved!.href}>View species →</Link>

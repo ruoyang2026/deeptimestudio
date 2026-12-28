@@ -11,7 +11,7 @@ import {
   type DinoTaxon,
 } from "../../../lib/dinosaurs";
 import { SpeciesAnswer, SpeciesNextStep } from "../../components/SpeciesCta";
-import DinoSections, { dinoFaq } from "../../components/DinoSections";
+import DinoSections, { dinoFaq, DinoP2Header } from "../../components/DinoSections";
 import { dinoEnrichment, formatRange } from "../../../lib/dinoFacts";
 import { imageObject } from "../../../lib/imageSchema";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
@@ -167,6 +167,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
                 {t.age} · {t.diet}
                 {t.length && t.length !== "Not verified" ? ` · ${t.length}` : ""}
               </p>
+              <DinoP2Header t={t} />
             </div>
             <div className="tri-detail__chips">
               <span className="tri-chip">{t.age}</span>

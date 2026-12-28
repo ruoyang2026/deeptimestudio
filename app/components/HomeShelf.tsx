@@ -123,6 +123,9 @@ export default function HomeShelf() {
           className={`td-cat-card${isAll ? " is-active" : ""}`}
           onClick={() => setCatId("all")}
         >
+          {/* Decorative collage: empty alt is intentional — the button is
+              labelled "All" and each category image is described on its
+              own tab below. */}
           <span className="td-cat-card__collage" aria-hidden="true">
             {CATEGORIES.map((c) => (
               // eslint-disable-next-line @next/next/no-img-element

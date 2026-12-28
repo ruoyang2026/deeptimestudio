@@ -1,0 +1,185 @@
+{
+  "note": "P2 detail for the 30 most-listed dinosaur-archive taxa (by listed count in species.json, 2026-12-28). Pronunciation is a respelling guide; toothId covers identification features only, not authenticity.",
+  "taxa": {
+    "spinosaurus": {
+      "pronunciation": "SPY-nuh-SOR-us",
+      "meaning": "\"Spine lizard\", from Latin spina (spine) and Greek sauros (lizard), for the tall spines that supported its sail.",
+      "toothId": "Long, straight to gently curved cones with a round-to-oval cross-section, fine lengthwise ridges and no serrations on the cutting edges. That unserrated cone separates it from blade-toothed theropods; isolated teeth can still be hard to tell from other spinosaurids such as Suchomimus, and crocodile teeth are usually shorter and more strongly curved.",
+      "discovery": "Ernst Stromer named Spinosaurus in 1915 from material found in Egypt's Bahariya Formation. The original skeleton was destroyed in Munich during the Second World War, and most teeth sold today come from the Kem Kem beds of Morocco."
+    },
+    "mosasaur": {
+      "pronunciation": "MOH-zuh-sor",
+      "meaning": "A general name for the mosasaur family (Mosasauridae), from Mosa, the Latin name of the Meuse River, and Greek sauros (lizard).",
+      "toothId": "\"Mosasaur\" is a family-level label, not one genus. Typical teeth are stout, backward-curved cones with faceted (prismatic) enamel, a round-to-oval cross-section and smooth cutting edges without true serrations. Pliosaur teeth tend to be more triangular in cross-section with lengthwise ridges, while Spinosaurus teeth are straighter and finely striated; an isolated cone often cannot be pinned to a single mosasaur genus.",
+      "discovery": "The family Mosasauridae was named by Paul Gervais in 1852. Mosasaurs became known from Late Cretaceous marine rocks worldwide, including the Niobrara and Pierre Shale formations of North America."
+    },
+    "pliosaurus": {
+      "pronunciation": "PLY-oh-SOR-us",
+      "meaning": "\"More lizard\", from Greek pleion (more) and sauros (lizard).",
+      "toothId": "Massive conical teeth, often triangular (trihedral) in cross-section, with lengthwise ridges running up the crown and no serrations. The triangular section and ridging help separate them from rounder, faceted mosasaur teeth and from the straighter, striated cones of Spinosaurus.",
+      "discovery": "Richard Owen coined the genus Pliosaurus in 1841 for English material. Most known specimens come from the Kimmeridge Clay of England, with further finds elsewhere in Europe and in South America."
+    },
+    "carcharodontosaurus": {
+      "pronunciation": "kar-KAR-oh-don-toh-SOR-us",
+      "meaning": "\"Jagged-toothed lizard\", from Greek karcharos (jagged), odon (tooth) and sauros (lizard).",
+      "toothId": "Very large, broad blades that are thin from side to side, with fine serrations along both edges and wrinkled enamel near the margins. The flat blade separates it from the thick, oval-section teeth of Tyrannosaurus, and its size and enamel wrinkles help distinguish it from smaller blade-toothed theropods such as Allosaurus.",
+      "discovery": "Ernst Stromer erected the genus in 1931 for North African material. Fossils are best known from Cretaceous rocks of Morocco, Algeria, Egypt, Niger and Tunisia."
+    },
+    "enchodus": {
+      "pronunciation": "EN-koh-dus",
+      "meaning": "\"Spear tooth\", from Greek enchos (spear) and odon (tooth).",
+      "toothId": "The signature teeth are long, slender fangs at the front of the lower jaw: laterally flattened, sharp-edged and unserrated, often with translucent enamel. Smaller jaw teeth are simple pointed cones. The flattened fang shape differs from the round-section cones of mosasaurs and other marine reptiles.",
+      "discovery": "Louis Agassiz named Enchodus in 1835. This predatory fish is recorded from Cretaceous and early Cenozoic seas worldwide, including chalk and shale formations of North America and deposits in Lebanon."
+    },
+    "globidens": {
+      "pronunciation": "GLOH-bih-denz",
+      "meaning": "\"Globe tooth\", from Latin globus (globe) and dens (tooth).",
+      "toothId": "Unmistakable among mosasaurs: blunt, bulbous, mushroom-shaped crowns with thick enamel and no pointed tip or serrations, built for crushing shells. A merely worn mosasaur tooth still shows a cone and facets, and Prognathodon teeth, though stout, end in a point.",
+      "discovery": "Charles Gilmore named Globidens in 1912, from material in Alabama. Later finds come from Late Cretaceous deposits in North America, Africa and the Middle East, including the phosphate beds of Morocco."
+    },
+    "triceratops": {
+      "pronunciation": "try-SER-uh-tops",
+      "meaning": "\"Three-horned face\", from Greek tri (three), keras (horn) and ops (face).",
+      "toothId": "Small leaf-shaped cheek teeth with a strong vertical ridge and, distinctively, a double root; the crowns sheared past each other in batteries. The double root separates ceratopsian teeth from the single-rooted, diamond-shaped teeth of hadrosaurs.",
+      "discovery": "Othniel Charles Marsh named Triceratops in 1889 from western North American material. Most specimens come from the Hell Creek and Lance formations of the northern Great Plains."
+    },
+    "mosasaurus": {
+      "pronunciation": "MOH-zuh-SOR-us",
+      "meaning": "\"Meuse lizard\", from Mosa, the Latin name of the Meuse River near Maastricht, and Greek sauros (lizard).",
+      "toothId": "Large, robust, backward-curved cones with faceted enamel and cutting edges that may carry fine serrations. They are taller and more pointed than the blunt crushing teeth of Prognathodon, and heavier-built than the slimmer teeth of Tylosaurus or Platecarpus.",
+      "discovery": "James Parkinson named Mosasaurus in 1822, based on the famous material from the Maastricht area of the Netherlands. The genus is now recorded from Late Cretaceous seas on several continents."
+    },
+    "sauropod": {
+      "pronunciation": "SOR-oh-pod",
+      "meaning": "A general name for the sauropod group (Sauropoda), \"lizard-footed\", from Greek sauros (lizard) and pous (foot).",
+      "toothId": "\"Sauropod\" covers many genera, so tooth shape varies: simple peg-, pencil- or spoon-shaped crowns with no serrations, often with a flat wear facet at the tip. Broad spoon crowns suggest forms such as Camarasaurus, slender pencils suggest diplodocids, rebbachisaurids or titanosaurs; an isolated peg usually cannot be assigned to one genus on shape alone.",
+      "discovery": "Othniel Charles Marsh named Sauropoda in 1878. Sauropods are known from Jurassic and Cretaceous rocks on every continent, with rich records in formations such as the Morrison of North America and Tendaguru of Tanzania."
+    },
+    "tyrannosaurus": {
+      "pronunciation": "tie-RAN-oh-SOR-us",
+      "meaning": "\"Tyrant lizard\", from Greek tyrannos (tyrant) and sauros (lizard).",
+      "toothId": "Thick, banana-shaped teeth with an oval-to-D-shaped cross-section, a blunt tip and coarse serrations on both edges; the small front teeth of the lower jaw are D-shaped in section. The sheer thickness separates them from flat theropod blades, but Daspletosaurus and Tarbosaurus teeth are very similar, so age and locality matter.",
+      "discovery": "Henry Fairfield Osborn named Tyrannosaurus in 1905 from Montana material collected in the Hell Creek Formation. Most specimens come from the Hell Creek and Lance formations of the United States and Canada."
+    },
+    "prognathodon": {
+      "pronunciation": "prog-NATH-oh-don",
+      "meaning": "\"Forward-jaw tooth\", from Greek pro (forward), gnathos (jaw) and odon (tooth).",
+      "toothId": "Stout, conical, slightly recurved teeth with thick, faceted enamel and bluntly pointed tips, able to crush as well as grip. They are heavier and blunter than Mosasaurus teeth but still pointed, unlike the fully rounded crowns of Globidens.",
+      "discovery": "Louis Dollo named Prognathodon in 1889 from Belgian material. The genus is recorded from Late Cretaceous marine deposits in Europe, North America, Africa, the Middle East and New Zealand."
+    },
+    "suchomimus": {
+      "pronunciation": "SOO-koh-MY-mus",
+      "meaning": "\"Crocodile mimic\", from Greek souchos (crocodile) and mimos (mimic), for its long, crocodile-like snout.",
+      "toothId": "Conical, slightly recurved teeth with fine lengthwise ridges and no or only very fine serrations, generally smaller than those of Spinosaurus. Isolated spinosaurid teeth are genuinely hard to assign between Suchomimus and Spinosaurus without locality data; crocodile teeth tend to be shorter and more curved.",
+      "discovery": "Paul Sereno and colleagues named Suchomimus in 1998 from the Elrhaz Formation of Niger, where a largely complete skeleton was found."
+    },
+    "majungasaurus": {
+      "pronunciation": "mah-JOON-guh-SOR-us",
+      "meaning": "\"Mahajanga lizard\", after the Mahajanga region of Madagascar, and Greek sauros (lizard).",
+      "toothId": "Short, broad, laterally compressed blades with serrations on both edges and relatively low crowns. They are smaller and shorter-crowned than Carcharodontosaurus teeth, but isolated abelisaurid teeth are often hard to separate from those of related genera.",
+      "discovery": "René Lavocat named Majungasaurus in 1955 from Madagascar material. All well-known specimens come from the Maevarano Formation in the northwest of the island."
+    },
+    "afrovenator": {
+      "pronunciation": "AF-roh-ven-AY-tor",
+      "meaning": "\"African hunter\", from Afro- (Africa) and Latin venator (hunter).",
+      "toothId": "Recurved, blade-like teeth, compressed from side to side, with serrations on both edges — the classic Jurassic theropod pattern. They closely resemble Allosaurus teeth, so the Middle Jurassic age and Niger locality are important parts of any identification.",
+      "discovery": "Paul Sereno and colleagues named Afrovenator in 1994 from the Tiourarén Formation of Niger; it remains one of the best-known Jurassic theropods from Africa."
+    },
+    "rebbachisaurus": {
+      "pronunciation": "reh-BAH-kee-SOR-us",
+      "meaning": "\"Rebbach lizard\", after the Rebbach name associated with its Moroccan homeland, and Greek sauros (lizard).",
+      "toothId": "Slender, pencil-like teeth with a simple crown, no serrations and a wear facet at the tip. They resemble titanosaur peg teeth, and both occur in the Cretaceous of Morocco, so isolated examples should be labelled with caution.",
+      "discovery": "René Lavocat named Rebbachisaurus in 1954 from Moroccan material. Teeth attributed to it are commonly sold from the Kem Kem beds of Morocco."
+    },
+    "hadrosaur": {
+      "pronunciation": "HAD-roh-sor",
+      "meaning": "A general name for the hadrosaur family (Hadrosauridae), \"bulky lizard\", from Greek hadros (bulky) and sauros (lizard).",
+      "toothId": "\"Hadrosaur\" is a family-level label. The cheek teeth are diamond- or lozenge-shaped with a single central vertical ridge, enamel mainly on one face, a single root and a flat worn grinding surface; hundreds packed together formed dental batteries. The single root and central ridge separate them from double-rooted ceratopsian teeth and multi-ridged Iguanodon teeth.",
+      "discovery": "Edward Drinker Cope named Hadrosauridae in 1869. Hadrosaurs are abundant in Late Cretaceous rocks of North America and Asia, including the Hell Creek, Lance and Dinosaur Park formations."
+    },
+    "edmontosaurus": {
+      "pronunciation": "ed-MON-toh-SOR-us",
+      "meaning": "\"Edmonton lizard\", after the Edmonton Formation of Alberta, Canada, and Greek sauros (lizard).",
+      "toothId": "Diamond-shaped cheek teeth with a central vertical ridge, a single root and a worn flat grinding face, packed into dental batteries. Isolated teeth look much like those of other hadrosaurids; a Hell Creek or Horseshoe Canyon locality is part of the evidence, not the tooth shape alone.",
+      "discovery": "Lawrence Lambe named Edmontosaurus in 1917 from Alberta material. Specimens are best known from the Horseshoe Canyon Formation of Canada and the Hell Creek and Lance formations of the United States."
+    },
+    "nanotyrannus": {
+      "pronunciation": "NAN-oh-tie-RAN-us",
+      "meaning": "\"Dwarf tyrant\", from Greek nanos (dwarf) and tyrannos (tyrant).",
+      "toothId": "Narrow, knife-like, laterally compressed blades with serrations on both edges — much slimmer than the thick oval-section teeth of an adult Tyrannosaurus. Whether these are a separate small tyrannosaur or a young T. rex is still debated, and isolated teeth sit at the centre of that argument.",
+      "discovery": "Robert Bakker and colleagues named Nanotyrannus in 1988 from Hell Creek Formation material in Montana. Its validity as a genus separate from Tyrannosaurus remains debated."
+    },
+    "allosaurus": {
+      "pronunciation": "AL-oh-SOR-us",
+      "meaning": "\"Different lizard\", from Greek allos (different) and sauros (lizard).",
+      "toothId": "Recurved, blade-like teeth, compressed from side to side, with serrations on both edges and an oval cross-section. They are thinner than tyrannosaur teeth; Ceratosaurus teeth tend to be longer and straighter, while Afrovenator teeth are separated mainly by age and continent.",
+      "discovery": "Othniel Charles Marsh named Allosaurus in 1877 from Colorado material. Most specimens come from the Morrison Formation of the western United States, with further finds in Portugal."
+    },
+    "iguanodon": {
+      "pronunciation": "ih-GWAN-oh-don",
+      "meaning": "\"Iguana tooth\", from iguana and Greek odon (tooth), because its cheek teeth resembled those of a modern iguana.",
+      "toothId": "Leaf- to diamond-shaped cheek teeth with several vertical ridges on the crown, small denticles along the edges and a worn shearing surface. The multiple ridges separate them from hadrosaur teeth, which have a single central ridge.",
+      "discovery": "Gideon Mantell named Iguanodon in 1825 from material found in Sussex, England, making it one of the first dinosaurs ever described scientifically. Later finds are widespread in Early Cretaceous rocks of Europe."
+    },
+    "camarasaurus": {
+      "pronunciation": "kam-AIR-uh-SOR-us",
+      "meaning": "\"Chambered lizard\", from Greek kamara (chamber), for the hollow chambers in its vertebrae, and sauros (lizard).",
+      "toothId": "Large, broad, spoon-shaped crowns with a wear facet and no serrations — among the biggest sauropod teeth commonly found. They are much broader than the pencil teeth of Diplodocus and larger than the peg teeth of titanosaurs.",
+      "discovery": "Edward Drinker Cope named Camarasaurus in 1877 from Colorado material. It is one of the most common sauropods of the Morrison Formation of the western United States."
+    },
+    "titanosaur": {
+      "pronunciation": "tie-TAN-oh-sor",
+      "meaning": "A general name for the titanosaur group (Titanosauria), \"Titan lizard\", after the Titans of Greek myth.",
+      "toothId": "\"Titanosaur\" covers many genera. Their teeth are small, simple pegs or pencils with a cylindrical crown, no serrations and a worn tip, set at the front of the jaws. Isolated pegs are hard to separate from rebbachisaurid or diplodocid teeth, and rarely identify a single genus.",
+      "discovery": "José Bonaparte and Rodolfo Coria formally named Titanosauria in 1993. Titanosaurs dominated Cretaceous sauropod faunas, with especially rich records in South America."
+    },
+    "troodon": {
+      "pronunciation": "TROH-oh-don",
+      "meaning": "\"Wounding tooth\", from Greek tros (wound) and odon (tooth).",
+      "toothId": "Small, leaf-shaped, laterally compressed teeth whose edges carry unusually large, coarse serrations that point toward the tip — a distinctive pattern. Dromaeosaur teeth are more recurved with finer serrations, and the leaf teeth of plant-eating pachycephalosaurs are smaller and less coarsely serrated.",
+      "discovery": "Joseph Leidy named Troodon in 1856 from a tooth found in Montana. Later material comes mainly from Late Cretaceous formations of Canada and the United States, including Dinosaur Park and Judith River."
+    },
+    "tylosaurus": {
+      "pronunciation": "TY-loh-SOR-us",
+      "meaning": "\"Knob lizard\", from Greek tylos (knob), for its elongated snout, and sauros (lizard).",
+      "toothId": "Conical, recurved, faceted teeth with smooth cutting edges, set in a long-snouted skull. They are slimmer than the robust, sometimes finely serrated teeth of Mosasaurus and larger than those of Platecarpus, though isolated mosasaur cones still overlap.",
+      "discovery": "Othniel Charles Marsh named Tylosaurus in 1872 from Kansas material. Most specimens come from the Niobrara Formation, deposited in the Late Cretaceous interior sea of North America."
+    },
+    "platecarpus": {
+      "pronunciation": "PLAY-teh-KAR-pus",
+      "meaning": "\"Flat wrist\", from Greek platys (flat) and karpos (wrist), for the shape of its flipper bones.",
+      "toothId": "Slender, sharply pointed, recurved conical teeth with faceted enamel and smooth edges, suited to gripping fish. They are smaller and slimmer than Tylosaurus or Mosasaurus teeth, but isolated examples can be hard to separate from other medium-sized mosasaurs.",
+      "discovery": "Edward Drinker Cope named Platecarpus in 1869 from Kansas material. Specimens are best known from the Niobrara and Pierre Shale formations of central North America."
+    },
+    "ankylosaurus": {
+      "pronunciation": "ang-KY-loh-SOR-us",
+      "meaning": "\"Fused lizard\", from Greek ankylos (fused or stiff), for its fused skull bones, and sauros (lizard).",
+      "toothId": "Tiny leaf-shaped teeth with small denticles around the crown margin and a single root — surprisingly small for such a heavily armoured animal. Isolated examples resemble those of other ankylosaurs and small plant-eating dinosaurs, and are rarely diagnostic to genus on their own.",
+      "discovery": "Barnum Brown named Ankylosaurus in 1908 from Montana material. Specimens come from the Hell Creek, Lance and Scollard formations of the United States and Canada."
+    },
+    "daspletosaurus": {
+      "pronunciation": "das-PLEE-toh-SOR-us",
+      "meaning": "\"Frightful lizard\", from Greek daspletes (frightful) and sauros (lizard).",
+      "toothId": "Thick, oval-section, banana-shaped teeth with coarse serrations on both edges, like those of Tyrannosaurus but generally a little narrower. Separating isolated teeth from T. rex, Tarbosaurus or the slimmer Albertosaurus and Gorgosaurus relies heavily on age and locality.",
+      "discovery": "Dale Russell named Daspletosaurus in 1970 from Alberta material. It is known from the Oldman, Dinosaur Park and Two Medicine formations of Canada and Montana."
+    },
+    "deltadromeus": {
+      "pronunciation": "DEL-tuh-DROH-mee-us",
+      "meaning": "\"Delta runner\", from Greek delta and dromeus (runner).",
+      "toothId": "Blade-like, laterally compressed, serrated theropod teeth are attributed to this long-legged North African predator. In the Kem Kem beds several large theropods occur together, so isolated blades labelled Deltadromeus should be treated cautiously — shape alone rarely proves the genus.",
+      "discovery": "Paul Sereno and colleagues named Deltadromeus in 1996 from North African material. Fossils are reported from Cretaceous deposits of Morocco and Egypt, and its exact relationships are still debated."
+    },
+    "velociraptor": {
+      "pronunciation": "veh-LOSS-ih-RAP-tor",
+      "meaning": "\"Swift thief\", from Latin velox (swift) and raptor (seizer or thief).",
+      "toothId": "Small, strongly recurved blades with serrations on both edges, the serrations on the rear edge typically larger than those on the front. Troodon teeth are leaf-shaped with much coarser serrations; separating Velociraptor from other dromaeosaurids usually needs locality as well as shape.",
+      "discovery": "Henry Fairfield Osborn named Velociraptor in 1924 from material collected in Mongolia's Djadokhta Formation during the American Museum expeditions."
+    },
+    "rapetosaurus": {
+      "pronunciation": "rah-PEH-toh-SOR-us",
+      "meaning": "\"Rapeto lizard\", after Rapeto, a giant of Malagasy folklore, and Greek sauros (lizard).",
+      "toothId": "Small, pencil-like peg teeth with no serrations and worn tips, set at the front of the jaws like those of other titanosaurs. Isolated pegs resemble those of many sauropods; a Maevarano Formation locality in Madagascar is an important part of the identification.",
+      "discovery": "Kristina Curry Rogers and Catherine Forster named Rapetosaurus in 2001 from the Maevarano Formation of Madagascar, where well-preserved skeletons have been found."
+    }
+  }
+}
