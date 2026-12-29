@@ -11,12 +11,12 @@ const TOTAL = brachiopods.length;
 
 export const metadata = {
   alternates: { canonical: "/archive/brachiopods" },
-  title: `Brachiopod Fossils — ${TOTAL} Species with Photos, Ages & Prices | Deep Time Studio`,
+  title: `Brachiopod Fossil Identification Guide — ${TOTAL.toLocaleString("en-US")} Species Visual Database with Photos & Ages | Deep Time Studio`,
   description:
-    `Browse ${TOTAL} brachiopod fossil species with specimen photos, geological ages and distributions — identify your find, compare species, and check brachiopod fossils for sale.`,
+    `Identify brachiopod fossils with the largest visual database of its kind: ${TOTAL.toLocaleString("en-US")} species with specimen photos, geological ages and distributions. Compare examples and check fossils for sale.`,
   openGraph: {
     type: "website",
-    title: `Brachiopod Fossils — ${TOTAL} Species with Photos, Ages & Prices`,
+    title: `Brachiopod Fossil Identification Guide — ${TOTAL.toLocaleString("en-US")} Species Visual Database`,
     description:
       `Browse ${TOTAL} brachiopod fossil species with specimen photos, ages and distributions, and check live listings.`,
     images: [{ url: "/trilobite-shop-cover.webp", width: 1200, height: 630 }],
@@ -44,11 +44,11 @@ export default function BrachiopodArchivePage({ searchParams }: PageProps) {
     <SiteShell>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Brachiopods archive", path: "/archive/brachiopods" }])} />
       <section className="archive-guides" aria-label="About brachiopod fossils">
-        <h1 className="archive-guides__title">Brachiopod Fossils</h1>
+        <h1 className="archive-guides__title">Brachiopod Fossil Identification Guide</h1>
         <p className="archive-guides__copy">
           Brachiopods were the dominant shellfish of Paleozoic seas, and their
           two-valved shells are among the commonest fossils people find. This
-          archive documents {TOTAL} species with specimen photographs,
+          archive is the largest visual database of its kind, documenting {TOTAL.toLocaleString("en-US")} species with specimen photographs,
           geological ages and distributions. Not sure yours is a brachiopod?{" "}
           <Link href="/guides/brachiopod-vs-clam">
             Brachiopod vs clam: the 90° symmetry test
