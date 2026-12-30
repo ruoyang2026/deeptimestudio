@@ -5555,7 +5555,7 @@
     ]
    }
   },
-  "duyunaspis-duyunensi": {
+  "duyunaspis-duyunensis": {
    "path": {
     "genus": "Duyunaspis",
     "family": "Oryctocephalidae",
@@ -5569,8 +5569,8 @@
     "cards": [
      {
       "label": "This species",
-      "slug": "duyunaspis-duyunensi",
-      "name": "Duyunaspis duyunensi",
+      "slug": "duyunaspis-duyunensis",
+      "name": "Duyunaspis duyunensis",
       "epoch": "Early Cambrian",
       "cover": "trilobites/duyunaspis-duyunensi/01.webp",
       "self": true
@@ -19453,7 +19453,7 @@
     ]
    }
   },
-  "erixanium-tectangularis": {
+  "erixanium-rectangularis": {
    "path": {
     "genus": "Erixanium",
     "family": "Aphelaspididae",
@@ -19474,8 +19474,8 @@
      },
      {
       "label": "This species",
-      "slug": "erixanium-tectangularis",
-      "name": "Erixanium tectangularis",
+      "slug": "erixanium-rectangularis",
+      "name": "Erixanium rectangularis",
       "epoch": "Cambrian",
       "cover": "trilobites/erixanium-tectangularis/01.webp",
       "self": true
@@ -21206,7 +21206,7 @@
     "fallback": "earliest_latest"
    }
   },
-  "olenellus-clarlci": {
+  "olenellus-clarki": {
    "path": {
     "genus": "Olenellus",
     "family": "Olenellidae",
@@ -21227,8 +21227,8 @@
      },
      {
       "label": "This species",
-      "slug": "olenellus-clarlci",
-      "name": "Olenellus clarlci",
+      "slug": "olenellus-clarki",
+      "name": "Olenellus clarki",
       "epoch": "Cambrian (?)",
       "cover": "trilobites/olenellus-clarlci/01.webp",
       "self": true
@@ -21273,8 +21273,8 @@
      },
      {
       "label": "Latest",
-      "slug": "olenellus-clarlci",
-      "name": "Olenellus clarlci",
+      "slug": "olenellus-clarki",
+      "name": "Olenellus clarki",
       "epoch": "Cambrian (?)",
       "cover": "trilobites/olenellus-clarlci/01.webp"
      }
@@ -21522,7 +21522,7 @@
     ]
    }
   },
-  "paranomocarella-pujianbaensis": {
+  "paranomocarella-pujiabaensis": {
    "path": {
     "genus": "Paranomocarella",
     "family": "Anomocarellidae",
@@ -21536,8 +21536,8 @@
     "cards": [
      {
       "label": "This species",
-      "slug": "paranomocarella-pujianbaensis",
-      "name": "Paranomocarella pujianbaensis",
+      "slug": "paranomocarella-pujiabaensis",
+      "name": "Paranomocarella pujiabaensis",
       "epoch": "Middle Cambrian",
       "cover": "trilobites/paranomocarella-pujianbaensis/01.webp",
       "self": true
