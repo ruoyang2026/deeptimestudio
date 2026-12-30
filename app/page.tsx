@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
   description:
-    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live eBay listings across 3,524 taxa with photos.",
+    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live eBay listings across 3,724 taxa with photos.",
   keywords: [
     "fossils for sale",
     "buy fossils online",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
     description:
-      "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,524 taxa with photos.",
+      "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,724 taxa with photos.",
     type: "website",
     images: [
       {
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Fossil Identification & Collection Path | Deep Time Studio",
     description:
-      "What fossil is this? Free ID vs 3,312 species, 3,524 taxa with real photos, no sign-up. What to buy first? A ranked collection path on the evolution tree.",
+      "What fossil is this? Free ID vs 3,512 species, 3,724 taxa with real photos, no sign-up. What to buy first? A ranked collection path on the evolution tree.",
     images: [`${SITE_URL}/trilobite-shop-cover.webp`],
   },
 };
@@ -69,13 +69,13 @@ const jsonLd = {
       url: SITE_URL,
       name: "Deep Time Studio",
       description:
-        "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live listings across 3,524 taxa (ammonites, trilobites, brachiopods, fossil shark teeth and dinosaurs) with real specimen photos.",
+        "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — ranked picks, typical prices and live listings across 3,724 taxa (ammonites, trilobites, brachiopods, fossil shark teeth and dinosaurs) with real specimen photos.",
     },
     {
       "@type": "WebPage",
       name: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",
       description:
-        "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,524 taxa with photos.",
+        "What to buy, what to pay, and where it's listed right now — ranked fossil picks, typical prices and live listings across 3,724 taxa with photos.",
       about: [
         { "@type": "Taxon", name: "Ammonoidea" },
         { "@type": "Taxon", name: "Trilobita" },

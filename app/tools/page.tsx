@@ -9,7 +9,7 @@ import { breadcrumbSchema, itemListSchema } from "../../lib/schema";
 export const metadata: Metadata = {
   title: `Fossils for Sale — Best Tools for Shopping Fossils | ${SITE_NAME}`,
   description:
-    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — across 3,524 taxa with photos. Ranked picks, sampled typical prices and live eBay listings.",
+    "The fossil shopping toolkit: what to buy, what to pay, and where it's listed right now — across 3,724 taxa with photos. Ranked picks, sampled typical prices and live eBay listings.",
   alternates: { canonical: "/tools" },
   openGraph: {
     type: "website",
@@ -32,7 +32,7 @@ export default function ToolsHome() {
         <h1>Best Tools for Shopping Fossils</h1>
         <p className="td-hero__sub">
           The fossil shopping toolkit: what to buy, what to pay, and where
-          it&apos;s listed right now — across 3,524 taxa with photos.
+          it&apos;s listed right now — across 3,724 taxa with photos.
         </p>
       </section>
 
