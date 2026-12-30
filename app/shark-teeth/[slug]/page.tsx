@@ -12,6 +12,7 @@ import {
 } from "../../../lib/sharkTeeth";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 import { imageObject } from "../../../lib/imageSchema";
+import { IMAGE_LICENSE, IMAGE_SOURCE } from "../../../lib/imageCredit";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import {
   speciesDescription,
@@ -199,7 +200,7 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
       imageObject({
         contentUrl: img.src.startsWith("http") ? img.src : `${SITE_URL}${img.src}`,
         name: sharkImageAlt(t, { index: i, total: t.images.length }),
-        caption: `Photo ${i + 1} · ${img.attribution} · ${img.license}`,
+        caption: `Photo ${i + 1} · ${img.attribution} — Source: ${IMAGE_SOURCE}. Licence: ${IMAGE_LICENSE}.`,
         credit: img.attribution,
         license: img.license,
         sourceUrl: img.page_url,
@@ -324,11 +325,9 @@ export default function SharkToothPage({ params }: { params: { slug: string } })
                 referrerPolicy="no-referrer"
               />
               <figcaption>
-                Photo {i + 1} · {img.attribution} · {img.license} · {img.source}
+                Photo {i + 1} · {img.attribution} · Licence: {IMAGE_LICENSE} · Source: {IMAGE_SOURCE}
                 {img.note ? ` · ${img.note}` : ""} ·{" "}
-                <a href={img.page_url} target="_blank" rel="noopener noreferrer">
-                  Source
-                </a>
+                <Link href="/image-licensing">Source</Link>
               </figcaption>
             </figure>
           ))}

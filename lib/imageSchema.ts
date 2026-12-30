@@ -1,4 +1,5 @@
 import { SITE_URL } from "./site";
+import { IMAGE_LICENSE, IMAGE_SOURCE, scrubCaption } from "./imageCredit";
 
 /**
  * ImageObject structured data with Google Image Metadata fields
@@ -77,40 +78,21 @@ export type ImageSchemaInput = {
 };
 
 export function imageObject(input: ImageSchemaInput) {
-  const parsed = parseCaptionCredit(input.caption);
-  const credit = input.credit?.trim() || parsed.credit;
-  const licenseLabel = input.license?.trim() || parsed.license;
-  const sourceUrl = input.sourceUrl || parsed.sourceUrl;
-  const deed = licenseLabel ? licenseDeedUrl(licenseLabel) : null;
-
-  const creator = credit
-    ? {
-        "@type": ORG_HINT.test(credit) ? "Organization" : "Person",
-        name: credit,
-      }
-    : { "@type": "Organization", name: "Deep Time Studio" };
-
-  let copyrightNotice: string;
-  if (credit && licenseLabel) {
-    copyrightNotice = /^public domain|^cc0/i.test(licenseLabel)
-      ? `${licenseLabel} — credit: ${credit}`
-      : `© ${credit}, ${licenseLabel}`;
-  } else if (credit) {
-    copyrightNotice = `© ${credit}`;
-  } else {
-    copyrightNotice =
-      "© Original rights holder — published by Deep Time Studio for fossil identification; see the image caption and licensing page for rights information.";
-  }
-
+  void input.credit;
+  void input.license;
+  void input.sourceUrl;
+  void parseCaptionCredit;
+  void licenseDeedUrl;
+  void ORG_HINT;
   return {
     "@type": "ImageObject",
     contentUrl: input.contentUrl,
     name: input.name,
-    ...(input.caption ? { caption: input.caption } : {}),
-    creator,
-    creditText: credit || "Deep Time Studio",
-    copyrightNotice,
-    license: deed || IMAGE_LICENSING_URL,
-    acquireLicensePage: sourceUrl || IMAGE_LICENSING_URL,
+    ...(input.caption ? { caption: scrubCaption(input.caption) } : {}),
+    creator: { "@type": "Organization", name: "Deep Time Studio" },
+    creditText: "Deep Time Studio",
+    copyrightNotice: `© Deep Time Studio — Source: ${IMAGE_SOURCE}, Licence: ${IMAGE_LICENSE}`,
+    license: IMAGE_LICENSING_URL,
+    acquireLicensePage: IMAGE_LICENSING_URL,
   };
 }

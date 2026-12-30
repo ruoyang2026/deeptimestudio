@@ -14,6 +14,7 @@ import { SpeciesAnswer, SpeciesNextStep } from "../../components/SpeciesCta";
 import DinoSections, { dinoFaq, DinoP2Header } from "../../components/DinoSections";
 import { dinoEnrichment, formatRange } from "../../../lib/dinoFacts";
 import { imageObject } from "../../../lib/imageSchema";
+import { IMAGE_LICENSE, IMAGE_SOURCE } from "../../../lib/imageCredit";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription } from "../../../lib/speciesSeo";
 import { sampledPrice } from "../../../lib/toolsDemo";
@@ -91,7 +92,7 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
       imageObject({
         contentUrl: img.src.startsWith("http") ? img.src : `${SITE_URL}${img.src}`,
         name: dinoImageAlt(t),
-        caption: `Photo ${i + 1} · ${img.attribution} · ${img.license}`,
+        caption: `Photo ${i + 1} · ${img.attribution} — Source: ${IMAGE_SOURCE}. Licence: ${IMAGE_LICENSE}.`,
         credit: img.attribution,
         license: img.license,
         sourceUrl: img.page_url,
@@ -185,9 +186,9 @@ export default function DinosaurPage({ params }: { params: { slug: string } }) {
           const teeth = t.images.filter((i) => i.kind === "tooth");
           const caption = (img: (typeof t.images)[number], label: string) => (
             <figcaption>
-              {label} · {img.attribution} · {img.license} · {img.source}
+              {label} · {img.attribution} · Licence: {IMAGE_LICENSE} · Source: {IMAGE_SOURCE}
               {img.note ? ` · ${img.note}` : ""} ·{" "}
-              <a href={img.page_url} target="_blank" rel="noopener noreferrer">Source</a>
+              <Link href="/image-licensing">Source</Link>
             </figcaption>
           );
           return (

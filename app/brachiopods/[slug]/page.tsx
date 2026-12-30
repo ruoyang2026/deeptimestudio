@@ -17,6 +17,7 @@ import {
 } from "../../../lib/brachiopods";
 import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components/SpeciesCta";
 import { imageObject } from "../../../lib/imageSchema";
+import { scrubCaption } from "../../../lib/imageCredit";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
 import SpeciesFaq from "../../components/SpeciesFaq";
@@ -112,7 +113,7 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
       imageObject({
         contentUrl: absImg(img.file),
         name: speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length }),
-        caption: img.caption ? `Photo ${i + 1} · ${img.caption}` : `Photo ${i + 1}`,
+        caption: `Photo ${i + 1} · ${scrubCaption(img.caption)}`,
       })
     ),
     about: {
@@ -227,7 +228,7 @@ export default function BrachiopodPage({ params }: { params: { slug: string } })
             />
             <figcaption>
               Photo {i + 1}
-              {img.caption ? ` · ${img.caption}` : ""}
+              {` · ${scrubCaption(img.caption)}`}
             </figcaption>
           </figure>
         ))}

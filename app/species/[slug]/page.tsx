@@ -17,6 +17,7 @@ import { SpeciesAnswer, SpeciesNextStep, RelatedSpecies } from "../../components
 import { TaxonomyStaircase, EvolutionBridge } from "../../components/TaxonomyBridge";
 import { getTaxonomyEntry } from "../../../lib/trilobiteBridge";
 import { imageObject } from "../../../lib/imageSchema";
+import { scrubCaption } from "../../../lib/imageCredit";
 import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription, shoppingTail } from "../../../lib/speciesSeo";
 import SpeciesFaq from "../../components/SpeciesFaq";
@@ -118,7 +119,7 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
       imageObject({
         contentUrl: `${SITE_URL}${imgSrc(img.file)}`,
         name: speciesImageAlt(t.scientific_name, t.age, t.distribution, { index: i, total: t.images.length }),
-        caption: img.caption ? `Photo ${i + 1} · ${img.caption}` : `Photo ${i + 1}`,
+        caption: `Photo ${i + 1} · ${scrubCaption(img.caption)}`,
       })
     ),
     about: {
@@ -233,7 +234,7 @@ export default function SpeciesPage({ params }: { params: { slug: string } }) {
             />
             <figcaption>
               Photo {i + 1}
-              {img.caption ? ` · ${img.caption}` : ""}
+              {` · ${scrubCaption(img.caption)}`}
             </figcaption>
           </figure>
         ))}
