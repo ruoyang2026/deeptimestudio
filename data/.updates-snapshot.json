@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:28:23.177Z",
+  "generated_at": "2026-12-30T14:39:49.403Z",
   "species": {
     "agnostus-inexpectans": [
       "trilobites/agnostus-inexpectans/01.webp",
@@ -81,7 +81,8 @@
       "trilobites/micragnostus-chiushuensis/04.webp",
       "trilobites/micragnostus-chiushuensis/05.webp",
       "trilobites/micragnostus-chiushuensis/06.webp",
-      "trilobites/micragnostus-chiushuensis/07.webp"
+      "trilobites/micragnostus-chiushuensis/07.webp",
+      "trilobites/micragnostus-chiushuensis/08.webp"
     ],
     "ammagnostus-laiwuensis": [
       "trilobites/ammagnostus-laiwuensis/01.webp",
@@ -119,7 +120,8 @@
       "trilobites/proagnostus-bulbus-bulbus/04.webp",
       "trilobites/proagnostus-bulbus-bulbus/05.webp",
       "trilobites/proagnostus-bulbus-bulbus/06.webp",
-      "trilobites/proagnostus-bulbus-bulbus/07.webp"
+      "trilobites/proagnostus-bulbus-bulbus/07.webp",
+      "trilobites/proagnostus-bulbus-bulbus/08.webp"
     ],
     "proagnostus-bulbus-sinensis": [
       "trilobites/proagnostus-bulbus-sinensis/01.webp",
@@ -179,14 +181,17 @@
       "trilobites/agnostotes-tianshanicus/02.webp",
       "trilobites/agnostotes-tianshanicus/03.webp",
       "trilobites/agnostotes-tianshanicus/04.webp",
-      "trilobites/agnostotes-tianshanicus/05.webp"
+      "trilobites/agnostotes-tianshanicus/05.webp",
+      "trilobites/agnostotes-tianshanicus/06.webp",
+      "trilobites/agnostotes-tianshanicus/07.webp"
     ],
     "diplagnostus-planicauda": [
       "trilobites/diplagnostus-planicauda/01.webp",
       "trilobites/diplagnostus-planicauda/02.webp",
       "trilobites/diplagnostus-planicauda/03.webp",
       "trilobites/diplagnostus-planicauda/04.webp",
-      "trilobites/diplagnostus-planicauda/05.webp"
+      "trilobites/diplagnostus-planicauda/05.webp",
+      "trilobites/diplagnostus-planicauda/06.webp"
     ],
     "han-solo": [
       "trilobites/han-solo/01.webp",
@@ -208,7 +213,11 @@
       "trilobites/oidalagnostus-changi/01.webp",
       "trilobites/oidalagnostus-changi/02.webp",
       "trilobites/oidalagnostus-changi/03.webp",
-      "trilobites/oidalagnostus-changi/04.webp"
+      "trilobites/oidalagnostus-changi/04.webp",
+      "trilobites/oidalagnostus-changi/05.webp",
+      "trilobites/oidalagnostus-changi/06.webp",
+      "trilobites/oidalagnostus-changi/07.webp",
+      "trilobites/oidalagnostus-changi/08.webp"
     ],
     "oidalagnostus-trispinifer": [
       "trilobites/oidalagnostus-trispinifer/01.webp",
@@ -229,7 +238,8 @@
       "trilobites/pseudagnostus-josepha/02.webp",
       "trilobites/pseudagnostus-josepha/03.webp",
       "trilobites/pseudagnostus-josepha/04.webp",
-      "trilobites/pseudagnostus-josepha/05.webp"
+      "trilobites/pseudagnostus-josepha/05.webp",
+      "trilobites/pseudagnostus-josepha/06.webp"
     ],
     "pseudagnostus-koerferi": [
       "trilobites/pseudagnostus-koerferi/01.webp",
@@ -345,13 +355,18 @@
       "trilobites/trinodus-tardus/03.webp",
       "trilobites/trinodus-tardus/04.webp",
       "trilobites/trinodus-tardus/05.webp",
-      "trilobites/trinodus-tardus/06.webp"
+      "trilobites/trinodus-tardus/06.webp",
+      "trilobites/trinodus-tardus/07.webp",
+      "trilobites/trinodus-tardus/08.webp",
+      "trilobites/trinodus-tardus/09.webp",
+      "trilobites/trinodus-tardus/10.webp"
     ],
     "hypagnostus-brevifrons": [
       "trilobites/hypagnostus-brevifrons/01.webp",
       "trilobites/hypagnostus-brevifrons/02.webp",
       "trilobites/hypagnostus-brevifrons/03.webp",
-      "trilobites/hypagnostus-brevifrons/04.webp"
+      "trilobites/hypagnostus-brevifrons/04.webp",
+      "trilobites/hypagnostus-brevifrons/05.webp"
     ],
     "hypagnostus-parvifrons": [
       "trilobites/hypagnostus-parvifrons/01.webp",
@@ -398,7 +413,9 @@
     "peronopsis-taijiangensis": [
       "trilobites/peronopsis-taijiangensis/01.webp",
       "trilobites/peronopsis-taijiangensis/02.webp",
-      "trilobites/peronopsis-taijiangensis/03.webp"
+      "trilobites/peronopsis-taijiangensis/03.webp",
+      "trilobites/peronopsis-taijiangensis/04.webp",
+      "trilobites/peronopsis-taijiangensis/05.webp"
     ],
     "goniagnostus-fumicola": [
       "trilobites/goniagnostus-fumicola/01.webp",
@@ -424,7 +441,11 @@
       "trilobites/goniagnostus-spiniger/04.webp",
       "trilobites/goniagnostus-spiniger/05.webp",
       "trilobites/goniagnostus-spiniger/06.webp",
-      "trilobites/goniagnostus-spiniger/07.webp"
+      "trilobites/goniagnostus-spiniger/07.webp",
+      "trilobites/goniagnostus-spiniger/08.webp",
+      "trilobites/goniagnostus-spiniger/09.webp",
+      "trilobites/goniagnostus-spiniger/10.webp",
+      "trilobites/goniagnostus-spiniger/11.webp"
     ],
     "lejopyge-armata": [
       "trilobites/lejopyge-armata/01.webp",
@@ -432,7 +453,14 @@
       "trilobites/lejopyge-armata/03.webp",
       "trilobites/lejopyge-armata/04.webp",
       "trilobites/lejopyge-armata/05.webp",
-      "trilobites/lejopyge-armata/06.webp"
+      "trilobites/lejopyge-armata/06.webp",
+      "trilobites/lejopyge-armata/07.webp",
+      "trilobites/lejopyge-armata/08.webp",
+      "trilobites/lejopyge-armata/09.webp",
+      "trilobites/lejopyge-armata/10.webp",
+      "trilobites/lejopyge-armata/11.webp",
+      "trilobites/lejopyge-armata/12.webp",
+      "trilobites/lejopyge-armata/13.webp"
     ],
     "lejopyge-laevigata": [
       "trilobites/lejopyge-laevigata/01.webp",
@@ -440,13 +468,17 @@
       "trilobites/lejopyge-laevigata/03.webp",
       "trilobites/lejopyge-laevigata/04.webp",
       "trilobites/lejopyge-laevigata/05.webp",
-      "trilobites/lejopyge-laevigata/06.webp"
+      "trilobites/lejopyge-laevigata/06.webp",
+      "trilobites/lejopyge-laevigata/07.webp",
+      "trilobites/lejopyge-laevigata/08.webp",
+      "trilobites/lejopyge-laevigata/09.webp"
     ],
     "lejopyge-sinensis": [
       "trilobites/lejopyge-sinensis/01.webp",
       "trilobites/lejopyge-sinensis/02.webp",
       "trilobites/lejopyge-sinensis/03.webp",
-      "trilobites/lejopyge-sinensis/04.webp"
+      "trilobites/lejopyge-sinensis/04.webp",
+      "trilobites/lejopyge-sinensis/05.webp"
     ],
     "ptychagnostus-aculeatus": [
       "trilobites/ptychagnostus-aculeatus/01.webp",
@@ -467,7 +499,9 @@
       "trilobites/ptychagnostus-atavus/07.webp",
       "trilobites/ptychagnostus-atavus/08.webp",
       "trilobites/ptychagnostus-atavus/09.webp",
-      "trilobites/ptychagnostus-atavus/10.webp"
+      "trilobites/ptychagnostus-atavus/10.webp",
+      "trilobites/ptychagnostus-atavus/11.webp",
+      "trilobites/ptychagnostus-atavus/12.webp"
     ],
     "ptychagnostus-cuyanus": [
       "trilobites/ptychagnostus-cuyanus/01.webp",
@@ -498,7 +532,8 @@
       "trilobites/ptychagnostus-praecurrens/03.webp",
       "trilobites/ptychagnostus-praecurrens/04.webp",
       "trilobites/ptychagnostus-praecurrens/05.webp",
-      "trilobites/ptychagnostus-praecurrens/06.webp"
+      "trilobites/ptychagnostus-praecurrens/06.webp",
+      "trilobites/ptychagnostus-praecurrens/07.webp"
     ],
     "ptychagnostus-punctuosus": [
       "trilobites/ptychagnostus-punctuosus/01.webp",
@@ -522,14 +557,17 @@
       "trilobites/tomagnostella-exsculpta/02.webp",
       "trilobites/tomagnostella-exsculpta/03.webp",
       "trilobites/tomagnostella-exsculpta/04.webp",
-      "trilobites/tomagnostella-exsculpta/05.webp"
+      "trilobites/tomagnostella-exsculpta/05.webp",
+      "trilobites/tomagnostella-exsculpta/06.webp"
     ],
     "tomagnostella-sulcifera": [
       "trilobites/tomagnostella-sulcifera/01.webp",
       "trilobites/tomagnostella-sulcifera/02.webp",
       "trilobites/tomagnostella-sulcifera/03.webp",
       "trilobites/tomagnostella-sulcifera/04.webp",
-      "trilobites/tomagnostella-sulcifera/05.webp"
+      "trilobites/tomagnostella-sulcifera/05.webp",
+      "trilobites/tomagnostella-sulcifera/06.webp",
+      "trilobites/tomagnostella-sulcifera/07.webp"
     ],
     "tomagnostella-orientalis": [
       "trilobites/tomagnostella-orientalis/01.webp",
@@ -537,7 +575,9 @@
       "trilobites/tomagnostella-orientalis/03.webp",
       "trilobites/tomagnostella-orientalis/04.webp",
       "trilobites/tomagnostella-orientalis/05.webp",
-      "trilobites/tomagnostella-orientalis/06.webp"
+      "trilobites/tomagnostella-orientalis/06.webp",
+      "trilobites/tomagnostella-orientalis/07.webp",
+      "trilobites/tomagnostella-orientalis/08.webp"
     ],
     "tomagnostus-ezhuangensis": [
       "trilobites/tomagnostus-ezhuangensis/01.webp",
@@ -549,7 +589,8 @@
     "tomagnostus-fissus": [
       "trilobites/tomagnostus-fissus/01.webp",
       "trilobites/tomagnostus-fissus/02.webp",
-      "trilobites/tomagnostus-fissus/03.webp"
+      "trilobites/tomagnostus-fissus/03.webp",
+      "trilobites/tomagnostus-fissus/04.webp"
     ],
     "tomagnostus-perrugatus": [
       "trilobites/tomagnostus-perrugatus/01.webp",
@@ -565,7 +606,10 @@
       "trilobites/yakutiana-dubium/01.webp",
       "trilobites/yakutiana-dubium/02.webp",
       "trilobites/yakutiana-dubium/03.webp",
-      "trilobites/yakutiana-dubium/04.webp"
+      "trilobites/yakutiana-dubium/04.webp",
+      "trilobites/yakutiana-dubium/05.webp",
+      "trilobites/yakutiana-dubium/06.webp",
+      "trilobites/yakutiana-dubium/07.webp"
     ],
     "yakutiana-ovale": [
       "trilobites/yakutiana-ovale/01.webp",
@@ -599,7 +643,9 @@
       "trilobites/leiagnostus-sanduensis/02.webp",
       "trilobites/leiagnostus-sanduensis/03.webp",
       "trilobites/leiagnostus-sanduensis/04.webp",
-      "trilobites/leiagnostus-sanduensis/05.webp"
+      "trilobites/leiagnostus-sanduensis/05.webp",
+      "trilobites/leiagnostus-sanduensis/06.webp",
+      "trilobites/leiagnostus-sanduensis/07.webp"
     ],
     "phalagnostus-nudus": [
       "trilobites/phalagnostus-nudus/01.webp",
@@ -620,7 +666,11 @@
       "trilobites/condylopyge-rex/01.webp",
       "trilobites/condylopyge-rex/02.webp",
       "trilobites/condylopyge-rex/03.webp",
-      "trilobites/condylopyge-rex/04.webp"
+      "trilobites/condylopyge-rex/04.webp",
+      "trilobites/condylopyge-rex/05.webp",
+      "trilobites/condylopyge-rex/06.webp",
+      "trilobites/condylopyge-rex/07.webp",
+      "trilobites/condylopyge-rex/08.webp"
     ],
     "pleuroctenium-granulatum": [
       "trilobites/pleuroctenium-granulatum/01.webp",
@@ -628,7 +678,8 @@
       "trilobites/pleuroctenium-granulatum/03.webp",
       "trilobites/pleuroctenium-granulatum/04.webp",
       "trilobites/pleuroctenium-granulatum/05.webp",
-      "trilobites/pleuroctenium-granulatum/06.webp"
+      "trilobites/pleuroctenium-granulatum/06.webp",
+      "trilobites/pleuroctenium-granulatum/07.webp"
     ],
     "sinodiscus-changyangensis": [
       "trilobites/sinodiscus-changyangensis/01.webp",
@@ -640,7 +691,9 @@
       "trilobites/pagetia-vinusta/01.webp",
       "trilobites/pagetia-vinusta/02.webp",
       "trilobites/pagetia-vinusta/03.webp",
-      "trilobites/pagetia-vinusta/04.webp"
+      "trilobites/pagetia-vinusta/04.webp",
+      "trilobites/pagetia-vinusta/05.webp",
+      "trilobites/pagetia-vinusta/06.webp"
     ],
     "tsunyidiscus-acutus": [
       "trilobites/tsunyidiscus-acutus/01.webp",
@@ -657,7 +710,8 @@
       "trilobites/tsunyidiscus-niutitangensis/05.webp",
       "trilobites/tsunyidiscus-niutitangensis/06.webp",
       "trilobites/tsunyidiscus-niutitangensis/07.webp",
-      "trilobites/tsunyidiscus-niutitangensis/08.webp"
+      "trilobites/tsunyidiscus-niutitangensis/08.webp",
+      "trilobites/tsunyidiscus-niutitangensis/09.webp"
     ],
     "tsunyidiscus-yanjiazhaiensis": [
       "trilobites/tsunyidiscus-yanjiazhaiensis/01.webp",
@@ -722,7 +776,8 @@
       "trilobites/olenellus-gilberti/04.webp",
       "trilobites/olenellus-gilberti/05.webp",
       "trilobites/olenellus-gilberti/06.webp",
-      "trilobites/olenellus-gilberti/07.webp"
+      "trilobites/olenellus-gilberti/07.webp",
+      "trilobites/olenellus-gilberti/08.webp"
     ],
     "olenellus-santuccii": [
       "trilobites/olenellus-santuccii/01.webp",
@@ -820,7 +875,12 @@
       "trilobites/yunnanocephalus-yunnanensis/04.webp",
       "trilobites/yunnanocephalus-yunnanensis/05.webp",
       "trilobites/yunnanocephalus-yunnanensis/06.webp",
-      "trilobites/yunnanocephalus-yunnanensis/07.webp"
+      "trilobites/yunnanocephalus-yunnanensis/07.webp",
+      "trilobites/yunnanocephalus-yunnanensis/08.webp",
+      "trilobites/yunnanocephalus-yunnanensis/09.webp",
+      "trilobites/yunnanocephalus-yunnanensis/10.webp",
+      "trilobites/yunnanocephalus-yunnanensis/11.webp",
+      "trilobites/yunnanocephalus-yunnanensis/12.webp"
     ],
     "balcoracania-dailyi": [
       "trilobites/balcoracania-dailyi/01.webp",
@@ -912,7 +972,10 @@
       "trilobites/kueichowia-liui/03.webp",
       "trilobites/kueichowia-liui/04.webp",
       "trilobites/kueichowia-liui/05.webp",
-      "trilobites/kueichowia-liui/06.webp"
+      "trilobites/kueichowia-liui/06.webp",
+      "trilobites/kueichowia-liui/07.webp",
+      "trilobites/kueichowia-liui/08.webp",
+      "trilobites/kueichowia-liui/09.webp"
     ],
     "hongshiyanaspis-yiliangensis": [
       "trilobites/hongshiyanaspis-yiliangensis/01.webp",
@@ -921,7 +984,10 @@
       "trilobites/hongshiyanaspis-yiliangensis/04.webp",
       "trilobites/hongshiyanaspis-yiliangensis/05.webp",
       "trilobites/hongshiyanaspis-yiliangensis/06.webp",
-      "trilobites/hongshiyanaspis-yiliangensis/07.webp"
+      "trilobites/hongshiyanaspis-yiliangensis/07.webp",
+      "trilobites/hongshiyanaspis-yiliangensis/08.webp",
+      "trilobites/hongshiyanaspis-yiliangensis/09.webp",
+      "trilobites/hongshiyanaspis-yiliangensis/10.webp"
     ],
     "breviredlichia-gaoqiaoensis": [
       "trilobites/breviredlichia-gaoqiaoensis/01.webp",
@@ -1011,7 +1077,10 @@
       "trilobites/redlichia-redlichia-mai/06.webp",
       "trilobites/redlichia-redlichia-mai/07.webp",
       "trilobites/redlichia-redlichia-mai/08.webp",
-      "trilobites/redlichia-redlichia-mai/09.webp"
+      "trilobites/redlichia-redlichia-mai/09.webp",
+      "trilobites/redlichia-redlichia-mai/10.webp",
+      "trilobites/redlichia-redlichia-mai/11.webp",
+      "trilobites/redlichia-redlichia-mai/12.webp"
     ],
     "redlichia-redlichia-mansuyi": [
       "trilobites/redlichia-redlichia-mansuyi/01.webp",
@@ -1092,7 +1161,8 @@
       "trilobites/wutingaspis-tingi/03.webp",
       "trilobites/wutingaspis-tingi/04.webp",
       "trilobites/wutingaspis-tingi/05.webp",
-      "trilobites/wutingaspis-tingi/06.webp"
+      "trilobites/wutingaspis-tingi/06.webp",
+      "trilobites/wutingaspis-tingi/07.webp"
     ],
     "yinites-malongensis": [
       "trilobites/yinites-malongensis/01.webp",
@@ -1166,7 +1236,9 @@
       "trilobites/fuchouia-manchuriensis/02.webp",
       "trilobites/fuchouia-manchuriensis/03.webp",
       "trilobites/fuchouia-manchuriensis/04.webp",
-      "trilobites/fuchouia-manchuriensis/05.webp"
+      "trilobites/fuchouia-manchuriensis/05.webp",
+      "trilobites/fuchouia-manchuriensis/06.webp",
+      "trilobites/fuchouia-manchuriensis/07.webp"
     ],
     "fuchouia-oratolimba": [
       "trilobites/fuchouia-oratolimba/01.webp",
@@ -1190,7 +1262,8 @@
       "trilobites/corynexochus-plumula/03.webp",
       "trilobites/corynexochus-plumula/04.webp",
       "trilobites/corynexochus-plumula/05.webp",
-      "trilobites/corynexochus-plumula/06.webp"
+      "trilobites/corynexochus-plumula/06.webp",
+      "trilobites/corynexochus-plumula/07.webp"
     ],
     "dinesus-bura": [
       "trilobites/dinesus-bura/01.webp",
@@ -1217,7 +1290,9 @@
       "trilobites/dorypyge-richthofeni/05.webp"
     ],
     "dorypyge-sp": [
-      "trilobites/dorypyge-sp/01.webp"
+      "trilobites/dorypyge-sp/01.webp",
+      "trilobites/dorypyge-sp/02.webp",
+      "trilobites/dorypyge-sp/03.webp"
     ],
     "kootenia-yui": [
       "trilobites/kootenia-yui/01.webp",
@@ -1294,7 +1369,9 @@
       "trilobites/balangia-balangensis/03.webp",
       "trilobites/balangia-balangensis/04.webp",
       "trilobites/balangia-balangensis/05.webp",
-      "trilobites/balangia-balangensis/06.webp"
+      "trilobites/balangia-balangensis/06.webp",
+      "trilobites/balangia-balangensis/07.webp",
+      "trilobites/balangia-balangensis/08.webp"
     ],
     "duyunaspis-duyunensis": [
       "trilobites/duyunaspis-duyunensi/01.webp",
@@ -1361,12 +1438,14 @@
       "trilobites/ovatoryctocara-sinensis/01.webp",
       "trilobites/ovatoryctocara-sinensis/02.webp",
       "trilobites/ovatoryctocara-sinensis/03.webp",
-      "trilobites/ovatoryctocara-sinensis/04.webp"
+      "trilobites/ovatoryctocara-sinensis/04.webp",
+      "trilobites/ovatoryctocara-sinensis/05.webp"
     ],
     "shergoldiella-vincenti": [
       "trilobites/shergoldiella-vincenti/01.webp",
       "trilobites/shergoldiella-vincenti/02.webp",
-      "trilobites/shergoldiella-vincenti/03.webp"
+      "trilobites/shergoldiella-vincenti/03.webp",
+      "trilobites/shergoldiella-vincenti/04.webp"
     ],
     "thoracocare-minuta": [
       "trilobites/thoracocare-minuta/01.webp",
@@ -1404,7 +1483,8 @@
       "trilobites/metabalangia-yupingensis/02.webp",
       "trilobites/metabalangia-yupingensis/03.webp",
       "trilobites/metabalangia-yupingensis/04.webp",
-      "trilobites/metabalangia-yupingensis/05.webp"
+      "trilobites/metabalangia-yupingensis/05.webp",
+      "trilobites/metabalangia-yupingensis/06.webp"
     ],
     "metarthricocephalus-spinosus": [
       "trilobites/metarthricocephalus-spinosus/01.webp",
@@ -1412,7 +1492,8 @@
       "trilobites/metarthricocephalus-spinosus/03.webp",
       "trilobites/metarthricocephalus-spinosus/04.webp",
       "trilobites/metarthricocephalus-spinosus/05.webp",
-      "trilobites/metarthricocephalus-spinosus/06.webp"
+      "trilobites/metarthricocephalus-spinosus/06.webp",
+      "trilobites/metarthricocephalus-spinosus/07.webp"
     ],
     "oryctocephalites-convexus": [
       "trilobites/oryctocephalites-convexus/01.webp",
@@ -1456,7 +1537,8 @@
     "euarthricocephalus-taijiangensis": [
       "trilobites/euarthricocephalus-taijiangensis/01.webp",
       "trilobites/euarthricocephalus-taijiangensis/02.webp",
-      "trilobites/euarthricocephalus-taijiangensis/03.webp"
+      "trilobites/euarthricocephalus-taijiangensis/03.webp",
+      "trilobites/euarthricocephalus-taijiangensis/04.webp"
     ],
     "illaenus-sinensis": [
       "trilobites/illaenus-sinensis/01.webp",
@@ -1524,7 +1606,8 @@
       "trilobites/bergeronites-ketteleri/01.webp",
       "trilobites/bergeronites-ketteleri/02.webp",
       "trilobites/bergeronites-ketteleri/03.webp",
-      "trilobites/bergeronites-ketteleri/04.webp"
+      "trilobites/bergeronites-ketteleri/04.webp",
+      "trilobites/bergeronites-ketteleri/05.webp"
     ],
     "palaeadotes-hunanensis": [
       "trilobites/palaeadotes-hunanensis/01.webp",
@@ -1563,7 +1646,10 @@
       "trilobites/blackwelderia-paronai/04.webp",
       "trilobites/blackwelderia-paronai/05.webp",
       "trilobites/blackwelderia-paronai/06.webp",
-      "trilobites/blackwelderia-paronai/07.webp"
+      "trilobites/blackwelderia-paronai/07.webp",
+      "trilobites/blackwelderia-paronai/08.webp",
+      "trilobites/blackwelderia-paronai/09.webp",
+      "trilobites/blackwelderia-paronai/10.webp"
     ],
     "blackwelderia-sinensis": [
       "trilobites/blackwelderia-sinensis/01.webp",
@@ -1580,7 +1666,18 @@
       "trilobites/blackwelderia-sp-1/07.webp",
       "trilobites/blackwelderia-sp-1/08.webp",
       "trilobites/blackwelderia-sp-1/09.webp",
-      "trilobites/blackwelderia-sp-1/10.webp"
+      "trilobites/blackwelderia-sp-1/10.webp",
+      "trilobites/blackwelderia-sp-1/11.webp",
+      "trilobites/blackwelderia-sp-1/12.webp",
+      "trilobites/blackwelderia-sp-1/13.webp",
+      "trilobites/blackwelderia-sp-1/14.webp",
+      "trilobites/blackwelderia-sp-1/15.webp",
+      "trilobites/blackwelderia-sp-1/16.webp",
+      "trilobites/blackwelderia-sp-1/17.webp",
+      "trilobites/blackwelderia-sp-1/18.webp",
+      "trilobites/blackwelderia-sp-1/19.webp",
+      "trilobites/blackwelderia-sp-1/20.webp",
+      "trilobites/blackwelderia-sp-1/21.webp"
     ],
     "blackwelderia-sp-2": [
       "trilobites/blackwelderia-sp-2/01.webp",
@@ -1599,7 +1696,8 @@
       "trilobites/blackwelderia-sp-3/01.webp",
       "trilobites/blackwelderia-sp-3/02.webp",
       "trilobites/blackwelderia-sp-3/03.webp",
-      "trilobites/blackwelderia-sp-3/04.webp"
+      "trilobites/blackwelderia-sp-3/04.webp",
+      "trilobites/blackwelderia-sp-3/05.webp"
     ],
     "blackwelderia-sp-4": [
       "trilobites/blackwelderia-sp-4/01.webp"
@@ -1626,7 +1724,9 @@
       "trilobites/parablackwelderia-luensis/03.webp",
       "trilobites/parablackwelderia-luensis/04.webp",
       "trilobites/parablackwelderia-luensis/05.webp",
-      "trilobites/parablackwelderia-luensis/06.webp"
+      "trilobites/parablackwelderia-luensis/06.webp",
+      "trilobites/parablackwelderia-luensis/07.webp",
+      "trilobites/parablackwelderia-luensis/08.webp"
     ],
     "parablackwelderia-spectabilis": [
       "trilobites/parablackwelderia-spectabilis/01.webp",
@@ -1660,7 +1760,9 @@
       "trilobites/taitzehoia-wangi/04.webp",
       "trilobites/taitzehoia-wangi/05.webp",
       "trilobites/taitzehoia-wangi/06.webp",
-      "trilobites/taitzehoia-wangi/07.webp"
+      "trilobites/taitzehoia-wangi/07.webp",
+      "trilobites/taitzehoia-wangi/08.webp",
+      "trilobites/taitzehoia-wangi/09.webp"
     ],
     "neodrepanura-premesnili": [
       "trilobites/neodrepanura-premesnili/01.webp",
@@ -1867,7 +1969,8 @@
       "trilobites/lioparia-blautoeides/11.webp"
     ],
     "lioparia-sp": [
-      "trilobites/lioparia-sp/01.webp"
+      "trilobites/lioparia-sp/01.webp",
+      "trilobites/lioparia-sp/02.webp"
     ],
     "changshania-conica": [
       "trilobites/changshania-conica/01.webp",
@@ -1875,7 +1978,9 @@
       "trilobites/changshania-conica/03.webp",
       "trilobites/changshania-conica/04.webp",
       "trilobites/changshania-conica/05.webp",
-      "trilobites/changshania-conica/06.webp"
+      "trilobites/changshania-conica/06.webp",
+      "trilobites/changshania-conica/07.webp",
+      "trilobites/changshania-conica/08.webp"
     ],
     "bailiella-lantenoisi": [
       "trilobites/bailiella-lantenoisi/01.webp",
@@ -1883,7 +1988,8 @@
       "trilobites/bailiella-lantenoisi/03.webp",
       "trilobites/bailiella-lantenoisi/04.webp",
       "trilobites/bailiella-lantenoisi/05.webp",
-      "trilobites/bailiella-lantenoisi/06.webp"
+      "trilobites/bailiella-lantenoisi/06.webp",
+      "trilobites/bailiella-lantenoisi/07.webp"
     ],
     "diceratocephalus-cornutus": [
       "trilobites/diceratocephalus-cornutus/01.webp",
@@ -2002,7 +2108,11 @@
       "trilobites/proasaphiscus-honanensis/03.webp",
       "trilobites/proasaphiscus-honanensis/04.webp",
       "trilobites/proasaphiscus-honanensis/05.webp",
-      "trilobites/proasaphiscus-honanensis/06.webp"
+      "trilobites/proasaphiscus-honanensis/06.webp",
+      "trilobites/proasaphiscus-honanensis/07.webp",
+      "trilobites/proasaphiscus-honanensis/08.webp",
+      "trilobites/proasaphiscus-honanensis/09.webp",
+      "trilobites/proasaphiscus-honanensis/10.webp"
     ],
     "proasaphiscus-lui": [
       "trilobites/proasaphiscus-lui/01.webp",
@@ -2013,7 +2123,8 @@
       "trilobites/proasaphiscus-lui/06.webp",
       "trilobites/proasaphiscus-lui/07.webp",
       "trilobites/proasaphiscus-lui/08.webp",
-      "trilobites/proasaphiscus-lui/09.webp"
+      "trilobites/proasaphiscus-lui/09.webp",
+      "trilobites/proasaphiscus-lui/10.webp"
     ],
     "proasaphiscus-yabei": [
       "trilobites/proasaphiscus-yabei/01.webp",
@@ -2035,7 +2146,9 @@
       "trilobites/nangaops-danzhaiensis/01.webp",
       "trilobites/nangaops-danzhaiensis/02.webp",
       "trilobites/nangaops-danzhaiensis/03.webp",
-      "trilobites/nangaops-danzhaiensis/04.webp"
+      "trilobites/nangaops-danzhaiensis/04.webp",
+      "trilobites/nangaops-danzhaiensis/05.webp",
+      "trilobites/nangaops-danzhaiensis/06.webp"
     ],
     "akoldinioidia-dydimacantha": [
       "trilobites/akoldinioidia-dydimacantha/01.webp",
@@ -2050,7 +2163,8 @@
     ],
     "akoldinioidia-shanjiangensis": [
       "trilobites/akoldinioidia-shanjiangensis/01.webp",
-      "trilobites/akoldinioidia-shanjiangensis/02.webp"
+      "trilobites/akoldinioidia-shanjiangensis/02.webp",
+      "trilobites/akoldinioidia-shanjiangensis/03.webp"
     ],
     "conophrys-changshanensis": [
       "trilobites/conophrys-changshanensis/01.webp",
@@ -2178,7 +2292,8 @@
       "trilobites/olenus-gibbosus/02.webp",
       "trilobites/olenus-gibbosus/03.webp",
       "trilobites/olenus-gibbosus/04.webp",
-      "trilobites/olenus-gibbosus/05.webp"
+      "trilobites/olenus-gibbosus/05.webp",
+      "trilobites/olenus-gibbosus/06.webp"
     ],
     "olenus-punctatus": [
       "trilobites/olenus-punctatus/01.webp",
@@ -2187,7 +2302,10 @@
     ],
     "olenus-sinensis": [
       "trilobites/olenus-sinensis/01.webp",
-      "trilobites/olenus-sinensis/02.webp"
+      "trilobites/olenus-sinensis/02.webp",
+      "trilobites/olenus-sinensis/03.webp",
+      "trilobites/olenus-sinensis/04.webp",
+      "trilobites/olenus-sinensis/05.webp"
     ],
     "olenus-sp": [
       "trilobites/olenus-sp/01.webp",
@@ -2222,7 +2340,8 @@
       "trilobites/wujiajiania-expansa/02.webp",
       "trilobites/wujiajiania-expansa/03.webp",
       "trilobites/wujiajiania-expansa/04.webp",
-      "trilobites/wujiajiania-expansa/05.webp"
+      "trilobites/wujiajiania-expansa/05.webp",
+      "trilobites/wujiajiania-expansa/06.webp"
     ],
     "pemphigaspis-bullata": [
       "trilobites/pemphigaspis-bullata/01.webp",
@@ -2285,7 +2404,9 @@
       "trilobites/eoisotelus-orientalis/01.webp",
       "trilobites/eoisotelus-orientalis/02.webp",
       "trilobites/eoisotelus-orientalis/03.webp",
-      "trilobites/eoisotelus-orientalis/04.webp"
+      "trilobites/eoisotelus-orientalis/04.webp",
+      "trilobites/eoisotelus-orientalis/05.webp",
+      "trilobites/eoisotelus-orientalis/06.webp"
     ],
     "isotelus-rex": [
       "trilobites/isotelus-rex/01.webp",
@@ -2318,7 +2439,8 @@
       "trilobites/mioptychopyge-thebawi/06.webp",
       "trilobites/mioptychopyge-thebawi/07.webp",
       "trilobites/mioptychopyge-thebawi/08.webp",
-      "trilobites/mioptychopyge-thebawi/09.webp"
+      "trilobites/mioptychopyge-thebawi/09.webp",
+      "trilobites/mioptychopyge-thebawi/10.webp"
     ],
     "mioptychopyge-trinodosa": [
       "trilobites/mioptychopyge-trinodosa/01.webp",
@@ -2392,7 +2514,8 @@
       "trilobites/ajacicrepida-ajax/01.webp",
       "trilobites/ajacicrepida-ajax/02.webp",
       "trilobites/ajacicrepida-ajax/03.webp",
-      "trilobites/ajacicrepida-ajax/04.webp"
+      "trilobites/ajacicrepida-ajax/04.webp",
+      "trilobites/ajacicrepida-ajax/05.webp"
     ],
     "asiocephalus-sulcatus": [
       "trilobites/asiocephalus-sulcatus/01.webp",
@@ -2410,7 +2533,11 @@
       "trilobites/charchaqia-norini/02.webp",
       "trilobites/charchaqia-norini/03.webp",
       "trilobites/charchaqia-norini/04.webp",
-      "trilobites/charchaqia-norini/05.webp"
+      "trilobites/charchaqia-norini/05.webp",
+      "trilobites/charchaqia-norini/06.webp",
+      "trilobites/charchaqia-norini/07.webp",
+      "trilobites/charchaqia-norini/08.webp",
+      "trilobites/charchaqia-norini/09.webp"
     ],
     "dichelepyge-lata": [
       "trilobites/dichelepyge-lata/01.webp",
@@ -2472,13 +2599,16 @@
       "trilobites/proceratopyge-sinoproceratopyge-constrictus/01.webp",
       "trilobites/proceratopyge-sinoproceratopyge-constrictus/02.webp",
       "trilobites/proceratopyge-sinoproceratopyge-constrictus/03.webp",
-      "trilobites/proceratopyge-sinoproceratopyge-constrictus/04.webp"
+      "trilobites/proceratopyge-sinoproceratopyge-constrictus/04.webp",
+      "trilobites/proceratopyge-sinoproceratopyge-constrictus/05.webp"
     ],
     "proceratopyge-sinoproceratopyge-kiangshanensis": [
       "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/01.webp",
       "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/02.webp",
       "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/03.webp",
-      "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/04.webp"
+      "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/04.webp",
+      "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/05.webp",
+      "trilobites/proceratopyge-sinoproceratopyge-kiangshanensis/06.webp"
     ],
     "tamdaspis-jingxiensis": [
       "trilobites/tamdaspis-jingxiensis/01.webp",
@@ -2575,7 +2705,10 @@
       "trilobites/symphysurus-klimoliensis/03.webp",
       "trilobites/symphysurus-klimoliensis/04.webp",
       "trilobites/symphysurus-klimoliensis/05.webp",
-      "trilobites/symphysurus-klimoliensis/06.webp"
+      "trilobites/symphysurus-klimoliensis/06.webp",
+      "trilobites/symphysurus-klimoliensis/07.webp",
+      "trilobites/symphysurus-klimoliensis/08.webp",
+      "trilobites/symphysurus-klimoliensis/09.webp"
     ],
     "symphysurus-palpebrosus": [
       "trilobites/symphysurus-palpebrosus/01.webp",
@@ -2678,7 +2811,8 @@
     ],
     "dionide-hybrida": [
       "trilobites/dionide-hybrida/01.webp",
-      "trilobites/dionide-hybrida/02.webp"
+      "trilobites/dionide-hybrida/02.webp",
+      "trilobites/dionide-hybrida/03.webp"
     ],
     "dionide-mareki": [
       "trilobites/dionide-mareki/01.webp",
@@ -2748,14 +2882,16 @@
       "trilobites/jiuxiella-laevigata/03.webp",
       "trilobites/jiuxiella-laevigata/04.webp",
       "trilobites/jiuxiella-laevigata/05.webp",
-      "trilobites/jiuxiella-laevigata/06.webp"
+      "trilobites/jiuxiella-laevigata/06.webp",
+      "trilobites/jiuxiella-laevigata/07.webp"
     ],
     "jiuxiella-sp": [
       "trilobites/jiuxiella-sp/01.webp",
       "trilobites/jiuxiella-sp/02.webp",
       "trilobites/jiuxiella-sp/03.webp",
       "trilobites/jiuxiella-sp/04.webp",
-      "trilobites/jiuxiella-sp/05.webp"
+      "trilobites/jiuxiella-sp/05.webp",
+      "trilobites/jiuxiella-sp/06.webp"
     ],
     "kongqiaoheia-rotundata": [
       "trilobites/kongqiaoheia-rotundata/01.webp",
@@ -2823,7 +2959,10 @@
     "rhombampyx-yii": [
       "trilobites/rhombampyx-yii/01.webp",
       "trilobites/rhombampyx-yii/02.webp",
-      "trilobites/rhombampyx-yii/03.webp"
+      "trilobites/rhombampyx-yii/03.webp",
+      "trilobites/rhombampyx-yii/04.webp",
+      "trilobites/rhombampyx-yii/05.webp",
+      "trilobites/rhombampyx-yii/06.webp"
     ],
     "sinoluia-tibetensis": [
       "trilobites/sinoluia-tibetensis/01.webp",
@@ -2910,7 +3049,8 @@
     "calymenesun-tingi": [
       "trilobites/calymenesun-tingi/01.webp",
       "trilobites/calymenesun-tingi/02.webp",
-      "trilobites/calymenesun-tingi/03.webp"
+      "trilobites/calymenesun-tingi/03.webp",
+      "trilobites/calymenesun-tingi/04.webp"
     ],
     "devononeseuretus-beicht": [
       "trilobites/devononeseuretus-beicht/01.webp",
@@ -2997,7 +3137,8 @@
       "trilobites/hadromeros-xiushanensis/04.webp",
       "trilobites/hadromeros-xiushanensis/05.webp",
       "trilobites/hadromeros-xiushanensis/06.webp",
-      "trilobites/hadromeros-xiushanensis/07.webp"
+      "trilobites/hadromeros-xiushanensis/07.webp",
+      "trilobites/hadromeros-xiushanensis/08.webp"
     ],
     "hinggania-quadrata": [
       "trilobites/hinggania-quadrata/01.webp",
@@ -3056,7 +3197,8 @@
       "trilobites/coronocephalus-senticucullus-sichuanensis/01.webp",
       "trilobites/coronocephalus-senticucullus-sichuanensis/02.webp",
       "trilobites/coronocephalus-senticucullus-sichuanensis/03.webp",
-      "trilobites/coronocephalus-senticucullus-sichuanensis/04.webp"
+      "trilobites/coronocephalus-senticucullus-sichuanensis/04.webp",
+      "trilobites/coronocephalus-senticucullus-sichuanensis/05.webp"
     ],
     "kailia-intersulcata": [
       "trilobites/kailia-intersulcata/01.webp",
@@ -3095,7 +3237,9 @@
       "trilobites/encrinurella-insangensis/01.webp",
       "trilobites/encrinurella-insangensis/02.webp",
       "trilobites/encrinurella-insangensis/03.webp",
-      "trilobites/encrinurella-insangensis/04.webp"
+      "trilobites/encrinurella-insangensis/04.webp",
+      "trilobites/encrinurella-insangensis/05.webp",
+      "trilobites/encrinurella-insangensis/06.webp"
     ],
     "comura-bultyncki": [
       "trilobites/comura-bultyncki/01.webp",
@@ -3178,7 +3322,8 @@
       "trilobites/waukeshaaspis-eatonae/04.webp"
     ],
     "prosopiscus-latus": [
-      "trilobites/prosopiscus-latus/01.webp"
+      "trilobites/prosopiscus-latus/01.webp",
+      "trilobites/prosopiscus-latus/02.webp"
     ],
     "prosopiscus-sp": [
       "trilobites/prosopiscus-sp/01.webp"
@@ -3537,7 +3682,7 @@
       "trilobites/acrocephalina-xiaozhangensis/01.webp",
       "trilobites/acrocephalina-xiaozhangensis/02.webp"
     ],
-    "altiocuullus-hamsi": [
+    "altiocculus-hamsi": [
       "trilobites/altiocuullus-hamsi/01.webp"
     ],
     "amphoton-dananzhuangense": [
@@ -3589,7 +3734,7 @@
       "trilobites/bulbaspis-mirabilis/01.webp",
       "trilobites/bulbaspis-mirabilis/02.webp"
     ],
-    "calymenalea-synhomalonotus": [
+    "calymenella-synhomalonotus": [
       "trilobites/calymenalea-synhomalonotus/01.webp"
     ],
     "calymene-yanjinensis": [
@@ -3640,7 +3785,7 @@
       "trilobites/collis-rostratus/02.webp",
       "trilobites/collis-rostratus/03.webp"
     ],
-    "coltraeria-oufatenensis": [
+    "coltraneia-oufatenensis": [
       "trilobites/coltraeria-oufatenensis/01.webp",
       "trilobites/coltraeria-oufatenensis/02.webp"
     ],
@@ -3842,7 +3987,7 @@
       "trilobites/gravicalymene-ganxiensis/01.webp",
       "trilobites/gravicalymene-ganxiensis/02.webp"
     ],
-    "gravlealymene-xiejiawanensis": [
+    "gravicalymene-xiejiawanensis": [
       "trilobites/gravlealymene-xiejiawanensis/01.webp"
     ],
     "hammatocnemis-decorosus": [
@@ -3853,7 +3998,7 @@
       "trilobites/haniwa-longa/02.webp",
       "trilobites/haniwa-longa/03.webp"
     ],
-    "homotelas-bromidensis": [
+    "homotelus-bromidensis": [
       "trilobites/homotelas-bromidensis/01.webp",
       "trilobites/homotelas-bromidensis/02.webp"
     ],
@@ -3882,7 +4027,7 @@
       "trilobites/illaenus-tauricornis/01.webp",
       "trilobites/illaenus-tauricornis/02.webp"
     ],
-    "illaeus-excellens": [
+    "illaenus-excellens": [
       "trilobites/illaeus-excellens/01.webp",
       "trilobites/illaeus-excellens/02.webp",
       "trilobites/illaeus-excellens/03.webp"
@@ -4015,7 +4160,7 @@
       "trilobites/niobella-chui/01.webp",
       "trilobites/niobella-chui/02.webp"
     ],
-    "oelnaspella-hunanensis": [
+    "olenaspella-hunanensis": [
       "trilobites/oelnaspella-hunanensis/01.webp",
       "trilobites/oelnaspella-hunanensis/02.webp"
     ],
@@ -4070,7 +4215,7 @@
       "trilobites/paraqingshuiheella-truncata/02.webp",
       "trilobites/paraqingshuiheella-truncata/03.webp"
     ],
-    "pararwuania-globosa": [
+    "parawuania-globosa": [
       "trilobites/pararwuania-globosa/01.webp"
     ],
     "parawuania-benxiensis": [
@@ -4146,7 +4291,7 @@
     "psilocephalina-strangosinuata": [
       "trilobites/psilocephalina-strangosinuata/01.webp"
     ],
-    "psoudoasaphinus-gostilicyensis": [
+    "pseudoasaphinus-gostilicyensis": [
       "trilobites/psoudoasaphinus-gostilicyensis/01.webp",
       "trilobites/psoudoasaphinus-gostilicyensis/02.webp",
       "trilobites/psoudoasaphinus-gostilicyensis/03.webp"
@@ -4233,7 +4378,7 @@
     "stigmatoa-armata": [
       "trilobites/stigmatoa-armata/01.webp"
     ],
-    "sunaspic-laevis": [
+    "sunaspis-laevis": [
       "trilobites/sunaspic-laevis/01.webp"
     ],
     "svetlosne-pokrivke": [
@@ -4316,7 +4461,7 @@
     "yunanocephalus-yunnanensis": [
       "trilobites/yunanocephalus-yunnanensis/01.webp"
     ],
-    "zilchovaspis-rugosa": [
+    "zlichovaspis-rugosa": [
       "trilobites/zilchovaspis-rugosa/01.webp"
     ],
     "acanthagnostus-longispinus": [
@@ -5235,7 +5380,7 @@
       "trilobites/kainops-raymondi/04.webp",
       "trilobites/kainops-raymondi/05.webp"
     ],
-    "lochovella-deckeri": [
+    "lochkovella-deckeri": [
       "trilobites/lochovella-deckeri/01.webp",
       "trilobites/lochovella-deckeri/02.webp",
       "trilobites/lochovella-deckeri/03.webp"
