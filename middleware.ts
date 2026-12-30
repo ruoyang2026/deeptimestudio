@@ -158,6 +158,46 @@ const BRACHIOPOD_SLUG_REDIRECTS: Record<string, string> = {
   "zdmir-sinensis": "zdimir-sinensis",
 };
 
+const AMMONITE_SLUG_REDIRECTS: Record<string, string> = {
+  "arietetes-obtusus": "arietites-obtusus",
+  "distichite-atf": "distichites-atf",
+  "eumorohoceras-chungweiense": "eumorphoceras-chungweiense",
+  "flemingite-asselli": "flemingites-asselli",
+  "froptychites-hiemalis": "proptychites-hiemalis",
+  "hoplascaphite-nicolletti": "hoploscaphites-nicolletti",
+  "hoploscaphite-nebrascensis": "hoploscaphites-nebrascensis",
+  "leiaphyllites-pitamaha": "leiophyllites-pitamaha",
+  "leiaphyllites-pradyumna": "leiophyllites-pradyumna",
+  "leylliceras-pseudolyelli": "lyelliceras-pseudolyelli",
+  "linwunceras-hunanense": "linwuceras-hunanense",
+  "linwunceras-orientale": "linwuceras-orientale",
+  "linwunceras-sinense": "linwuceras-sinense",
+  "mesohenstroemia-kwangiciana": "mesohedenstroemia-kwangiciana",
+  "mojsisoviczia-ventanillensisi": "mojsisovicsia-ventanillensisi",
+  "pavlovin-praceox": "pavlovia-praceox",
+  "pernodocwras-kwangsiense": "pernodoceras-kwangsiense",
+  "procptychitoides-trigonalis": "proptychitoides-trigonalis",
+  "prostacheoceros-guangdongense": "prostacheoceras-guangdongense",
+  "retiogastricoceras-meitianense": "retiogastrioceras-meitianense",
+  "stephanocera-humphriesinum": "stephanoceras-humphriesinum",
+  "stringogoniatites-inflatus": "strigogoniatites-inflatus",
+  "syngastrioreras-librovitchi": "syngastrioceras-librovitchi",
+};
+
+const TRILOBITE_SLUG_REDIRECTS: Record<string, string> = {
+  "altiocuullus-hamsi": "altiocculus-hamsi",
+  "calymenalea-synhomalonotus": "calymenella-synhomalonotus",
+  "coltraeria-oufatenensis": "coltraneia-oufatenensis",
+  "gravlealymene-xiejiawanensis": "gravicalymene-xiejiawanensis",
+  "homotelas-bromidensis": "homotelus-bromidensis",
+  "illaeus-excellens": "illaenus-excellens",
+  "lochovella-deckeri": "lochkovella-deckeri",
+  "oelnaspella-hunanensis": "olenaspella-hunanensis",
+  "psoudoasaphinus-gostilicyensis": "pseudoasaphinus-gostilicyensis",
+  "sunaspic-laevis": "sunaspis-laevis",
+  "zilchovaspis-rugosa": "zlichovaspis-rugosa",
+};
+
 const TRACKING_PARAMS = ["fbclid", "gclid", "msclkid", "mc_cid", "mc_eid"];
 
 export function middleware(request: NextRequest) {
@@ -172,6 +212,20 @@ export function middleware(request: NextRequest) {
   if (brachiopodMatch && BRACHIOPOD_SLUG_REDIRECTS[brachiopodMatch[1]]) {
     const dest = url.clone();
     dest.pathname = `/brachiopods/${BRACHIOPOD_SLUG_REDIRECTS[brachiopodMatch[1]]}`;
+    return NextResponse.redirect(dest, 308);
+  }
+
+  const ammoniteMatch = url.pathname.match(/^\/ammonites\/([^/]+)$/);
+  if (ammoniteMatch && AMMONITE_SLUG_REDIRECTS[ammoniteMatch[1]]) {
+    const dest = url.clone();
+    dest.pathname = `/ammonites/${AMMONITE_SLUG_REDIRECTS[ammoniteMatch[1]]}`;
+    return NextResponse.redirect(dest, 308);
+  }
+
+  const trilobiteMatch = url.pathname.match(/^\/species\/([^/]+)$/);
+  if (trilobiteMatch && TRILOBITE_SLUG_REDIRECTS[trilobiteMatch[1]]) {
+    const dest = url.clone();
+    dest.pathname = `/species/${TRILOBITE_SLUG_REDIRECTS[trilobiteMatch[1]]}`;
     return NextResponse.redirect(dest, 308);
   }
 
