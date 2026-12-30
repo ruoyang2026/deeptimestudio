@@ -22,6 +22,21 @@ import type { NextRequest } from "next/server";
 // Brachiopod OCR genus corrections (2026-12-30): old misspelled slugs
 // 308 to corrected PBDB genus slugs.
 const BRACHIOPOD_SLUG_REDIRECTS: Record<string, string> = {
+  "squamularina-parva": "squamulariina-parva",
+  "anthyris-subplana": "athyris-subplana",
+  "anthyris-squamosa": "athyris-squamosa",
+  "cratorhyn-chonella": "cratorhynchonella-sp",
+  "syringoltahyrio-pictch": "syringothyris-pictch",
+  "vitiliproaluctey-dewuensis": "vitiliproductus-dewuensis",
+  "hypothyriciria-parallelepipeda": "hypothyridina-parallelepipeda",
+  "brachyyis-ufensis": "brachythyris-ufensis",
+  "patamarginfere-neimengolensis": "paramarginifera-neimengolensis",
+  "souruferekka-tetrakibata": "spiriferella-tetralobata",
+  "acrospisifis-pscudocheechiee": "acrospirifer-pseudocheechiel",
+  "cleuitgyruduba-riyssuu": "cleiothyridina-roissyi",
+  "dictyostus-tortaricus": "dictyoclostus-tartaricus",
+  "wellerellatetra-plicata": "wellerella-plicata",
+  "otyhochia-morgniana": "otyhochia-morganiana",
   "Zhen-ania-zhen-anensis": "zhenania-zhen-anensis",
   "acrospirifei-obesus": "acrospirifer-obesus",
   "aldanisprifer-nemengoleensis": "aldanispirifer-nemengoleensis",
@@ -159,6 +174,10 @@ const BRACHIOPOD_SLUG_REDIRECTS: Record<string, string> = {
 };
 
 const AMMONITE_SLUG_REDIRECTS: Record<string, string> = {
+  "banneroceras-plummer": "branneroceras-plummer",
+  "valangites-cretaceous": "valanginites-cretaceous",
+  "cymmatoceras-texamum": "cymatoceras-texanum",
+  "liuzhouoceras-paradoxum": "liuzhouceras-paradoxum",
   "arietetes-obtusus": "arietites-obtusus",
   "distichite-atf": "distichites-atf",
   "eumorohoceras-chungweiense": "eumorphoceras-chungweiense",
@@ -185,6 +204,7 @@ const AMMONITE_SLUG_REDIRECTS: Record<string, string> = {
 };
 
 const TRILOBITE_SLUG_REDIRECTS: Record<string, string> = {
+  "pararwuania-globosa": "parawuania-globosa",
   "altiocuullus-hamsi": "altiocculus-hamsi",
   "calymenalea-synhomalonotus": "calymenella-synhomalonotus",
   "coltraeria-oufatenensis": "coltraneia-oufatenensis",
