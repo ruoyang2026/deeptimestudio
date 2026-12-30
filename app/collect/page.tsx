@@ -7,13 +7,13 @@ import SiteShell from "../components/SiteShell";
 export const metadata: Metadata = {
   title: `Collector's Guide: What Fossil to Buy First | ${SITE_NAME}`,
   description:
-    "A neutral collector's guide built on our 3,924-taxon photo archive: collection paths that assemble a whole fossil class order by order, with star ratings, sampled price bands and fake-checks. Start with the trilobite and ammonite paths.",
+    "A neutral collector's guide built on our 4,110-taxon photo archive: collection paths that assemble a whole fossil class order by order, with star ratings, sampled price bands and fake-checks. Start with the trilobite and ammonite paths.",
   alternates: { canonical: "/collect" },
   openGraph: {
     type: "website",
     title: "Collector's Guide — What to Buy, How to Buy",
     description:
-      "Collection paths, transparent star ratings, sampled price bands and fake-checks, built on 983 photo-documented trilobite species.",
+      "Collection paths, transparent star ratings, sampled price bands and fake-checks, built on 1,169 photo-documented trilobite species.",
     url: `${SITE_URL}/collect`,
     siteName: SITE_NAME,
     locale: "en_US",
@@ -101,7 +101,7 @@ export default function CollectIndexPage() {
           </Link>
           <p>
             From Cambrian Olenellus to the last proetids: an interactive
-            evolutionary tree over our 983 photo-documented trilobite species,
+            evolutionary tree over our 1,169 photo-documented trilobite species,
             rebuilt in v2 (2026-12-16) around taxa collectors can actually
             buy, with ranked buying cards and budget prescriptions. Current #1
             recommendation: <em>{top.name}</em> ({composite(top).toFixed(1)} /

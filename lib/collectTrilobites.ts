@@ -1,12 +1,12 @@
 // Trilobite collection path data (Collector's Guide, v2 2026-12-16).
 // v2 rebuilt after the commercial supplement: a 12-channel market audit
 // (2026-12-16) found only 4 of the v1 nodes were mainstream buyable taxa;
-// 70 commercial taxa were added to the archive (983 trilobites) and the
+// 70 commercial taxa were added to the archive (1,169 trilobites) and the
 // path re-selected around taxa collectors can actually buy. Museum-only /
 // fragment taxa (Isotelus rex, Terataspis grandis, Palaeoharpes) are
 // demoted to alternates. Taxonomy skeleton: Adrain orders / PBDB hierarchy.
 // Coverage counts are our archive's photo-documented species per order
-// (983 total; 60 further species are order-uncertain and not plotted).
+// (1,169 total; 60 further species are order-uncertain and not plotted).
 // Prices are sampled asking ranges with source + sample size + date —
 // never point valuations, never sold prices unless labelled.
 
@@ -76,25 +76,25 @@ export function composite(n: CollectNode): number {
 }
 
 // Order ranges are approximate published ranges (Ma), for the tree axis only.
-// archiveSpecies recomputed on the supplemented archive (983 species).
+// archiveSpecies recomputed on the supplemented archive (1,169 species).
 export const TRILOBITE_ORDERS: {
   order: string;
   fromMa: number;
   toMa: number;
   archiveSpecies: number;
 }[] = [
-  { order: "Redlichiida", fromMa: 521, toMa: 497, archiveSpecies: 104 },
-  { order: "Corynexochida", fromMa: 521, toMa: 470, archiveSpecies: 146 },
-  { order: "Ptychopariida", fromMa: 521, toMa: 458, archiveSpecies: 119 },
-  { order: "Agnostida", fromMa: 521, toMa: 458, archiveSpecies: 123 },
-  { order: "Asaphida", fromMa: 497, toMa: 444, archiveSpecies: 170 },
-  { order: "Harpetida", fromMa: 497, toMa: 387, archiveSpecies: 2 },
-  { order: "Phacopida", fromMa: 485, toMa: 359, archiveSpecies: 144 },
-  { order: "Lichida", fromMa: 485, toMa: 387, archiveSpecies: 25 },
-  { order: "Odontopleurida", fromMa: 485, toMa: 387, archiveSpecies: 23 },
-  { order: "Proetida", fromMa: 485, toMa: 252, archiveSpecies: 31 },
-  { order: "Trinucleida", fromMa: 485, toMa: 444, archiveSpecies: 15 },
-  { order: "Olenida", fromMa: 497, toMa: 444, archiveSpecies: 21 },
+  { order: "Redlichiida", fromMa: 521, toMa: 497, archiveSpecies: 124 },
+  { order: "Corynexochida", fromMa: 521, toMa: 470, archiveSpecies: 170 },
+  { order: "Ptychopariida", fromMa: 521, toMa: 458, archiveSpecies: 129 },
+  { order: "Agnostida", fromMa: 521, toMa: 458, archiveSpecies: 139 },
+  { order: "Asaphida", fromMa: 497, toMa: 444, archiveSpecies: 221 },
+  { order: "Harpetida", fromMa: 497, toMa: 387, archiveSpecies: 4 },
+  { order: "Phacopida", fromMa: 485, toMa: 359, archiveSpecies: 169 },
+  { order: "Lichida", fromMa: 485, toMa: 387, archiveSpecies: 35 },
+  { order: "Odontopleurida", fromMa: 485, toMa: 387, archiveSpecies: 28 },
+  { order: "Proetida", fromMa: 485, toMa: 252, archiveSpecies: 39 },
+  { order: "Trinucleida", fromMa: 485, toMa: 444, archiveSpecies: 22 },
+  { order: "Olenida", fromMa: 497, toMa: 444, archiveSpecies: 23 },
 ];
 
 export const COLLECT_NODES: CollectNode[] = [
@@ -281,7 +281,7 @@ export const COLLECT_NODES: CollectNode[] = [
     locality: "St Petersburg region, Russia (commercial material)",
     cover: "trilobites/asaphus-expansus/02.webp",
     coverSize: [1024, 768],
-    why: "Asaphida is our archive's largest order (170 species) and ruled Ordovician seas — Asaphus is its smooth, streamlined flagship.",
+    why: "Asaphida is our archive's largest order (221 species) and ruled Ordovician seas — Asaphus is its smooth, streamlined flagship.",
     rankReason:
       "New in v2, replacing museum-only Isotelus rex as the asaphid node: presence 7/12 at $25–99, so the Ordovician giant branch is collectable at starter money. Isotelus maximus and the rex story move to the alternate.",
     stars: { representativeness: 5, rarity: 2, priceFriendliness: 4, fakeCheckEase: 3, displayAppeal: 4 },
@@ -349,7 +349,7 @@ export const COLLECT_NODES: CollectNode[] = [
     locality: "Spence Shale, Utah, USA (commercial K. spencei)",
     cover: "trilobites/kootenia-sp/01.webp",
     coverSize: [768, 1024],
-    why: "Corynexochida is one of the great Cambrian radiations — 146 species in our archive alone. Kootenia is its market-facing representative.",
+    why: "Corynexochida is one of the great Cambrian radiations — 170 species in our archive alone. Kootenia is its market-facing representative.",
     rankReason:
       "Rebuilt in v2 around the buyable animal: the v1 node Kootenia yui has no mainstream market, so the node is now the genus as actually sold — Utah K. spencei. Archive entry is genus-level because clean photos do not confirm the species, and the card says so.",
     stars: { representativeness: 4, rarity: 3, priceFriendliness: 2, fakeCheckEase: 3, displayAppeal: 4 },

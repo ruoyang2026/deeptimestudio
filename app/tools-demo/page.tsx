@@ -11,7 +11,7 @@ export default function ToolsDemoHome() {
         <h1>Best Tools for Shopping Fossils</h1>
         <p className="td-hero__sub">
           Pick the right fossil, pay the right price, buy it where it&apos;s
-          listed now. Three tools built on a 3,924-species photo database —
+          listed now. Three tools built on a 4,110-species photo database —
           we don&apos;t sell fossils, we help you buy them well.
         </p>
       </section>

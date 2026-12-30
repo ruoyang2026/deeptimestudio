@@ -138,7 +138,7 @@ export default function CollectBanner() {
           </Link>
         </div>
         <p className="collect-banner__stats">
-          983 trilobites &middot; 1,130 ammonites &middot; 80 shark teeth in
+          1,169 trilobites &middot; 1,130 ammonites &middot; 80 shark teeth in
           the archive behind every pick. Explore the{" "}
           <Link href="/collect">fossil collector&apos;s guide</Link>, the{" "}
           <Link href="/collect/trilobites">best first trilobites to buy</Link>{" "}

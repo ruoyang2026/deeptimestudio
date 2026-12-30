@@ -16,7 +16,7 @@ import SiteShell from "../../components/SiteShell";
 export const metadata: Metadata = {
   title: `Trilobite Collection Path: What to Buy First, Ranked | ${SITE_NAME}`,
   description:
-    "Buy 10 trilobites, assemble the whole class: star species per order on an interactive evolutionary tree, ranked by transparent star ratings with sampled price bands and fake-checks, built on 983 photo-documented species. V2 rebuilt 2026-12-16 around taxa collectors can actually buy.",
+    "Buy 10 trilobites, assemble the whole class: star species per order on an interactive evolutionary tree, ranked by transparent star ratings with sampled price bands and fake-checks, built on 1,169 photo-documented species. V2 rebuilt 2026-12-16 around taxa collectors can actually buy.",
   alternates: { canonical: "/collect/trilobites" },
   openGraph: {
     type: "website",
@@ -129,7 +129,7 @@ export default function TrilobiteCollectPage() {
         the last order standing — ranked by a transparent star model and
         plotted on the evolutionary tree below. The tree&apos;s skeleton is
         the authoritative Adrain/PBDB order framework; its flesh is our
-        archive of 983 photo-documented trilobite species — coverage per
+        archive of 1,169 photo-documented trilobite species — coverage per
         order is labelled on every branch.
       </p>
 
@@ -141,11 +141,11 @@ export default function TrilobiteCollectPage() {
         around trilobites collectors can actually buy: Itagnostus, Gerastos,
         Flexicalymene, Asaphus and Arctinurus join; Isotelus rex, Terataspis
         and Palaeoharpes are demoted to alternates with the honest reason on
-        each card. Harpetida (2 archive species; buyable Scotoharpes
+        each card. Harpetida (4 archive species; buyable Scotoharpes
         perradiatus has no license-clean photo), Trinucleida and Olenida
         keep their branches on the tree without a node in the 10-node path.
         Branch counts sum to 923 — 60 further species are order-uncertain
-        and not plotted (983 total).
+        and not plotted (1,169 total).
       </p>
 
       <TrilobiteTree />
@@ -303,7 +303,7 @@ export default function TrilobiteCollectPage() {
       <section className="species-cta" aria-label="Identify your fossil">
         <h2 className="species-cta__title">Found a trilobite already?</h2>
         <p className="species-cta__copy">
-          Identify it against 983 photo-documented trilobite species, then see
+          Identify it against 1,169 photo-documented trilobite species, then see
           where it sits on the collection path.
         </p>
         <Link href="/identify" className="species-cta__btn">

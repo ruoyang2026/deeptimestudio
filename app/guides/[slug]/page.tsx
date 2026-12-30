@@ -52,7 +52,7 @@ const GUIDE_LINKS: Record<string, { href: string; label: string }[]> = {
     { href: "/tools/best-picker", label: "Best Picker — ammonite picks & prices" },
   ],
   "types-of-trilobites": [
-    { href: "/archive/trilobites", label: "Trilobite archive — 983 species" },
+    { href: "/archive/trilobites", label: "Trilobite archive — 1,169 species" },
     { href: "/tools/best-picker", label: "Best Picker — trilobite picks" },
   ],
   "shark-tooth-identification-chart": [
@@ -340,7 +340,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
         <section className="species-cta" aria-label="Identify your fossil">
           <h2 className="species-cta__title">Identify your fossil free</h2>
           <p className="species-cta__copy">
-            Answer three quick questions and compare your find with 3,712
+            Answer three quick questions and compare your find with 3,898
             species with real specimen photos — ammonites, trilobites and
             brachiopods. No sign-up, no photo upload, no limit.
           </p>
@@ -393,7 +393,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
 
         <p className="guide__source">
           Species counts and specimen photos: Deep Time Studio visual fossil
-          database (3,924 taxa). Occurrence and age data in the
+          database (4,110 taxa). Occurrence and age data in the
           identification guide draw on the Paleobiology Database (PBDB),
           CC BY 4.0.
         </p>

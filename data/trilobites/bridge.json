@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-17",
  "source": "Taxonomy: Jell & Adrain 2003 (Treatise) via Gon trilobite genus list; representatives from Deep Time Studio archive",
- "total_taxa": 983,
+ "total_taxa": 1169,
  "stats": {
   "staircase": 929,
   "fallback_family": 189,
@@ -33003,6 +33003,6798 @@
      }
     ],
     "fallback": "earliest_latest"
+   }
+  },
+  "micragnostus-distinctus": {
+   "path": {
+    "genus": "Micragnostus",
+    "family": "Agnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Agnostidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "phalagnostus-nudus",
+      "name": "Phalagnostus nudus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phalagnostus-nudus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "micragnostus-distinctus",
+      "name": "Micragnostus distinctus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/micragnostus-distinctus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "lotagnostus-orientalis",
+      "name": "Lotagnostus orientalis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/lotagnostus-orientalis/01.webp"
+     }
+    ]
+   }
+  },
+  "micragnostus-sp": {
+   "path": {
+    "genus": "Micragnostus",
+    "family": "Agnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Agnostidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "phalagnostus-nudus",
+      "name": "Phalagnostus nudus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phalagnostus-nudus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "micragnostus-sp",
+      "name": "Micragnostus sp.",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/micragnostus-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "lotagnostus-orientalis",
+      "name": "Lotagnostus orientalis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/lotagnostus-orientalis/01.webp"
+     }
+    ]
+   }
+  },
+  "agnostotes-houchengensis": {
+   "path": {
+    "genus": "Agnostotes",
+    "family": "Diplagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Diplagnostidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "oidalagnostus-changi",
+      "name": "Oidalagnostus changi",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/oidalagnostus-changi/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "agnostotes-houchengensis",
+      "name": "Agnostotes houchengensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/agnostotes-houchengensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "han-solo",
+      "name": "Han solo",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/han-solo/01.webp"
+     }
+    ]
+   }
+  },
+  "agnostotes-mirus": {
+   "path": {
+    "genus": "Agnostotes",
+    "family": "Diplagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Diplagnostidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "oidalagnostus-changi",
+      "name": "Oidalagnostus changi",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/oidalagnostus-changi/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "agnostotes-mirus",
+      "name": "Agnostotes mirus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/agnostotes-mirus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "han-solo",
+      "name": "Han solo",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/han-solo/01.webp"
+     }
+    ]
+   }
+  },
+  "agnostotes-sp": {
+   "path": {
+    "genus": "Agnostotes",
+    "family": "Diplagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Diplagnostidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "oidalagnostus-changi",
+      "name": "Oidalagnostus changi",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/oidalagnostus-changi/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "agnostotes-orientalis",
+      "name": "Agnostotes orientalis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/agnostotes-orientalis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "agnostotes-sp",
+      "name": "Agnostotes sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/agnostotes-sp/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "linguagnostus-reconditus": {
+   "path": {
+    "genus": "Linguagnostus",
+    "family": "Diplagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Diplagnostidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "linguagnostus-reconditus",
+      "name": "Linguagnostus reconditus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/linguagnostus-reconditus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "agnostotes-orientalis",
+      "name": "Agnostotes orientalis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/agnostotes-orientalis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "han-solo",
+      "name": "Han solo",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/han-solo/01.webp"
+     }
+    ]
+   }
+  },
+  "rhaptagnostus-heteromorphus": {
+   "path": {
+    "genus": "Pseudagnostus",
+    "family": "Diplagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Diplagnostidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "oidalagnostus-changi",
+      "name": "Oidalagnostus changi",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/oidalagnostus-changi/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "rhaptagnostus-heteromorphus",
+      "name": "Rhaptagnostus heteromorphus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/rhaptagnostus-heteromorphus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "han-solo",
+      "name": "Han solo",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/han-solo/01.webp"
+     }
+    ]
+   }
+  },
+  "diplorrhina-triplicata": {
+   "path": {
+    "genus": "Diplorrhina",
+    "family": "Metagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Metagnostidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "diplorrhina-triplicata",
+      "name": "Diplorrhina triplicata",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/diplorrhina-triplicata/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "geragnostus-spinosus",
+      "name": "Geragnostus spinosus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/geragnostus-spinosus/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "trinodus-tardus",
+      "name": "Trinodus tardus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/trinodus-tardus/01.webp"
+     }
+    ]
+   }
+  },
+  "geragnostus-ingricus": {
+   "path": {
+    "genus": "Geragnostus",
+    "family": "Metagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Metagnostidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "diplorrhina-triplicata",
+      "name": "Diplorrhina triplicata",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/diplorrhina-triplicata/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "geragnostus-spinosus",
+      "name": "Geragnostus spinosus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/geragnostus-spinosus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "geragnostus-ingricus",
+      "name": "Geragnostus ingricus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/geragnostus-ingricus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "corrugatagnostus-magnodosus",
+      "name": "Corrugatagnostus magnodosus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/corrugatagnostus-magnodosus/01.webp"
+     }
+    ]
+   }
+  },
+  "sphaeragnostus-similaris": {
+   "path": {
+    "genus": "Sphaeragnostus",
+    "family": "Peronopsidae",
+    "superfamily": "Agnostoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Peronopsidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "peronopsis-rotundatus",
+      "name": "Peronopsis rotundatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/peronopsis-rotundatus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "lisogoragnostus-minor",
+      "name": "Lisogoragnostus minor",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/lisogoragnostus-minor/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sphaeragnostus-similaris",
+      "name": "Sphaeragnostus similaris",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/sphaeragnostus-similaris/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "lejopyge-calva": {
+   "path": {
+    "genus": "Lejopyge",
+    "family": "Ptychagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychagnostidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "lejopyge-calva",
+      "name": "Lejopyge calva",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/lejopyge-calva/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "tomagnostella-orientalis",
+      "name": "Tomagnostella orientalis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/tomagnostella-orientalis/01.webp"
+     }
+    ]
+   }
+  },
+  "lejopyge-multifora": {
+   "path": {
+    "genus": "Lejopyge",
+    "family": "Ptychagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychagnostidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "lejopyge-multifora",
+      "name": "Lejopyge multifora",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/lejopyge-multifora/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "tomagnostella-orientalis",
+      "name": "Tomagnostella orientalis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/tomagnostella-orientalis/01.webp"
+     }
+    ]
+   }
+  },
+  "myrmecomimus-tribuli": {
+   "path": {
+    "genus": "Myrmecomimus",
+    "family": "Ptychagnostidae",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychagnostidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "myrmecomimus-tribuli",
+      "name": "Myrmecomimus tribuli",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/myrmecomimus-tribuli/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "tomagnostella-orientalis",
+      "name": "Tomagnostella orientalis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/tomagnostella-orientalis/01.webp"
+     }
+    ]
+   }
+  },
+  "glaberagnostus-bituberculatus": {
+   "path": {
+    "genus": "Glaberagnostus",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "glaberagnostus-bituberculatus",
+      "name": "Glaberagnostus bituberculatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/glaberagnostus-bituberculatus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "indiligens-pinguis",
+      "name": "Indiligens pinguis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/indiligens-pinguis/01.webp"
+     }
+    ]
+   }
+  },
+  "leiagnostus-bexelli": {
+   "path": {
+    "genus": "Leiagnostus",
+    "superfamily": "Condylopygoidea",
+    "suborder": "Agnostina",
+    "order": "Agnostida",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "phantaspis-auritus",
+      "name": "Phantaspis auritus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phantaspis-auritus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "leiagnostus-bexelli",
+      "name": "Leiagnostus bexelli",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/leiagnostus-bexelli/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "skryjagnostus-pompeckji": {
+   "path": {
+    "genus": "Skryjagnostus",
+    "suborder": "Agnostina",
+    "order": "Agnostida",
+    "superfamily": "Agnostoidea",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "skryjagnostus-pompeckji",
+      "name": "Skryjagnostus pompeckji",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/skryjagnostus-pompeckji/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "indiligens-pinguis",
+      "name": "Indiligens pinguis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/indiligens-pinguis/01.webp"
+     }
+    ]
+   }
+  },
+  "biceratops-nevadensis": {
+   "path": {
+    "genus": "Biceratops",
+    "family": "Olenellidae",
+    "superfamily": "Olenelloidea",
+    "suborder": "Olenellina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Olenelloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "biceratops-nevadensis",
+      "name": "Biceratops nevadensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/biceratops-nevadensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "cambropallas-telesto",
+      "name": "Cambropallas telesto",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/cambropallas-telesto/01.webp"
+     }
+    ]
+   }
+  },
+  "lochmanolenellus-pentagonalis": {
+   "path": {
+    "genus": "Lochmanolenellus",
+    "family": "Biceratopsidae",
+    "superfamily": "Olenelloidea",
+    "suborder": "Olenellina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Olenelloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "lochmanolenellus-pentagonalis",
+      "name": "Lochmanolenellus pentagonalis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/lochmanolenellus-pentagonalis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "cambropallas-telesto",
+      "name": "Cambropallas telesto",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/cambropallas-telesto/01.webp"
+     }
+    ]
+   }
+  },
+  "lochmanolenellus-trapezoidalis": {
+   "path": {
+    "genus": "Lochmanolenellus",
+    "family": "Biceratopsidae",
+    "superfamily": "Olenelloidea",
+    "suborder": "Olenellina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Olenelloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "lochmanolenellus-trapezoidalis",
+      "name": "Lochmanolenellus trapezoidalis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/lochmanolenellus-trapezoidalis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "cambropallas-telesto",
+      "name": "Cambropallas telesto",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/cambropallas-telesto/01.webp"
+     }
+    ]
+   }
+  },
+  "mesonacis-wileyi": {
+   "path": {
+    "genus": "Mesonacis",
+    "family": "Olenellidae",
+    "superfamily": "Olenelloidea",
+    "suborder": "Olenellina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Olenelloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "mesonacis-wileyi",
+      "name": "Mesonacis wileyi",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/mesonacis-wileyi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "cambropallas-telesto",
+      "name": "Cambropallas telesto",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/cambropallas-telesto/01.webp"
+     }
+    ]
+   }
+  },
+  "olenellus-roddyi": {
+   "path": {
+    "genus": "Olenellus",
+    "family": "Olenellidae",
+    "superfamily": "Olenelloidea",
+    "suborder": "Olenellina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Olenelloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "olenellus-roddyi",
+      "name": "Olenellus roddyi",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/olenellus-roddyi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "cambropallas-telesto",
+      "name": "Cambropallas telesto",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/cambropallas-telesto/01.webp"
+     }
+    ]
+   }
+  },
+  "paranephrolenellus-klondikensis": {
+   "path": {
+    "genus": "Paranephrolenellus",
+    "family": "Biceratopsidae",
+    "superfamily": "Olenelloidea",
+    "suborder": "Olenellina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Olenelloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "paranephrolenellus-klondikensis",
+      "name": "Paranephrolenellus klondikensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/paranephrolenellus-klondikensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "cambropallas-telesto",
+      "name": "Cambropallas telesto",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/cambropallas-telesto/01.webp"
+     }
+    ]
+   }
+  },
+  "yunnanocephalus-sp-1": {
+   "path": {
+    "genus": "Yunnanocephalus",
+    "family": "Yunnanocephalidae",
+    "superfamily": "Ellipsocephaloidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Ellipsocephaloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "yunnanocephalus-sp-1",
+      "name": "Yunnanocephalus sp.1",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/yunnanocephalus-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "chittidilla-obscura",
+      "name": "Chittidilla obscura",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/chittidilla-obscura/01.webp"
+     }
+    ]
+   }
+  },
+  "yunnanocephalus-sp-2": {
+   "path": {
+    "genus": "Yunnanocephalus",
+    "family": "Yunnanocephalidae",
+    "superfamily": "Ellipsocephaloidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Ellipsocephaloidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "yunnanocephalus-sp-2",
+      "name": "Yunnanocephalus sp.2",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/yunnanocephalus-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "chittidilla-obscura",
+      "name": "Chittidilla obscura",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/chittidilla-obscura/01.webp"
+     }
+    ]
+   }
+  },
+  "kanfuqingia-malongensis": {
+   "path": {
+    "genus": "Kanfuqingia",
+    "order": "Redlichiida",
+    "suborder": "Redlichiina",
+    "superfamily": "Redlichioidea",
+    "family": "Gigantopygidae"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Gigantopygidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "zhangshania-typica",
+      "name": "Zhangshania typica",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/zhangshania-typica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "kanfuqingia-malongensis",
+      "name": "Kanfuqingia malongensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kanfuqingia-malongensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "yiliangella-forficula",
+      "name": "Yiliangella forficula",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/yiliangella-forficula/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "yiliangellina-formosa": {
+   "path": {
+    "genus": "Yiliangellina",
+    "family": "Gigantopygidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Gigantopygidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "zhangshania-typica",
+      "name": "Zhangshania typica",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/zhangshania-typica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "yiliangellina-formosa",
+      "name": "Yiliangellina formosa",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/yiliangellina-formosa/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "yiliangella-forficula",
+      "name": "Yiliangella forficula",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/yiliangella-forficula/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "eoredlichia-planifrons": {
+   "path": {
+    "genus": "Eoredlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "eoredlichia-planifrons",
+      "name": "Eoredlichia planifrons",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/eoredlichia-planifrons/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-benxiensis": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-benxiensis",
+      "name": "Redlichia (Redlichia) benxiensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-benxiensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-distincta": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-distincta",
+      "name": "Redlichia (Redlichia) distincta",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-distincta/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-guizhouensis": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-guizhouensis",
+      "name": "Redlichia (Redlichia) guizhouensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-guizhouensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-cf-takooensis": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-cf-takooensis",
+      "name": "Redlichia (Redlichia) cf. takooensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-cf-takooensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-tianshifuensis": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-pteroredlichia-murakamii",
+      "name": "Redlichia (Pteroredlichia) murakamii",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-pteroredlichia-murakamii/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-sp-1": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-sp-1",
+      "name": "Redlichia (Redlichia) sp.1",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-sp-2": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-sp-2",
+      "name": "Redlichia (Redlichia) sp.2",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "redlichia-redlichia-sp-3": {
+   "path": {
+    "genus": "Redlichia",
+    "family": "Redlichiidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Redlichiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "redlichia-redlichia-mai",
+      "name": "Redlichia (Redlichia) mai",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-mai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "redlichia-redlichia-sp-3",
+      "name": "Redlichia (Redlichia) sp.3",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-sp-3/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "redlichia-redlichia-tianshifuensis",
+      "name": "Redlichia (Redlichia) tianshifuensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/redlichia-redlichia-tianshifuensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "drepanuroides-bilongispina": {
+   "path": {
+    "genus": "Drepanuroides",
+    "family": "Yinitidae",
+    "superfamily": "Redlichioidea",
+    "suborder": "Redlichiina",
+    "order": "Redlichiida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Yinitidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "drepanopyge-mirabilis",
+      "name": "Drepanopyge mirabilis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/drepanopyge-mirabilis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "drepanuroides-bilongispina",
+      "name": "Drepanuroides bilongispina",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/drepanuroides-bilongispina/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "yinites-malongensis",
+      "name": "Yinites malongensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/yinites-malongensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "amphoton-sp-1": {
+   "path": {
+    "genus": "Amphoton",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "amphoton-sp-1",
+      "name": "Amphoton sp.1",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "amphoton-sp-2": {
+   "path": {
+    "genus": "Amphoton",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "amphoton-sp-2",
+      "name": "Amphoton sp.2",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "anoria-tontoensis": {
+   "path": {
+    "genus": "Anoria",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "anoria-tontoensis",
+      "name": "Anoria tontoensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/anoria-tontoensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "bathyuriscus-rotundatus": {
+   "path": {
+    "genus": "Bathyuriscus",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "bathyuriscus-rotundatus",
+      "name": "Bathyuriscus rotundatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-rotundatus/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "eobathyuriscus-mackenziensis": {
+   "path": {
+    "genus": "Eobathyuriscus",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "eobathyuriscus-mackenziensis",
+      "name": "Eobathyuriscus mackenziensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/eobathyuriscus-mackenziensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "eobathyuriscus-macqueeni": {
+   "path": {
+    "genus": "Eobathyuriscus",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "eobathyuriscus-macqueeni",
+      "name": "Eobathyuriscus macqueeni",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/eobathyuriscus-macqueeni/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "fuchouia-fecunda": {
+   "path": {
+    "genus": "Fuchouia",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "fuchouia-fecunda",
+      "name": "Fuchouia fecunda",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/fuchouia-fecunda/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "sahtuia-carcajouensis": {
+   "path": {
+    "genus": "Sahtuia",
+    "family": "Dolichometopidae",
+    "order": "Corynexochida",
+    "suborder": "Corynexochina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dolichometopidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "bathyuriscus-fimbriatus",
+      "name": "Bathyuriscus fimbriatus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bathyuriscus-fimbriatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sahtuia-carcajouensis",
+      "name": "Sahtuia carcajouensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/sahtuia-carcajouensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "amphoton-deois",
+      "name": "Amphoton deois",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/amphoton-deois/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "aitkenaspis-keelensis": {
+   "path": {
+    "genus": "Aitkenaspis",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "aitkenaspis-keelensis",
+      "name": "Aitkenaspis keelensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/aitkenaspis-keelensis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "mackenzieaspis-parallelispinosa": {
+   "path": {
+    "genus": "Mackenzieaspis",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "mackenzieaspis-parallelispinosa",
+      "name": "Mackenzieaspis parallelispinosa",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/mackenzieaspis-parallelispinosa/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-grabaui": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-grabaui",
+      "name": "Zacanthoides grabaui",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-grabaui/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-idahoensis": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-idahoensis",
+      "name": "Zacanthoides idahoensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-idahoensis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-liddelli": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-liddelli",
+      "name": "Zacanthoides liddelli",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-liddelli/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-marshalli": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-marshalli",
+      "name": "Zacanthoides marshalli",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-marshalli/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-romingeri": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-romingeri",
+      "name": "Zacanthoides romingeri",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-romingeri/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-serratus": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-serratus",
+      "name": "Zacanthoides serratus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-serratus/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "zacanthoides-typicalis": {
+   "path": {
+    "genus": "Zacanthoides",
+    "family": "Zacanthoididae",
+    "suborder": "Corynexochina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Zacanthoididae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "prozacanthoides-liaoningensis",
+      "name": "Prozacanthoides liaoningensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/prozacanthoides-liaoningensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "zacanthoides-typicalis",
+      "name": "Zacanthoides typicalis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/zacanthoides-typicalis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "protostygina-bohemica": {
+   "path": {
+    "genus": "Stygina",
+    "family": "Styginidae",
+    "order": "Corynexochida",
+    "suborder": "Illaenina",
+    "superfamily": "Illaenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Styginidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "protostygina-bohemica",
+      "name": "Protostygina bohemica",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/protostygina-bohemica/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "ciliscutellum-ciliensis",
+      "name": "Ciliscutellum ciliensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/ciliscutellum-ciliensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "kosovopeltis-obsoletus",
+      "name": "Kosovopeltis obsoletus",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/kosovopeltis-obsoletus/01.webp"
+     }
+    ]
+   }
+  },
+  "xintaia-panchegouensis": {
+   "path": {
+    "order": "Corynexochida",
+    "suborder": "Leiostegiina",
+    "superfamily": "Dameselloidea",
+    "family": "Damesellidae",
+    "genus": "Xintaia"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "xintaia-panchegouensis",
+      "name": "Xintaia panchegouensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/xintaia-panchegouensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "blackwelderia-similis": {
+   "path": {
+    "genus": "Blackwelderia",
+    "family": "Damesellidae",
+    "superfamily": "Dameselloidea",
+    "order": "Lichida",
+    "suborder": "Leiostegiina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "blackwelderia-similis",
+      "name": "Blackwelderia similis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/blackwelderia-similis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "blackwelderia-sodeni": {
+   "path": {
+    "genus": "Blackwelderia",
+    "family": "Damesellidae",
+    "superfamily": "Dameselloidea",
+    "order": "Lichida",
+    "suborder": "Leiostegiina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "blackwelderia-sodeni",
+      "name": "Blackwelderia sodeni",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/blackwelderia-sodeni/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "parablackwelderia-jimaensis": {
+   "path": {
+    "genus": "Parablackwelderia",
+    "family": "Damesellidae",
+    "superfamily": "Dameselloidea",
+    "order": "Lichida",
+    "suborder": "Leiostegiina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "parablackwelderia-jimaensis",
+      "name": "Parablackwelderia jimaensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/parablackwelderia-jimaensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "parablackwelderia-sp-1": {
+   "path": {
+    "genus": "Parablackwelderia",
+    "family": "Damesellidae",
+    "superfamily": "Dameselloidea",
+    "order": "Lichida",
+    "suborder": "Leiostegiina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "parablackwelderia-sp-1",
+      "name": "Parablackwelderia sp.1",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/parablackwelderia-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "parablackwelderia-sp-2": {
+   "path": {
+    "genus": "Parablackwelderia",
+    "family": "Damesellidae",
+    "superfamily": "Dameselloidea",
+    "order": "Lichida",
+    "suborder": "Leiostegiina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "parablackwelderia-sp-2",
+      "name": "Parablackwelderia sp.2",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/parablackwelderia-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "shantungia-linyiensis": {
+   "path": {
+    "genus": "Shantungia",
+    "family": "Damesellidae",
+    "superfamily": "Dameselloidea",
+    "order": "Lichida",
+    "suborder": "Leiostegiina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Damesellidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "shantungia-linyiensis",
+      "name": "Shantungia linyiensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/shantungia-linyiensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "blackwelderia-chiawangensis",
+      "name": "Blackwelderia chiawangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/blackwelderia-chiawangensis/01.webp"
+     }
+    ]
+   }
+  },
+  "pseudocalymene-superba": {
+   "path": {
+    "genus": "Pseudocalymene",
+    "family": "Leiostegiidae",
+    "superfamily": "Leiostegioidea",
+    "suborder": "Leiostegiina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Leiostegiidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "chuangia-tawenkouensis",
+      "name": "Chuangia tawenkouensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/chuangia-tawenkouensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "annamitella-liexiensis",
+      "name": "Annamitella liexiensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/annamitella-liexiensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "pseudocalymene-superba",
+      "name": "Pseudocalymene superba",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/pseudocalymene-superba/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "pagodia-depressa": {
+   "path": {
+    "genus": "Pagodia",
+    "family": "Kaolishaniidae",
+    "superfamily": "Leiostegioidea",
+    "suborder": "Leiostegiina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Leiostegioidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "pagodia-depressa",
+      "name": "Pagodia depressa",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pagodia-depressa/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "annamitella-liexiensis",
+      "name": "Annamitella liexiensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/annamitella-liexiensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "pseudocalymene-superba",
+      "name": "Pseudocalymene superba",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/pseudocalymene-superba/01.webp"
+     }
+    ]
+   }
+  },
+  "pagodia-duliujiangensis": {
+   "path": {
+    "genus": "Pagodia",
+    "family": "Kaolishaniidae",
+    "superfamily": "Leiostegioidea",
+    "suborder": "Leiostegiina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Leiostegioidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "pagodia-duliujiangensis",
+      "name": "Pagodia duliujiangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pagodia-duliujiangensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "annamitella-liexiensis",
+      "name": "Annamitella liexiensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/annamitella-liexiensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "pseudocalymene-superba",
+      "name": "Pseudocalymene superba",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/pseudocalymene-superba/01.webp"
+     }
+    ]
+   }
+  },
+  "pagodia-sp": {
+   "path": {
+    "genus": "Pagodia",
+    "family": "Kaolishaniidae",
+    "superfamily": "Leiostegioidea",
+    "suborder": "Leiostegiina",
+    "order": "Corynexochida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Leiostegioidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "pagodia-sp",
+      "name": "Pagodia sp.",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pagodia-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "annamitella-liexiensis",
+      "name": "Annamitella liexiensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/annamitella-liexiensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "pseudocalymene-superba",
+      "name": "Pseudocalymene superba",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/pseudocalymene-superba/01.webp"
+     }
+    ]
+   }
+  },
+  "parajialaopsis-globus": {
+   "path": {
+    "genus": "Parajialaopsis",
+    "family": "Inouyiidae",
+    "superfamily": "Ptychoparioidea",
+    "suborder": "Ptychopariina",
+    "order": "Ptychopariida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Ptychoparioidea",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "nangaops-danzhaiensis",
+      "name": "Nangaops danzhaiensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/nangaops-danzhaiensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "parajialaopsis-globus",
+      "name": "Parajialaopsis globus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/parajialaopsis-globus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "hewenia-typica",
+      "name": "Hewenia typica",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/hewenia-typica/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "sarkia-superioris",
+      "name": "Sarkia superioris",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sarkia-superioris/01.webp"
+     }
+    ]
+   }
+  },
+  "huaiaspis-huainanensis": {
+   "path": {
+    "genus": "Huaiaspis",
+    "suborder": "Ptychopariina",
+    "order": "Ptychopariida",
+    "superfamily": "Ptychoparioidea",
+    "family": "Ptychopariidae"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychopariidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "nangaops-danzhaiensis",
+      "name": "Nangaops danzhaiensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/nangaops-danzhaiensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "huaiaspis-huainanensis",
+      "name": "Huaiaspis huainanensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/huaiaspis-huainanensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "hewenia-typica",
+      "name": "Hewenia typica",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/hewenia-typica/01.webp"
+     }
+    ]
+   }
+  },
+  "ruichengella-triangularis": {
+   "path": {
+    "genus": "Plagiura",
+    "family": "Ptychopariidae",
+    "order": "Ptychopariida",
+    "suborder": "Ptychopariina",
+    "superfamily": "Ptychoparioidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychopariidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "nangaops-danzhaiensis",
+      "name": "Nangaops danzhaiensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/nangaops-danzhaiensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "ruichengella-triangularis",
+      "name": "Ruichengella triangularis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ruichengella-triangularis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "hewenia-typica",
+      "name": "Hewenia typica",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/hewenia-typica/01.webp"
+     }
+    ]
+   }
+  },
+  "sarkia-superioris": {
+   "path": {
+    "genus": "Sarkia",
+    "family": "Sarkiidae",
+    "order": "Ptychopariida",
+    "suborder": "Ptychopariina",
+    "superfamily": "Ptychoparioidea"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Ptychoparioidea",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "nangaops-danzhaiensis",
+      "name": "Nangaops danzhaiensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/nangaops-danzhaiensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "tarimella-bituberculata",
+      "name": "Tarimella bituberculata",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/tarimella-bituberculata/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sarkia-superioris",
+      "name": "Sarkia superioris",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sarkia-superioris/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "conophrys-gaoluoensis": {
+   "path": {
+    "genus": "Conophrys",
+    "family": "Shumardiidae",
+    "order": "Ptychopariida",
+    "suborder": "Ptychopariina",
+    "superfamily": "Ptychoparioidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Shumardiidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "akoldinioidia-hewenensis",
+      "name": "Akoldinioidia hewenensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/akoldinioidia-hewenensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "conophrys-gaoluoensis",
+      "name": "Conophrys gaoluoensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/conophrys-gaoluoensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "tarimella-bituberculata",
+      "name": "Tarimella bituberculata",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/tarimella-bituberculata/01.webp"
+     }
+    ]
+   }
+  },
+  "shumardia-tarimuensis": {
+   "path": {
+    "genus": "Shumardia",
+    "family": "Shumardiidae",
+    "order": "Ptychopariida",
+    "suborder": "Ptychopariina",
+    "superfamily": "Ptychoparioidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Shumardiidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "shumardia-liantangensis",
+      "name": "Shumardia liantangensis",
+      "epoch": "Early Cambrian–Late Silurian",
+      "cover": "trilobites/shumardia-liantangensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "shumardia-tarimuensis",
+      "name": "Shumardia tarimuensis",
+      "epoch": "Middle Ordovician–Late Ordovician",
+      "cover": "trilobites/shumardia-tarimuensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "koldinioidia-longa",
+      "name": "Koldinioidia longa",
+      "epoch": "Early Cambrian–Late Silurian",
+      "cover": "trilobites/koldinioidia-longa/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "tarimella-bituberculata": {
+   "path": {
+    "genus": "Tarimella",
+    "family": "Shumardiidae",
+    "order": "Ptychopariida",
+    "suborder": "Ptychopariina",
+    "superfamily": "Ptychoparioidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Shumardiidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "akoldinioidia-hewenensis",
+      "name": "Akoldinioidia hewenensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/akoldinioidia-hewenensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "conophrys-gaoluoensis",
+      "name": "Conophrys gaoluoensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/conophrys-gaoluoensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "tarimella-bituberculata",
+      "name": "Tarimella bituberculata",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/tarimella-bituberculata/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "eotaitzuia-shuiyuensis": {
+   "path": {
+    "genus": "Eotaitzuia",
+    "family": "Cheilocephalidae",
+    "order": "Corynexochida",
+    "suborder": "Ptychopariina",
+    "superfamily": "Ptychoparioidea"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Ptychoparioidea",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "nangaops-danzhaiensis",
+      "name": "Nangaops danzhaiensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/nangaops-danzhaiensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "eotaitzuia-shuiyuensis",
+      "name": "Eotaitzuia shuiyuensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/eotaitzuia-shuiyuensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "hewenia-typica",
+      "name": "Hewenia typica",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/hewenia-typica/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "sarkia-superioris",
+      "name": "Sarkia superioris",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sarkia-superioris/01.webp"
+     }
+    ]
+   }
+  },
+  "olenus-aglaos": {
+   "path": {
+    "genus": "Olenus",
+    "family": "Olenidae",
+    "order": "Olenida",
+    "suborder": "Olenina"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Olenidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "parabolinella-jiangshanensis",
+      "name": "Parabolinella jiangshanensis",
+      "epoch": "Early Cambrian–Late Silurian",
+      "cover": "trilobites/parabolinella-jiangshanensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "olenus-aglaos",
+      "name": "Olenus aglaos",
+      "epoch": "Middle Cambrian–Late Cambrian",
+      "cover": "trilobites/olenus-aglaos/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "parabolinella-ocellata",
+      "name": "Parabolinella ocellata",
+      "epoch": "Early Cambrian–Late Silurian",
+      "cover": "trilobites/parabolinella-ocellata/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "eugonocare-olenaspella-cylindrica": {
+   "path": {
+    "genus": "Eugonocare",
+    "family": "Aphelaspidae",
+    "order": "Olenida",
+    "superfamily": "Anomocaroidea"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Anomocaroidea",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "paracoosia-asiatica",
+      "name": "Paracoosia asiatica",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/paracoosia-asiatica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "eugonocare-olenaspella-cylindrica",
+      "name": "Eugonocare (Olenaspella) cylindrica",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/eugonocare-olenaspella-cylindrica/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "asaphus-acuminatus": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-acuminatus",
+      "name": "Asaphus acuminatus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-acuminatus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-bottnicus": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-bottnicus",
+      "name": "Asaphus bottnicus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-bottnicus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-cornutus": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-cornutus",
+      "name": "Asaphus cornutus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-cornutus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-holmi": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-holmi",
+      "name": "Asaphus holmi",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-holmi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-ingrianus": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-ingrianus",
+      "name": "Asaphus ingrianus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-ingrianus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-intermedius": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-intermedius",
+      "name": "Asaphus intermedius",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-intermedius/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-knyrkoi": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-knyrkoi",
+      "name": "Asaphus knyrkoi",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-knyrkoi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-kotlukovi": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-kotlukovi",
+      "name": "Asaphus kotlukovi",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-kotlukovi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-kowalewskii": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-kowalewskii",
+      "name": "Asaphus kowalewskii",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-kowalewskii/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-laevissimus": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-laevissimus",
+      "name": "Asaphus laevissimus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-laevissimus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-latus": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-latus",
+      "name": "Asaphus latus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-latus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-lepidurus": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-lepidurus",
+      "name": "Asaphus lepidurus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-lepidurus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-minor": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-minor",
+      "name": "Asaphus minor",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-minor/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-pachyophthalmus": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-pachyophthalmus",
+      "name": "Asaphus pachyophthalmus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-pachyophthalmus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-punctatus": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-punctatus",
+      "name": "Asaphus punctatus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-punctatus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-raniceps": {
+   "path": {
+    "genus": "Asaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-raniceps",
+      "name": "Asaphus raniceps",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-raniceps/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asaphus-sulevi": {
+   "path": {
+    "genus": "Neoasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asaphus-sulevi",
+      "name": "Asaphus sulevi",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/asaphus-sulevi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "delphasaphus-delphinus": {
+   "path": {
+    "genus": "Delphasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "delphasaphus-delphinus",
+      "name": "Delphasaphus delphinus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/delphasaphus-delphinus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "ectenaspis-beckeri": {
+   "path": {
+    "genus": "Ectenaspis",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ogygiocarella-debuchii",
+      "name": "Ogygiocarella debuchii",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ogygiocarella-debuchii/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "ectenaspis-beckeri",
+      "name": "Ectenaspis beckeri",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/ectenaspis-beckeri/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "ectenaspis-burkhalteri": {
+   "path": {
+    "genus": "Ectenaspis",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ogygiocarella-debuchii",
+      "name": "Ogygiocarella debuchii",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ogygiocarella-debuchii/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "ectenaspis-burkhalteri",
+      "name": "Ectenaspis burkhalteri",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/ectenaspis-burkhalteri/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "guohongjunia-triangulata": {
+   "path": {
+    "genus": "Guohongjunia",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "guohongjunia-triangulata",
+      "name": "Guohongjunia triangulata",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/guohongjunia-triangulata/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "isotelus-gigas": {
+   "path": {
+    "genus": "Isotelus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ogygiocarella-debuchii",
+      "name": "Ogygiocarella debuchii",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ogygiocarella-debuchii/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "isotelus-gigas",
+      "name": "Isotelus gigas",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-gigas/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "isotelus-walcotti": {
+   "path": {
+    "genus": "Isotelus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ogygiocarella-debuchii",
+      "name": "Ogygiocarella debuchii",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ogygiocarella-debuchii/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "isotelus-walcotti",
+      "name": "Isotelus walcotti",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-walcotti/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "niobella-sp": {
+   "path": {
+    "genus": "Niobe",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "niobella-sp",
+      "name": "Niobella sp.",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/niobella-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "pseudogriphasaphus-hunanensis": {
+   "path": {
+    "genus": "Pseudogriphasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "subasaphus-platyurus": {
+   "path": {
+    "genus": "Subasaphus",
+    "family": "Asaphidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Asaphidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "pseudogriphasaphus-hunanensis",
+      "name": "Pseudogriphasaphus hunanensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudogriphasaphus-hunanensis/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "zhiyia-sp",
+      "name": "Zhiyia sp.",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/zhiyia-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "subasaphus-platyurus",
+      "name": "Subasaphus platyurus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/subasaphus-platyurus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "isotelus-maximus",
+      "name": "Isotelus maximus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/isotelus-maximus/01.webp"
+     }
+    ]
+   }
+  },
+  "asiocephalus-sexualis": {
+   "path": {
+    "genus": "Asiocephalus",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "asiocephalus-sexualis",
+      "name": "Asiocephalus sexualis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/asiocephalus-sexualis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "callimacropyge-jingxiensis": {
+   "path": {
+    "order": "Asaphida",
+    "superfamily": "Asaphoidea",
+    "family": "Ceratopygidae",
+    "genus": "Callimacropyge"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "callimacropyge-jingxiensis",
+      "name": "Callimacropyge jingxiensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/callimacropyge-jingxiensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "charchaqia-sp-1": {
+   "path": {
+    "genus": "Charchaqia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "charchaqia-sp-1",
+      "name": "Charchaqia sp.1",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/charchaqia-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "charchaqia-sp-2": {
+   "path": {
+    "genus": "Charchaqia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "charchaqia-sp-2",
+      "name": "Charchaqia sp.2",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/charchaqia-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "charchaqia-sp-3": {
+   "path": {
+    "genus": "Charchaqia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "charchaqia-sp-3",
+      "name": "Charchaqia sp.3",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/charchaqia-sp-3/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "macropyge-promacropyge-sanduensis": {
+   "path": {
+    "genus": "Macropyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "asiocephalus-sulcatus",
+      "name": "Asiocephalus sulcatus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/asiocephalus-sulcatus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "macropyge-promacropyge-sp-1": {
+   "path": {
+    "genus": "Macropyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "macropyge-promacropyge-sp-1",
+      "name": "Macropyge (Promacropyge) sp.1",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/macropyge-promacropyge-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "macropyge-promacropyge-sp-2": {
+   "path": {
+    "genus": "Macropyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "macropyge-promacropyge-sp-2",
+      "name": "Macropyge (Promacropyge) sp.2",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/macropyge-promacropyge-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "macropyge-promacropyge-sp-3": {
+   "path": {
+    "genus": "Macropyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "macropyge-promacropyge-sp-3",
+      "name": "Macropyge (Promacropyge) sp.3",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/macropyge-promacropyge-sp-3/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "macropyge-promacropyge-sp-4": {
+   "path": {
+    "genus": "Macropyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "macropyge-promacropyge-sp-4",
+      "name": "Macropyge (Promacropyge) sp.4",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/macropyge-promacropyge-sp-4/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "macropyge-promacropyge-sp-5": {
+   "path": {
+    "genus": "Macropyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "macropyge-promacropyge-sp-5",
+      "name": "Macropyge (Promacropyge) sp. 5",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/macropyge-promacropyge-sp-5/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "proceratopyge-proceratopyge-sp-1": {
+   "path": {
+    "genus": "Proceratopyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "proceratopyge-proceratopyge-sp-1",
+      "name": "Proceratopyge (Proceratopyge) sp.1",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/proceratopyge-proceratopyge-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "proceratopyge-proceratopyge-sp-2": {
+   "path": {
+    "genus": "Proceratopyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "proceratopyge-proceratopyge-sp-2",
+      "name": "Proceratopyge (Proceratopyge) sp.2",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/proceratopyge-proceratopyge-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "proceratopyge-sinoproceratopyge-sp": {
+   "path": {
+    "genus": "Proceratopyge",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "proceratopyge-sinoproceratopyge-sp",
+      "name": "Proceratopyge (Sinoproceratopyge) sp.",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/proceratopyge-sinoproceratopyge-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "pseudoyuepingia-laochatianensis": {
+   "path": {
+    "genus": "Pseudoyuepingia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "pseudoyuepingia-laochatianensis",
+      "name": "Pseudoyuepingia laochatianensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/pseudoyuepingia-laochatianensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "asiocephalus-sulcatus",
+      "name": "Asiocephalus sulcatus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/asiocephalus-sulcatus/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "pseudoyuepingia-zhejiangensis": {
+   "path": {
+    "genus": "Pseudoyuepingia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "pseudoyuepingia-zhejiangensis",
+      "name": "Pseudoyuepingia zhejiangensis",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudoyuepingia-zhejiangensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "pseudoyuepingia-sp": {
+   "path": {
+    "genus": "Pseudoyuepingia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "pseudoyuepingia-sp",
+      "name": "Pseudoyuepingia sp.",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/pseudoyuepingia-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "yuepingia-sp": {
+   "path": {
+    "genus": "Yuepingia",
+    "family": "Ceratopygidae",
+    "superfamily": "Asaphoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ceratopygidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ajacicrepida-ajax",
+      "name": "Ajacicrepida ajax",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/ajacicrepida-ajax/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "yuepingia-sp",
+      "name": "Yuepingia sp.",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/yuepingia-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "macropyge-promacropyge-sanduensis",
+      "name": "Macropyge (Promacropyge) sanduensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/macropyge-promacropyge-sanduensis/01.webp"
+     }
+    ]
+   }
+  },
+  "aocaspis-macrophtalmus": {
+   "path": {
+    "genus": "Aocaspis",
+    "family": "Nileidae",
+    "superfamily": "Cyclopygoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Nileidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "aocaspis-macrophtalmus",
+      "name": "Aocaspis macrophtalmus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/aocaspis-macrophtalmus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "symphysurus-klimoliensis",
+      "name": "Symphysurus klimoliensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/symphysurus-klimoliensis/01.webp"
+     }
+    ]
+   }
+  },
+  "nileus-armadillo": {
+   "path": {
+    "genus": "Nileus",
+    "family": "Nileidae",
+    "superfamily": "Cyclopygoidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Nileidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "symphysurus-kientehsiensis",
+      "name": "Symphysurus kientehsiensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/symphysurus-kientehsiensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "nileus-armadillo",
+      "name": "Nileus armadillo",
+      "epoch": "Middle Ordovician–Late Ordovician",
+      "cover": "trilobites/nileus-armadillo/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "symphysurus-klimoliensis",
+      "name": "Symphysurus klimoliensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/symphysurus-klimoliensis/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "changia-walcotti": {
+   "path": {
+    "genus": "Changia",
+    "family": "Ptychaspididae",
+    "superfamily": "Dikelocephaloidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychaspididae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "changia-sp-1",
+      "name": "Changia sp.1",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-sp-1/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "changia-walcotti",
+      "name": "Changia walcotti",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-walcotti/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "changia-sp-2",
+      "name": "Changia sp.2",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-sp-2/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "changia-sp-1": {
+   "path": {
+    "genus": "Changia",
+    "family": "Ptychaspididae",
+    "superfamily": "Dikelocephaloidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychaspididae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "changia-walcotti",
+      "name": "Changia walcotti",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-walcotti/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "changia-sp-1",
+      "name": "Changia sp.1",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "changia-sp-2",
+      "name": "Changia sp.2",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-sp-2/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "changia-sp-2": {
+   "path": {
+    "genus": "Changia",
+    "family": "Ptychaspididae",
+    "superfamily": "Dikelocephaloidea",
+    "order": "Asaphida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Ptychaspididae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "changia-walcotti",
+      "name": "Changia walcotti",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-walcotti/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "changia-sp-2",
+      "name": "Changia sp.2",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "changia-sp-1",
+      "name": "Changia sp.1",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/changia-sp-1/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "asaphopsoides-latilimbatus": {
+   "path": {
+    "genus": "Asaphopsoides",
+    "family": "Hungaiidae",
+    "order": "Asaphida",
+    "superfamily": "Remopleuridioidea"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Remopleuridioidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "asaphopsoides-latilimbatus",
+      "name": "Asaphopsoides latilimbatus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/asaphopsoides-latilimbatus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "pararemopleurides-shaanxiensis",
+      "name": "Pararemopleurides shaanxiensis",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/pararemopleurides-shaanxiensis/01.webp"
+     }
+    ]
+   }
+  },
+  "dionidella-venusta": {
+   "path": {
+    "genus": "Dionidella",
+    "family": "Dionididae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Dionididae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "dionidella-venusta",
+      "name": "Dionidella venusta",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/dionidella-venusta/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "dionide-formosa",
+      "name": "Dionide formosa",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/dionide-formosa/01.webp"
+     }
+    ]
+   }
+  },
+  "endymionia-semielliptica": {
+   "path": {
+    "genus": "Endymionia",
+    "family": "Raphiophoridae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Raphiophoridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ampyx-priscus",
+      "name": "Ampyx priscus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/ampyx-priscus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "endymionia-semielliptica",
+      "name": "Endymionia semielliptica",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/endymionia-semielliptica/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "ampyxinella-rotundata",
+      "name": "Ampyxinella rotundata",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/ampyxinella-rotundata/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "raphiophorus-sandfordi",
+      "name": "Raphiophorus sandfordi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/raphiophorus-sandfordi/01.webp"
+     }
+    ]
+   }
+  },
+  "lonchodomas-rostratus": {
+   "path": {
+    "genus": "Lonchodomas",
+    "family": "Raphiophoridae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Raphiophoridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "ampyx-priscus",
+      "name": "Ampyx priscus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/ampyx-priscus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ampyx-gongwusuensis",
+      "name": "Ampyx gongwusuensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ampyx-gongwusuensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "lonchodomas-rostratus",
+      "name": "Lonchodomas rostratus",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/lonchodomas-rostratus/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "raphiophorus-sandfordi",
+      "name": "Raphiophorus sandfordi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/raphiophorus-sandfordi/01.webp"
+     }
+    ]
+   }
+  },
+  "malongullia-oepiki": {
+   "path": {
+    "genus": "Malongullia",
+    "family": "Raphiophoridae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Raphiophoridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "ampyx-priscus",
+      "name": "Ampyx priscus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/ampyx-priscus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ampyx-gongwusuensis",
+      "name": "Ampyx gongwusuensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ampyx-gongwusuensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "malongullia-oepiki",
+      "name": "Malongullia oepiki",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/malongullia-oepiki/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "raphiophorus-sandfordi",
+      "name": "Raphiophorus sandfordi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/raphiophorus-sandfordi/01.webp"
+     }
+    ]
+   }
+  },
+  "nanshanaspis-rotundata": {
+   "path": {
+    "genus": "Nanshanaspis",
+    "family": "Raphiophoridae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Raphiophoridae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "nanshanaspis-rotundata",
+      "name": "Nanshanaspis rotundata",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/nanshanaspis-rotundata/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "ampyx-gongwusuensis",
+      "name": "Ampyx gongwusuensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ampyx-gongwusuensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "raphiophorus-sandfordi",
+      "name": "Raphiophorus sandfordi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/raphiophorus-sandfordi/01.webp"
+     }
+    ]
+   }
+  },
+  "nanshanaspis-tarimuensis": {
+   "path": {
+    "genus": "Nanshanaspis",
+    "family": "Raphiophoridae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Raphiophoridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "ampyx-priscus",
+      "name": "Ampyx priscus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/ampyx-priscus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ampyx-gongwusuensis",
+      "name": "Ampyx gongwusuensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/ampyx-gongwusuensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "nanshanaspis-tarimuensis",
+      "name": "Nanshanaspis tarimuensis",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/nanshanaspis-tarimuensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "raphiophorus-sandfordi",
+      "name": "Raphiophorus sandfordi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/raphiophorus-sandfordi/01.webp"
+     }
+    ]
+   }
+  },
+  "taklamakania-xinjiangensis": {
+   "path": {
+    "genus": "Taklamakania",
+    "family": "Raphiophoridae",
+    "order": "Trinucleida",
+    "superfamily": "Trinucleoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Raphiophoridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "ampyx-priscus",
+      "name": "Ampyx priscus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/ampyx-priscus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "taklamakania-xinjiangensis",
+      "name": "Taklamakania xinjiangensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/taklamakania-xinjiangensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "ampyxinella-rotundata",
+      "name": "Ampyxinella rotundata",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/ampyxinella-rotundata/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "raphiophorus-sandfordi",
+      "name": "Raphiophorus sandfordi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/raphiophorus-sandfordi/01.webp"
+     }
+    ]
+   }
+  },
+  "monkaspis-comis": {
+   "path": {
+    "genus": "Monkaspis",
+    "family": "Monkaspididae",
+    "order": "Asaphida",
+    "superfamily": "Uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Monkaspididae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "monkaspis-comis",
+      "name": "Monkaspis comis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/monkaspis-comis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "walcottaspidella-suni",
+      "name": "Walcottaspidella suni",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/walcottaspidella-suni/01.webp"
+     }
+    ]
+   }
+  },
+  "calymenesun-yinganensis": {
+   "path": {
+    "genus": "Calymenesun",
+    "family": "Calymenidae",
+    "suborder": "Calymenina",
+    "order": "Phacopida",
+    "superfamily": "Calymenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Calymenidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "neseuretus-paronai",
+      "name": "Neseuretus paronai",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/neseuretus-paronai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "calymenesun-yinganensis",
+      "name": "Calymenesun yinganensis",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/calymenesun-yinganensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "calymene-yanjinensis",
+      "name": "Calymene yanjinensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/calymene-yanjinensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "sthenarocalymene-sp-1",
+      "name": "Sthenarocalymene sp.1",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/sthenarocalymene-sp-1/01.webp"
+     }
+    ]
+   }
+  },
+  "neseuretus-ghavideli": {
+   "path": {
+    "genus": "Neseuretinus",
+    "family": "Calymenidae",
+    "suborder": "Calymenina",
+    "order": "Phacopida",
+    "superfamily": "Calymenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Calymenidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "neseuretus-ghavideli",
+      "name": "Neseuretus ghavideli",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/neseuretus-ghavideli/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "neseuretus-paronai",
+      "name": "Neseuretus paronai",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/neseuretus-paronai/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "sthenarocalymene-sp-1",
+      "name": "Sthenarocalymene sp.1",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/sthenarocalymene-sp-1/01.webp"
+     }
+    ]
+   }
+  },
+  "neseuretus-sp": {
+   "path": {
+    "genus": "Neseuretus",
+    "family": "Calymenidae",
+    "suborder": "Calymenina",
+    "order": "Phacopida",
+    "superfamily": "Calymenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Calymenidae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "neseuretus-expansus",
+      "name": "Neseuretus expansus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/neseuretus-expansus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "neseuretus-sp",
+      "name": "Neseuretus sp.",
+      "epoch": "Early Ordovician–Middle Ordovician",
+      "cover": "trilobites/neseuretus-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "sthenarocalymene-sp-1",
+      "name": "Sthenarocalymene sp.1",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/sthenarocalymene-sp-1/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "reedocalymene-expansa": {
+   "path": {
+    "genus": "Reedocalymene",
+    "family": "Calymenidae",
+    "suborder": "Calymenina",
+    "order": "Phacopida",
+    "superfamily": "Calymenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Calymenidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "neseuretus-paronai",
+      "name": "Neseuretus paronai",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/neseuretus-paronai/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "reedocalymene-expansa",
+      "name": "Reedocalymene expansa",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/reedocalymene-expansa/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "calymene-yanjinensis",
+      "name": "Calymene yanjinensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/calymene-yanjinensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "sthenarocalymene-sp-1",
+      "name": "Sthenarocalymene sp.1",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/sthenarocalymene-sp-1/01.webp"
+     }
+    ]
+   }
+  },
+  "sthenarocalymene-sp-1": {
+   "path": {
+    "genus": "Sthenarocalymene",
+    "family": "Calymenidae",
+    "suborder": "Calymenina",
+    "order": "Phacopida",
+    "superfamily": "Calymenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Calymenidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "neseuretus-expansus",
+      "name": "Neseuretus expansus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/neseuretus-expansus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "calymene-blumenbachii",
+      "name": "Calymene blumenbachii",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/calymene-blumenbachii/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sthenarocalymene-sp-1",
+      "name": "Sthenarocalymene sp.1",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/sthenarocalymene-sp-1/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "sthenarocalymene-sp-2": {
+   "path": {
+    "genus": "Sthenarocalymene",
+    "family": "Calymenidae",
+    "suborder": "Calymenina",
+    "order": "Phacopida",
+    "superfamily": "Calymenoidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Calymenidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "neseuretus-expansus",
+      "name": "Neseuretus expansus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/neseuretus-expansus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "calymene-blumenbachii",
+      "name": "Calymene blumenbachii",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/calymene-blumenbachii/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sthenarocalymene-sp-2",
+      "name": "Sthenarocalymene sp.2",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/sthenarocalymene-sp-2/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "reraspis-plautini": {
+   "path": {
+    "genus": "Reraspis",
+    "family": "Cheiruridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Cheiruridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "ellipsocoryphe-elliptica",
+      "name": "Ellipsocoryphe elliptica",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/ellipsocoryphe-elliptica/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "hinggania-quadrata",
+      "name": "Hinggania quadrata",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/hinggania-quadrata/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "reraspis-plautini",
+      "name": "Reraspis plautini",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/reraspis-plautini/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "deiphon-dikella",
+      "name": "Deiphon dikella",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/deiphon-dikella/01.webp"
+     }
+    ]
+   }
+  },
+  "atractopyge-xipheres": {
+   "path": {
+    "genus": "Atractopyge",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "atractopyge-xipheres",
+      "name": "Atractopyge xipheres",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/atractopyge-xipheres/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "coronocephalus-gaoluoensis",
+      "name": "Coronocephalus gaoluoensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/coronocephalus-gaoluoensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "cybele-bellatula": {
+   "path": {
+    "genus": "Cybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "sinocybele-sp-1",
+      "name": "Sinocybele sp.1",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-sp-1/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "cybele-woehrmanni": {
+   "path": {
+    "genus": "Cybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "cybele-woehrmanni",
+      "name": "Cybele woehrmanni",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-woehrmanni/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "sinocybele-sp-1",
+      "name": "Sinocybele sp.1",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-sp-1/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "cybele-sp": {
+   "path": {
+    "genus": "Cybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "cybele-sp",
+      "name": "Cybele sp.",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-sp/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "sinocybele-sp-1",
+      "name": "Sinocybele sp.1",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-sp-1/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "cybellela-coronata": {
+   "path": {
+    "genus": "Cybellela",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "cybellela-coronata",
+      "name": "Cybellela coronata",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/cybellela-coronata/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "coronocephalus-gaoluoensis",
+      "name": "Coronocephalus gaoluoensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/coronocephalus-gaoluoensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "cybellela-rex": {
+   "path": {
+    "genus": "Cybellela",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "cybellela-rex",
+      "name": "Cybellela rex",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/cybellela-rex/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "coronocephalus-gaoluoensis",
+      "name": "Coronocephalus gaoluoensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/coronocephalus-gaoluoensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "sinocybele-thomasi": {
+   "path": {
+    "genus": "Sinocybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sinocybele-thomasi",
+      "name": "Sinocybele thomasi",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-thomasi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "coronocephalus-gaoluoensis",
+      "name": "Coronocephalus gaoluoensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/coronocephalus-gaoluoensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "sinocybele-sp-1": {
+   "path": {
+    "genus": "Sinocybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sinocybele-sp-1",
+      "name": "Sinocybele sp.1",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-sp-1/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "coronocephalus-gaoluoensis",
+      "name": "Coronocephalus gaoluoensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/coronocephalus-gaoluoensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "sinocybele-sp-2": {
+   "path": {
+    "genus": "Sinocybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sinocybele-sp-2",
+      "name": "Sinocybele sp.2",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-sp-2/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "coronocephalus-gaoluoensis",
+      "name": "Coronocephalus gaoluoensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/coronocephalus-gaoluoensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "sinocybele-sp-3": {
+   "path": {
+    "genus": "Sinocybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Earliest",
+      "slug": "cybele-panderi",
+      "name": "Cybele panderi",
+      "epoch": "Early Ordovician–Late Ordovician",
+      "cover": "trilobites/cybele-panderi/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "sinocybele-sp-3",
+      "name": "Sinocybele sp.3",
+      "epoch": "Early Ordovician–Middle Ordovician",
+      "cover": "trilobites/sinocybele-sp-3/01.webp",
+      "self": true
+     },
+     {
+      "label": "Latest",
+      "slug": "encrinurus-sp",
+      "name": "Encrinurus sp.",
+      "epoch": "Early Ordovician–Early Devonian",
+      "cover": "trilobites/encrinurus-sp/01.webp"
+     }
+    ],
+    "fallback": "earliest_latest"
+   }
+  },
+  "sinocybele-sp-4": {
+   "path": {
+    "genus": "Sinocybele",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "sinocybele-sp-4",
+      "name": "Sinocybele sp.4",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/sinocybele-sp-4/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "sinocybele-sp-1",
+      "name": "Sinocybele sp.1",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/sinocybele-sp-1/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp"
+     }
+    ]
+   }
+  },
+  "batocara-rothwellae": {
+   "path": {
+    "genus": "Batocara",
+    "family": "Encrinuridae",
+    "suborder": "Cheirurina",
+    "order": "Phacopida",
+    "superfamily": "Cheiruroidea"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Encrinuridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "cybele-bellatula",
+      "name": "Cybele bellatula",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/cybele-bellatula/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "coronocephalus-badongensis",
+      "name": "Coronocephalus badongensis",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/coronocephalus-badongensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "batocara-rothwellae",
+      "name": "Batocara rothwellae",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/batocara-rothwellae/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "gandlops-apateon": {
+   "path": {
+    "genus": "Gandlops",
+    "family": "Acastidae",
+    "superfamily": "Acastoidea",
+    "suborder": "Phacopina",
+    "order": "Phacopida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Acastidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "gandlops-apateon",
+      "name": "Gandlops apateon",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/gandlops-apateon/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "comura-bultyncki",
+      "name": "Comura bultyncki",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/comura-bultyncki/01.webp"
+     }
+    ]
+   }
+  },
+  "greenops-widderensis": {
+   "path": {
+    "genus": "Greenops",
+    "family": "Acastidae",
+    "superfamily": "Acastoidea",
+    "suborder": "Phacopina",
+    "order": "Phacopida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Acastidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "erbenochile-erbeni",
+      "name": "Erbenochile erbeni",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/erbenochile-erbeni/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "greenops-widderensis",
+      "name": "Greenops widderensis",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/greenops-widderensis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "lanceaspis-hammondi": {
+   "path": {
+    "order": "Phacopida",
+    "suborder": "Phacopina",
+    "superfamily": "Acastoidea",
+    "family": "Acastidae",
+    "genus": "Lanceaspis"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Acastidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "lanceaspis-hammondi",
+      "name": "Lanceaspis hammondi",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/lanceaspis-hammondi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "comura-bultyncki",
+      "name": "Comura bultyncki",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/comura-bultyncki/01.webp"
+     }
+    ]
+   }
+  },
+  "denckmannites-rutherfordi": {
+   "path": {
+    "genus": "Denckmannites",
+    "family": "Phacopidae",
+    "superfamily": "Phacopoidea",
+    "suborder": "Phacopina",
+    "order": "Phacopida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Phacopidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "acernaspis-orestes",
+      "name": "Acernaspis orestes",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/acernaspis-orestes/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "denckmannites-rutherfordi",
+      "name": "Denckmannites rutherfordi",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/denckmannites-rutherfordi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "plagiolaria-nandanensis",
+      "name": "Plagiolaria nandanensis",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/plagiolaria-nandanensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "omegops-mobilis",
+      "name": "Omegops mobilis",
+      "epoch": "Late Devonian",
+      "cover": "trilobites/omegops-mobilis/01.webp"
+     }
+    ]
+   }
+  },
+  "trimerocephalus-chopini": {
+   "path": {
+    "genus": "Trimerocephalus",
+    "family": "Phacopidae",
+    "superfamily": "Phacopoidea",
+    "suborder": "Phacopina",
+    "order": "Phacopida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Phacopidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "acernaspis-orestes",
+      "name": "Acernaspis orestes",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/acernaspis-orestes/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ductina-vietnamica",
+      "name": "Ductina vietnamica",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/ductina-vietnamica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "trimerocephalus-chopini",
+      "name": "Trimerocephalus chopini",
+      "epoch": "Late Devonian",
+      "cover": "trilobites/trimerocephalus-chopini/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "trimerocephalus-interruptus": {
+   "path": {
+    "genus": "Trimerocephalus",
+    "family": "Phacopidae",
+    "superfamily": "Phacopoidea",
+    "suborder": "Phacopina",
+    "order": "Phacopida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Phacopidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "acernaspis-orestes",
+      "name": "Acernaspis orestes",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/acernaspis-orestes/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ductina-vietnamica",
+      "name": "Ductina vietnamica",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/ductina-vietnamica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "trimerocephalus-interruptus",
+      "name": "Trimerocephalus interruptus",
+      "epoch": "Late Devonian",
+      "cover": "trilobites/trimerocephalus-interruptus/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "lioharpes-felipei": {
+   "path": {
+    "genus": "Lioharpes",
+    "family": "Harpetidae",
+    "order": "Harpetida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Harpetidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "palaeoharpes-primigenius",
+      "name": "Palaeoharpes primigenius",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/palaeoharpes-primigenius/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "scotoharpes-vetustus",
+      "name": "Scotoharpes vetustus",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/scotoharpes-vetustus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "lioharpes-felipei",
+      "name": "Lioharpes felipei",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/lioharpes-felipei/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "harpides-taoyuanensis": {
+   "path": {
+    "genus": "Harpides",
+    "family": "Harpididae",
+    "order": "Harpetida"
+   }
+  },
+  "aulacopleura-aulacopleura-pogsoni": {
+   "path": {
+    "genus": "Aulacopleura",
+    "family": "Aulacopleuridae",
+    "superfamily": "Aulacopleuroidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Aulacopleuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "aulacopleura-paraaulacopleura-szechuanica",
+      "name": "Aulacopleura (Paraaulacopleura) szechuanica",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-szechuanica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "aulacopleura-aulacopleura-pogsoni",
+      "name": "Aulacopleura (Aulacopleura) pogsoni",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/aulacopleura-aulacopleura-pogsoni/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "aulacopleura-koninckii",
+      "name": "Aulacopleura koninckii",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/aulacopleura-koninckii/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "cyphaspis-ceratophthalmus",
+      "name": "Cyphaspis ceratophthalmus",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/cyphaspis-ceratophthalmus/01.webp"
+     }
+    ]
+   }
+  },
+  "aulacopleura-aulacopleura-wulongensis": {
+   "path": {
+    "genus": "Aulacopleura",
+    "family": "Aulacopleuridae",
+    "superfamily": "Aulacopleuroidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Aulacopleuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "aulacopleura-paraaulacopleura-szechuanica",
+      "name": "Aulacopleura (Paraaulacopleura) szechuanica",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-szechuanica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "aulacopleura-aulacopleura-wulongensis",
+      "name": "Aulacopleura (Aulacopleura) wulongensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/aulacopleura-aulacopleura-wulongensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "aulacopleura-koninckii",
+      "name": "Aulacopleura koninckii",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/aulacopleura-koninckii/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "cyphaspis-ceratophthalmus",
+      "name": "Cyphaspis ceratophthalmus",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/cyphaspis-ceratophthalmus/01.webp"
+     }
+    ]
+   }
+  },
+  "aulacopleura-paraaulacopleura-hanjiadianensis": {
+   "path": {
+    "genus": "Aulacopleura",
+    "family": "Aulacopleuridae",
+    "superfamily": "Aulacopleuroidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Aulacopleuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "aulacopleura-paraaulacopleura-szechuanica",
+      "name": "Aulacopleura (Paraaulacopleura) szechuanica",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-szechuanica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "aulacopleura-paraaulacopleura-hanjiadianensis",
+      "name": "Aulacopleura (Paraaulacopleura) hanjiadianensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-hanjiadianensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "aulacopleura-koninckii",
+      "name": "Aulacopleura koninckii",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/aulacopleura-koninckii/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "cyphaspis-ceratophthalmus",
+      "name": "Cyphaspis ceratophthalmus",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/cyphaspis-ceratophthalmus/01.webp"
+     }
+    ]
+   }
+  },
+  "aulacopleura-paraaulacopleura-smithi": {
+   "path": {
+    "genus": "Aulacopleura",
+    "family": "Aulacopleuridae",
+    "superfamily": "Aulacopleuroidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Aulacopleuridae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "aulacopleura-paraaulacopleura-szechuanica",
+      "name": "Aulacopleura (Paraaulacopleura) szechuanica",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-szechuanica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "aulacopleura-paraaulacopleura-smithi",
+      "name": "Aulacopleura (Paraaulacopleura) smithi",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-smithi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "aulacopleura-koninckii",
+      "name": "Aulacopleura koninckii",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/aulacopleura-koninckii/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "cyphaspis-ceratophthalmus",
+      "name": "Cyphaspis ceratophthalmus",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/cyphaspis-ceratophthalmus/01.webp"
+     }
+    ]
+   }
+  },
+  "aulacopleura-paraaulacopleura-szechuanica": {
+   "path": {
+    "genus": "Aulacopleura",
+    "family": "Aulacopleuridae",
+    "superfamily": "Aulacopleuroidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Aulacopleuridae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "aulacopleura-paraaulacopleura-szechuanica",
+      "name": "Aulacopleura (Paraaulacopleura) szechuanica",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-szechuanica/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "aulacopleura-paraaulacopleura-hanjiadianensis",
+      "name": "Aulacopleura (Paraaulacopleura) hanjiadianensis",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/aulacopleura-paraaulacopleura-hanjiadianensis/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "cyphaspis-ceratophthalmus",
+      "name": "Cyphaspis ceratophthalmus",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/cyphaspis-ceratophthalmus/01.webp"
+     }
+    ]
+   }
+  },
+  "bearriverops-loganensis": {
+   "path": {
+    "genus": "Bearriverops",
+    "family": "Dimeropygidae",
+    "order": "Proetida",
+    "superfamily": "Bathyuroidea"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Bathyuroidea",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "bearriverops-loganensis",
+      "name": "Bearriverops loganensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/bearriverops-loganensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "telephina-chinensis",
+      "name": "Telephina chinensis",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/telephina-chinensis/01.webp"
+     }
+    ]
+   }
+  },
+  "tropidocoryphe-acanthonota": {
+   "path": {
+    "genus": "Tropidocoryphe",
+    "family": "Tropidocoryphidae",
+    "superfamily": "Proetoidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Proetoidea",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "chuanqianoproetus-affluens",
+      "name": "Chuanqianoproetus affluens",
+      "epoch": "Middle Silurian",
+      "cover": "trilobites/chuanqianoproetus-affluens/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "tropidocoryphe-acanthonota",
+      "name": "Tropidocoryphe acanthonota",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/tropidocoryphe-acanthonota/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "gerastos-granulosus",
+      "name": "Gerastos granulosus",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/gerastos-granulosus/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "pseudophillipsia-pseudophillipsia-spatulifera",
+      "name": "Pseudophillipsia (Pseudophillipsia) spatulifera",
+      "epoch": "Permian",
+      "cover": "trilobites/pseudophillipsia-pseudophillipsia-spatulifera/01.webp"
+     }
+    ]
+   }
+  },
+  "pseudophillipsia-pseudophillipsia-spatulifera": {
+   "path": {
+    "genus": "Pseudophillipsia",
+    "family": "Phillipsiidae",
+    "superfamily": "Proetoidea",
+    "order": "Proetida"
+   },
+   "bridge": {
+    "level": "superfamily",
+    "group": "Proetoidea",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "latiproetus-latilimbatus",
+      "name": "Latiproetus latilimbatus",
+      "epoch": "Early Silurian",
+      "cover": "trilobites/latiproetus-latilimbatus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "ditomopyge-scitula",
+      "name": "Ditomopyge scitula",
+      "epoch": "Carboniferous",
+      "cover": "trilobites/ditomopyge-scitula/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "pseudophillipsia-pseudophillipsia-spatulifera",
+      "name": "Pseudophillipsia (Pseudophillipsia) spatulifera",
+      "epoch": "Permian",
+      "cover": "trilobites/pseudophillipsia-pseudophillipsia-spatulifera/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "lichakephalus-stubbsi": {
+   "path": {
+    "genus": "Lichakephalus",
+    "family": "Lichakephalidae",
+    "order": "Lichida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Lichakephalidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "archikainella-vomerinus",
+      "name": "Archikainella vomerinus",
+      "epoch": "Late Cambrian",
+      "cover": "trilobites/archikainella-vomerinus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "lichakephalus-stubbsi",
+      "name": "Lichakephalus stubbsi",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/lichakephalus-stubbsi/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "akantharges-mbareki": {
+   "path": {
+    "genus": "Akantharges",
+    "family": "Lichidae",
+    "order": "Lichida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Lichidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "metopolichas-platyrhinus",
+      "name": "Metopolichas platyrhinus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/metopolichas-platyrhinus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "acanthopyge-sp",
+      "name": "Acanthopyge sp.",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/acanthopyge-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "akantharges-mbareki",
+      "name": "Akantharges mbareki",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/akantharges-mbareki/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "basseiarges-mellishae": {
+   "path": {
+    "genus": "Basseiarges",
+    "family": "Lichidae",
+    "order": "Lichida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Lichidae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "metopolichas-platyrhinus",
+      "name": "Metopolichas platyrhinus",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/metopolichas-platyrhinus/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "acanthopyge-sp",
+      "name": "Acanthopyge sp.",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/acanthopyge-sp/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "basseiarges-mellishae",
+      "name": "Basseiarges mellishae",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/basseiarges-mellishae/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "tairongia-bachuensis": {
+   "path": {
+    "genus": "Tairongia",
+    "family": "Lichidae",
+    "order": "Lichida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Lichidae",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "tairongia-bachuensis",
+      "name": "Tairongia bachuensis",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/tairongia-bachuensis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "hoplolichoides-sp",
+      "name": "Hoplolichoides sp.",
+      "epoch": "Late Ordovician",
+      "cover": "trilobites/hoplolichoides-sp/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "akantharges-mbareki",
+      "name": "Akantharges mbareki",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/akantharges-mbareki/01.webp"
+     }
+    ]
+   }
+  },
+  "kettneraspis-palaistis": {
+   "path": {
+    "genus": "Kettneraspis",
+    "family": "Odontopleuridae",
+    "order": "Odontopleurida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Odontopleuridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "boedaspis-ensifer",
+      "name": "Boedaspis ensifer",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/boedaspis-ensifer/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "odontopleura-odontopleura-arctica",
+      "name": "Odontopleura (Odontopleura) arctica",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/odontopleura-odontopleura-arctica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "kettneraspis-palaistis",
+      "name": "Kettneraspis palaistis",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/kettneraspis-palaistis/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "leonaspis-guangxiensis",
+      "name": "Leonaspis guangxiensis",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/leonaspis-guangxiensis/01.webp"
+     }
+    ]
+   }
+  },
+  "leonaspis-columnaris": {
+   "path": {
+    "genus": "Leonaspis",
+    "family": "Odontopleuridae",
+    "order": "Odontopleurida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Odontopleuridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "boedaspis-ensifer",
+      "name": "Boedaspis ensifer",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/boedaspis-ensifer/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "odontopleura-odontopleura-arctica",
+      "name": "Odontopleura (Odontopleura) arctica",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/odontopleura-odontopleura-arctica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "leonaspis-columnaris",
+      "name": "Leonaspis columnaris",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/leonaspis-columnaris/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "leonaspis-guangxiensis",
+      "name": "Leonaspis guangxiensis",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/leonaspis-guangxiensis/01.webp"
+     }
+    ]
+   }
+  },
+  "leonaspis-defargesi": {
+   "path": {
+    "genus": "Leonaspis",
+    "family": "Odontopleuridae",
+    "order": "Odontopleurida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Odontopleuridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "boedaspis-ensifer",
+      "name": "Boedaspis ensifer",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/boedaspis-ensifer/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "odontopleura-odontopleura-arctica",
+      "name": "Odontopleura (Odontopleura) arctica",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/odontopleura-odontopleura-arctica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "leonaspis-defargesi",
+      "name": "Leonaspis defargesi",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/leonaspis-defargesi/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "leonaspis-guangxiensis",
+      "name": "Leonaspis guangxiensis",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/leonaspis-guangxiensis/01.webp"
+     }
+    ]
+   }
+  },
+  "leonaspis-muricata": {
+   "path": {
+    "genus": "Leonaspis",
+    "family": "Odontopleuridae",
+    "order": "Odontopleurida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Odontopleuridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "boedaspis-ensifer",
+      "name": "Boedaspis ensifer",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/boedaspis-ensifer/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "odontopleura-odontopleura-arctica",
+      "name": "Odontopleura (Odontopleura) arctica",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/odontopleura-odontopleura-arctica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "leonaspis-muricata",
+      "name": "Leonaspis muricata",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/leonaspis-muricata/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "leonaspis-guangxiensis",
+      "name": "Leonaspis guangxiensis",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/leonaspis-guangxiensis/01.webp"
+     }
+    ]
+   }
+  },
+  "leonaspis-pachyacantha": {
+   "path": {
+    "genus": "Leonaspis",
+    "family": "Odontopleuridae",
+    "order": "Odontopleurida"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Odontopleuridae",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "boedaspis-ensifer",
+      "name": "Boedaspis ensifer",
+      "epoch": "Middle Ordovician",
+      "cover": "trilobites/boedaspis-ensifer/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "odontopleura-odontopleura-arctica",
+      "name": "Odontopleura (Odontopleura) arctica",
+      "epoch": "Late Silurian",
+      "cover": "trilobites/odontopleura-odontopleura-arctica/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "leonaspis-pachyacantha",
+      "name": "Leonaspis pachyacantha",
+      "epoch": "Early Devonian",
+      "cover": "trilobites/leonaspis-pachyacantha/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "leonaspis-guangxiensis",
+      "name": "Leonaspis guangxiensis",
+      "epoch": "Middle Devonian",
+      "cover": "trilobites/leonaspis-guangxiensis/01.webp"
+     }
+    ]
+   }
+  },
+  "bulingia-hectori": {
+   "path": {
+    "order": "Order Uncertain",
+    "family": "Burlingiidae",
+    "genus": "Burlingia"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Burlingiidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "burlingia-balangensis",
+      "name": "Burlingia balangensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/burlingia-balangensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "bulingia-hectori",
+      "name": "Bulingia hectori",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/bulingia-hectori/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "schmalenseeia-amphionura": {
+   "path": {
+    "genus": "Schmalenseeia",
+    "family": "Burlingiidae",
+    "order": "Order Uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Burlingiidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "burlingia-balangensis",
+      "name": "Burlingia balangensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/burlingia-balangensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "schmalenseeia-amphionura",
+      "name": "Schmalenseeia amphionura",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/schmalenseeia-amphionura/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "schmalenseeia-athrotryphe": {
+   "path": {
+    "genus": "Schmalenseeia",
+    "family": "Burlingiidae",
+    "order": "Order Uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Burlingiidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "burlingia-balangensis",
+      "name": "Burlingia balangensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/burlingia-balangensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "schmalenseeia-athrotryphe",
+      "name": "Schmalenseeia athrotryphe",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/schmalenseeia-athrotryphe/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "schmalenseeia-sinensis": {
+   "path": {
+    "genus": "Schmalenseeia",
+    "family": "Burlingiidae",
+    "order": "Order Uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Burlingiidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "burlingia-balangensis",
+      "name": "Burlingia balangensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/burlingia-balangensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "schmalenseeia-sinensis",
+      "name": "Schmalenseeia sinensis",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/schmalenseeia-sinensis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "schmalenseeia-sp": {
+   "path": {
+    "genus": "Schmalenseeia",
+    "family": "Burlingiidae",
+    "order": "Order Uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "Burlingiidae",
+    "cards": [
+     {
+      "label": "Before",
+      "slug": "burlingia-balangensis",
+      "name": "Burlingia balangensis",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/burlingia-balangensis/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "schmalenseeia-sp",
+      "name": "Schmalenseeia sp.",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/schmalenseeia-sp/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "indiligens-clonograpti": {
+   "path": {
+    "genus": "Indiligens",
+    "order": "Ptychopariida",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "phantaspis-auritus",
+      "name": "Phantaspis auritus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phantaspis-auritus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "indiligens-clonograpti",
+      "name": "Indiligens clonograpti",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/indiligens-clonograpti/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "indiligens-guizhouensis": {
+   "path": {
+    "genus": "Indiligens",
+    "order": "Ptychopariida",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "phantaspis-auritus",
+      "name": "Phantaspis auritus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phantaspis-auritus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "indiligens-guizhouensis",
+      "name": "Indiligens guizhouensis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/indiligens-guizhouensis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "indiligens-pinguis": {
+   "path": {
+    "genus": "Indiligens",
+    "order": "Ptychopariida",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "Even before",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp"
+     },
+     {
+      "label": "Before",
+      "slug": "phantaspis-auritus",
+      "name": "Phantaspis auritus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phantaspis-auritus/01.webp"
+     },
+     {
+      "label": "This species",
+      "slug": "indiligens-pinguis",
+      "name": "Indiligens pinguis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/indiligens-pinguis/01.webp",
+      "self": true
+     }
+    ]
+   }
+  },
+  "kleptothule-rasmusseni": {
+   "path": {
+    "genus": "Kleptothule",
+    "order": "Order Uncertain",
+    "family": "uncertain"
+   },
+   "bridge": {
+    "level": "family",
+    "group": "uncertain",
+    "cards": [
+     {
+      "label": "This species",
+      "slug": "kleptothule-rasmusseni",
+      "name": "Kleptothule rasmusseni",
+      "epoch": "Early Cambrian",
+      "cover": "trilobites/kleptothule-rasmusseni/01.webp",
+      "self": true
+     },
+     {
+      "label": "After",
+      "slug": "phantaspis-auritus",
+      "name": "Phantaspis auritus",
+      "epoch": "Middle Cambrian",
+      "cover": "trilobites/phantaspis-auritus/01.webp"
+     },
+     {
+      "label": "Even after",
+      "slug": "indiligens-pinguis",
+      "name": "Indiligens pinguis",
+      "epoch": "Early Ordovician",
+      "cover": "trilobites/indiligens-pinguis/01.webp"
+     }
+    ]
    }
   }
  }

@@ -110,7 +110,7 @@ export default function HomeShelf() {
         <h1>Best Tools for Shopping Fossils</h1>
         <p className="td-hero__sub">
           The fossil shopping toolkit: what to buy, what to pay, and where
-          it&rsquo;s listed right now — across 3,924 species with photos.
+          it&rsquo;s listed right now — across 4,110 species with photos.
         </p>
       </section>
 
