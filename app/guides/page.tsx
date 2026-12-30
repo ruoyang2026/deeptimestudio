@@ -9,7 +9,7 @@ import { breadcrumbSchema, itemListSchema } from "../../lib/schema";
 export const metadata: Metadata = {
   title: `Fossil Identification Guides | ${SITE_NAME}`,
   description:
-    "Plain-language guides to identifying fossils: fossil or rock, brachiopod vs clam, ammonite vs nautilus, fossil age, real vs fake trilobites and fossil value — with specimen photos from 3,724 archived taxa.",
+    "Plain-language guides to identifying fossils: fossil or rock, brachiopod vs clam, ammonite vs nautilus, fossil age, real vs fake trilobites and fossil value — with specimen photos from 3,924 archived taxa.",
   alternates: { canonical: "/guides" },
   openGraph: {
     type: "website",
@@ -37,7 +37,7 @@ export default function GuidesIndexPage() {
       <h1 className="guide__title">Fossil questions, answered with specimens</h1>
       <p className="guide__answer">
         Short, answer-first guides to the questions fossil finders actually
-        ask — backed by specimen photos from our archive of 3,724 taxa — ammonites,
+        ask — backed by specimen photos from our archive of 3,924 taxa — ammonites,
         trilobites, brachiopods and fossil shark teeth. Start with a guide, then compare
         your find in the free identification tool.
       </p>
@@ -73,7 +73,7 @@ export default function GuidesIndexPage() {
       <section className="species-cta" aria-label="Identify your fossil">
         <h2 className="species-cta__title">Identify your fossil free</h2>
         <p className="species-cta__copy">
-          Answer three quick questions and compare your find with 3,512
+          Answer three quick questions and compare your find with 3,712
           species with real specimen photos — ammonites, trilobites and
           brachiopods (shark tooth identification coming soon). No sign-up,
           no photo upload, no limit.

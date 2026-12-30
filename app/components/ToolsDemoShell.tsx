@@ -102,7 +102,7 @@ export default function ToolsDemoShell({
           <div className="site-desc">
             <p className="site-desc__badge">Deep Time Studio · Demo</p>
             <p className="site-desc__sub">
-              3,724 taxa with real specimen photos — the database behind the
+              3,924 taxa with real specimen photos — the database behind the
               shopping tools.
             </p>
           </div>

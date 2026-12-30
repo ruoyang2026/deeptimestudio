@@ -25,7 +25,7 @@ const LINKS = [
   },
   {
     href: "/archive/brachiopods",
-    label: "Brachiopod fossils: 1,399 species with photos",
+    label: "Brachiopod fossils: 1,599 species with photos",
   },
   {
     href: "/ammonites/baculites-grandis",

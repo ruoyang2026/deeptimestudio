@@ -5,7 +5,7 @@ import SiteShell from "../components/SiteShell";
 export const metadata: Metadata = {
   title: "About Deep Time Studio — Visual Fossil Database & Identification",
   description:
-    "About Deep Time Studio: a free visual fossil database of 3,724 taxa with specimen photos, a fossil identification hub, and shopping tools for fossil collectors.",
+    "About Deep Time Studio: a free visual fossil database of 3,924 taxa with specimen photos, a fossil identification hub, and shopping tools for fossil collectors.",
   alternates: { canonical: "/about" },
 };
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
             <h2>What this site is</h2>
             <p className="upd-entry__detail">
               Deep Time Studio is an independent educational project that makes fossil
-              identification visual and free. The archive currently covers 3,724 taxa across five
+              identification visual and free. The archive currently covers 3,924 taxa across five
               groups — ammonites, trilobites, brachiopods, fossil shark teeth, and dinosaurs —
               each with real specimen photographs, geological age, classification, and find
               locations where known. There is no paywall and no account required: anyone who has
