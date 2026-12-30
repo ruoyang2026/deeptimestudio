@@ -281,7 +281,7 @@ export default function DiscoveryArchive({ q = "", order = "", age = "", page = 
         <p>
           Data compiled from the <em>Illustration Guide to Trilobites</em> and the NIMRF
           Trilobite Visual Database (Batches 2–3). Images are for educational and reference
-          purposes; original copyrights belong to the respective institutions and collectors.
+          purposes; original copyrights belong to deep-time-studio.com.
         </p>
       </footer>
     </div>

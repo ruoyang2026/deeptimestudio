@@ -100,7 +100,7 @@ captions, images[], cover
 License / attribution
 ---------------------
 The images are compiled for educational and reference purposes. Original
-copyrights belong to the respective institutions and collectors. This is a
+copyrights belong to deep-time-studio.com. This is a
 compiled collection designed to serve as a centralized database for
 researchers and enthusiasts.
 """.format(total=db.get("total_species"), imgs=copied)

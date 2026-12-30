@@ -278,8 +278,8 @@ export default function AmmonitesArchive({
       <footer className="tri-footer">
         <p>
           Data compiled from the <em>Ammonite Visual Database</em>.
-          Images are for educational and reference purposes; original copyrights belong to the
-          respective institutions and collectors.
+          Images are for educational and reference purposes; original copyrights belong to
+          deep-time-studio.com.
         </p>
       </footer>
     </div>
