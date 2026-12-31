@@ -39517,7 +39517,7 @@
     ]
    }
   },
-  "bulingia-hectori": {
+  "burlingia-hectori": {
    "path": {
     "order": "Order Uncertain",
     "family": "Burlingiidae",
@@ -39536,8 +39536,8 @@
      },
      {
       "label": "This species",
-      "slug": "bulingia-hectori",
-      "name": "Bulingia hectori",
+      "slug": "burlingia-hectori",
+      "name": "Burlingia hectori",
       "epoch": "Middle Cambrian",
       "cover": "trilobites/bulingia-hectori/01.webp",
       "self": true
