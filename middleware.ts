@@ -285,6 +285,7 @@ const TRILOBITE_SLUG_REDIRECTS: Record<string, string> = {
   "psoudoasaphinus-gostilicyensis": "pseudoasaphinus-gostilicyensis",
   "sunaspic-laevis": "sunaspis-laevis",
   "zilchovaspis-rugosa": "zlichovaspis-rugosa",
+  "bulingia-hectori": "burlingia-hectori",
 };
 
 const TRACKING_PARAMS = ["fbclid", "gclid", "msclkid", "mc_cid", "mc_eid"];
