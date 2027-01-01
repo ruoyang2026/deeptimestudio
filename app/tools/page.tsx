@@ -6,6 +6,8 @@ import { PriceBand } from "../components/PickCard";
 import JsonLd from "../components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "../../lib/schema";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Fossils for Sale — Best Tools for Shopping Fossils | ${SITE_NAME}`,
   description:

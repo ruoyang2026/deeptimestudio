@@ -24,6 +24,8 @@ import SpeciesFaq from "../../components/SpeciesFaq";
 import { speciesFaq } from "../../../lib/speciesFaq";
 import { pickRelated } from "../../../lib/relatedSpecies";
 
+export const revalidate = false;
+
 
 export const dynamicParams = false;
 

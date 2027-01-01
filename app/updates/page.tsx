@@ -6,6 +6,8 @@ import { isDrillable } from "../../lib/trilobites";
 import { getBySlug as getAmmoniteBySlug } from "../../lib/ammonites";
 import { getBySlug as getBrachiopodBySlug } from "../../lib/brachiopods";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title:
     "What's New | Deep Time Studio — Ammonite, Brachiopod & Trilobite Database Updates",

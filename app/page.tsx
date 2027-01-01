@@ -5,6 +5,8 @@ import SeoGuideStrip from "./components/SeoGuideStrip";
 import HomeShelf from "./components/HomeShelf";
 import { SITE_URL } from "../lib/site";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: "Best Tools for Shopping Fossils — Prices, Picks & Live Listings | Deep Time Studio",

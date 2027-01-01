@@ -24,6 +24,8 @@ import SpeciesFaq from "../../components/SpeciesFaq";
 import { speciesFaq } from "../../../lib/speciesFaq";
 import { pickRelated } from "../../../lib/relatedSpecies";
 
+export const revalidate = false;
+
 /**
  * Shark-tooth query-cluster pages (GSC 2026-12-28): the three taxa
  * already earning impressions for "extinct mako shark" / "hastalis",

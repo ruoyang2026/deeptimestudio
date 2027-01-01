@@ -13,6 +13,9 @@ import {
 } from "../../../../lib/collectAmmonites";
 import SiteShell from "../../../components/SiteShell";
 
+export const revalidate = false;
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return AMMONITE_NODES.map((n) => ({ slug: n.slug }));
 }

@@ -6,6 +6,8 @@ import JsonLd from "../../components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "../../../lib/schema";
 import { CATEGORIES } from "../../../lib/toolsDemo";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Best Picker — The Best Fossils to Buy, Ranked | ${SITE_NAME}`,
   description:

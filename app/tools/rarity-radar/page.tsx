@@ -6,6 +6,8 @@ import { SITE_URL, SITE_NAME } from "../../../lib/site";
 import JsonLd from "../../components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "../../../lib/schema";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Rare Fossils for Sale — Rarity Radar | ${SITE_NAME}`,
   description:

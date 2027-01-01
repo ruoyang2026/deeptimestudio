@@ -9,6 +9,9 @@ import JsonLd from "../../../../components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "../../../../../lib/schema";
 import { pickDetailHref } from "../../../../../lib/toolsDemo";
 
+export const revalidate = false;
+export const dynamicParams = false;
+
 export function generateMetadata({ params }: { params: { category: string; dimension: string } }): Metadata {
   const category = CATEGORIES.find((c) => c.id === params.category);
   const dimension = category?.dimensions.find((x) => x.id === params.dimension);

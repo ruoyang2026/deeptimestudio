@@ -3,6 +3,8 @@ import Link from "next/link";
 import SiteShell from "../components/SiteShell";
 import { SHOP_URL } from "../../lib/site";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: "Privacy Policy | Deep Time Studio",
   description:

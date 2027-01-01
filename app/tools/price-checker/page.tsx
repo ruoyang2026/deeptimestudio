@@ -6,6 +6,8 @@ import JsonLd from "../../components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "../../../lib/schema";
 import { pickDetailHref } from "../../../lib/toolsDemo";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Fossil Price Checker — What Should You Pay? | ${SITE_NAME}`,
   description:

@@ -23,6 +23,8 @@ import {
   speciesImageAlt as brachiopodAlt,
 } from "../../../lib/brachiopods";
 
+export const revalidate = false;
+
 const GUIDE_LINKS: Record<string, { href: string; label: string }[]> = {
   "spinosaurus-tooth-price": [
     { href: "/dinosaurs/spinosaurus", label: "Spinosaurus — photos, price & teeth for sale" },

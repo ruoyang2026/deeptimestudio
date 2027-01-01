@@ -13,6 +13,8 @@ import TrilobiteTree from "../../components/TrilobiteTree";
 import CollectChecklist from "../../components/CollectChecklist";
 import SiteShell from "../../components/SiteShell";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Trilobite Collection Path: What to Buy First, Ranked | ${SITE_NAME}`,
   description:

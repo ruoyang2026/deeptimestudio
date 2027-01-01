@@ -3,6 +3,8 @@ import SiteShell from "../components/SiteShell";
 import FossilIdHub from "../components/FossilIdHub";
 import { SITE_URL } from "../../lib/site";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   alternates: { canonical: "/identify" },
   title: "What Fossil Is This? Identify Your Fossil | Deep Time Studio",

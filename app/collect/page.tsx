@@ -4,6 +4,8 @@ import { SITE_URL, SITE_NAME } from "../../lib/site";
 import { RANKED_NODES, composite } from "../../lib/collectTrilobites";
 import SiteShell from "../components/SiteShell";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Collector's Guide: What Fossil to Buy First | ${SITE_NAME}`,
   description:

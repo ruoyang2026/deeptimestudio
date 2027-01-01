@@ -4,6 +4,9 @@ import { notFound } from "next/navigation";
 import { CATEGORIES } from "../../../../../lib/toolsDemo";
 import PickCard from "../../../../components/PickCard";
 
+export const revalidate = false;
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return CATEGORIES.flatMap((c) =>
     c.dimensions.map((d) => ({ category: c.id, dimension: d.id })),

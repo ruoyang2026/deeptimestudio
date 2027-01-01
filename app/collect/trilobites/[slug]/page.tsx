@@ -13,6 +13,9 @@ import {
   type StarSet,
 } from "../../../../lib/collectTrilobites";
 
+export const revalidate = false;
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return COLLECT_NODES.map((n) => ({ slug: n.slug }));
 }

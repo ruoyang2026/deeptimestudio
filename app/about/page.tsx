@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteShell from "../components/SiteShell";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: "About Deep Time Studio — Visual Fossil Database & Identification",
   description:

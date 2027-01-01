@@ -13,6 +13,8 @@ import AmmoniteTree, { AMMONITE_OWNED_KEY } from "../../components/AmmoniteTree"
 import CollectChecklist from "../../components/CollectChecklist";
 import SiteShell from "../../components/SiteShell";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: `Ammonite Collection Path: What to Buy First, Ranked | ${SITE_NAME}`,
   description:

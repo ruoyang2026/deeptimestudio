@@ -19,6 +19,8 @@ import SpeciesEbayCta from "../../components/SpeciesEbayCta";
 import { speciesDescription } from "../../../lib/speciesSeo";
 import { sampledPrice } from "../../../lib/toolsDemo";
 
+export const revalidate = false;
+
 export const dynamicParams = false;
 
 /** Listed count shown on this page: the API snapshot count when the taxon

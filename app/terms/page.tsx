@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteShell from "../components/SiteShell";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
   title: "Terms of Use & Affiliate Disclosure | Deep Time Studio",
   description:

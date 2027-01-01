@@ -2,6 +2,8 @@ import Link from "next/link";
 import { TOP_PICK, ebaySearchUrl } from "../../lib/toolsDemo";
 import { OriginAge, PriceBand } from "../components/PickCard";
 
+export const revalidate = false;
+
 // DEMO ONLY: proposed homepage entry (2026-12-25 redesign).
 export default function ToolsDemoHome() {
   return (

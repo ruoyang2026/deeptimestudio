@@ -2,6 +2,8 @@ import SiteShell from "../components/SiteShell";
 import ShopGrid, { SHOP_ALL, shopProductJsonLd } from "../components/ShopGrid";
 import { SITE_URL, SITE_NAME } from "../../lib/site";
 
+export const revalidate = false;
+
 export const metadata = {
   alternates: { canonical: "/shop" },
   title: "Shop Fossil Packs, Units & Visual Databases | Deep Time Studio",
